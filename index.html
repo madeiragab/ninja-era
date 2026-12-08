@@ -36,7 +36,7 @@ h1 .era{color:var(--ouro)}
   border:2px solid var(--tinta);padding:10px 6px;font:700 clamp(15px,2.2vw,20px)/1 var(--mincho);letter-spacing:.15em}
 .livro .num{position:absolute;left:16%;top:7%;font:700 clamp(26px,4vw,38px)/1 var(--serif);color:var(--letra,#1b1714);opacity:.85}
 .livro .nome{position:absolute;left:16%;right:30%;bottom:9%;font:700 clamp(17px,2.4vw,22px)/1.15 var(--serif);color:var(--letra,#1b1714)}
-.livro img{position:absolute;left:16%;bottom:27%;width:56%;height:auto;opacity:.9}
+.livro img{position:absolute;left:11%;bottom:27%;width:46%;height:auto}
 .livro .breve{position:absolute;left:16%;bottom:24%;font:700 clamp(54px,8vw,78px)/1 var(--mincho);color:var(--letra,#1b1714);opacity:.16}
 .livro.ativo{box-shadow:0 30px 60px #000d,0 0 0 2px var(--ouro),0 0 50px #c9a55a40}
 .livro:focus-visible{outline:3px solid var(--ouro);outline-offset:6px}
@@ -363,7 +363,7 @@ const els = livros.map((l, i) => {
   b.innerHTML = `<span class="fio" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     <span class="num" aria-hidden="true">${l.num}</span>
     <span class="etq" lang="ja" aria-hidden="true">${l.kanji}</span>
-    ${l.img ? `<img src="${l.img}" alt="" width="640" height="714">` : `<span class="breve" lang="ja" aria-hidden="true">近</span>`}
+    ${l.img ? `<img src="${l.img}" alt="" width="640" height="951">` : `<span class="breve" lang="ja" aria-hidden="true">近</span>`}
     <span class="nome" aria-hidden="true">${l.nome}</span>`;
   b.addEventListener("click", () => i === atual && l.url ? location.href = l.url : ir(i));
   estante.appendChild(b);
