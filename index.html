@@ -65,7 +65,50 @@ h1 span{color:var(--ouro)}
 
 footer{text-align:center;font-size:13px;color:#8f8068;padding:0 18px 30px;max-width:760px;margin:0 auto}
 footer a{color:var(--ouro)}
-@media (prefers-reduced-motion:reduce){.livro,.painel .conteudo,.seta,.ler{transition:none;animation:none}}
+/* ---------- landing ---------- */
+.desce{display:block;text-align:center;color:var(--ouro);text-decoration:none;font-size:13px;letter-spacing:.3em;text-transform:uppercase;margin:-30px auto 40px;animation:flutua 2.2s ease-in-out infinite}
+@keyframes flutua{50%{transform:translateY(6px)}}
+.numeros{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;max-width:980px;margin:0 auto;padding:26px 18px;border-top:1px solid #c9a55a40;border-bottom:1px solid #c9a55a40}
+.numeros div{text-align:center}
+.numeros b{display:block;font:700 40px/1 var(--serif);color:var(--ouro)}
+.numeros span{font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#bfae8c}
+.secao{max-width:1080px;margin:0 auto;padding:80px 20px}
+.secao .sobre{font:600 12px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--selo)}
+.secao h2{margin:.4em 0 .35em;font:700 clamp(30px,5vw,46px)/1.08 var(--serif)}
+.secao p{color:#dccdaf;margin:.5em 0}
+.secao ul{padding-left:1.1em;color:#dccdaf}.secao li{margin:.35em 0}
+.secao strong{color:var(--papel)}
+.centro{text-align:center;max-width:720px;margin:0 auto}
+.pilares{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px}
+.pilar{background:#efe2c40a;border:1px solid #c9a55a33;border-top:3px solid var(--selo);padding:22px;border-radius:3px;transition:transform .3s,border-color .3s}
+.pilar:hover{transform:translateY(-4px);border-color:#c9a55a88}
+.pilar .k{font:700 30px/1 var(--mincho);color:var(--ouro)}
+.pilar h3{margin:.45em 0 .25em;font:700 21px/1.2 var(--serif)}
+.pilar p{font-size:15.5px;margin:0}
+.bloco{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.bloco.inv{grid-template-columns:1fr 1.1fr}.bloco.inv .foto{order:2}
+.foto{position:relative;border-radius:4px;overflow:hidden;box-shadow:0 24px 50px #000c}
+.foto img{display:block;width:100%;height:auto;transition:transform 6s ease}
+.foto:hover img{transform:scale(1.05)}
+.foto::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #c9a55a55,inset 0 0 60px #000a;pointer-events:none}
+.dados{display:flex;gap:12px;align-items:end;margin:22px 0 6px;flex-wrap:wrap}
+.dado{display:grid;place-items:center;background:var(--papel);color:var(--tinta);font:700 16px/1 var(--serif);border-radius:6px;box-shadow:0 6px 14px #0008;transition:transform .3s}
+.dado:hover{transform:translateY(-6px) rotate(-6deg)}
+.escada{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.escada td,.escada th{padding:7px 10px;border-bottom:1px solid #c9a55a33;text-align:left;color:#dccdaf}
+.escada th{color:var(--ouro);font-weight:600}
+.ciclo{position:relative;width:min(340px,80vw);aspect-ratio:1;margin:0 auto}
+.ciclo svg{position:absolute;inset:0;width:100%;height:100%}
+.el{position:absolute;width:26%;aspect-ratio:1;margin:-13% 0 0 -13%;border-radius:50%;display:grid;place-items:center;text-align:center;
+  font:700 14px/1.1 var(--serif);color:#fff;box-shadow:0 8px 20px #000a;border:2px solid #ffffff30}
+.el i{display:block;font:700 26px/1 var(--mincho);font-style:normal;margin-bottom:3px}
+.chances{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chances span{padding:6px 12px;border:1px solid #c9a55a55;border-radius:20px;font-size:14px;color:#dccdaf}
+.cta{text-align:center;padding:90px 20px 70px;background:linear-gradient(#0000,#b3261e1c)}
+.revela{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.revela.visivel{opacity:1;transform:none}
+@media (max-width:820px){.bloco,.bloco.inv{grid-template-columns:1fr;gap:26px}.bloco.inv .foto{order:0}.secao{padding:60px 18px}}
+@media (prefers-reduced-motion:reduce){.livro,.painel .conteudo,.seta,.ler,.desce,.revela,.foto img{transition:none;animation:none}.revela{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -82,6 +125,166 @@ footer a{color:var(--ouro)}
   </div>
   <div class="pontos" id="pontos" role="tablist" aria-label="Escolher livro"></div>
   <section class="painel" aria-live="polite"><div class="conteudo" id="painel"></div></section>
+  <a class="desce" href="#sistema">Conheça o sistema ↓</a>
+
+  <div class="numeros revela">
+    <div><b>20</b><span>níveis</span></div>
+    <div><b>5</b><span>Graus</span></div>
+    <div><b>13</b><span>disciplinas e perícias</span></div>
+    <div><b>5</b><span>patentes</span></div>
+    <div><b>50</b><span>itens de apoio</span></div>
+  </div>
+
+  <!-- O SISTEMA -->
+  <section class="secao" id="sistema">
+    <div class="centro revela">
+      <span class="sobre">O sistema</span>
+      <h2>Do Genin ao Kage, com o corpo pagando a conta</h2>
+      <p>Ninja Era é um RPG de mesa em que você cria seu próprio shinobi, sai da Academia como Genin e tenta chegar ao topo da vila. Quatro ideias sustentam o jogo.</p>
+    </div>
+    <div class="pilares">
+      <div class="pilar revela"><div class="k" lang="ja">段</div><h3>Dados em passos</h3><p>Tudo o que você sabe fazer é um dado, do d4 ao d12. Treinar é subir o dado.</p></div>
+      <div class="pilar revela"><div class="k" lang="ja">気</div><h3>Chakra de corpo e mente</h3><p>O chakra nasce do Vigor e do Espírito, e cresce a cada rodada da luta.</p></div>
+      <div class="pilar revela"><div class="k" lang="ja">限</div><h3>Além do limite</h3><p>Sem chakra, você ainda pode lançar o jutsu. A vida paga, e cada vez cobra mais.</p></div>
+      <div class="pilar revela"><div class="k" lang="ja">火</div><h3>Cinco elementos</h3><p>Você nasce com um. Dominar os cinco é coisa de lenda.</p></div>
+    </div>
+  </section>
+
+  <!-- DADOS -->
+  <section class="secao">
+    <div class="bloco">
+      <div class="revela">
+        <span class="sobre">Como se joga</span>
+        <h2>Treinar é subir o dado</h2>
+        <p>Atributos, disciplinas e perícias são dados. Um teste rola o dado da perícia e soma o bônus do atributo contra uma defesa ou dificuldade. <strong>Quem age rola; quem defende fica parado.</strong></p>
+        <div class="dados" aria-label="Os cinco passos de dado">
+          <span class="dado" style="width:42px;height:42px">d4</span>
+          <span class="dado" style="width:50px;height:50px">d6</span>
+          <span class="dado" style="width:58px;height:58px">d8</span>
+          <span class="dado" style="width:66px;height:66px">d10</span>
+          <span class="dado" style="width:74px;height:74px">d12</span>
+        </div>
+        <p><strong>Vantagem</strong> é rolar dois dados do mesmo passo e ficar com o maior. <strong>Desvantagem</strong>, com o menor. É a regra que mais aparece na mesa.</p>
+      </div>
+      <div class="revela">
+        <table class="escada">
+          <tr><th>Atributos</th><td>Força · Agilidade · Vigor (corpo)<br>Intelecto · Espírito (mente)</td></tr>
+          <tr><th>Disciplinas</th><td>Taijutsu · Kenjutsu · Bukijutsu · Ninjutsu · Genjutsu</td></tr>
+          <tr><th>Perícias</th><td>Atletismo · Furtividade · Controle de Chakra · Investigação · Conhecimento Ninja · Medicina · Enganação · Influência</td></tr>
+          <tr><th>Defesas</th><td>Reflexos · Fortitude · Vontade · Percepção: números fixos, sem rolagem</td></tr>
+          <tr><th>Criação</th><td>5 passos nos atributos e 8 nas disciplinas e perícias. Especialista ou generalista: as duas funcionam.</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALÉM DO LIMITE -->
+  <section class="secao">
+    <div class="bloco inv">
+      <div class="foto revela"><img src="imagens/landing/limite.webp" width="640" height="359" loading="lazy" alt="Um ninja pequeno diante de uma criatura gigantesca de muitas caudas, na escuridão"></div>
+      <div class="revela">
+        <span class="sobre">O chakra</span>
+        <h2>Até onde você aguenta?</h2>
+        <p>Na luta, o chakra começa no máximo do seu dado e sobe a cada rodada conforme o Grau. Gaste a ação <strong>carregando</strong> e role dois dados: fora de perigo fica o maior, sob ataque fica o menor.</p>
+        <p>Quando o chakra não cobre o jutsu, você pode <strong>forçar</strong>. O que falta sai da vida, e cada vez no mesmo dia custa mais:</p>
+        <ul>
+          <li><strong>1ª vez:</strong> paga o que falta e o jutsu sai inteiro.</li>
+          <li><strong>2ª vez:</strong> paga o dobro e o jutsu perde um passo.</li>
+          <li><strong>3ª vez:</strong> paga o triplo, e o corpo começa a ceder.</li>
+        </ul>
+        <p>Ninguém morre de repente, mas insistir deixa marcas: exaustão por dias e lesões no sistema de chakra que, no extremo, <strong>tiram o chakra para sempre</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMBATE -->
+  <section class="secao">
+    <div class="bloco">
+      <div class="revela">
+        <span class="sobre">Combate</span>
+        <h2>Rápido, letal e sem fila de espera</h2>
+        <p>Cada turno tem <strong>uma ação, um movimento e uma reação</strong>. A distância é contada em três faixas: corpo a corpo, perto e longe. Sem grid, sem régua.</p>
+        <ul>
+          <li><strong>Cada disciplina é dona de um dano:</strong> Taijutsu bate forte de mãos vazias, Kenjutsu corta, Bukijutsu arremessa, Ninjutsu molda o chakra e Genjutsu ataca a mente.</li>
+          <li><strong>Esquivar ou aparar</strong> como reação, no turno de qualquer um.</li>
+          <li><strong>Acerto em cheio:</strong> passou a defesa por 5, mais um dado de dano.</li>
+          <li><strong>Cair não é morrer:</strong> o caído rola o Vigor a cada rodada, e três Ferimentos Graves encerram a história.</li>
+        </ul>
+      </div>
+      <div class="foto revela"><img src="imagens/landing/combate.webp" width="860" height="430" loading="lazy" alt="Dois ninjas cruzam espadas no meio de uma batalha, cercados de fumaça"></div>
+    </div>
+  </section>
+
+  <!-- ELEMENTOS -->
+  <section class="secao">
+    <div class="bloco inv">
+      <div class="revela">
+        <div class="ciclo" aria-label="Ciclo dos elementos: Fogo vence Vento, Vento vence Raio, Raio vence Terra, Terra vence Água, Água vence Fogo">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a55a"/></marker></defs>
+            <polygon points="50,14 84,39 71,79 29,79 16,39" fill="none" stroke="#c9a55a55" stroke-width=".6"/>
+            <g stroke="#c9a55a" stroke-width=".8" fill="none" marker-end="url(#m)">
+              <path d="M58 18 L76 31"/><path d="M84 47 L77 70"/><path d="M63 79 L37 79"/><path d="M23 70 L16 47"/><path d="M24 31 L42 18"/></g></svg>
+          <span class="el" style="left:50%;top:14%;background:#b8401f"><span><i lang="ja">火</i>Fogo</span></span>
+          <span class="el" style="left:84%;top:39%;background:#3f7a52"><span><i lang="ja">風</i>Vento</span></span>
+          <span class="el" style="left:71%;top:79%;background:#5a55a8"><span><i lang="ja">雷</i>Raio</span></span>
+          <span class="el" style="left:29%;top:79%;background:#7a5a33"><span><i lang="ja">土</i>Terra</span></span>
+          <span class="el" style="left:16%;top:39%;background:#2d6390"><span><i lang="ja">水</i>Água</span></span>
+        </div>
+      </div>
+      <div class="revela">
+        <span class="sobre">Os elementos</span>
+        <h2>Você nasce com um. O resto é talento.</h2>
+        <p>Cada elemento vence o seguinte no ciclo: <strong>+1 passo no dano</strong> e vantagem no choque de jutsus.</p>
+        <p>Todo ninja nasce com aptidão em um elemento. Os outros ficam mais difíceis quanto mais longe estão no ciclo, e o último é sempre aquele que vence o seu.</p>
+        <div class="chances"><span>Aptidão 100%</span><span>75%</span><span>50%</span><span>25%</span><span>6%</span></div>
+        <p>Dominar os cinco acontece com <strong>menos de 1%</strong> dos ninjas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATENTES -->
+  <section class="secao">
+    <div class="bloco">
+      <div class="revela">
+        <span class="sobre">A vila</span>
+        <h2>Nível é força. Patente é confiança.</h2>
+        <p>São 20 níveis em 5 Graus, mas quem promove é a vila. Um Genin forte continua Genin até passar no Exame Chunin.</p>
+        <table class="escada">
+          <tr><th>Genin</th><td>Formado na Academia · 3 itens por missão</td></tr>
+          <tr><th>Chunin</th><td>Aprovado no Exame Chunin · 4 itens</td></tr>
+          <tr><th>Jounin</th><td>Nomeado pelo Kage · 5 itens</td></tr>
+          <tr><th>ANBU</th><td>Convidado pelo Kage · 6 itens</td></tr>
+          <tr><th>Kage</th><td>Escolhido pelo conselho, ou o das Sombras · 8 itens</td></tr>
+        </table>
+        <p>Antes de cada missão, cada ninja requisita pílulas, remédios, selos e ferramentas do estoque da vila. Na volta, um lámen com tudo garante vida extra para a próxima.</p>
+      </div>
+      <div class="foto revela"><img src="imagens/landing/vila.webp" width="860" height="484" loading="lazy" alt="Dezenas de ninjas de colete lado a lado, prontos para a guerra"></div>
+    </div>
+  </section>
+
+  <!-- O QUE VEM -->
+  <section class="secao">
+    <div class="bloco inv">
+      <div class="foto revela"><img src="imagens/landing/bijuus.webp" width="600" height="338" loading="lazy" alt="Nove grandes criaturas de cauda reunidas em círculo ao redor de um selo"></div>
+      <div class="revela">
+        <span class="sobre">A coleção</span>
+        <h2>O que vem por aí</h2>
+        <ul>
+          <li><strong>Jutsus e Kekkei Genkai:</strong> crie seus próprios jutsus por pontos, com graus de domínio, clãs e técnicas proibidas.</li>
+          <li><strong>Arsenal e Equipamento:</strong> armas ninja e selos explosivos.</li>
+          <li><strong>Inimigos:</strong> ninjas e criaturas prontos para a mesa.</li>
+          <li><strong>Mestre:</strong> vilas, missões de rank D a S e os perigos do mundo.</li>
+          <li><strong>Livro Extra:</strong> bijuus e jinchuriki, invocações e modo sábio.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta revela">
+    <span class="sobre" style="font:600 12px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--selo)">Livro I</span>
+    <h2 style="font:700 clamp(30px,5vw,46px)/1.1 var(--serif);margin:.4em 0 .6em">Pronto para sair da Academia?</h2>
+    <a class="ler" href="manual-do-ninja.html">Ler o Manual do Ninja</a>
+  </section>
 </main>
 
 <footer>
@@ -159,5 +362,7 @@ estante.addEventListener("pointerdown", e => x0 = e.clientX);
 estante.addEventListener("pointerup", e => { if (x0 !== null && Math.abs(e.clientX - x0) > 40) ir(atual + (e.clientX < x0 ? 1 : -1)); x0 = null; });
 addEventListener("resize", () => ir(atual));
 ir(0);
+const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visivel"); obs.unobserve(e.target); } }), {threshold: .15});
+document.querySelectorAll(".revela").forEach(el => obs.observe(el));
 </script>
 </body>
