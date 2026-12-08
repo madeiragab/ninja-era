@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual do Ninja · Ninja Era</title>
+<meta name="description" content="Ninja Era, Livro I: o Manual do Ninja. Regras básicas de um RPG de mesa de fã ambientado no mundo ninja.">
+<style>
+:root{
+  --tinta:#1b1714; --tinta2:#4a4038; --papel:#efe2c4; --papel2:#e4d2ab;
+  --selo:#a8231c; --borda:#8a7350; --fio:#2b2420;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mincho:"Yu Mincho","Hiragino Mincho ProN","MS Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#2a231d;color:var(--tinta);font:17px/1.65 var(--serif)}
+a{color:var(--selo)}
+.livro{max-width:860px;margin:0 auto;padding:24px 14px 80px}
+
+/* ---------- capa: livro costurado ---------- */
+.capa{position:relative;aspect-ratio:3/4.1;max-height:94vh;margin:0 auto 40px;
+  background:#d9c49a url(imagens/papel.webp) center/cover;
+  box-shadow:0 18px 40px #0009, inset 0 0 70px #6b4f2a66;border-radius:3px 8px 8px 3px;overflow:hidden}
+.capa::before{content:"";position:absolute;inset:0 auto 0 0;width:9%;
+  background:linear-gradient(90deg,#0000002e,#0000 70%);border-right:1px solid #6b4f2a55}
+.costura{position:absolute;left:4.2%;top:0;bottom:0;width:2px}
+.costura i{position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:#3a2d22;box-shadow:inset 0 1px 2px #000}
+.costura i:nth-child(1){top:7%}.costura i:nth-child(2){top:33%}.costura i:nth-child(3){top:64%}.costura i:nth-child(4){top:90%}
+.costura::before,.costura::after{content:"";position:absolute;left:0;width:2px;background:var(--fio)}
+.costura::before{top:7%;height:26%}.costura::after{top:64%;height:26%}
+.costura b{position:absolute;left:0;top:33%;height:31%;width:2px;background:var(--fio)}
+.etiqueta{position:absolute;top:5%;right:7%;writing-mode:vertical-rl;background:#f7efdc;
+  border:2px solid var(--tinta);outline:1px solid var(--tinta);outline-offset:3px;
+  padding:16px 9px;font:700 clamp(20px,4.2vw,34px)/1 var(--mincho);letter-spacing:.2em}
+.capa img{position:absolute;left:14%;right:16%;bottom:12%;width:66%;height:auto;opacity:.93}
+.titulo{position:absolute;left:14%;top:6%;right:24%}
+.titulo small{display:block;font:600 13px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--tinta2)}
+.titulo h1{margin:.25em 0 0;font:700 clamp(30px,7vw,58px)/1 var(--serif);letter-spacing:.02em}
+.rodape-capa{position:absolute;left:14%;right:7%;bottom:4%;display:flex;justify-content:space-between;align-items:end;
+  font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+.hanko{display:inline-grid;place-items:center;width:46px;height:46px;border:3px solid var(--selo);border-radius:4px;
+  color:var(--selo);font:700 22px/1 var(--mincho);transform:rotate(-4deg)}
+
+/* ---------- páginas ---------- */
+.pagina{position:relative;background:var(--papel) url(imagens/papel.webp) center/100% auto repeat-y;
+  padding:52px clamp(20px,7vw,72px) 48px clamp(34px,9vw,92px);margin:0 auto 26px;
+  box-shadow:0 10px 30px #0008, inset 0 0 50px #7a5a2c40;border-radius:2px}
+.pagina::before{content:"";position:absolute;top:0;bottom:0;left:clamp(14px,3.5vw,34px);border-left:2px solid var(--selo);opacity:.55}
+.cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.cab .hanko{flex:none;width:58px;height:58px;font-size:20px;writing-mode:vertical-rl;letter-spacing:-.05em}
+h2{margin:0;font:700 clamp(25px,4.5vw,34px)/1.15 var(--serif)}
+.cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
+h3{margin:1.7em 0 .4em;font:700 21px/1.25 var(--serif);border-bottom:1px solid var(--borda);padding-bottom:.15em}
+h3::before{content:"◆ ";color:var(--selo);font-size:.7em;vertical-align:.12em}
+p{margin:.55em 0}
+ul,ol{padding-left:1.3em;margin:.5em 0}
+li{margin:.25em 0}
+table{width:100%;border-collapse:collapse;margin:.9em 0;font-size:15.5px;background:#f6ecd455}
+th,td{border:1px solid var(--borda);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#2b231d;color:#f2e6cb;font-weight:600}
+.tabela{overflow-x:auto}
+.nota{margin:1em 0;padding:10px 14px;border:1px solid var(--borda);border-left:5px solid var(--selo);background:#f7eedb99}
+.nota b:first-child{color:var(--selo)}
+.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.8em 0;padding:8px;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
+.sumario ol{list-style:none;padding:0;columns:2;column-gap:28px}
+.sumario li{break-inside:avoid;margin:.35em 0}
+.sumario a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--borda)}
+.sumario span{color:var(--selo);font-family:var(--mincho);margin-right:.4em}
+.aviso{font-size:14px;color:var(--tinta2)}
+.topo{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:var(--selo);color:#fff;text-decoration:none;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+@media (max-width:620px){.sumario ol{columns:1}.capa{aspect-ratio:3/4.4}}
+@media print{
+  body{background:#fff}.livro{max-width:none;padding:0}.topo{display:none}
+  .capa,.pagina{box-shadow:none;break-after:page;margin:0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="livro">
+
+<!-- ======================= CAPA ======================= -->
+<header class="capa" aria-label="Capa: Manual do Ninja, Livro I de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo">
+    <small>Ninja Era · Livro I</small>
+    <h1>Manual do Ninja</h1>
+  </div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">忍者の手引き</div>
+  <img src="imagens/capa.webp" width="640" height="714" alt="Um ninja de olhos brancos faz um selo com as mãos diante de chamas; na barriga, o símbolo do yin e yang com os kanji de espírito e corpo">
+  <div class="rodape-capa"><span>Regras básicas</span><span class="hanko" lang="ja" aria-hidden="true">忍</span></div>
+</header>
+
+<!-- ======================= SUMÁRIO ======================= -->
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>O que está escrito neste pergaminho</p></div></div>
+  <ol>
+    <li><a href="#antes"><span>序</span>Antes de tudo</a></li>
+    <li><a href="#cap1"><span>一</span>Como se joga</a></li>
+    <li><a href="#cap2"><span>二</span>Atributos e defesas</a></li>
+    <li><a href="#cap3"><span>三</span>Disciplinas e perícias</a></li>
+    <li><a href="#cap4"><span>四</span>Criação de personagem</a></li>
+    <li><a href="#cap5"><span>五</span>O chakra</a></li>
+    <li><a href="#cap6"><span>六</span>Além do limite</a></li>
+    <li><a href="#cap7"><span>七</span>Combate</a></li>
+    <li><a href="#cap8"><span>八</span>Os elementos, o Yin e o Yang</a></li>
+    <li><a href="#cap9"><span>九</span>Níveis e Graus</a></li>
+    <li><a href="#cap10"><span>十</span>O dia a dia do Genin</a></li>
+    <li><a href="#cap11"><span>十一</span>Patentes</a></li>
+    <li><a href="#cap12"><span>十二</span>Itens de recuperação e apoio</a></li>
+    <li><a href="#cap13"><span>十三</span>Comida e interlúdio</a></li>
+    <li><a href="#consulta"><span>巻</span>Consulta rápida</a></li>
+  </ol>
+</section>
+
+<!-- ======================= ANTES DE TUDO ======================= -->
+<section class="pagina" id="antes">
+  <div class="cab"><span class="hanko" lang="ja">序</span><div><h2>Antes de tudo</h2><p>Para quem abre este manual pela primeira vez</p></div></div>
+  <p><b>Ninja Era</b> é um RPG de mesa no mundo ninja. Os jogadores são shinobi que saem da Academia como Genin e podem chegar ao nível de Kage. O Mestre narra o mundo e os inimigos.</p>
+  <p>Este é o <b>Livro I</b>. Ele traz o que toda a mesa precisa saber: criar um personagem, rolar os dados, usar e forçar o chakra, lutar, e as regras básicas dos elementos.</p>
+  <h3>Os outros livros</h3>
+  <table>
+    <tr><th>Livro</th><th>O que traz</th></tr>
+    <tr><td>Jutsus e Kekkei Genkai</td><td>Criação de jutsus, graus de domínio, kekkei genkai e clãs, ninjutsu médico, fūinjutsu, portões e Yin/Yang avançado</td></tr>
+    <tr><td>Arsenal e Equipamento</td><td>Armas ninja, selos explosivos e equipamento de combate</td></tr>
+    <tr><td>Inimigos</td><td>Ninjas inimigos e criaturas</td></tr>
+    <tr><td>Mestre</td><td>Conduzir o jogo, vilas, missões de rank D a S, os perigos do mundo</td></tr>
+    <tr><td>Livro extra</td><td>Bijuus e jinchuriki, invocações, modo sábio</td></tr>
+  </table>
+  <h3>O que você precisa</h3>
+  <ul>
+    <li>Dados de 4, 6, 8, 10 e 12 lados (d4, d6, d8, d10, d12). Dois de cada ajudam.</li>
+    <li>Uma ficha por jogador, lápis e borracha.</li>
+  </ul>
+  <div class="nota"><b>Versão 0.1.</b> As regras estão fechadas, mas vários números (defesas, dificuldades, vida) ainda serão calibrados com simulação e teste de mesa.</div>
+  <p class="aviso">Projeto de fã, sem fins lucrativos. <i>Naruto</i> e os elementos próprios dessa franquia pertencem a Masashi Kishimoto e aos seus titulares e licenciados, incluindo Shueisha e Studio Pierrot. Este projeto não é afiliado, aprovado ou patrocinado por eles.</p>
+</section>
+
+<!-- ======================= 1 COMO SE JOGA ======================= -->
+<section class="pagina" id="cap1">
+  <div class="cab"><span class="hanko" lang="ja">一章</span><div><h2>Como se joga</h2><p>Dados que sobem de passo</p></div></div>
+  <h3>Os passos de dado</h3>
+  <p>Tudo o que o personagem sabe fazer é um dado. Quanto melhor, maior o dado. Subir de d4 para d6 é subir <b>um passo</b>.</p>
+  <div class="formula">d4 → d6 → d8 → d10 → d12</div>
+  <h3>O teste</h3>
+  <p>Quando o resultado de uma ação é incerto, o jogador rola o dado da disciplina ou perícia e soma o bônus do atributo ligado a ela.</p>
+  <div class="formula">dado da perícia + bônus do atributo ≥ defesa ou dificuldade</div>
+  <p>O <b>bônus</b> de qualquer dado é a metade do seu máximo:</p>
+  <table><tr><th>Dado</th><td>d4</td><td>d6</td><td>d8</td><td>d10</td><td>d12</td></tr>
+  <tr><th>Bônus</th><td>+2</td><td>+3</td><td>+4</td><td>+5</td><td>+6</td></tr></table>
+  <p><b>Quem age rola, quem defende fica parado.</b> Um ataque rola contra a defesa do alvo, que é um número fixo.</p>
+  <h3>Dificuldades</h3>
+  <table><tr><th>Fácil</th><th>Média</th><th>Difícil</th><th>Muito difícil</th><th>Quase impossível</th></tr>
+  <tr><td>5</td><td>8</td><td>11</td><td>14</td><td>17</td></tr></table>
+  <h3>Vantagem e desvantagem</h3>
+  <p>É a regra que mais aparece no jogo. Com <b>vantagem</b>, role dois dados do mesmo passo e fique com o maior. Com <b>desvantagem</b>, fique com o menor.</p>
+  <div class="nota"><b>Exemplo.</b> Taijutsu d8 com Agilidade d6 (+3) contra Reflexos 7: acerta com 4 ou mais no d8, 62% das vezes. Com vantagem, rola 2d8 e fica com o maior: 86%.</div>
+</section>
+
+<!-- ======================= 2 ATRIBUTOS ======================= -->
+<section class="pagina" id="cap2">
+  <div class="cab"><span class="hanko" lang="ja">二章</span><div><h2>Atributos e defesas</h2><p>Metade corpo, metade mente</p></div></div>
+  <h3>Os cinco atributos</h3>
+  <table>
+    <tr><th>Lado</th><th>Atributo</th><th>O que mede</th></tr>
+    <tr><td rowspan="3">Corpo</td><td>Força</td><td>Potência física</td></tr>
+    <tr><td>Agilidade</td><td>Velocidade, precisão, reflexo</td></tr>
+    <tr><td>Vigor</td><td>Resistência e energia física</td></tr>
+    <tr><td rowspan="2">Mente</td><td>Intelecto</td><td>Raciocínio, análise, conhecimento</td></tr>
+    <tr><td>Espírito</td><td>Firmeza, emoção, energia espiritual</td></tr>
+  </table>
+  <h3>O dado de Chakra</h3>
+  <p>O chakra nasce metade do corpo e metade da mente. Por isso o dado de Chakra não se compra: ele é a <b>média dos passos de Vigor e Espírito</b>, arredondada para baixo.</p>
+  <table>
+    <tr><th>Vigor</th><th>Espírito</th><th>Chakra</th></tr>
+    <tr><td>d8</td><td>d4</td><td>d6</td></tr>
+    <tr><td>d8</td><td>d6</td><td>d6 (meio passo arredonda para baixo)</td></tr>
+    <tr><td>d10</td><td>d10</td><td>d10</td></tr>
+  </table>
+  <p>Quem treina só o corpo ou só a mente tem pouco chakra. Para ter muito, é preciso treinar os dois.</p>
+  <h3>As defesas</h3>
+  <p>Defesas e passivas não rolam: são números fixos, calculados do atributo.</p>
+  <div class="formula">defesa = 4 + bônus do atributo</div>
+  <table>
+    <tr><th>Defesa</th><th>Atributo</th><th>Contra</th></tr>
+    <tr><td>Reflexos</td><td>Agilidade</td><td>Golpes, armas, jutsus que se esquivam</td></tr>
+    <tr><td>Fortitude</td><td>Vigor</td><td>Veneno, dano bruto, cansaço</td></tr>
+    <tr><td>Vontade</td><td>Espírito</td><td>Genjutsu, medo, dor</td></tr>
+    <tr><td>Percepção</td><td>Intelecto</td><td>Emboscadas, ilusões, ninjas escondidos, mentiras</td></tr>
+  </table>
+</section>
+
+<!-- ======================= 3 DISCIPLINAS ======================= -->
+<section class="pagina" id="cap3">
+  <div class="cab"><span class="hanko" lang="ja">三章</span><div><h2>Disciplinas e perícias</h2><p>O que se treina</p></div></div>
+  <p>Disciplinas e perícias também são dados. Sem treino, valem <b>d4</b>.</p>
+  <h3>As cinco disciplinas</h3>
+  <p>Cada disciplina é dona de um tipo de dano ou efeito. Jutsus desse tipo dependem dela e somam o bônus dela.</p>
+  <div class="tabela"><table>
+    <tr><th>Disciplina</th><th>Bônus de</th><th>É dona de</th><th>Ataque básico</th></tr>
+    <tr><td><b>Taijutsu</b></td><td>Força ou Agilidade</td><td>Dano físico</td><td>Golpe desarmado: dano = dado de Taijutsu + bônus de Força ou Agilidade</td></tr>
+    <tr><td><b>Kenjutsu</b></td><td>Força ou Agilidade</td><td>Espadas e lâminas na mão</td><td>Dano = dado da arma + bônus de Kenjutsu</td></tr>
+    <tr><td><b>Bukijutsu</b></td><td>Agilidade</td><td>Kunai, shuriken, fios, armadilhas, selos explosivos</td><td>Dano = dado da arma + bônus de Bukijutsu</td></tr>
+    <tr><td><b>Ninjutsu</b></td><td>Chakra</td><td>Elementos e chakra moldado</td><td>Não tem: tudo é jutsu</td></tr>
+    <tr><td><b>Genjutsu</b></td><td>Espírito</td><td>A mente</td><td>Não causa dano: define a força e a duração das ilusões</td></tr>
+  </table></div>
+  <p>O <b>Taijutsu</b> é a luta do sistema. Um jutsu que dá dano físico fica melhor nas mãos de quem tem Taijutsu alto: pode ganhar pontos ou passos de dano. O <b>Ninjutsu</b> soma o bônus do dado de Chakra, então quem não treina corpo e mente também perde aqui.</p>
+  <h3>As oito perícias</h3>
+  <div class="tabela"><table>
+    <tr><th>Perícia</th><th>Bônus de</th><th>Cobre</th></tr>
+    <tr><td>Atletismo</td><td>Força ou Agilidade</td><td>Escalar, saltar, nadar, carregar, equilíbrio, acrobacia, esquivar</td></tr>
+    <tr><td>Furtividade</td><td>Agilidade</td><td>Esconder-se, mover-se sem ser notado</td></tr>
+    <tr><td>Controle de Chakra</td><td>Espírito</td><td>Andar na água e nas árvores, dosar chakra</td></tr>
+    <tr><td>Investigação</td><td>Intelecto</td><td>Pistas, rastros, deduzir, analisar um jutsu</td></tr>
+    <tr><td>Conhecimento Ninja</td><td>Intelecto</td><td>Vilas, clãs, jutsus conhecidos, história</td></tr>
+    <tr><td>Medicina</td><td>Intelecto</td><td>Primeiros socorros, venenos, ervas, estabilizar</td></tr>
+    <tr><td>Enganação</td><td>Espírito</td><td>Mentir, blefar, disfarçar-se</td></tr>
+    <tr><td>Influência</td><td>Espírito</td><td>Convencer, negociar, intimidar</td></tr>
+  </table></div>
+  <h3>Jutsus não são perícias</h3>
+  <p>Ninguém rola Enganação para fazer um Henge. O jutsu é o jutsu. Mas um jutsu de utilidade pode dar <b>+1 passo</b> numa perícia ligada a ele: quem sabe o Henge ganha +1 passo em Enganação para se disfarçar, e quem sabe o Shunshin ganha +1 passo para esquivar e se reposicionar.</p>
+</section>
+
+<!-- ======================= 4 CRIAÇÃO ======================= -->
+<section class="pagina" id="cap4">
+  <div class="cab"><span class="hanko" lang="ja">四章</span><div><h2>Criação de personagem</h2><p>Um Genin recém-saído da Academia</p></div></div>
+  <p>Todo personagem começa no <b>nível 1</b>, como Genin.</p>
+  <ol>
+    <li><b>Atributos.</b> Os cinco começam em d4. Distribua <b>5 passos</b>. Nenhum passa de d8.</li>
+    <li><b>Chakra.</b> Calcule: média de Vigor e Espírito, arredondada para baixo.</li>
+    <li><b>Disciplinas e perícias.</b> As treze começam em d4. Distribua <b>8 passos</b>. Nenhuma passa de d8.</li>
+    <li><b>Elemento.</b> Escolha o elemento de <b>aptidão</b>, com o qual você nasceu. Se quiser começar com ele já <b>dominado</b>, pague 1 passo de atributo ou 2 passos de disciplina e perícia.</li>
+    <li><b>Defesas.</b> 4 + bônus do atributo, para Reflexos, Fortitude, Vontade e Percepção.</li>
+    <li><b>Vida.</b> 10 + o máximo do dado de Vigor.</li>
+  </ol>
+  <div class="nota"><b>Especialista ou generalista?</b> Com 8 passos em 13 dados, você melhora umas seis coisas e deixa o resto no d4. Duas coisas no d8 fazem um especialista; tudo em d6 faz um generalista. Os dois funcionam.</div>
+  <h3>Exemplo: Ren, Genin de nível 1</h3>
+  <p>Ren é rápido, frio e aposta no ninjutsu de fogo.</p>
+  <table>
+    <tr><th>Força</th><th>Agilidade</th><th>Vigor</th><th>Intelecto</th><th>Espírito</th><th>Chakra</th></tr>
+    <tr><td>d4</td><td>d8</td><td>d6</td><td>d6</td><td>d6</td><td>d6</td></tr>
+  </table>
+  <p><b>Treino (8 passos):</b> Ninjutsu d8, Taijutsu d6, Bukijutsu d6, Atletismo d6, Investigação d6, Furtividade d6, Controle de Chakra d6. O resto fica em d4.</p>
+  <p><b>Elemento:</b> aptidão em Fogo, ainda não dominado.</p>
+  <p><b>Defesas:</b> Reflexos 8 · Fortitude 7 · Vontade 7 · Percepção 7. <b>Vida:</b> 16. <b>Chakra no início do dia:</b> 6.</p>
+</section>
+
+<!-- ======================= 5 CHAKRA ======================= -->
+<section class="pagina" id="cap5">
+  <div class="cab"><span class="hanko" lang="ja">五章</span><div><h2>O chakra</h2><p>O que paga os jutsus</p></div></div>
+  <p>O chakra é um número que sobe e desce durante o dia. Os jutsus custam chakra; o custo de cada um, e quanto ele cai com o domínio, estão no livro <i>Jutsus e Kekkei Genkai</i>.</p>
+  <h3>Na luta</h3>
+  <ul>
+    <li><b>Primeira luta do dia, descansado:</b> o personagem começa com o máximo do dado de Chakra. Com d6, começa com 6.</li>
+    <li><b>Subida:</b> no começo de cada turno, o chakra sobe de acordo com o Grau (Grau 1: +1; Grau 5: +5).</li>
+    <li><b>Carregar:</b> o personagem pode gastar a ação do turno carregando chakra. Rola dois dados de Chakra: fora de perigo, fica com o maior; em perigo direto, com o menor. Soma o resultado.</li>
+    <li><b>Teto:</b> na luta, o chakra nunca passa do máximo do dado de Chakra. Só itens e jutsus específicos furam esse teto, como as pílulas de soldado.</li>
+  </ul>
+  <p>Carregar no meio da pancadaria rende pouco. Vale a pena o time cobrir quem está carregando.</p>
+  <h3>Entre uma luta e outra</h3>
+  <p>A <b>metade</b> é a metade do chakra com que o personagem começou a última luta.</p>
+  <table>
+    <tr><th>Terminou a luta com…</th><th>Chakra para a próxima</th></tr>
+    <tr><td>a metade ou menos</td><td>Rola dois dados de Chakra e fica com o menor</td></tr>
+    <tr><td>mais da metade</td><td>Rola um dado de Chakra e soma a metade</td></tr>
+  </table>
+  <p>O resultado nunca passa do máximo do dado. Só itens e jutsus específicos passam desse teto, como as pílulas de soldado.</p>
+  <h3>O desperdício do inexperiente</h3>
+  <p>A rolagem entre lutas pode deixar o personagem com menos chakra do que ele tinha. É o chakra que o ninja jovem desperdiça sem perceber.</p>
+  <table>
+    <tr><th>Nível</th><th>Se rolar menos do que tinha</th><th>Ex.: tinha 8, rolou 4</th></tr>
+    <tr><td>1–4</td><td>Fica com o valor rolado</td><td>4</td></tr>
+    <tr><td>5–8</td><td>Perde metade da diferença, arredondada para baixo</td><td>6</td></tr>
+    <tr><td>9+</td><td>Fica com o que tinha (o desperdício passa a depender de cada jutsu)</td><td>8</td></tr>
+  </table>
+  <p>Quem engata várias lutas sem descansar começa cada uma mais baixo. Um descanso longo devolve o máximo.</p>
+</section>
+
+<!-- ======================= 6 ALÉM DO LIMITE ======================= -->
+<section class="pagina" id="cap6">
+  <div class="cab"><span class="hanko" lang="ja">六章</span><div><h2>Além do limite</h2><p>Forçar, e o preço de forçar</p></div></div>
+  <p>Nada proíbe um ninja de usar um jutsu sem chakra suficiente. Ele pode <b>forçar</b>: o que falta, o <b>excesso</b>, sai da vida.</p>
+  <h3>A escalada</h3>
+  <p>Cada vez que força no mesmo dia, fica pior. A contagem só zera com um descanso longo.</p>
+  <table>
+    <tr><th>Vez no dia</th><th>Custo em vida</th><th>O jutsu</th></tr>
+    <tr><td>1ª</td><td>excesso × 1</td><td>Sai normal</td></tr>
+    <tr><td>2ª</td><td>excesso × 2</td><td>−1 passo nos dados</td></tr>
+    <tr><td>3ª</td><td>excesso × 3</td><td>−2 passos</td></tr>
+    <tr><td>4ª em diante</td><td>e assim por diante</td><td>Até o d4</td></tr>
+  </table>
+  <h3>O teste de Vigor</h3>
+  <p>A cada vez que força, role o dado de Vigor contra o excesso:</p>
+  <ul>
+    <li><b>Igual ou maior:</b> vale só a tabela.</li>
+    <li><b>Menor:</b> o jutsu perde mais 1 passo nessa vez.</li>
+    <li><b>Tirou 1:</b> o jutsu falha, o custo é pago, e o personagem cai inconsciente. Não está morrendo.</li>
+  </ul>
+  <p>Ninguém morre de repente por forçar. A morte só chega se a vida acabar de tanto pagar, e isso a mesa vê vindo.</p>
+  <h3>Consequências</h3>
+  <p><b>Exaustão:</b> sempre que força, o personagem fica exausto, com desvantagem nos testes de corpo por um dia para cada vez que forçou naquele dia (veja o capítulo dez).</p>
+  <p><b>Lesão no sistema de chakra:</b> acontece quando o personagem tira 1 no Vigor, ou quando força um excesso maior que o máximo do seu dado de Vigor. A gravidade é a vez em que ele forçou no dia, +1 se o excesso passou do máximo do Vigor.</p>
+  <div class="tabela"><table>
+    <tr><th>Gravidade</th><th>Lesão</th><th>Efeito</th><th>Duração e cura</th></tr>
+    <tr><td>1</td><td>Fluxo instável</td><td>Chakra −1 passo</td><td>1 dia</td></tr>
+    <tr><td>2</td><td>Canais inflamados</td><td>Chakra −1 passo; desvantagem ao carregar</td><td>1 semana, ou ninja médico</td></tr>
+    <tr><td>3</td><td>Pontos de chakra rompidos</td><td>Chakra −2 passos; jutsus custam +1</td><td>1 mês, ou ninja médico experiente</td></tr>
+    <tr><td>4</td><td>Rede de chakra danificada</td><td>Chakra −2 passos</td><td>Permanente até o tratamento de um mestre médico</td></tr>
+    <tr><td>5+</td><td>Sistema destruído</td><td>Não molda mais chakra: só taijutsu e armas</td><td>Permanente</td></tr>
+  </table></div>
+  <div class="nota"><b>Abaixo do d4.</b> Se uma lesão empurrar o dado de Chakra abaixo do d4, o personagem fica sem chakra enquanto ela durar.</div>
+</section>
+
+<!-- ======================= 7 COMBATE ======================= -->
+<section class="pagina" id="cap7">
+  <div class="cab"><span class="hanko" lang="ja">七章</span><div><h2>Combate</h2><p>Rodada a rodada</p></div></div>
+  <h3>Iniciativa</h3>
+  <p>No começo da luta, cada um rola o dado de Agilidade. O maior age primeiro; no empate, a maior Percepção. Rola-se uma vez por luta.</p>
+  <h3>O turno</h3>
+  <p>No começo do turno, o chakra sobe conforme o Grau. Depois o personagem tem:</p>
+  <table>
+    <tr><th></th><th>Quantas</th><th>Para quê</th></tr>
+    <tr><td><b>Ação</b></td><td>1</td><td>Atacar, usar um jutsu, carregar chakra, ajudar, usar um item</td></tr>
+    <tr><td><b>Movimento</b></td><td>1</td><td>Mudar de distância</td></tr>
+    <tr><td><b>Reação</b></td><td>1 por rodada</td><td>Esquivar ou aparar, no turno de qualquer um</td></tr>
+  </table>
+  <h3>Distância</h3>
+  <p>Três faixas: <b>corpo a corpo · perto · longe</b>. Um movimento muda uma faixa.</p>
+  <h3>Reações</h3>
+  <ul>
+    <li><b>Esquivar:</b> role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra.</li>
+    <li><b>Aparar</b> (corpo a corpo e arremesso): o golpe entra, mas o dano cai pelo bônus de Taijutsu ou de Kenjutsu.</li>
+  </ul>
+  <h3>Acerto em cheio</h3>
+  <p>Quem passa a defesa por <b>5 ou mais</b> soma <b>+1 dado de dano</b>.</p>
+  <h3>Vantagem no combate</h3>
+  <ul>
+    <li>Contra um alvo caído, preso ou surpreendido.</li>
+    <li>Dois contra um no corpo a corpo.</li>
+    <li>Quem é emboscado não tem reação na primeira rodada.</li>
+  </ul>
+  <h3>Vida, queda e morte</h3>
+  <p><b>Vida</b> no nível 1: 10 + o máximo do dado de Vigor. A cada nível depois: + bônus de Vigor.</p>
+  <ul>
+    <li><b>0 de vida:</b> o personagem cai inconsciente.</li>
+    <li><b>Sem socorro:</b> no fim de cada rodada, role o dado de Vigor. Tirou 1, marca um <b>Ferimento Grave</b>.</li>
+    <li><b>Golpe em quem está caído:</b> 1 Ferimento Grave automático.</li>
+    <li><b>3 Ferimentos Graves:</b> morte.</li>
+    <li><b>Estabilizar:</b> uma ação de Medicina, dificuldade 8. Estabilizado, para de rolar.</li>
+  </ul>
+</section>
+
+<!-- ======================= 8 ELEMENTOS ======================= -->
+<section class="pagina" id="cap8">
+  <div class="cab"><span class="hanko" lang="ja">八章</span><div><h2>Os elementos, o Yin e o Yang</h2><p>A natureza do chakra</p></div></div>
+  <h3>O ciclo</h3>
+  <div class="formula">Fogo → Vento → Raio → Terra → Água → Fogo</div>
+  <p>Cada elemento vence o seguinte. Um jutsu contra o elemento que ele vence ganha <b>+1 passo no dado de dano</b>, e num choque de jutsus quem está em vantagem de elemento rola com <b>vantagem</b>.</p>
+  <h3>Aptidão e domínio</h3>
+  <p>Todo personagem nasce com <b>aptidão</b> em um elemento. Para usar jutsus de um elemento, é preciso <b>dominá-lo</b>. O tempo e o custo do treino estão no livro <i>Jutsus e Kekkei Genkai</i>.</p>
+  <p>Nem todo ninja tem talento para todo elemento. Ao começar o treino de um elemento, role <b>uma vez na vida</b> para saber se um dia vai dominá-lo. A chance cai seguindo o ciclo a partir da aptidão:</p>
+  <table>
+    <tr><th>Elemento</th><th>Chance</th><th>Rolagem</th></tr>
+    <tr><td>Aptidão</td><td>100%</td><td>Não rola</td></tr>
+    <tr><td>1º seguinte</td><td>75%</td><td>d4: 2 ou mais</td></tr>
+    <tr><td>2º seguinte</td><td>50%</td><td>d4: 3 ou mais</td></tr>
+    <tr><td>3º seguinte</td><td>25%</td><td>d4: 4</td></tr>
+    <tr><td>4º seguinte</td><td>cerca de 6%</td><td>2d4: os dois 4</td></tr>
+  </table>
+  <p>Com aptidão em Fogo: Vento 75%, Raio 50%, Terra 25%, Água 6%. O último é sempre o elemento que vence o seu. Falhou, aquele elemento nunca será dominado. Dominar os cinco acontece com cerca de 0,6% dos ninjas.</p>
+  <h3>Yin e Yang básicos</h3>
+  <p>O <b>Yang</b> é a energia do corpo; o <b>Yin</b>, a do espírito. Os jutsus básicos de Yin e Yang, como o clone das sombras e o genjutsu de Academia, não exigem domínio: basta aprender o jutsu. O Yin e o Yang avançados estão no livro <i>Jutsus e Kekkei Genkai</i>.</p>
+</section>
+
+<!-- ======================= 9 NÍVEIS ======================= -->
+<section class="pagina" id="cap9">
+  <div class="cab"><span class="hanko" lang="ja">九章</span><div><h2>Níveis e Graus</h2><p>Do Genin ao Kage</p></div></div>
+  <p>São <b>20 níveis</b>, agrupados em <b>5 Graus</b>. O Grau dita quanto chakra sobe por rodada e até que dado se pode treinar.</p>
+  <h3>Subir de nível</h3>
+  <p>Não há pontos de experiência. A mesa sobe de nível quando o Mestre decide, em geral ao fim de uma missão importante ou de um arco.</p>
+  <h3>O que se ganha a cada nível</h3>
+  <ul>
+    <li><b>+1 passo</b> numa disciplina ou perícia, sempre.</li>
+    <li><b>+1 passo de atributo</b> nos níveis 4, 8, 12, 16 e 20.</li>
+    <li><b>Vida</b> recalculada: 10 + máximo do Vigor + (nível − 1) × bônus de Vigor. Se o Vigor subir, a vida dos níveis anteriores sobe junto.</li>
+    <li>O <b>dado de Chakra</b> se recalcula sozinho quando Vigor ou Espírito mudam.</li>
+  </ul>
+  <p>Nenhum dado passa do <b>teto do Grau</b>.</p>
+  <div class="tabela"><table>
+    <tr><th>Nível</th><th>Grau</th><th>Chakra por rodada</th><th>Teto de dado</th><th>Ganha</th><th>Desperdício de chakra</th></tr>
+    <tr><td>1</td><td rowspan="4">1</td><td rowspan="4">+1</td><td rowspan="4">d8</td><td>Criação: 5 passos de atributo, 8 de perícia</td><td rowspan="4">Total</td></tr>
+    <tr><td>2</td><td>+1 passo de perícia</td></tr>
+    <tr><td>3</td><td>+1 passo de perícia</td></tr>
+    <tr><td>4</td><td>+1 passo de perícia, +1 de atributo</td></tr>
+    <tr><td>5</td><td rowspan="4">2</td><td rowspan="4">+2</td><td rowspan="4">d10</td><td>+1 passo de perícia</td><td rowspan="4">Metade</td></tr>
+    <tr><td>6</td><td>+1 passo de perícia</td></tr>
+    <tr><td>7</td><td>+1 passo de perícia</td></tr>
+    <tr><td>8</td><td>+1 passo de perícia, +1 de atributo</td></tr>
+    <tr><td>9</td><td rowspan="4">3</td><td rowspan="4">+3</td><td rowspan="12">d12</td><td>+1 passo de perícia</td><td rowspan="12">Só o de cada jutsu</td></tr>
+    <tr><td>10</td><td>+1 passo de perícia</td></tr>
+    <tr><td>11</td><td>+1 passo de perícia</td></tr>
+    <tr><td>12</td><td>+1 passo de perícia, +1 de atributo</td></tr>
+    <tr><td>13</td><td rowspan="4">4</td><td rowspan="4">+4</td><td>+1 passo de perícia</td></tr>
+    <tr><td>14</td><td>+1 passo de perícia</td></tr>
+    <tr><td>15</td><td>+1 passo de perícia</td></tr>
+    <tr><td>16</td><td>+1 passo de perícia, +1 de atributo</td></tr>
+    <tr><td>17</td><td rowspan="4">5</td><td rowspan="4">+5</td><td>+1 passo de perícia</td></tr>
+    <tr><td>18</td><td>+1 passo de perícia</td></tr>
+    <tr><td>19</td><td>+1 passo de perícia</td></tr>
+    <tr><td>20</td><td>+1 passo de perícia, +1 de atributo</td></tr>
+  </table></div>
+  <div class="nota"><b>Na carreira inteira</b> são 10 passos de atributo e 27 de disciplina e perícia. Dá para levar dois atributos ao d12 e um terceiro ao d10, e umas seis disciplinas e perícias ao d12, nunca tudo: no nível 20 o ninja ainda tem pontos fracos.</div>
+  <h3>Nível não é patente</h3>
+  <p>A <b>patente</b> (Genin, Chunin, Jounin…) é dada pela vila e não acompanha o nível sozinha. Ela define o que o ninja pode requisitar de equipamento. Um Genin de nível alto continua sem acesso ao equipamento de Jounin até ser promovido. As patentes, como se chega a cada uma e o que cada uma requisita estão no <a href="#cap11">capítulo onze</a>.</p>
+</section>
+
+<!-- ======================= 10 O DIA A DIA ======================= -->
+<section class="pagina" id="cap10">
+  <div class="cab"><span class="hanko" lang="ja">十章</span><div><h2>O dia a dia do Genin</h2><p>Descanso, cura, armas e os jutsus da Academia</p></div></div>
+  <h3>Descanso</h3>
+  <ul>
+    <li><b>Entre lutas</b>, sem dormir: o chakra segue a regra do capítulo cinco. A vida não volta.</li>
+    <li><b>Descanso longo</b> (uma noite de sono, cerca de 8 horas): o chakra volta ao máximo do dado, a contagem de forçar zera e o personagem recupera <b>metade da vida máxima</b>.</li>
+  </ul>
+  <h3>Exaustão</h3>
+  <p>Quem forçou fica exausto por <b>um dia para cada vez que forçou</b> naquele dia. Forçou três vezes, são três dias com desvantagem nos testes de corpo. Cada descanso longo conta um dia.</p>
+  <h3>Ferimentos Graves</h3>
+  <p>Cada Ferimento Grave some depois de <b>uma semana</b> de repouso, ou de um dia com os cuidados de um ninja médico. Enquanto houver algum, o personagem não recupera vida acima da metade.</p>
+  <h3>Armas básicas</h3>
+  <p>Todo Genin sai da Academia com <b>5 kunai, 10 shuriken</b> e uma arma à escolha da tabela. O resto do arsenal está no livro <i>Arsenal e Equipamento</i>.</p>
+  <table>
+    <tr><th>Arma</th><th>Disciplina</th><th>Dano</th><th>Alcance</th></tr>
+    <tr><td>Punhos e pés</td><td>Taijutsu</td><td>dado de Taijutsu</td><td>corpo a corpo</td></tr>
+    <tr><td>Kunai</td><td>Bukijutsu</td><td>d4</td><td>corpo a corpo ou perto</td></tr>
+    <tr><td>Shuriken</td><td>Bukijutsu</td><td>d4</td><td>perto</td></tr>
+    <tr><td>Fūma shuriken</td><td>Bukijutsu</td><td>d8</td><td>perto ou longe</td></tr>
+    <tr><td>Tantō</td><td>Kenjutsu</td><td>d6</td><td>corpo a corpo</td></tr>
+    <tr><td>Katana</td><td>Kenjutsu</td><td>d8</td><td>corpo a corpo</td></tr>
+  </table>
+  <h3>Os três jutsus da Academia</h3>
+  <p>Todo Genin aprendeu estes três para se formar. São Yin e Yang básicos: não exigem domínio de elemento.</p>
+  <div class="tabela"><table>
+    <tr><th>Jutsu</th><th>Custo</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td><b>Henge</b> (transformação)</td><td>1</td><td>Ação</td><td>Assume a aparência de outra pessoa ou objeto do mesmo tamanho até se distrair ou ser atingido. Dá +1 passo em Enganação para se disfarçar.</td></tr>
+    <tr><td><b>Bunshin</b> (clone ilusório)</td><td>1</td><td>Ação</td><td>Cria cópias sem corpo. O próximo ataque contra o personagem, até o começo do turno seguinte dele, tem desvantagem.</td></tr>
+    <tr><td><b>Kawarimi</b> (substituição)</td><td>2</td><td>Reação</td><td>Troca de lugar com um objeto próximo. Um ataque que acertaria erra, e o personagem reaparece perto.</td></tr>
+  </table></div>
+</section>
+
+<!-- ======================= 11 PATENTES ======================= -->
+<section class="pagina" id="cap11">
+  <div class="cab"><span class="hanko" lang="ja">十一</span><div><h2>Patentes</h2><p>O que a vila confia a cada ninja</p></div></div>
+  <p>A <b>patente</b> é dada pela vila. Ela não acompanha o nível sozinha: um Genin de nível alto continua Genin até ser promovido. A patente define a confiança da vila, as missões que o ninja recebe e o que ele pode <b>requisitar</b> do estoque antes de partir.</p>
+  <h3>Genin</h3>
+  <p>O ninja recém-formado. Sai da Academia depois de provar que domina os três jutsus básicos, e vai para um time de três sob um Jounin. Recebe missões de rank D e C.</p>
+  <p><b>Como se vira:</b> formando-se na Academia. Todo personagem começa aqui.</p>
+  <h3>Chunin</h3>
+  <p>O ninja que sabe liderar. Comanda pequenos grupos, recebe missões de rank C e B e pode ser enviado sem um Jounin.</p>
+  <p><b>Como se vira:</b> passando no <b>Exame Chunin</b>, aberto a Genins indicados pelo seu Jounin. O exame não mede só força: um Genin que perde a luta mas mostra julgamento pode ser promovido, e um que vence mal pode não ser. Costuma acontecer a partir do nível 3.</p>
+  <h3>Jounin</h3>
+  <p>O ninja de elite. Lidera times, treina Genins e recebe missões de rank B e A.</p>
+  <p><b>Como se vira:</b> por <b>nomeação do Kage</b>, depois de uma folha de missões de rank B e A cumpridas e da recomendação de outros Jounin. Costuma acontecer a partir do nível 9.</p>
+  <h3>ANBU e Guarda do Kage</h3>
+  <p>Os que trabalham nas sombras da vila e os que protegem o Kage com o corpo. Usam máscara, respondem só ao Kage e recebem missões de rank A e S que não aparecem em nenhum registro.</p>
+  <p><b>Como se vira:</b> por <b>convite direto do Kage</b>. Exige habilidade de Jounin e lealdade provada. Quem aceita troca o nome por um codinome enquanto servir.</p>
+  <h3>Kage e Kage das Sombras</h3>
+  <p>O <b>Kage</b> é o líder da vila e o ninja mais forte dela. O <b>Kage das Sombras</b> é quem comanda o que o Kage não pode assumir em público: uma organização oculta dentro da vila, com recursos e segredos próprios.</p>
+  <p><b>Como se vira:</b> o Kage é escolhido pelo conselho da vila e aprovado pelo senhor feudal do país, em geral um ninja do Grau 5. O Kage das Sombras não é escolhido: ele toma o lugar, ou o herda de quem tinha.</p>
+  <h3>Requisição</h3>
+  <p>Antes de cada missão, cada ninja requisita itens do estoque da vila. A patente diz <b>quantos</b> e <b>de qual patente</b> podem ser. Itens de patentes abaixo sempre estão liberados.</p>
+  <table>
+    <tr><th>Patente</th><th>Itens por missão</th><th>Itens até a patente</th></tr>
+    <tr><td>Genin</td><td>3</td><td>Genin</td></tr>
+    <tr><td>Chunin</td><td>4</td><td>Chunin</td></tr>
+    <tr><td>Jounin</td><td>5</td><td>Jounin</td></tr>
+    <tr><td>ANBU e Guarda do Kage</td><td>6</td><td>ANBU</td></tr>
+    <tr><td>Kage e Kage das Sombras</td><td>8</td><td>Kage</td></tr>
+  </table>
+  <p>Um item usado não volta. Um item de patente acima só chega às mãos de alguém por uma autorização especial, um presente ou um saque, e o Mestre decide.</p>
+</section>
+
+<!-- ======================= 12 ITENS ======================= -->
+<section class="pagina" id="cap12">
+  <div class="cab"><span class="hanko" lang="ja">十二</span><div><h2>Itens de recuperação e apoio</h2><p>Remédios, pílulas, selos e ferramentas</p></div></div>
+  <p>Armas estão no livro <i>Arsenal e Equipamento</i>, e invocações no livro extra. Aqui estão os itens que curam, repõem chakra, tratam venenos e lesões e ajudam o time.</p>
+  <div class="nota"><b>Passar do teto.</b> Os itens que dizem "passa do teto" podem deixar o chakra acima do máximo do dado. O que passou some no fim da luta.</div>
+  <h3>Venenos</h3>
+  <p>Um personagem <b>envenenado</b> perde vida no fim de cada rodada em combate, ou a cada 10 minutos fora dele, até ser curado.</p>
+  <table>
+    <tr><th>Veneno</th><th>Perde por rodada</th><th>Medicina para curar (uma ação)</th><th>Se não for curado</th></tr>
+    <tr><td>Fraco</td><td>1</td><td>8</td><td>Passa sozinho depois de 1 hora</td></tr>
+    <tr><td>Forte</td><td>2</td><td>11</td><td>Passa sozinho depois de 1 dia</td></tr>
+    <tr><td>Letal</td><td>4</td><td>14</td><td>Marca 1 Ferimento Grave a cada hora</td></tr>
+  </table>
+
+  <h3>Itens de Genin</h3>
+  <div class="tabela"><table>
+    <tr><th>Item</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td>Bandagem</td><td>Ação</td><td>Recupera d4 de vida (d6 fora de combate).</td></tr>
+    <tr><td>Pomada de ervas</td><td>1 minuto</td><td>Recupera d6 de vida. Só fora de combate.</td></tr>
+    <tr><td>Kit de primeiros socorros</td><td>5 usos</td><td>+1 passo em Medicina para estabilizar ou curar veneno.</td></tr>
+    <tr><td>Pílula de soldado</td><td>Ação</td><td>+d6 de chakra, passa do teto. No fim da luta, 1 dia de exaustão.</td></tr>
+    <tr><td>Antídoto comum</td><td>Ação</td><td>Cura veneno fraco. Contra veneno forte, o torna fraco.</td></tr>
+    <tr><td>Sal aromático</td><td>Ação</td><td>Acorda um aliado inconsciente que já foi estabilizado. Ele levanta com 1 de vida.</td></tr>
+    <tr><td>Chá revigorante</td><td>Ação</td><td>Ignora a desvantagem da exaustão até o fim da cena. Não cura.</td></tr>
+    <tr><td>Bomba de fumaça</td><td>Ação</td><td>Cobre uma faixa de fumaça por 2 rodadas. Ataques que atravessam têm desvantagem, e Furtividade para sair dela tem vantagem.</td></tr>
+    <tr><td>Sinalizador</td><td>Ação</td><td>Um sinal colorido visível de longe. O time combina o significado de cada cor antes da missão.</td></tr>
+    <tr><td>Tala de bambu</td><td>10 minutos</td><td>Um Ferimento Grave sara em 3 dias em vez de uma semana.</td></tr>
+  </table></div>
+
+  <h3>Itens de Chunin</h3>
+  <div class="tabela"><table>
+    <tr><th>Item</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td>Pomada concentrada</td><td>Ação</td><td>Recupera 2d6 de vida.</td></tr>
+    <tr><td>Pílula de sangue</td><td>Ação</td><td>Recupera 2d6 de vida e, até o fim do dia, ignora o limite de metade da vida dos Ferimentos Graves.</td></tr>
+    <tr><td>Pílula de soldado refinada</td><td>Ação</td><td>+d8 de chakra, passa do teto. Só dá exaustão se for a segunda pílula do dia.</td></tr>
+    <tr><td>Antídoto amplo</td><td>Ação</td><td>Cura veneno fraco ou forte. Contra letal, o torna forte.</td></tr>
+    <tr><td>Selo de contenção de veneno</td><td>Ação</td><td>Congela qualquer veneno por 1 hora: o alvo não perde vida enquanto isso.</td></tr>
+    <tr><td>Incenso de clareza</td><td>Ação</td><td>Aliados na mesma faixa ganham +2 de Vontade contra genjutsu até o fim da cena.</td></tr>
+    <tr><td>Kit médico de campo</td><td>10 usos</td><td>+1 passo em Medicina. Quem usa conta como ninja médico para curar Ferimentos Graves, que saram em 3 dias.</td></tr>
+    <tr><td>Bomba de clarão</td><td>Ação</td><td>Inimigos na faixa escolhida fazem o próximo ataque com desvantagem.</td></tr>
+    <tr><td>Corda de fibra de chakra</td><td>Movimento</td><td>Vantagem em Atletismo para escalar e descer. Aguenta três pessoas.</td></tr>
+    <tr><td>Tônico de vigília</td><td>Ação</td><td>Aguenta uma noite sem dormir sem nenhuma penalidade. Não conta como descanso.</td></tr>
+  </table></div>
+
+  <h3>Itens de Jounin</h3>
+  <div class="tabela"><table>
+    <tr><th>Item</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td>Unguento de regeneração</td><td>Ação</td><td>Recupera 3d8 de vida.</td></tr>
+    <tr><td>Pílula de chakra concentrada</td><td>Ação</td><td>+d10 de chakra, passa do teto. No fim da luta, 1 dia de exaustão.</td></tr>
+    <tr><td>Antiveneno universal</td><td>Ação</td><td>Cura qualquer veneno, inclusive letal.</td></tr>
+    <tr><td>Selo de estancamento</td><td>Ação, até perto</td><td>Estabiliza um aliado caído sem teste, mesmo de longe.</td></tr>
+    <tr><td>Pílula de calma</td><td>Ação</td><td>Até o fim da cena: imune a medo e +2 de Vontade.</td></tr>
+    <tr><td>Bálsamo de canais</td><td>10 minutos</td><td>Cura uma lesão no sistema de chakra de gravidade 1 ou 2.</td></tr>
+    <tr><td>Pergaminho de cura selado</td><td>Ação</td><td>Todos os aliados na mesma faixa recuperam 2d8 de vida.</td></tr>
+    <tr><td>Tinta de rastreio</td><td>Ação</td><td>Marca um alvo tocado. Por 3 dias, vantagem em Investigação para segui-lo.</td></tr>
+    <tr><td>Pílula de foco</td><td>Antes da luta</td><td>Rola a iniciativa com +1 passo de Agilidade.</td></tr>
+    <tr><td>Máscara de filtro</td><td>Vestir</td><td>Imune a venenos, fumaças e gases inalados até tirar.</td></tr>
+  </table></div>
+
+  <h3>Itens de ANBU e Guarda do Kage</h3>
+  <div class="tabela"><table>
+    <tr><th>Item</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td>Pílula do silêncio</td><td>Ação</td><td>Por 1 hora, o chakra fica imperceptível: vantagem em Furtividade contra ninjas sensores. Não dá para usar jutsus enquanto durar.</td></tr>
+    <tr><td>Selo de última linha</td><td>Automático</td><td>Na primeira vez que a vida chegar a 0, o personagem fica com 1 e não cai. Gasta-se ao ativar.</td></tr>
+    <tr><td>Pílula de soldado ANBU</td><td>Ação</td><td>+d12 de chakra, passa do teto. Sem exaustão, mas o próximo descanso longo devolve só metade do chakra.</td></tr>
+    <tr><td>Adrenalina selada</td><td>Ação</td><td>Um aliado caído levanta na hora com d8 de vida. Uma vez por dia por pessoa.</td></tr>
+    <tr><td>Bálsamo de canais profundo</td><td>1 hora</td><td>Cura uma lesão no sistema de chakra de gravidade até 3.</td></tr>
+    <tr><td>Selo de bloqueio mental</td><td>10 minutos</td><td>Por um dia, +3 de Vontade contra genjutsu e contra jutsus que leem a mente.</td></tr>
+    <tr><td>Pílula contra a dor</td><td>Ação</td><td>Até o fim da luta, ignora a exaustão e as lesões de gravidade 1 e 2.</td></tr>
+    <tr><td>Soro de interrogatório</td><td>1 minuto</td><td>O alvo tem desvantagem para mentir por 1 hora. Quem tem Vontade 9 ou mais ignora.</td></tr>
+    <tr><td>Algemas de supressão</td><td>Ação, num alvo preso</td><td>Enquanto estiverem presas, o alvo não molda chakra.</td></tr>
+    <tr><td>Kit de apagamento</td><td>10 minutos</td><td>Apaga rastros de uma cena: quem investigar o lugar tem desvantagem.</td></tr>
+  </table></div>
+
+  <h3>Itens de Kage e Kage das Sombras</h3>
+  <div class="tabela"><table>
+    <tr><th>Item</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td>Elixir da vila oculta</td><td>Ação</td><td>Recupera toda a vida.</td></tr>
+    <tr><td>Pílula do teto rompido</td><td>Ação</td><td>O chakra vai ao dobro do máximo do dado até o fim da luta. Depois, 3 dias de exaustão.</td></tr>
+    <tr><td>Selo de cura em massa</td><td>Ação</td><td>Todos os aliados em qualquer faixa recuperam 4d8 de vida.</td></tr>
+    <tr><td>Unguento do mestre médico</td><td>1 dia</td><td>Cura uma lesão no sistema de chakra de gravidade 4.</td></tr>
+    <tr><td>Panaceia</td><td>Ação</td><td>Cura qualquer veneno e toda a exaustão.</td></tr>
+    <tr><td>Pergaminho de vitalidade</td><td>1 hora</td><td>Remove todos os Ferimentos Graves de uma pessoa.</td></tr>
+    <tr><td>Selo de barreira</td><td>Ação</td><td>Até o fim da luta, aliados na mesma faixa ganham +2 de Reflexos.</td></tr>
+    <tr><td>Pílula do fluxo contínuo</td><td>Ação</td><td>Até o fim da luta, o chakra sobe +2 a mais por turno.</td></tr>
+    <tr><td>Selo do Kage</td><td>Mostrar</td><td>Autoridade do Kage: vantagem em Influência com qualquer ninja da vila e acesso a qualquer arquivo dela.</td></tr>
+    <tr><td>Selo do juramento <i>(Kage das Sombras)</i></td><td>1 hora, num voluntário</td><td>Quem carrega o selo não consegue revelar os segredos da organização, nem sob tortura ou jutsu.</td></tr>
+  </table></div>
+</section>
+
+<!-- ======================= 13 COMIDA ======================= -->
+<section class="pagina" id="cap13">
+  <div class="cab"><span class="hanko" lang="ja">十三</span><div><h2>Comida e interlúdio</h2><p>O que se come na missão e na vila</p></div></div>
+  <h3>O interlúdio</h3>
+  <p>O <b>interlúdio</b> é o tempo na vila entre uma missão e outra. Nele o ninja descansa, requisita os itens da próxima missão e faz uma <b>refeição de interlúdio</b>. Comida não entra na requisição: comidinhas e refeições se compram na vila, e o Mestre pode cobrar quando quiser.</p>
+  <h3>Comidinhas</h3>
+  <p>Vão na bolsa e servem no meio da missão. Cada personagem leva até 4.</p>
+  <div class="tabela"><table>
+    <tr><th>Comidinha</th><th>Uso</th><th>Efeito</th></tr>
+    <tr><td>Bolinho de arroz</td><td>1 minuto</td><td>Recupera 2 de vida.</td></tr>
+    <tr><td>Barra de cereal ninja</td><td>Ação</td><td>+1 de chakra, sem passar do teto.</td></tr>
+    <tr><td>Castanhas torradas</td><td>1 minuto</td><td>+2 de chakra, sem passar do teto. Só fora de combate.</td></tr>
+    <tr><td>Dango</td><td>1 minuto</td><td>Dividido com o time: todos recuperam 1 de vida.</td></tr>
+    <tr><td>Peixe seco</td><td>10 minutos</td><td>Vale uma refeição em campo.</td></tr>
+    <tr><td>Chá verde em pó</td><td>1 minuto</td><td>+1 passo em Investigação até o fim da cena.</td></tr>
+    <tr><td>Ameixa em conserva</td><td>Ação</td><td>Ignora a desvantagem da exaustão por 10 minutos.</td></tr>
+    <tr><td>Ração comprimida</td><td>1 minuto</td><td>Substitui as refeições de um dia inteiro. Não tem gosto de nada.</td></tr>
+  </table></div>
+  <h3>Refeições de interlúdio</h3>
+  <p>Comidas na vila antes de partir. O efeito dura até o fim da próxima missão, e só vale <b>uma refeição por vez</b>.</p>
+  <div class="tabela"><table>
+    <tr><th>Refeição</th><th>Efeito durante a missão</th></tr>
+    <tr><td>Lámen com tudo</td><td>+3 de vida máxima.</td></tr>
+    <tr><td>Curry bem apimentado</td><td>+1 de Fortitude.</td></tr>
+    <tr><td>Sushi fresco</td><td>+1 de Reflexos.</td></tr>
+    <tr><td>Tempurá</td><td>+1 de Percepção.</td></tr>
+    <tr><td>Chá cerimonial com doces</td><td>+1 de Vontade.</td></tr>
+    <tr><td>Enguia grelhada</td><td>O teto de chakra sobe +1.</td></tr>
+    <tr><td>Sopa de missô com tofu</td><td>O primeiro descanso longo da missão devolve toda a vida.</td></tr>
+    <tr><td>Doce de feijão quente</td><td>Começa a missão sem 1 dia de exaustão que tivesse.</td></tr>
+    <tr><td>Churrasco com o time</td><td>Só para quem comeu junto: uma vez na missão, cada um pode dar vantagem a um aliado que também estava na mesa.</td></tr>
+    <tr><td>Banquete da vila</td><td>Só em festas e vitórias: +3 de vida máxima e +1 em todas as defesas.</td></tr>
+  </table></div>
+</section>
+
+<!-- ======================= CONSULTA ======================= -->
+<section class="pagina" id="consulta">
+  <div class="cab"><span class="hanko" lang="ja">巻</span><div><h2>Consulta rápida</h2><p>Para deixar aberto na mesa</p></div></div>
+  <table>
+    <tr><th>Teste</th><td>dado da perícia + bônus do atributo ≥ defesa ou dificuldade</td></tr>
+    <tr><th>Bônus</th><td>d4 +2 · d6 +3 · d8 +4 · d10 +5 · d12 +6</td></tr>
+    <tr><th>Defesa</th><td>4 + bônus do atributo</td></tr>
+    <tr><th>Dificuldades</th><td>5 · 8 · 11 · 14 · 17</td></tr>
+    <tr><th>Vantagem</th><td>2 dados do mesmo passo, fica o maior (desvantagem: o menor)</td></tr>
+    <tr><th>Chakra</th><td>média de Vigor e Espírito, para baixo</td></tr>
+    <tr><th>Na luta</th><td>começa no máximo do dado; +Grau por turno; carregar = 2 dados; teto = máximo do dado</td></tr>
+    <tr><th>Forçar</th><td>excesso sai da vida × vez no dia; −1 passo a partir da 2ª</td></tr>
+    <tr><th>Vida</th><td>10 + máximo do Vigor; + bônus de Vigor por nível</td></tr>
+    <tr><th>Turno</th><td>1 ação · 1 movimento · 1 reação por rodada</td></tr>
+    <tr><th>Em cheio</th><td>passar a defesa por 5+ = +1 dado de dano</td></tr>
+    <tr><th>Caído</th><td>Vigor 1 = Ferimento Grave; 3 = morte; Medicina 8 estabiliza</td></tr>
+    <tr><th>Requisição</th><td>Genin 3 · Chunin 4 · Jounin 5 · ANBU 6 · Kage 8 itens por missão</td></tr>
+    <tr><th>Veneno</th><td>fraco 1 · forte 2 · letal 4 de vida por rodada; Medicina 8 · 11 · 14</td></tr>
+    <tr><th>Elementos</th><td>Fogo → Vento → Raio → Terra → Água; +1 passo e vantagem</td></tr>
+  </table>
+</section>
+
+</div>
+<a class="topo" href="#sumario" aria-label="Voltar ao sumário" lang="ja">巻</a>
+</body>
+</html>

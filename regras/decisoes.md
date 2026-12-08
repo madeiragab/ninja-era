@@ -1,0 +1,192 @@
+# RPG de Naruto — decisões
+
+Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos Semideuses e Sangue e Estrelas.
+
+## Livro base: o que entra
+- Criação de personagem com passos de dado: d4, d6, d8, d10, d12.
+- Os 5 elementos básicos e Yin/Yang básico.
+- Taijutsu, genjutsu e kenjutsu.
+- O chakra e como ele funciona.
+- Fora por enquanto: modo sábio, portões e afins. Primeiro uma base forte.
+
+## Chakra
+- O chakra é um dado (d4 a d12).
+- Régua de comparação: o Sasuke clássico (o Chidori cabe umas 2 vezes no dia). O Naruto não serve de régua (Uzumaki e jinchuriki).
+- Na luta, o chakra começa numa base e sobe a cada rodada.
+- Cada jutsu tem um custo, que depende do grau de domínio. Pagar abaixa o chakra.
+- Existe um limite, mas ele pode ser ultrapassado. Quando o chakra não cobre o custo, o personagem pode forçar e pagar a diferença (o excesso) com vida.
+
+## Forçar
+- Escalada: cada vez que força no mesmo dia, piora. Contador zera só com descanso longo.
+
+| Vez no dia | Custo em vida | Jutsu |
+|---|---|---|
+| 1ª | excesso × 1 | normal |
+| 2ª | excesso × 2 | −1 passo nos dados |
+| 3ª | excesso × 3 | −2 passos |
+| 4ª… | e assim por diante | até o d4 |
+
+- A cada vez, rola o dado de Vigor contra o excesso:
+  - igual ou mais: só a tabela;
+  - menos: o jutsu perde mais 1 passo naquela vez;
+  - 1: o jutsu falha e o personagem cai inconsciente (não morrendo). Ex.: Sasuke contra Gaara.
+- Ninguém morre de repente: a morte só vem se a vida acabar de tanto pagar (regras de 0 de vida a definir).
+- Consequências duradouras: exaustão sempre que força (desvantagem em testes de corpo até descanso longo; mais dias quanto maior o excesso); lesão no sistema de chakra quando rola 1 (Chakra −1 passo até ninja médico ou recuperação).
+- A calibrar: dias de exaustão; tempo da lesão.
+
+## Lesões no sistema de chakra
+- Quando: ao rolar 1 no Vigor, ou ao forçar com excesso maior que o máximo do dado de Vigor.
+- Gravidade = número da vez que forçou no dia, +1 se o excesso passou do máximo do Vigor.
+- Abaixo do d4 = sem chakra enquanto durar.
+
+| Gravidade | Lesão | Efeito | Duração / cura |
+|---|---|---|---|
+| 1 | Fluxo instável | Chakra −1 passo | 1 dia |
+| 2 | Canais inflamados | Chakra −1 passo; desvantagem ao carregar | 1 semana, ou ninja médico |
+| 3 | Pontos de chakra rompidos | Chakra −2 passos; jutsus custam +1 | 1 mês, ou ninja médico experiente |
+| 4 | Rede de chakra danificada | Chakra −2 passos | Permanente até tratamento de um mestre médico |
+| 5+ | Sistema destruído | Não molda mais chakra: só taijutsu e armas | Permanente, sem cura no livro base |
+
+## Jutsus
+- Jutsus podem ter limitações.
+- Sem mecânica de selos de mão no combate. Talvez um minigame de selos no aprendizado.
+
+## Para depois: velocidade e Sharingan (ideia)
+- Diferença de velocidade (passos de Agilidade): se o outro é muito mais rápido (2+ passos), você tem desvantagem na iniciativa e ele tem vantagem no corpo a corpo contra você.
+- Sharingan de 1 a 3 tomoe anula isso gradualmente (cada tomoe reduz a diferença em 1 passo), só na leitura: ver não é acompanhar, o seu ataque continua lento.
+- Habilidades do Sharingan: copiar jutsus elementais e prever movimentos.
+
+## Para depois
+- Graus de domínio de um jutsu e quanto o custo cai em cada um.
+
+## Defesas e passivas
+- Percepção, Vontade, Reflexos e Fortitude não são atributos: são valores fixos calculados a partir dos atributos.
+- O chakra vem metade do corpo e metade da mente.
+- Dado de Chakra = média dos passos de Vigor (corpo, Yang) e Espírito (mente, Yin). Ex.: Vigor d8 + Espírito d4 = Chakra d6. Meio passo arredonda para baixo (d8 + d6 = d6): treinar corpo e mente juntos é obrigação.
+
+## Chakra entre lutas
+- Descansado, na primeira luta do dia: começa com o máximo do dado de Chakra.
+- Luta seguinte, se gastou mais da metade: rola 2 dados de Chakra, fica com o menor, e esse vira o chakra atual.
+- Luta seguinte, se ainda tem mais da metade: rola 1 dado de Chakra e soma a metade.
+- "Metade" = metade do chakra com que se começou aquela luta.
+- Teto = máximo do dado. Só passa com itens e jutsus específicos, como as pílulas de soldado (Hyōrōgan, que o Kiba usa contra o Naruto no Exame Chunin).
+- A rolagem pode deixar com menos do que se tinha: é o desperdício de chakra do ninja inexperiente.
+  - Níveis 1–4: desperdício total (fica com o valor rolado).
+  - Níveis 5–8: metade (perde só metade da diferença, arredondada para baixo).
+  - Nível 9+: sem desperdício geral. Desperdício passa a depender dos dados de cada jutsu.
+
+## Chakra na luta
+- Subida fixa por rodada, conforme o Grau. Ex.: Grau 1 = +1 por rodada.
+- Teto na luta: o chakra não passa do máximo do dado, salvo itens e jutsus específicos.
+- Carregar: o personagem pode gastar a rodada carregando chakra. Rola 2 dados de Chakra. Em perigo direto fica com o menor; fora de perigo, com o maior.
+
+## Grau e patente
+- Grau = faixa de nível. É o que dita a subida de chakra por rodada.
+- Nível 1 = Genin recém-saído da Academia.
+- 20 níveis, 5 Graus: Grau 1 (níveis 1–4), 2 (5–8), 3 (9–12), 4 (13–16), 5 (17–20). Subida por rodada = Grau.
+- Patente (Genin, Chunin…) é separada do nível: define o que o personagem pode requisitar de equipamento, como a patente do Ordem Paranormal.
+
+## Vantagem e desvantagem
+- É a mecânica central do sistema: rolar 2 dados do mesmo passo e ficar com o maior (vantagem) ou com o menor (desvantagem).
+
+## Rolagem de teste
+- Teste = dado da perícia/disciplina + bônus do atributo, contra uma defesa ou dificuldade.
+- Bônus do atributo = metade do máximo do dado: d4 +2, d6 +3, d8 +4, d10 +5, d12 +6.
+- Defesas = 4 + bônus do atributo (Reflexos: Agilidade; Fortitude: Vigor; Vontade: Espírito; Percepção: Intelecto).
+- Dificuldades: Fácil 5 · Média 8 · Difícil 11 · Muito difícil 14 · Quase impossível 17.
+- Quem age rola; quem defende fica parado.
+- Ex.: Taijutsu d8 + Agilidade d6 (+3) contra Reflexos 7 acerta com 4+ no d8 (62%); com vantagem, 86%.
+- Base 4 e dificuldades são rascunho até o simulador.
+
+## Criação de personagem (nível 1, Genin)
+- Atributos: os 5 começam em d4; distribuir 5 passos; máximo d8.
+- Disciplinas e perícias: os 13 começam em d4; distribuir 8 passos; máximo d8.
+- Chakra = média de Vigor e Espírito (arredonda para baixo).
+- Para depois: afinidade elemental, Nindō, clã.
+
+## Vida
+- PV no nível 1 = 10 + máximo do dado de Vigor (d4 14, d6 16, d8 18).
+- Cada nível depois: + bônus de Vigor (d4 +2 … d12 +6).
+- Forçar: excesso de chakra sai da vida 1 por 1, antes da escalada (×1, ×2, ×3…).
+- Em 0 PV: cai inconsciente; só morre se continuar apanhando ou sem socorro (regras de morrer/estabilizar no combate).
+- Ritmo esperado: Genin contra Genin cai em 3 a 4 rodadas de troca direta.
+
+## Elementos
+- Estados: sem afinidade · aptidão (1 por personagem, de graça) · dominado.
+- Sem limite por nível. A chance de um dia dominar cai seguindo o ciclo a partir da aptidão (Fogo → Vento → Raio → Terra → Água → Fogo):
+  - aptidão 100% (não rola); 1º seguinte 75% (d4 ≥ 2); 2º 50% (d4 ≥ 3); 3º 25% (d4 = 4); 4º ~6% (2d4, os dois 4).
+  - O último é sempre o elemento que vence o seu. Dominar os 5 ≈ 0,6%.
+- Rola uma vez na vida, ao começar o treino daquele elemento. Falhou: nunca domina (exceções como kekkei genkai ficam para depois).
+- Criação: 1 passo de atributo ou 2 de disciplina/perícia para começar com a aptidão já dominada (só a aptidão).
+- Ciclo de vantagem: jutsu contra o elemento que ele vence ganha +1 passo no dado de dano; no choque de jutsus, rola com vantagem.
+- Custo e tempo de dominar: livro de jutsus.
+
+## Yin e Yang básicos
+- Não exigem domínio: basta saber o jutsu (clone das sombras, genjutsu básico etc.). Avançados ficam para depois.
+
+## Progressão (proposta, aguardando aprovação)
+- Sobe de nível por marco (Mestre decide), sem XP.
+- Todo nível: +1 passo de disciplina/perícia. Níveis 4, 8, 12, 16, 20: +1 passo de atributo.
+- Teto de dado: Grau 1 d8, Grau 2 d10, Grau 3+ d12.
+- Vida = 10 + máximo do Vigor + (nível − 1) × bônus de Vigor (recalcula se o Vigor sobe).
+
+## Descanso e cura (proposta)
+- Descanso longo (~8h): chakra ao máximo, contador de forçar zera, recupera metade da vida máxima.
+- Exaustão: 1 dia por vez que forçou naquele dia.
+- Ferimento Grave: some com 1 semana de repouso ou 1 dia com ninja médico; enquanto houver, vida não passa da metade.
+
+## Equipamento inicial e jutsus da Academia (proposta)
+- 5 kunai, 10 shuriken e uma arma: kunai d4, shuriken d4, fūma shuriken d8, tantō d6, katana d8.
+- Henge (1, ação), Bunshin (1, ação: próximo ataque contra você com desvantagem), Kawarimi (2, reação: ataque que acertaria erra).
+
+## Patentes, itens e comida (no Manual do Ninja; proposta)
+- Patentes: Genin, Chunin (Exame Chunin), Jounin (nomeação do Kage), ANBU/Guarda do Kage (convite do Kage), Kage/Kage das Sombras.
+- Requisição por missão: Genin 3, Chunin 4, Jounin 5, ANBU 6, Kage 8 itens, até a própria patente.
+- 10 itens de recuperação e apoio por patente (sem armas nem invocações). Venenos: fraco/forte/letal = 1/2/4 de vida por rodada; Medicina 8/11/14.
+- Comidinhas (até 4 na bolsa) e refeições de interlúdio (uma por vez, dura a próxima missão).
+
+## Livros
+- Livro base: criação, atributos, chakra, forçar, lesões, teste, disciplinas e perícias, vida, combate, elementos, Yin/Yang básico.
+- Jutsus e Kekkei Genkai: criação de jutsus, graus de domínio, KKG e clãs, ninjutsu médico, fūinjutsu e técnicas avançadas (portões, Yin/Yang avançado).
+- Livro extra: bijuus e jinchuriki, invocações, modo sábio.
+- Arsenal e Equipamento: ferramentas ninja, armas, pílulas, selos explosivos, regra de patente para requisitar itens.
+- Inimigos.
+- Mestre: inclui vilas e missões (ranks D a S, subir de patente) e danos do mundo.
+- Ficha preenchível (não é livro).
+
+## Combate
+- Iniciativa: cada um rola o dado de Agilidade uma vez por luta; maior age primeiro; empate vai para a maior Percepção.
+- Início do turno: chakra sobe conforme o Grau.
+- Por rodada: 1 Ação (atacar, jutsu, carregar chakra, ajudar, item), 1 Movimento, 1 Reação.
+- Distância em faixas: corpo a corpo · perto · longe. Um Movimento muda uma faixa.
+- Reações: Esquivar (Atletismo + bônus de Agilidade contra o resultado do ataque; Shunshin +1 passo) ou Aparar (corpo a corpo e arremesso: dano cai pelo bônus de Taijutsu ou Kenjutsu). Kawarimi vem com os jutsus.
+- Acerto em cheio: passar a defesa por 5+ dá +1 dado de dano.
+- Vantagem: alvo caído, preso ou surpreendido; dois contra um no corpo a corpo. Emboscado não tem reação na 1ª rodada.
+- 0 PV: inconsciente. Sem socorro, no fim de cada rodada rola Vigor; 1 = Ferimento Grave. Golpe em caído = 1 Ferimento Grave. 3 Ferimentos Graves = morte. Estabilizar: ação de Medicina, dificuldade 8.
+- Margem 5, 3 ferimentos e dificuldade 8 são rascunho até o simulador.
+
+## Disciplinas (combate)
+- Taijutsu (Força ou Agilidade), Kenjutsu (Força ou Agilidade), Bukijutsu (Agilidade), Ninjutsu (bônus do dado de Chakra), Genjutsu (Espírito).
+- Kenjutsu (espada/lâmina na mão) e Bukijutsu (arremesso e armas ninja: kunai, shuriken, fios) ficam separados.
+- Taijutsu é a "Luta" do sistema: define o dano físico em geral. Jutsus que dão dano físico dependem dele e podem ganhar passo ou pontos de dano.
+- Cada disciplina é dona de um tipo de dano/efeito; jutsus desse tipo somam o bônus dela (d4 +2 … d12 +6).
+- Golpe desarmado: dano = dado de Taijutsu + bônus de Força ou Agilidade.
+- Kenjutsu: dano = dado da arma + bônus de Kenjutsu. Bukijutsu: dado da arma + bônus de Bukijutsu.
+- Ninjutsu não tem ataque básico; Genjutsu não dá dano direto (força e duração da ilusão).
+
+## Perícias
+- 8 perícias: Atletismo (For ou Agi; inclui acrobacia), Furtividade (Agi), Controle de Chakra (Esp), Investigação (Int; inclui rastreio e analisar jutsu), Conhecimento Ninja (Int), Medicina (Int), Enganação (Esp; lábia e disfarce), Influência (Esp; convencer, negociar, intimidar).
+- Ler pessoas: Percepção (defesa) ou Investigação. Armadilhas, fios e selos explosivos: Bukijutsu.
+- Ficha: 5 disciplinas + 8 perícias = 13 dados.
+- Sem treino: d4.
+- Jutsus não são feitos com perícia. Um jutsu de utilidade pode dar +1 passo numa perícia ligada a ele (ex.: saber Henge dá +1 passo em Enganação).
+- Shunshin é jutsu, não disciplina: movimento usa Agilidade; saber Shunshin dá +1 passo em esquivar/reposicionar e conta +1 passo de velocidade.
+- Para depois: ninjutsu médico, fūinjutsu, técnicas de clã.
+
+## Atributos (proposta)
+- Corpo: Força, Agilidade, Vigor. Mente: Intelecto, Espírito.
+- Defesas: Reflexos (Agilidade), Fortitude (Vigor), Vontade (Espírito), Percepção (Intelecto).
+
+## Em aberto
+- Presença (carisma) como terceiro atributo de mente.
+- Como se sobe de patente.
