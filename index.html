@@ -1,4 +1,163 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>Ninja Era</title>
-<meta http-equiv="refresh" content="0; url=manual-do-ninja.html"></head>
-<body><a href="manual-do-ninja.html">Manual do Ninja</a></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninja Era · RPG de mesa</title>
+<meta name="description" content="Ninja Era: RPG de mesa de fã no mundo ninja, com dados em passos, chakra que sobe na luta e um preço real para quem força além do limite.">
+<style>
+:root{--tinta:#1b1714;--papel:#efe2c4;--selo:#b3261e;--ouro:#c9a55a;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mincho:"Yu Mincho","Hiragino Mincho ProN","MS Mincho","Noto Serif JP",serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(ellipse at 50% 30%,#3a2c22 0%,#1a1411 60%,#0e0b09 100%);color:var(--papel);
+  font:17px/1.6 var(--serif);overflow-x:hidden}
+body::before{content:"忍";position:fixed;right:-4vw;bottom:-14vw;font:700 60vw/1 var(--mincho);color:#ffffff06;pointer-events:none}
+
+header{text-align:center;padding:48px 16px 8px;position:relative}
+.marca{display:inline-grid;place-items:center;width:64px;height:64px;border:3px solid var(--selo);border-radius:6px;
+  color:var(--selo);font:700 34px/1 var(--mincho);transform:rotate(-5deg);margin-bottom:14px;background:#efe2c40d}
+h1{margin:0;font:700 clamp(44px,9vw,84px)/1 var(--serif);letter-spacing:.04em}
+h1 span{color:var(--ouro)}
+.lema{max-width:620px;margin:14px auto 0;color:#d8c8a6;font-style:italic}
+
+/* ---------- estante ---------- */
+.estante{position:relative;height:clamp(360px,60vw,470px);margin:26px auto 0;max-width:1100px;perspective:1300px;touch-action:pan-y}
+.livro{position:absolute;left:50%;top:20px;width:clamp(190px,30vw,260px);aspect-ratio:3/4.1;margin-left:calc(clamp(190px,30vw,260px)/-2);
+  border:0;padding:0;cursor:pointer;border-radius:3px 8px 8px 3px;background:var(--cor);
+  box-shadow:0 22px 40px #000b, inset 0 0 50px #0005;transform-style:preserve-3d;
+  transition:transform .65s cubic-bezier(.2,.8,.2,1),opacity .5s,filter .5s,box-shadow .5s;color:inherit;font:inherit;text-align:left}
+.livro::before{content:"";position:absolute;inset:0 auto 0 0;width:10%;background:linear-gradient(90deg,#0000004d,#0000);border-right:1px solid #0004}
+.livro .fio{position:absolute;left:4.5%;top:6%;bottom:6%;border-left:2px solid #1b1410cc}
+.livro .fio i{position:absolute;left:-6px;width:10px;height:10px;border-radius:50%;background:#1b1410}
+.livro .fio i:nth-child(1){top:0}.livro .fio i:nth-child(2){top:33%}.livro .fio i:nth-child(3){top:66%}.livro .fio i:nth-child(4){bottom:0}
+.livro .etq{position:absolute;top:7%;right:9%;writing-mode:vertical-rl;background:#f7efdc;color:var(--tinta);
+  border:2px solid var(--tinta);padding:10px 6px;font:700 clamp(15px,2.2vw,20px)/1 var(--mincho);letter-spacing:.15em}
+.livro .num{position:absolute;left:16%;top:7%;font:700 clamp(26px,4vw,38px)/1 var(--serif);color:var(--letra,#1b1714);opacity:.85}
+.livro .nome{position:absolute;left:16%;right:30%;bottom:9%;font:700 clamp(17px,2.4vw,22px)/1.15 var(--serif);color:var(--letra,#1b1714)}
+.livro img{position:absolute;left:16%;bottom:27%;width:56%;height:auto;opacity:.9}
+.livro .breve{position:absolute;left:16%;bottom:24%;font:700 clamp(54px,8vw,78px)/1 var(--mincho);color:var(--letra,#1b1714);opacity:.16}
+.livro.ativo{box-shadow:0 30px 60px #000d,0 0 0 2px var(--ouro),0 0 50px #c9a55a40}
+.livro:focus-visible{outline:3px solid var(--ouro);outline-offset:6px}
+
+.seta{position:absolute;top:44%;z-index:50;width:52px;height:52px;border-radius:50%;border:1px solid #c9a55a88;
+  background:#1b1411cc;color:var(--ouro);font-size:26px;cursor:pointer;transition:background .2s,transform .2s}
+.seta:hover{background:#3a2c22;transform:scale(1.08)}
+.seta.esq{left:max(8px,4vw)}.seta.dir{right:max(8px,4vw)}
+
+.pontos{display:flex;justify-content:center;gap:10px;margin-top:4px}
+.pontos button{width:11px;height:11px;border-radius:50%;border:1px solid var(--ouro);background:transparent;padding:0;cursor:pointer;transition:background .3s,transform .3s}
+.pontos button[aria-current="true"]{background:var(--ouro);transform:scale(1.25)}
+
+/* ---------- painel ---------- */
+.painel{max-width:640px;margin:22px auto 0;padding:0 18px 70px;text-align:center;min-height:250px}
+.painel .tag{display:inline-block;font:600 12px/1 var(--serif);letter-spacing:.3em;text-transform:uppercase;padding:7px 12px;border:1px solid var(--ouro);color:var(--ouro);border-radius:2px}
+.painel .tag.breve{border-color:#8a7a62;color:#a8987c}
+.painel h2{margin:.45em 0 .2em;font:700 clamp(28px,5vw,40px)/1.1 var(--serif)}
+.painel p{margin:.3em 0 1.2em;color:#dccdaf}
+.painel .conteudo{animation:entra .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.ler{display:inline-block;padding:13px 34px;background:var(--selo);color:#fff;text-decoration:none;font:700 17px/1 var(--serif);
+  letter-spacing:.08em;border-radius:3px;box-shadow:0 6px 18px #b3261e55;transition:transform .2s,box-shadow .2s}
+.ler:hover{transform:translateY(-2px);box-shadow:0 10px 24px #b3261e77}
+.ler[aria-disabled="true"]{background:#4a3e33;color:#a8987c;box-shadow:none;pointer-events:none}
+
+footer{text-align:center;font-size:13px;color:#8f8068;padding:0 18px 30px;max-width:760px;margin:0 auto}
+footer a{color:var(--ouro)}
+@media (prefers-reduced-motion:reduce){.livro,.painel .conteudo,.seta,.ler{transition:none;animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="marca" lang="ja" aria-hidden="true">忍</div>
+  <h1>Ninja <span>Era</span></h1>
+  <p class="lema">Um RPG de mesa no mundo ninja. Dados que sobem de passo, chakra que cresce na luta, e um preço real para quem força além do limite.</p>
+</header>
+
+<main>
+  <div class="estante" id="estante" role="region" aria-roledescription="carrossel" aria-label="Os livros do Ninja Era">
+    <button class="seta esq" id="ant" aria-label="Livro anterior">‹</button>
+    <button class="seta dir" id="prox" aria-label="Próximo livro">›</button>
+  </div>
+  <div class="pontos" id="pontos" role="tablist" aria-label="Escolher livro"></div>
+  <section class="painel" aria-live="polite"><div class="conteudo" id="painel"></div></section>
+</main>
+
+<footer>
+  Projeto de fã, sem fins lucrativos. <i>Naruto</i> e os elementos próprios dessa franquia pertencem a Masashi Kishimoto e aos seus titulares e licenciados, incluindo Shueisha e Studio Pierrot. Este projeto não é afiliado, aprovado ou patrocinado por eles.
+  · <a href="https://github.com/madeiragab/ninja-era">Código no GitHub</a>
+</footer>
+
+<script>
+const livros = [
+  {num:"I", nome:"Manual do Ninja", kanji:"忍者の手引き", cor:"#d9c49a url(imagens/papel.webp) center/cover", img:"imagens/capa.webp", url:"manual-do-ninja.html",
+   desc:"As regras básicas: criação de personagem, chakra, forçar além do limite, combate, os cinco elementos, patentes, itens de recuperação e comida."},
+  {num:"II", nome:"Jutsus e Kekkei Genkai", kanji:"術の書", cor:"#2c3a5e", letra:"#efe2c4",
+   desc:"Criação de jutsus por pontos, graus de domínio, kekkei genkai e clãs, ninjutsu médico, fūinjutsu, portões e Yin/Yang avançado."},
+  {num:"III", nome:"Arsenal e Equipamento", kanji:"忍具の書", cor:"#4a4d50", letra:"#efe2c4",
+   desc:"Armas ninja, selos explosivos e o equipamento de combate de cada patente."},
+  {num:"IV", nome:"Inimigos", kanji:"敵の書", cor:"#6e1d1a", letra:"#efe2c4",
+   desc:"Ninjas inimigos e criaturas, prontos para a mesa."},
+  {num:"V", nome:"Mestre", kanji:"師の書", cor:"#3b2a45", letra:"#efe2c4",
+   desc:"Conduzir o jogo, as vilas, missões de rank D a S e os perigos do mundo."},
+  {num:"✦", nome:"Livro Extra", kanji:"秘伝", cor:"#8a6a2a", letra:"#1b1714",
+   desc:"Bijuus e jinchuriki, invocações e modo sábio."}
+];
+const estante = document.getElementById("estante"), pontos = document.getElementById("pontos"), painel = document.getElementById("painel");
+let atual = 0;
+
+const els = livros.map((l, i) => {
+  const b = document.createElement("button");
+  b.className = "livro";
+  b.style.setProperty("--cor", l.cor);
+  if (l.letra) b.style.setProperty("--letra", l.letra);
+  b.setAttribute("aria-label", `Livro ${l.num}: ${l.nome}`);
+  b.innerHTML = `<span class="fio" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="num" aria-hidden="true">${l.num}</span>
+    <span class="etq" lang="ja" aria-hidden="true">${l.kanji}</span>
+    ${l.img ? `<img src="${l.img}" alt="" width="640" height="714">` : `<span class="breve" lang="ja" aria-hidden="true">近</span>`}
+    <span class="nome" aria-hidden="true">${l.nome}</span>`;
+  b.addEventListener("click", () => i === atual && l.url ? location.href = l.url : ir(i));
+  estante.appendChild(b);
+  const p = document.createElement("button");
+  p.setAttribute("role", "tab");
+  p.setAttribute("aria-label", l.nome);
+  p.addEventListener("click", () => ir(i));
+  pontos.appendChild(p);
+  return b;
+});
+
+function ir(i) {
+  atual = (i + livros.length) % livros.length;
+  const passo = Math.min(innerWidth * 0.2, 230);
+  els.forEach((el, j) => {
+    let d = j - atual;
+    if (d > livros.length / 2) d -= livros.length;
+    if (d < -livros.length / 2) d += livros.length;
+    const a = Math.abs(d);
+    el.style.transform = `translateX(${d * passo}px) translateZ(${-a * 120}px) rotateY(${-d * 28}deg) scale(${a ? 0.86 : 1})`;
+    el.style.zIndex = 20 - a;
+    el.style.opacity = a > 2 ? 0 : 1 - a * 0.22;
+    el.style.filter = a ? `brightness(${1 - a * 0.25})` : "none";
+    el.classList.toggle("ativo", !a);
+    el.tabIndex = a ? -1 : 0;
+  });
+  [...pontos.children].forEach((p, j) => p.setAttribute("aria-current", j === atual));
+  const l = livros[atual];
+  painel.innerHTML = `<span class="tag ${l.url ? "" : "breve"}">${l.url ? "Disponível" : "Em breve"}</span>
+    <h2>${l.nome}</h2><p>${l.desc}</p>
+    <a class="ler" href="${l.url || "#"}" ${l.url ? "" : 'aria-disabled="true" tabindex="-1"'}>${l.url ? "Ler o livro" : "Em preparo"}</a>`;
+  painel.style.animation = "none"; painel.offsetHeight; painel.style.animation = "";
+}
+
+document.getElementById("ant").onclick = () => ir(atual - 1);
+document.getElementById("prox").onclick = () => ir(atual + 1);
+addEventListener("keydown", e => { if (e.key === "ArrowLeft") ir(atual - 1); if (e.key === "ArrowRight") ir(atual + 1); });
+let x0 = null;
+estante.addEventListener("pointerdown", e => x0 = e.clientX);
+estante.addEventListener("pointerup", e => { if (x0 !== null && Math.abs(e.clientX - x0) > 40) ir(atual + (e.clientX < x0 ? 1 : -1)); x0 = null; });
+addEventListener("resize", () => ir(atual));
+ir(0);
+</script>
+</body>
