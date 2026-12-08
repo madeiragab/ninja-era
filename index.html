@@ -143,9 +143,12 @@ h1 .l{display:inline-block;animation:letra .7s cubic-bezier(.2,.8,.2,1) both}
 .cta .ler{animation:brilha 2.4s ease-in-out infinite}
 @keyframes brilha{50%{box-shadow:0 0 0 8px #b3261e22,0 10px 30px #b3261e88}}
 .voa{position:fixed;z-index:90;pointer-events:none;width:34px;height:34px;color:#f4ecdc}
+/* quem pede menos movimento ainda vê fades, brilhos e as shurikens lentas; só some o que desloca muito */
+@keyframes aparece{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){
-  .livro,.painel .conteudo,.seta,.ler,.desce,.revela,.foto img,.marca,h1 .l,.lema,.estante,.dado,.el,.ciclo svg g path,.cta .ler,.secao h2::after{transition:none!important;animation:none!important}
-  .revela{opacity:1;transform:none}.foto.revela{clip-path:none}.secao h2::after{transform:none}}
+  h1 .l,.marca,.lema,.estante{animation-name:aparece}
+  .revela{transform:none}
+  .dado,.desce{animation:none}}
 </style>
 </head>
 <body>
@@ -430,12 +433,11 @@ function tamanho() {
   cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   const n = Math.round(Math.min(34, W * H / 38000));
   estrelas = Array.from({length: n}, nova);
-  if (calmo) quadro();
 }
 function nova(inicio) {
   const z = Math.random(), r = 6 + z * 18; // profundidade: 0 longe, 1 perto
   return {x: Math.random() * W, y: Math.random() * H, r, z, p: estrela(r),
-    vx: (Math.random() - .5) * .25 + .15, vy: .15 + z * .55, a: Math.random() * 6.3, va: (Math.random() < .5 ? -1 : 1) * (.01 + z * .05),
+    vx: (Math.random() - .5) * .08 + .05, vy: .05 + z * .17, a: Math.random() * 6.3, va: (Math.random() < .5 ? -1 : 1) * (.003 + z * .012),
     alfa: .05 + z * .16};
 }
 let rolagem = 0;
@@ -449,14 +451,12 @@ function quadro() {
     ctx.save(); ctx.translate(s.x, py); ctx.rotate(s.a);
     ctx.fillStyle = `rgba(244,236,220,${s.alfa})`; ctx.fill(s.p, "evenodd"); ctx.restore();
   }
-  if (!document.hidden && !calmo) requestAnimationFrame(quadro);
+  if (!document.hidden) requestAnimationFrame(quadro);
 }
 tamanho();
 addEventListener("resize", tamanho);
-if (!calmo) {
-  requestAnimationFrame(quadro);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) requestAnimationFrame(quadro); });
-}
+requestAnimationFrame(quadro);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) requestAnimationFrame(quadro); });
 
 // barra de progresso e paralaxe
 const barra = document.getElementById("progresso");
@@ -483,7 +483,7 @@ addEventListener("click", e => {
 function conta(b) {
   const fim = +b.textContent, t0 = performance.now();
   const passo = t => { const p = Math.min(1, (t - t0) / 1200); b.textContent = Math.round(fim * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); };
-  if (!calmo) requestAnimationFrame(passo);
+  requestAnimationFrame(passo);
 }
 
 // dados que rolam ao passar o mouse ou tocar
