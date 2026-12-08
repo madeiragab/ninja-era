@@ -54,18 +54,68 @@ h2{margin:0;font:700 34px/1.15 var(--serif)}
 .corpo>:first-child{margin-top:0}
 .folio{flex:none;padding-top:4mm;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--tinta2)}
 .cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
-h3{margin:1.7em 0 .4em;font:700 21px/1.25 var(--serif);border-bottom:1px solid var(--borda);padding-bottom:.15em}
+h3{margin:1.5em 0 .45em;font:700 21px/1.25 var(--serif);padding-bottom:.2em;
+  background:linear-gradient(90deg,var(--selo),#a8231c55 40%,#0000 85%) left bottom/100% 2px no-repeat}
 h3::before{content:"◆ ";color:var(--selo);font-size:.7em;vertical-align:.12em}
 p{margin:.55em 0}
 ul,ol{padding-left:1.3em;margin:.5em 0}
 li{margin:.25em 0}
-table{width:100%;border-collapse:collapse;margin:.9em 0;font-size:15.5px;background:#f6ecd455}
-th,td{border:1px solid var(--borda);padding:6px 9px;text-align:left;vertical-align:top}
-th{background:#2b231d;color:#f2e6cb;font-weight:600}
-.tabela{overflow-x:auto}
-.nota{margin:1em 0;padding:10px 14px;border:1px solid var(--borda);border-left:5px solid var(--selo);background:#f7eedb99}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:.9em 0;font-size:15px;background:#fbf4e3aa;
+  border:1.5px solid var(--tinta);border-radius:6px;overflow:hidden;box-shadow:3px 3px 0 #8a735055}
+th,td{padding:6px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #8a735055}
+td+td,th+th,th+td{border-left:1px solid #8a735040}
+tr:last-child>*{border-bottom:0}
+th{background:#2b231d;color:#f2e6cb;font-weight:600;border-bottom:2px solid var(--selo)}
+tr:nth-child(even)>td{background:#e9d6ad55}
+td[rowspan]{background:#e4d2ab99!important;font-weight:600}
+.tabela{overflow:visible}
+.nota{position:relative;margin:1.1em 0;padding:12px 16px 12px 54px;border:1.5px solid var(--tinta);border-radius:6px;
+  background:#fbf4e3cc;box-shadow:3px 3px 0 #a8231c44}
+.nota::before{content:"注";position:absolute;left:10px;top:10px;width:32px;height:32px;display:grid;place-items:center;
+  background:var(--selo);color:#fff;border-radius:50%;font:700 17px/1 var(--mincho)}
 .nota b:first-child{color:var(--selo)}
-.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.8em 0;padding:8px;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
+.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.9em auto;padding:10px 18px;width:fit-content;max-width:100%;
+  background:var(--tinta);color:#f2e6cb;border-radius:4px;box-shadow:inset 0 0 0 2px var(--tinta),inset 0 0 0 3px #c9a55a}
+/* ---------- abertura de capítulo ---------- */
+.cab{position:relative}
+.corpo>.cab:not(:first-child){margin-top:30px;padding-top:24px;border-top:3px double var(--borda)}
+.cab+p::first-letter{float:left;font:700 3.1em/.8 var(--serif);color:var(--selo);margin:.08em .1em 0 0}
+/* ---------- figuras e diagramas ---------- */
+.fig,.diag{margin:1em 0}
+.fig img{display:block;width:100%;height:auto;max-height:290px;object-fit:contain;mix-blend-mode:multiply}
+.diag svg{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;color:var(--tinta2)}
+.regua{display:flex;gap:4px;margin:.9em 0;align-items:flex-end}
+.regua span{flex:1;text-align:center;font-size:13px;color:var(--tinta2);padding-top:6px;border-radius:4px 4px 0 0;
+  background:linear-gradient(#a8231c,#a8231c) bottom/100% calc(var(--n)*9px) no-repeat;padding-bottom:calc(var(--n)*9px + 6px)}
+.regua b{display:block;font-size:24px;color:var(--tinta)}
+.escudos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1em 0}
+.escudos div,.trio div{text-align:center;padding:12px 8px 30px;background:#fbf4e3cc;border:1.5px solid var(--tinta);
+  clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);line-height:1.3}
+.escudos i,.trio i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--selo);
+  color:#fff;font:700 21px/1 var(--mincho);font-style:normal}
+.escudos b,.trio b{display:block;font-size:17px}
+.escudos span{display:block;font-size:13px;color:var(--selo);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:2px 0 4px}
+.escudos small,.trio small{display:block;font-size:13px;color:var(--tinta2)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:1em 0}
+.trio div{clip-path:none;border-radius:8px;padding:12px 10px;box-shadow:3px 3px 0 #8a735055}
+.faixas{display:flex;margin:.8em 0;font-weight:700;text-align:center;font-size:15px}
+.faixas span{flex:1;padding:9px 4px;color:#fff;background:var(--selo);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.faixas span:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.faixas span:nth-child(2){opacity:.75}.faixas span:nth-child(3){opacity:.5;color:var(--tinta)}
+.ciclo{position:relative;width:300px;aspect-ratio:1;margin:.6em auto}
+.ciclo svg{position:absolute;inset:0;width:100%;height:100%}
+.el{position:absolute;width:26%;aspect-ratio:1;margin:-13% 0 0 -13%;border-radius:50%;display:grid;place-items:center;text-align:center;
+  color:#fff;font-size:13px;font-weight:700;box-shadow:0 3px 0 #0004,inset 0 0 0 3px #fff3}
+.el i{display:block;font:700 26px/1 var(--mincho);font-style:normal;margin-bottom:2px}
+.chances{margin:1em 0}
+.chances div{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;font-size:15px}
+.chances span{display:block;height:24px;line-height:24px;padding-left:8px;color:#fff;font-weight:700;font-size:13px;border-radius:3px;
+  background:linear-gradient(var(--c),var(--c)) left/var(--p) 100% no-repeat,#8a735033}
+.chances small{color:var(--tinta2);font-size:13px}
+/* ---------- vinheta de fim de capítulo ---------- */
+.fim{display:grid;place-items:center;align-content:center;min-height:0;overflow:hidden}
+.fim svg{width:min(62%,var(--t));height:auto;max-height:100%}
 .sumario ol{list-style:none;padding:0;columns:2;column-gap:28px}
 .sumario li{break-inside:avoid;margin:.35em 0}
 .sumario a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--borda)}
@@ -126,6 +176,7 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   <div class="cab"><span class="hanko" lang="ja">序</span><div><h2>Antes de tudo</h2><p>Para quem abre este manual pela primeira vez</p></div></div>
   <p><b>Ninja Era</b> é um RPG de mesa no mundo ninja. Os jogadores são shinobi que saem da Academia como Genin e podem chegar ao nível de Kage. O Mestre narra o mundo e os inimigos.</p>
   <p>Este é o <b>Livro I</b>. Ele traz o que toda a mesa precisa saber: criar um personagem, rolar os dados, usar e forçar o chakra, lutar, e as regras básicas dos elementos.</p>
+  <figure class="fig"><img src="imagens/manual/genin.webp" width="900" height="600" alt="Um jovem ninja agachado num telhado ao amanhecer, olhando a vila"><figcaption>Todo personagem começa assim: um Genin recém-saído da Academia.</figcaption></figure>
   <h3>Os outros livros</h3>
   <table>
     <tr><th>Livro</th><th>O que traz</th></tr>
@@ -149,17 +200,27 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   <div class="cab"><span class="hanko" lang="ja">一章</span><div><h2>Como se joga</h2><p>Dados que sobem de passo</p></div></div>
   <h3>Os passos de dado</h3>
   <p>Tudo o que o personagem sabe fazer é um dado. Quanto melhor, maior o dado. Subir de d4 para d6 é subir <b>um passo</b>.</p>
-  <div class="formula">d4 → d6 → d8 → d10 → d12</div>
+  <figure class="diag"><svg viewBox="0 0 600 160" role="img" aria-label="Os cinco passos: d4 bônus +2, d6 +3, d8 +4, d10 +5, d12 +6"><defs><marker id="s1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a7350"/></marker></defs>
+    <g stroke="#8a7350" stroke-width="2" marker-end="url(#s1)"><path d="M96 72H136"/><path d="M221 72H254"/><path d="M346 72H369"/><path d="M471 72H486"/></g>
+    <g stroke="#1b1714" stroke-width="2.5" stroke-linejoin="round">
+      <polygon points="60,40 88,88 32,88" fill="#a8231c18"/>
+      <rect x="147" y="39" width="66" height="66" rx="6" fill="#a8231c33"/>
+      <polygon points="300,32 340,72 300,112 260,72" fill="#a8231c55"/>
+      <polygon points="420,26 464,62 420,118 376,62" fill="#a8231caa"/>
+      <polygon points="540,22 586,55 568,110 512,110 494,55" fill="#a8231c"/></g>
+    <g font-family="Georgia,serif" font-weight="700" text-anchor="middle" font-size="19">
+      <text x="60" y="80" fill="#1b1714">d4</text><text x="180" y="79" fill="#1b1714">d6</text><text x="300" y="79" fill="#1b1714">d8</text>
+      <text x="420" y="76" fill="#fff">d10</text><text x="540" y="78" fill="#fff">d12</text></g>
+    <g font-family="Georgia,serif" text-anchor="middle" font-size="16" fill="#4a4038">
+      <text x="60" y="145">+2</text><text x="180" y="145">+3</text><text x="300" y="145">+4</text><text x="420" y="145">+5</text><text x="540" y="145">+6</text></g>
+  </svg><figcaption>Cada passo é um dado maior. Embaixo, o bônus de cada um.</figcaption></figure>
   <h3>O teste</h3>
   <p>Quando o resultado de uma ação é incerto, o jogador rola o dado da disciplina ou perícia e soma o bônus do atributo ligado a ela.</p>
   <div class="formula">dado da perícia + bônus do atributo ≥ defesa ou dificuldade</div>
-  <p>O <b>bônus</b> de qualquer dado é a metade do seu máximo:</p>
-  <table><tr><th>Dado</th><td>d4</td><td>d6</td><td>d8</td><td>d10</td><td>d12</td></tr>
-  <tr><th>Bônus</th><td>+2</td><td>+3</td><td>+4</td><td>+5</td><td>+6</td></tr></table>
+  <p>O <b>bônus</b> de qualquer dado é a metade do seu máximo, como na escada acima.</p>
   <p><b>Quem age rola, quem defende fica parado.</b> Um ataque rola contra a defesa do alvo, que é um número fixo.</p>
   <h3>Dificuldades</h3>
-  <table><tr><th>Fácil</th><th>Média</th><th>Difícil</th><th>Muito difícil</th><th>Quase impossível</th></tr>
-  <tr><td>5</td><td>8</td><td>11</td><td>14</td><td>17</td></tr></table>
+  <div class="regua"><span style="--n:1"><b>5</b>Fácil</span><span style="--n:2"><b>8</b>Média</span><span style="--n:3"><b>11</b>Difícil</span><span style="--n:4"><b>14</b>Muito difícil</span><span style="--n:5"><b>17</b>Quase impossível</span></div>
   <h3>Vantagem e desvantagem</h3>
   <p>É a regra que mais aparece no jogo. Com <b>vantagem</b>, role dois dados do mesmo passo e fique com o maior. Com <b>desvantagem</b>, fique com o menor.</p>
   <div class="nota"><b>Exemplo.</b> Taijutsu d8 com Agilidade d6 (+3) contra Reflexos 7: acerta com 4 ou mais no d8, 62% das vezes. Com vantagem, rola 2d8 e fica com o maior: 86%.</div>
@@ -169,14 +230,22 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
 <section class="pagina" id="cap2">
   <div class="cab"><span class="hanko" lang="ja">二章</span><div><h2>Atributos e defesas</h2><p>Metade corpo, metade mente</p></div></div>
   <h3>Os cinco atributos</h3>
-  <table>
-    <tr><th>Lado</th><th>Atributo</th><th>O que mede</th></tr>
-    <tr><td rowspan="3">Corpo</td><td>Força</td><td>Potência física</td></tr>
-    <tr><td>Agilidade</td><td>Velocidade, precisão, reflexo</td></tr>
-    <tr><td>Vigor</td><td>Resistência e energia física</td></tr>
-    <tr><td rowspan="2">Mente</td><td>Intelecto</td><td>Raciocínio, análise, conhecimento</td></tr>
-    <tr><td>Espírito</td><td>Firmeza, emoção, energia espiritual</td></tr>
-  </table>
+  <figure class="diag"><svg viewBox="0 0 600 250" role="img" aria-label="Corpo: Força, potência física; Agilidade, velocidade, precisão e reflexo; Vigor, resistência e energia física. Mente: Intelecto, raciocínio, análise e conhecimento; Espírito, firmeza, emoção e energia espiritual. O chakra nasce de Vigor e Espírito.">
+    <g font-family="Georgia,serif" fill="#1b1714">
+      <text x="225" y="28" text-anchor="end" font-size="22" font-weight="700"><tspan font-family="serif" fill="#a8231c">体 </tspan>Corpo</text>
+      <text x="375" y="28" font-size="22" font-weight="700"><tspan font-family="serif" fill="#a8231c">心 </tspan>Mente</text>
+      <g text-anchor="end" font-size="16"><text x="225" y="70" font-weight="700">Força</text><text x="225" y="120" font-weight="700">Agilidade</text><text x="225" y="170" font-weight="700">Vigor</text></g>
+      <g text-anchor="end" font-size="13" fill="#4a4038"><text x="225" y="88">potência física</text><text x="225" y="138">velocidade, precisão, reflexo</text><text x="225" y="188">resistência, energia física</text></g>
+      <g font-size="16" font-weight="700"><text x="375" y="95">Intelecto</text><text x="375" y="155">Espírito</text></g>
+      <g font-size="13" fill="#4a4038"><text x="375" y="113">raciocínio, análise, conhecimento</text><text x="375" y="173">firmeza, emoção, energia espiritual</text></g>
+    </g>
+    <g stroke="#a8231c" stroke-width="2" stroke-dasharray="5 4" fill="none"><path d="M232 166Q255 150 258 130"/><path d="M368 150Q348 145 342 128"/></g>
+    <circle cx="300" cy="110" r="52" fill="#f6ecd4" stroke="#1b1714" stroke-width="2.5"/>
+    <path d="M300 58A52 52 0 0 1 300 162A26 26 0 0 1 300 110A26 26 0 0 0 300 58Z" fill="#1b1714"/>
+    <circle cx="300" cy="84" r="7" fill="#1b1714"/><circle cx="300" cy="136" r="7" fill="#f6ecd4"/>
+    <text x="300" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#a8231c">Chakra</text>
+    <text x="300" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a4038">a média dos passos de Vigor e Espírito</text>
+  </svg></figure>
   <h3>O dado de Chakra</h3>
   <p>O chakra nasce metade do corpo e metade da mente. Por isso o dado de Chakra não se compra: ele é a <b>média dos passos de Vigor e Espírito</b>, arredondada para baixo.</p>
   <table>
@@ -189,13 +258,12 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   <h3>As defesas</h3>
   <p>Defesas e passivas não rolam: são números fixos, calculados do atributo.</p>
   <div class="formula">defesa = 4 + bônus do atributo</div>
-  <table>
-    <tr><th>Defesa</th><th>Atributo</th><th>Contra</th></tr>
-    <tr><td>Reflexos</td><td>Agilidade</td><td>Golpes, armas, jutsus que se esquivam</td></tr>
-    <tr><td>Fortitude</td><td>Vigor</td><td>Veneno, dano bruto, cansaço</td></tr>
-    <tr><td>Vontade</td><td>Espírito</td><td>Genjutsu, medo, dor</td></tr>
-    <tr><td>Percepção</td><td>Intelecto</td><td>Emboscadas, ilusões, ninjas escondidos, mentiras</td></tr>
-  </table>
+  <div class="escudos">
+    <div><i lang="ja">速</i><b>Reflexos</b><span>Agilidade</span><small>Golpes, armas, jutsus que se esquivam</small></div>
+    <div><i lang="ja">耐</i><b>Fortitude</b><span>Vigor</span><small>Veneno, dano bruto, cansaço</small></div>
+    <div><i lang="ja">志</i><b>Vontade</b><span>Espírito</span><small>Genjutsu, medo, dor</small></div>
+    <div><i lang="ja">眼</i><b>Percepção</b><span>Intelecto</span><small>Emboscadas, ilusões, ninjas escondidos, mentiras</small></div>
+  </div>
 </section>
 
 <!-- ======================= 3 DISCIPLINAS ======================= -->
@@ -257,6 +325,7 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
 <section class="pagina" id="cap5">
   <div class="cab"><span class="hanko" lang="ja">五章</span><div><h2>O chakra</h2><p>O que paga os jutsus</p></div></div>
   <p>O chakra é um número que sobe e desce durante o dia. Os jutsus custam chakra; o custo de cada um, e quanto ele cai com o domínio, estão no livro <i>Jutsus e Kekkei Genkai</i>.</p>
+  <figure class="fig"><img src="imagens/manual/chakra.webp" width="900" height="600" alt="Duas mãos fazem um selo enquanto a energia vermelha gira em volta dos dedos"><figcaption>Metade corpo, metade mente.</figcaption></figure>
   <h3>Na luta</h3>
   <ul>
     <li><b>Primeira luta do dia, descansado:</b> o personagem começa com o máximo do dado de Chakra. Com d6, começa com 6.</li>
@@ -264,6 +333,11 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
     <li><b>Carregar:</b> o personagem pode gastar a ação do turno carregando chakra. Rola dois dados de Chakra: fora de perigo, fica com o maior; em perigo direto, com o menor. Soma o resultado.</li>
     <li><b>Teto:</b> na luta, o chakra nunca passa do máximo do dado de Chakra. Só itens e jutsus específicos furam esse teto, como as pílulas de soldado.</li>
   </ul>
+  <figure class="diag"><svg viewBox="0 0 600 205" role="img" aria-label="Exemplo de luta com Chakra d8: começa em 8, usa um jutsu e cai para 3, sobe para 4, sobe e carrega até 8, usa outro jutsu e cai para 2, sobe para 3. O teto é 8.">
+    <g font-family="Georgia,serif"><rect x="50" y="42" width="56" height="128" rx="3" fill="#2d6390" opacity="0.93"/><text x="78" y="34" text-anchor="middle" font-weight="700" font-size="16" fill="#1b1714">8</text><text x="78" y="192" text-anchor="middle" font-size="12.5" fill="#4a4038">início</text><rect x="142" y="122" width="56" height="48" rx="3" fill="#2d6390" opacity="0.69"/><text x="170" y="114" text-anchor="middle" font-weight="700" font-size="16" fill="#1b1714">3</text><text x="170" y="192" text-anchor="middle" font-size="12.5" fill="#4a4038">jutsu −5</text><rect x="234" y="106" width="56" height="64" rx="3" fill="#2d6390" opacity="0.74"/><text x="262" y="98" text-anchor="middle" font-weight="700" font-size="16" fill="#1b1714">4</text><text x="262" y="192" text-anchor="middle" font-size="12.5" fill="#4a4038">sobe +1</text><rect x="326" y="42" width="56" height="128" rx="3" fill="#2d6390" opacity="0.93"/><text x="354" y="34" text-anchor="middle" font-weight="700" font-size="16" fill="#1b1714">8</text><text x="354" y="192" text-anchor="middle" font-size="12.5" fill="#4a4038">+1, carrega +3</text><rect x="418" y="138" width="56" height="32" rx="3" fill="#2d6390" opacity="0.64"/><text x="446" y="130" text-anchor="middle" font-weight="700" font-size="16" fill="#1b1714">2</text><text x="446" y="192" text-anchor="middle" font-size="12.5" fill="#4a4038">jutsu −6</text><rect x="510" y="122" width="56" height="48" rx="3" fill="#2d6390" opacity="0.69"/><text x="538" y="114" text-anchor="middle" font-weight="700" font-size="16" fill="#1b1714">3</text><text x="538" y="192" text-anchor="middle" font-size="12.5" fill="#4a4038">sobe +1</text>
+    <path d="M40 42H590" stroke="#a8231c" stroke-width="2" stroke-dasharray="7 5"/><text x="590" y="34" text-anchor="end" font-size="13" fill="#a8231c" font-style="italic">teto: o máximo do d8</text>
+    <path d="M40 170H590" stroke="#1b1714" stroke-width="1.5"/></g>
+  </svg><figcaption>Uma luta de um Genin com Chakra d8, turno a turno.</figcaption></figure>
   <p>Carregar no meio da pancadaria rende pouco. Vale a pena o time cobrir quem está carregando.</p>
   <h3>Entre uma luta e outra</h3>
   <p>A <b>metade</b> é a metade do chakra com que o personagem começou a última luta.</p>
@@ -288,15 +362,19 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
 <section class="pagina" id="cap6">
   <div class="cab"><span class="hanko" lang="ja">六章</span><div><h2>Além do limite</h2><p>Forçar, e o preço de forçar</p></div></div>
   <p>Nada proíbe um ninja de usar um jutsu sem chakra suficiente. Ele pode <b>forçar</b>: o que falta, o <b>excesso</b>, sai da vida.</p>
+  <figure class="fig"><img src="imagens/manual/limite.webp" width="900" height="600" alt="Um ninja exausto, de joelho no chão rachado, junta o último fio de energia na mão"><figcaption>O chakra acabou. O jutsu ainda pode sair.</figcaption></figure>
   <h3>A escalada</h3>
   <p>Cada vez que força no mesmo dia, fica pior. A contagem só zera com um descanso longo.</p>
-  <table>
-    <tr><th>Vez no dia</th><th>Custo em vida</th><th>O jutsu</th></tr>
-    <tr><td>1ª</td><td>excesso × 1</td><td>Sai normal</td></tr>
-    <tr><td>2ª</td><td>excesso × 2</td><td>−1 passo nos dados</td></tr>
-    <tr><td>3ª</td><td>excesso × 3</td><td>−2 passos</td></tr>
-    <tr><td>4ª em diante</td><td>e assim por diante</td><td>Até o d4</td></tr>
-  </table>
+  <figure class="diag"><svg viewBox="0 0 600 175" role="img" aria-label="Primeira vez no dia: custa o excesso uma vez, o jutsu sai normal. Segunda: o dobro, menos 1 passo. Terceira: o triplo, menos 2 passos. Quarta em diante: e assim por diante, até o d4.">
+    <g font-family="Georgia,serif">
+    <rect x="0" y="10" width="146" height="165" fill="#a8231c" opacity=".2"/><rect x="151" y="45" width="146" height="130" fill="#a8231c" opacity=".42"/>
+    <rect x="302" y="80" width="146" height="95" fill="#a8231c" opacity=".7"/><rect x="453" y="115" width="147" height="60" fill="#5e100c"/>
+    <g text-anchor="middle" font-weight="700" font-size="17"><text x="73" y="40" fill="#1b1714">1ª vez</text><text x="224" y="75" fill="#1b1714">2ª vez</text><text x="375" y="110" fill="#fff">3ª vez</text><text x="526" y="142" fill="#fff">4ª em diante</text></g>
+    <g text-anchor="middle" font-size="14"><text x="73" y="64" fill="#1b1714">excesso × 1</text><text x="73" y="84" fill="#4a4038">sai normal</text>
+      <text x="224" y="99" fill="#1b1714">excesso × 2</text><text x="224" y="119" fill="#1b1714">−1 passo</text>
+      <text x="375" y="134" fill="#fff">excesso × 3</text><text x="375" y="154" fill="#fff">−2 passos</text>
+      <text x="526" y="164" fill="#fff">× 4, × 5… até o d4</text></g></g>
+  </svg><figcaption>Vida paga por vez em que força no mesmo dia, e o que acontece com o jutsu.</figcaption></figure>
   <h3>O teste de Vigor</h3>
   <p>A cada vez que força, role o dado de Vigor contra o excesso:</p>
   <ul>
@@ -322,18 +400,19 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
 <!-- ======================= 7 COMBATE ======================= -->
 <section class="pagina" id="cap7">
   <div class="cab"><span class="hanko" lang="ja">七章</span><div><h2>Combate</h2><p>Rodada a rodada</p></div></div>
+  <figure class="fig"><img src="imagens/manual/combate.webp" width="900" height="600" alt="Dois ninjas se chocam no ar, espada contra kunai, entre faíscas e folhas"><figcaption>Cada rodada: uma ação, um movimento, uma reação.</figcaption></figure>
   <h3>Iniciativa</h3>
   <p>No começo da luta, cada um rola o dado de Agilidade. O maior age primeiro; no empate, a maior Percepção. Rola-se uma vez por luta.</p>
   <h3>O turno</h3>
   <p>No começo do turno, o chakra sobe conforme o Grau. Depois o personagem tem:</p>
-  <table>
-    <tr><th></th><th>Quantas</th><th>Para quê</th></tr>
-    <tr><td><b>Ação</b></td><td>1</td><td>Atacar, usar um jutsu, carregar chakra, ajudar, usar um item</td></tr>
-    <tr><td><b>Movimento</b></td><td>1</td><td>Mudar de distância</td></tr>
-    <tr><td><b>Reação</b></td><td>1 por rodada</td><td>Esquivar ou aparar, no turno de qualquer um</td></tr>
-  </table>
+  <div class="trio">
+    <div><i lang="ja">行</i><b>1 ação</b><small>Atacar, usar um jutsu, carregar chakra, ajudar, usar um item</small></div>
+    <div><i lang="ja">移</i><b>1 movimento</b><small>Mudar de distância</small></div>
+    <div><i lang="ja">応</i><b>1 reação</b><small>Por rodada: esquivar ou aparar, no turno de qualquer um</small></div>
+  </div>
   <h3>Distância</h3>
-  <p>Três faixas: <b>corpo a corpo · perto · longe</b>. Um movimento muda uma faixa.</p>
+  <p>Três faixas. Um movimento muda uma faixa.</p>
+  <div class="faixas"><span>corpo a corpo</span><span>perto</span><span>longe</span></div>
   <h3>Reações</h3>
   <ul>
     <li><b>Esquivar:</b> role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra.</li>
@@ -362,20 +441,29 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
 <section class="pagina" id="cap8">
   <div class="cab"><span class="hanko" lang="ja">八章</span><div><h2>Os elementos, o Yin e o Yang</h2><p>A natureza do chakra</p></div></div>
   <h3>O ciclo</h3>
-  <div class="formula">Fogo → Vento → Raio → Terra → Água → Fogo</div>
+  <div class="ciclo" role="img" aria-label="Ciclo dos elementos: Fogo vence Vento, Vento vence Raio, Raio vence Terra, Terra vence Água, Água vence Fogo">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="s8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a8231c"/></marker></defs>
+      <polygon points="50,14 84,39 71,79 29,79 16,39" fill="none" stroke="#8a735066" stroke-width=".6"/>
+      <g stroke="#a8231c" stroke-width=".9" fill="none" marker-end="url(#s8)"><path d="M58 18 L76 31"/><path d="M84 47 L77 70"/><path d="M63 79 L37 79"/><path d="M23 70 L16 47"/><path d="M24 31 L42 18"/></g></svg>
+    <span class="el" style="left:50%;top:14%;background:#b8401f"><span><i lang="ja">火</i>Fogo</span></span>
+    <span class="el" style="left:84%;top:39%;background:#3f7a52"><span><i lang="ja">風</i>Vento</span></span>
+    <span class="el" style="left:71%;top:79%;background:#5a55a8"><span><i lang="ja">雷</i>Raio</span></span>
+    <span class="el" style="left:29%;top:79%;background:#7a5a33"><span><i lang="ja">土</i>Terra</span></span>
+    <span class="el" style="left:16%;top:39%;background:#2d6390"><span><i lang="ja">水</i>Água</span></span>
+  </div>
   <p>Cada elemento vence o seguinte. Um jutsu contra o elemento que ele vence ganha <b>+1 passo no dado de dano</b>, e num choque de jutsus quem está em vantagem de elemento rola com <b>vantagem</b>.</p>
   <h3>Aptidão e domínio</h3>
   <p>Todo personagem nasce com <b>aptidão</b> em um elemento. Para usar jutsus de um elemento, é preciso <b>dominá-lo</b>. O tempo e o custo do treino estão no livro <i>Jutsus e Kekkei Genkai</i>.</p>
   <p>Nem todo ninja tem talento para todo elemento. Ao começar o treino de um elemento, role <b>uma vez na vida</b> para saber se um dia vai dominá-lo. A chance cai seguindo o ciclo a partir da aptidão:</p>
-  <table>
-    <tr><th>Elemento</th><th>Chance</th><th>Rolagem</th></tr>
-    <tr><td>Aptidão</td><td>100%</td><td>Não rola</td></tr>
-    <tr><td>1º seguinte</td><td>75%</td><td>d4: 2 ou mais</td></tr>
-    <tr><td>2º seguinte</td><td>50%</td><td>d4: 3 ou mais</td></tr>
-    <tr><td>3º seguinte</td><td>25%</td><td>d4: 4</td></tr>
-    <tr><td>4º seguinte</td><td>cerca de 6%</td><td>2d4: os dois 4</td></tr>
-  </table>
+  <div class="chances">
+    <div><b>Aptidão</b><span style="--p:100%;--c:#b8401f">100%</span><small>não rola</small></div>
+    <div><b>1º seguinte</b><span style="--p:75%;--c:#3f7a52">75%</span><small>d4: 2 ou mais</small></div>
+    <div><b>2º seguinte</b><span style="--p:50%;--c:#5a55a8">50%</span><small>d4: 3 ou mais</small></div>
+    <div><b>3º seguinte</b><span style="--p:25%;--c:#7a5a33">25%</span><small>d4: 4</small></div>
+    <div><b>4º seguinte</b><span style="--p:6%;--c:#2d6390">6%</span><small>2d4: os dois 4</small></div>
+  </div>
   <p>Com aptidão em Fogo: Vento 75%, Raio 50%, Terra 25%, Água 6%. O último é sempre o elemento que vence o seu. Falhou, aquele elemento nunca será dominado. Dominar os cinco acontece com cerca de 0,6% dos ninjas.</p>
+  <figure class="fig"><img src="imagens/manual/elementos.webp" width="900" height="600" alt="Fogo, vento, raio, pedra e onda em círculo, um passando para o outro"><figcaption>Cada elemento vence o seguinte.</figcaption></figure>
   <h3>Yin e Yang básicos</h3>
   <p>O <b>Yang</b> é a energia do corpo; o <b>Yin</b>, a do espírito. Os jutsus básicos de Yin e Yang, como o clone das sombras e o genjutsu de Academia, não exigem domínio: basta aprender o jutsu. O Yin e o Yang avançados estão no livro <i>Jutsus e Kekkei Genkai</i>.</p>
 </section>
@@ -459,6 +547,7 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
 <section class="pagina" id="cap11">
   <div class="cab"><span class="hanko" lang="ja">十一</span><div><h2>Patentes</h2><p>O que a vila confia a cada ninja</p></div></div>
   <p>A <b>patente</b> é dada pela vila. Ela não acompanha o nível sozinha: um Genin de nível alto continua Genin até ser promovido. A patente define a confiança da vila, as missões que o ninja recebe e o que ele pode <b>requisitar</b> do estoque antes de partir.</p>
+  <figure class="fig"><img src="imagens/manual/vila.webp" width="900" height="600" alt="Uma vila ninja escondida num vale de montanha com névoa, torres e pontes de madeira"><figcaption>Quem promove é a vila, não o nível.</figcaption></figure>
   <h3>Genin</h3>
   <p>O ninja recém-formado. Sai da Academia depois de provar que domina os três jutsus básicos, e vai para um time de três sob um Jounin. Recebe missões de rank D e C.</p>
   <p><b>Como se vira:</b> formando-se na Academia. Todo personagem começa aqui.</p>
@@ -475,6 +564,7 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   <p>O <b>Kage</b> é o líder da vila e o ninja mais forte dela. O <b>Kage das Sombras</b> é quem comanda o que o Kage não pode assumir em público: uma organização oculta dentro da vila, com recursos e segredos próprios.</p>
   <p><b>Como se vira:</b> o Kage é escolhido pelo conselho da vila e aprovado pelo senhor feudal do país, em geral um ninja do Grau 5. O Kage das Sombras não é escolhido: ele toma o lugar, ou o herda de quem tinha.</p>
   <h3>Requisição</h3>
+  <figure class="diag"><svg viewBox="0 0 600 210" role="img" aria-label="Itens por missão: Genin 3, Chunin 4, Jounin 5, ANBU e Guarda do Kage 6, Kage 8"><g font-family="Georgia,serif"><polygon points="225.0,8 375.0,8 419.0,45 181.0,45" fill="#a8231c" opacity="1.00"/><text x="300" y="32" text-anchor="middle" font-size="15" fill="#fff"><tspan font-weight="700">Kage</tspan> · 8 itens</text><polygon points="181.0,48 419.0,48 463.0,85 137.0,85" fill="#a8231c" opacity="0.83"/><text x="300" y="72" text-anchor="middle" font-size="15" fill="#fff"><tspan font-weight="700">ANBU · Guarda</tspan> · 6 itens</text><polygon points="137.0,88 463.0,88 507.0,125 93.0,125" fill="#a8231c" opacity="0.66"/><text x="300" y="112" text-anchor="middle" font-size="15" fill="#fff"><tspan font-weight="700">Jounin</tspan> · 5 itens</text><polygon points="93.0,128 507.0,128 551.0,165 49.0,165" fill="#a8231c" opacity="0.49"/><text x="300" y="152" text-anchor="middle" font-size="15" fill="#1b1714"><tspan font-weight="700">Chunin</tspan> · 4 itens</text><polygon points="49.0,168 551.0,168 595.0,205 5.0,205" fill="#a8231c" opacity="0.32"/><text x="300" y="192" text-anchor="middle" font-size="15" fill="#1b1714"><tspan font-weight="700">Genin</tspan> · 3 itens</text></g></svg></figure>
   <p>Antes de cada missão, cada ninja requisita itens do estoque da vila. A patente diz <b>quantos</b> e <b>de qual patente</b> podem ser. Itens de patentes abaixo sempre estão liberados.</p>
   <table>
     <tr><th>Patente</th><th>Itens por missão</th><th>Itens até a patente</th></tr>
@@ -492,6 +582,7 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   <div class="cab"><span class="hanko" lang="ja">十二</span><div><h2>Itens de recuperação e apoio</h2><p>Remédios, pílulas, selos e ferramentas</p></div></div>
   <p>Armas estão no livro <i>Arsenal e Equipamento</i>, e invocações no livro extra. Aqui estão os itens que curam, repõem chakra, tratam venenos e lesões e ajudam o time.</p>
   <div class="nota"><b>Passar do teto.</b> Os itens que dizem "passa do teto" podem deixar o chakra acima do máximo do dado. O que passou some no fim da luta.</div>
+  <figure class="fig"><img src="imagens/manual/itens.webp" width="900" height="600" alt="Frascos de pílulas, ataduras, um talismã de papel e ervas sobre uma mesa baixa"><figcaption>O estoque da vila: requisitado antes de cada missão.</figcaption></figure>
   <h3>Venenos</h3>
   <p>Um personagem <b>envenenado</b> perde vida no fim de cada rodada em combate, ou a cada 10 minutos fora dele, até ser curado.</p>
   <table>
@@ -582,6 +673,7 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   <div class="cab"><span class="hanko" lang="ja">十三</span><div><h2>Comida e interlúdio</h2><p>O que se come na missão e na vila</p></div></div>
   <h3>O interlúdio</h3>
   <p>O <b>interlúdio</b> é o tempo na vila entre uma missão e outra. Nele o ninja descansa, requisita os itens da próxima missão e faz uma <b>refeição de interlúdio</b>. Comida não entra na requisição: comidinhas e refeições se compram na vila, e o Mestre pode cobrar quando quiser.</p>
+  <figure class="fig"><img src="imagens/manual/comida.webp" width="900" height="600" alt="Bolinhos de arroz, espetinhos de dango, uma tigela de macarrão fumegante, chá e uma marmita"><figcaption>O que vai na bolsa e o que espera na vila.</figcaption></figure>
   <h3>Comidinhas</h3>
   <p>Vão na bolsa e servem no meio da missão. Cada personagem leva até 4.</p>
   <div class="tabela"><table>
@@ -643,10 +735,9 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
   const livro=document.querySelector('.livro');
   const cheio=c=>c.scrollHeight>c.clientHeight+1;
   let num=1;
-  function folha(orig,ref,primeira){
+  function folha(orig,ref){
     const s=document.createElement('section');
     s.className=orig.className;
-    if(primeira&&orig.id){s.id=orig.id}
     const c=document.createElement('div');c.className='corpo';
     const f=document.createElement('footer');f.className='folio';f.textContent=++num;
     s.append(c,f);livro.insertBefore(s,ref);
@@ -665,33 +756,54 @@ th{background:#2b231d;color:#f2e6cb;font-weight:600}
     itens.forEach((r,i)=>{cobre[i]=ate>=i;if(tabela)for(const x of r.cells)ate=Math.max(ate,i+x.rowSpan-1)});
     const pai=itens[itens.length-1].parentNode;
     let k=itens.length;const fora=[];
-    while(k>cab+1&&(cheio(corpo)||cobre[k])){k--;fora.unshift(itens[k]);itens[k].remove()}
-    if(cheio(corpo)||cobre[k]||!fora.length){pai.append(...fora);return null}
+    // nunca deixa uma linha sozinha de nenhum lado do corte
+    while(k>cab+2&&(cheio(corpo)||cobre[k]||fora.length<2)){k--;fora.unshift(itens[k]);itens[k].remove()}
+    if(cheio(corpo)||cobre[k]||fora.length<2){pai.append(...fora);return null}
     const novo=el.cloneNode(false);
     if(tabela){const tb=document.createElement('tbody');if(cab)tb.append(itens[0].cloneNode(true));tb.append(...fora);novo.append(tb)}
     else{novo.append(...fora);if(el.tagName==='OL')novo.start=(el.start||1)+k}
     if(!wrap)return novo;
     const w=wrap.cloneNode(false);w.append(novo);return w;
   }
+  const livre=c=>c.getBoundingClientRect().bottom-c.lastElementChild.getBoundingClientRect().bottom;
   function paginar(){
+    let corpo=null,kAnt='';
     for(const orig of [...livro.querySelectorAll(':scope>section.pagina')]){
-      const blocos=[...orig.children];
-      let corpo=folha(orig,orig,true);
-      for(let no of blocos){
+      const k=orig.querySelector('.hanko').textContent;
+      const cab=orig.querySelector('.cab');
+      if(cab&&orig.id)cab.id=orig.id;
+      // o capítulo começa na mesma folha se ela ainda tiver 40% livres (o sumário fica sozinho)
+      if(!corpo||orig.classList.contains('sumario')||corpo.closest('.sumario')||livre(corpo)<corpo.clientHeight*.4){
+        if(corpo)vinheta(corpo,kAnt);
+        corpo=folha(orig,orig);
+      }
+      kAnt=k;
+      for(let no of [...orig.children]){
         while(no){
           corpo.append(no);
           if(!cheio(corpo)){no=null;break}
           const resto=dividir(no,corpo);
-          if(resto){corpo=folha(orig,orig,false);no=resto;continue}
+          if(resto){corpo=folha(orig,orig);no=resto;continue}
           if(corpo.children.length===1){no=null;break} // bloco maior que a folha: fica cortado
           no.remove();
           const ant=corpo.lastElementChild;
-          corpo=folha(orig,orig,false);
-          if(ant&&ant.tagName==='H3'&&ant.parentNode.children.length>1)corpo.append(ant);
+          const leva=ant&&corpo.children.length>1&&(ant.tagName==='H3'||ant.classList.contains('cab'));
+          corpo=folha(orig,orig);
+          if(leva)corpo.append(ant);
         }
       }
       orig.remove();
     }
+    vinheta(corpo,kAnt);
+  }
+  // Espaço sobrando no fim do capítulo vira um ensō com o kanji do capítulo.
+  function vinheta(corpo,k){
+    const l=livre(corpo)-30;
+    if(l<170)return;
+    const d=document.createElement('div');d.className='fim';d.setAttribute('aria-hidden','true');
+    d.style.height=l+'px';d.style.setProperty('--t',Math.min(l,360)+'px');
+    d.innerHTML='<svg viewBox="0 0 200 200"><path d="M148 42A72 72 0 1 0 170 92" fill="none" stroke="#1b1714" stroke-width="13" stroke-linecap="round" opacity=".78"/><path d="M60 40A72 72 0 0 0 40 150" fill="none" stroke="#1b1714" stroke-width="4" stroke-linecap="round" opacity=".35"/><text x="100" y="'+(k.length>1?122:118)+'" text-anchor="middle" font-family="Yu Mincho,MS Mincho,serif" font-weight="700" font-size="'+(k.length>1?46:58)+'" fill="#a8231c">'+k+'</text></svg>';
+    corpo.append(d);
   }
   function encaixar(){livro.style.zoom=Math.min(1,(document.documentElement.clientWidth-8)/livro.querySelector('.capa').offsetWidth)}
   addEventListener('load',()=>{(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{paginar();encaixar();
