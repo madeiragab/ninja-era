@@ -157,13 +157,20 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 ## Combate
 - Iniciativa: cada um rola o dado de Agilidade uma vez por luta; maior age primeiro; empate vai para a maior Percepção.
 - Início do turno: chakra sobe conforme o Grau.
-- Por rodada: 1 Ação (atacar, jutsu, carregar chakra, ajudar, item), 1 Movimento, 1 Reação.
+- Por rodada: 1 Ação (atacar, jutsu, carregar chakra, ajudar, item), 1 Ação bônus (só para o que diz "ação bônus", como o Impulso), 1 Movimento, 1 Reação.
 - Distância em faixas: corpo a corpo · perto · longe. Um Movimento muda uma faixa.
 - Reações: Esquivar (Atletismo + bônus de Agilidade contra o resultado do ataque; Shunshin +1 passo) ou Aparar (corpo a corpo e arremesso: dano cai pelo bônus de Taijutsu ou Kenjutsu). Kawarimi vem com os jutsus.
 - Acerto em cheio: passar a defesa por 5+ dá +1 dado de dano.
 - Vantagem: alvo caído, preso ou surpreendido; dois contra um no corpo a corpo. Emboscado não tem reação na 1ª rodada.
 - 0 PV: inconsciente. Sem socorro, no fim de cada rodada rola Vigor; 1 = Ferimento Grave. Golpe em caído = 1 Ferimento Grave. 3 Ferimentos Graves = morte. Estabilizar: ação de Medicina, dificuldade 8.
 - Margem 5, 3 ferimentos e dificuldade 8 são rascunho até o simulador.
+
+## Chakra fora de combate e treino da árvore
+- Treino da árvore: técnica básica de controle de chakra (não é jutsu). No interlúdio, teste de Controle de Chakra + Espírito, dificuldade 8; 3 sucessos = aprendido. Falhou: cai, 1d4 de vida, tenta no próximo interlúdio.
+- Andar na água: segundo treino, dificuldade 11, só depois da árvore.
+- Libera Grudar (andar e ficar parado em árvores, paredes e tetos, sem custo) e Impulso (chakra nos pés para correr e saltar).
+- Fora de combate: viajar pelas árvores dobra a velocidade de viagem, 1 de chakra por hora. Salto ou corrida curta: 1 de chakra dá vantagem no Atletismo.
+- Em combate o turno ganha 1 ação bônus, só para o que diz "ação bônus". Impulso: ação bônus, 1 de chakra, um movimento extra (mais uma faixa). Subir em árvore ou parede: ação bônus, sem custo. Quem está no alto tem vantagem nos ataques de arremesso contra quem está embaixo.
 
 ## Disciplinas (combate)
 - Taijutsu (Força ou Agilidade), Kenjutsu (Força ou Agilidade), Bukijutsu (Agilidade), Ninjutsu (bônus do dado de Chakra), Genjutsu (Espírito).

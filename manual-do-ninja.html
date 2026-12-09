@@ -97,7 +97,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
 .escudos b,.trio b{display:block;font-size:17px}
 .escudos span{display:block;font-size:13px;color:var(--selo);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:2px 0 4px}
 .escudos small,.trio small{display:block;font-size:13px;color:var(--tinta2)}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:1em 0}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin:1em 0}
 .trio div{clip-path:none;border-radius:8px;padding:12px 10px;box-shadow:3px 3px 0 #8a735055}
 .faixas{display:flex;margin:.8em 0;font-weight:700;text-align:center;font-size:15px}
 .faixas span{flex:1;padding:9px 4px;color:#fff;background:var(--selo);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
@@ -357,6 +357,19 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <tr><td>9+</td><td>Fica com o que tinha (o desperdício passa a depender de cada jutsu)</td><td>8</td></tr>
   </table>
   <p>Quem engata várias lutas sem descansar começa cada uma mais baixo. Um descanso longo devolve o máximo.</p>
+  <h3>Fora da luta: o treino da árvore</h3>
+  <p>Fora da luta, o chakra não sobe sozinho: o personagem usa o que tem, e o que gastar faz falta na próxima luta. O primeiro uso que todo Genin aprende não é um jutsu, é uma técnica: <b>subir na árvore sem as mãos</b>, prendendo chakra na sola dos pés.</p>
+  <ul>
+    <li><b>Treinar:</b> no interlúdio, cada tentativa é um teste de Controle de Chakra + bônus de Espírito, dificuldade 8. Com <b>3 sucessos</b>, aprendeu.</li>
+    <li><b>Falhar:</b> o personagem escorrega, perde 1d4 de vida e só tenta de novo no próximo interlúdio.</li>
+    <li><b>Andar na água</b> é o segundo treino: dificuldade 11, e só para quem já domina a árvore.</li>
+  </ul>
+  <p>Quem aprendeu ganha duas coisas:</p>
+  <ul>
+    <li><b>Grudar:</b> andar e ficar parado em árvores, paredes e tetos, sem gastar chakra.</li>
+    <li><b>Impulso:</b> jogar chakra nos pés para correr e saltar além do normal. Fora da luta, <b>1 de chakra</b> dá vantagem num teste de Atletismo de salto ou corrida; viajar correndo pelas árvores <b>dobra a velocidade</b> do grupo e custa 1 de chakra por hora.</li>
+  </ul>
+  <div class="nota"><b>Na luta,</b> subir numa árvore ou parede e dar um Impulso são <b>ações bônus</b> (veja o capítulo sete).</div>
 </section>
 
 <!-- ======================= 6 ALÉM DO LIMITE ======================= -->
@@ -401,19 +414,26 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
 <!-- ======================= 7 COMBATE ======================= -->
 <section class="pagina" id="cap7">
   <div class="cab"><span class="hanko" lang="ja">七章</span><div><h2>Combate</h2><p>Rodada a rodada</p></div></div>
-  <figure class="fig"><img src="imagens/manual/combate.webp" width="900" height="600" alt="Dois ninjas se chocam no ar, espada contra kunai, entre faíscas e folhas"><figcaption>Cada rodada: uma ação, um movimento, uma reação.</figcaption></figure>
+  <figure class="fig"><img src="imagens/manual/combate.webp" width="900" height="600" alt="Dois ninjas se chocam no ar, espada contra kunai, entre faíscas e folhas"><figcaption>Cada rodada: uma ação, uma ação bônus, um movimento, uma reação.</figcaption></figure>
   <h3>Iniciativa</h3>
   <p>No começo da luta, cada um rola o dado de Agilidade. O maior age primeiro; no empate, a maior Percepção. Rola-se uma vez por luta.</p>
   <h3>O turno</h3>
   <p>No começo do turno, o chakra sobe conforme o Grau. Depois o personagem tem:</p>
   <div class="trio">
     <div><i lang="ja">行</i><b>1 ação</b><small>Atacar, usar um jutsu, carregar chakra, ajudar, usar um item</small></div>
+    <div><i lang="ja">速</i><b>1 ação bônus</b><small>Só para o que diz “ação bônus”, como o Impulso</small></div>
     <div><i lang="ja">移</i><b>1 movimento</b><small>Mudar de distância</small></div>
     <div><i lang="ja">応</i><b>1 reação</b><small>Por rodada: esquivar ou aparar, no turno de qualquer um</small></div>
   </div>
   <h3>Distância</h3>
   <p>Três faixas. Um movimento muda uma faixa.</p>
   <div class="faixas"><span>corpo a corpo</span><span>perto</span><span>longe</span></div>
+  <h3>Ações bônus</h3>
+  <p>Quem não fez o treino da árvore (capítulo cinco) quase nunca usa a ação bônus. Quem fez, tem duas:</p>
+  <ul>
+    <li><b>Impulso</b> (1 de chakra): um movimento extra no turno, ou seja, mais uma faixa.</li>
+    <li><b>Subir</b> numa árvore ou parede, sem custo. Lá de cima, ataques de arremesso contra quem está embaixo têm <b>vantagem</b>.</li>
+  </ul>
   <h3>Reações</h3>
   <ul>
     <li><b>Esquivar:</b> role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra.</li>
@@ -718,7 +738,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <tr><th>Na luta</th><td>começa no máximo do dado; +Grau por turno; carregar = 2 dados; teto = máximo do dado</td></tr>
     <tr><th>Forçar</th><td>excesso sai da vida × vez no dia; −1 passo a partir da 2ª</td></tr>
     <tr><th>Vida</th><td>10 + máximo do Vigor; + bônus de Vigor por nível</td></tr>
-    <tr><th>Turno</th><td>1 ação · 1 movimento · 1 reação por rodada</td></tr>
+    <tr><th>Turno</th><td>1 ação · 1 ação bônus · 1 movimento · 1 reação por rodada</td></tr>
     <tr><th>Em cheio</th><td>passar a defesa por 5+ = +1 dado de dano</td></tr>
     <tr><th>Caído</th><td>Vigor 1 = Ferimento Grave; 3 = morte; Medicina 8 estabiliza</td></tr>
     <tr><th>Requisição</th><td>Genin 3 · Chunin 4 · Jounin 5 · ANBU 6 · Kage 8 itens por missão</td></tr>
