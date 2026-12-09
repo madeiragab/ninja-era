@@ -1626,3 +1626,6 @@
 ## Revisão do GPT (09/12)
 - Saíram por restrição (8): Uchiha Flame Formation, Kusanagi (Kū no Tachi e Chidorigatana), Chōchōōdama Rasengan, Sajinmau Rasengan, Ryūmyaku Sōsa, Gōryūka e Chō Gōryūka.
 - Saíram por serem manobras (33): variações do Rasengan, golpes e combos com clones, Gōkakyū: Rakka e Itei Toonna. O capítulo Manobras do Livro II explica como fazer cada uma com o que já se sabe.
+
+## Manobras consolidadas (09/12, segunda leva)
+Saíram por serem só um jeito de usar outras técnicas: Jū Ren Konbo, Haru no Shūrai, Tonton Konbi, Raikiri Rendan, Doroppu Kikku, Nunchaku Rendan, Hien Rendan, Sanrenda: Kumo Yaburi, Fūfu Rasengan, Kiiroi Senkō Rasengan, Furaipan Rendan, Gōrendada, Tenshin Rendan, Mikazuki Rasengan, Daburu Rasengan, Dokonjō Rasengan, Chibitama Rasengan, Shitei: Rasengan, Sōjin Rasengan, Kieru Rasengan: Michikake, Garyū: Seishun Keri, Rensoku Geri, Bunshin Taihō, Uzumaki Naruto Rengeki, Uzumaki Naruto Rasenrendan, Shainingu Dachō Kikku, Suiton: Hōmatsu no Jutsu — Ren, Tsurugi Rendan, Mizu Bunshin Renda, Dokuzetsu Konbo, Boruto Sutorīmu Rasengan. Rasengan em dupla, com parceiro, com clones, menor ou em pé de golpe vira manobra; combos e chutes em série também.
