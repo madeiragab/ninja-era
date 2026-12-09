@@ -106,7 +106,7 @@
   "acerto": "o alvo fica preso numa gaiola em forma de mão e não pode moldar chakra",
   "esquivou": "escapa da mão, mas continua dentro da área marcada",
   "sair": "Atletismo + Força no fim de cada turno contra 14, ou destruir uma das etiquetas",
-  "duracao": "enquanto mantiver (2 de chakra por rodada de cada usuário)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada de cada usuário)",
   "regras": [
    "Preparo: as etiquetas de selamento precisam ser fixadas na área antes, gastando uma Ação de cada usuário.",
    "Cooperação: exige 2 usuários que paguem o custo e façam o jutsu no mesmo turno.",
@@ -198,7 +198,8 @@
    "Ritual: só pode ser feito num interlúdio, com terra e um núcleo de chakra preparados.",
    "O corpo tem metade da vida e do chakra máximos do usuário, os mesmos atributos e as disciplinas dele um passo abaixo.",
    "Age no turno do usuário com ação, movimento e reação próprios; não aprende jutsus novos.",
-   "Só existe um por usuário; ao ser destruído vira pó e não devolve nada."
+   "Só existe um por usuário; ao ser destruído vira pó e não devolve nada.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -287,7 +288,8 @@
   "regras": [
    "Exige uma arma grande de haste ou foice.",
    "Vários golpes terminam num corte de cima após um salto.",
-   "Contra um alvo caído ou preso, o dano sobe um passo (2d8)."
+   "Contra um alvo caído ou preso, o dano sobe um passo (2d8).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -397,7 +399,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver a mão no chão (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver a mão no chão (2 de chakra por rodada)",
   "regras": [
    "Exige contato da mão com chão, parede ou outra superfície sólida.",
    "O usuário sente pessoas, armadilhas, túneis e passagens ocultas que toquem a superfície.",
@@ -431,7 +433,8 @@
   "regras": [
    "Estilo de luta de força bruta: golpes largos que derrubam defesas.",
    "Quem apara um golpe deste estilo reduz o dano só pela metade do seu bônus.",
-   "Base do estilo: Cabeçada da Montanha e Fúria Bruta só podem ser aprendidas por quem conhece este."
+   "Base do estilo: Cabeçada da Montanha e Fúria Bruta só podem ser aprendidas por quem conhece este.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -460,7 +463,8 @@
   "regras": [
    "Usa as regras do Punho Arhat.",
    "Dois socos abrem a guarda e uma cabeçada de baixo para cima lança o alvo.",
-   "Se o alvo aparar, não fica atordoado."
+   "Se o alvo aparar, não fica atordoado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -489,7 +493,8 @@
   "regras": [
    "Usa as regras do Punho Arhat.",
    "Cotovelada, agarrão, arrasto pelo chão e arremesso.",
-   "Se o alvo for arremessado contra outra pessoa, ela também faz Esquivar ou leva 1d6 e fica caída."
+   "Se o alvo for arremessado contra outra pessoa, ela também faz Esquivar ou leva 1d6 e fica caída.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -570,10 +575,10 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar ou Aparar",
-  "acerto": "3d6 + bônus de Ninjutsu, ou o alvo fica preso (à escolha)",
+  "acerto": "2d6 + bônus de Ninjutsu, ou o alvo fica preso (à escolha)",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra 12",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Precisa de metal no corpo (armadura, placas, peças) para derreter num líquido negro.",
    "Enquanto mantiver, o líquido vira chicote (ataca na faixa perto) ou escudo.",
@@ -607,7 +612,8 @@
   "regras": [
    "Exige um tantō curto ou lâmina de assassino.",
    "Contra um alvo que não notou o usuário, o ataque tem vantagem e o dano sobe um passo (2d8).",
-   "Cortes silenciosos: não fazem barulho que alerte quem está longe."
+   "Cortes silenciosos: não fazem barulho que alerte quem está longe.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -632,7 +638,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "a cena, enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "a cena, enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O usuário se funde a um material que esteja tocando (pedra, metal, terra, madeira) e ganha as propriedades dele.",
    "Pedra ou metal: reduz em 5 o dano físico recebido. Terra ou areia: pode se desfazer e refazer, ignorando caído e preso.",
@@ -690,7 +696,7 @@
   "acerto": "o alvo fica preso, envolto em pó de pedra",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra 12",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Só funciona com a Assimilação Universal ativa em pedra ou terra.",
    "Preso no pó, o alvo não faz selos com as mãos.",
@@ -716,7 +722,7 @@
   "alvos": "1 alvo preso pelo Caixão de Pó de Rocha",
   "ataque": "Ninjutsu contra Fortitude",
   "evita": "—",
-  "acerto": "4d6 + bônus de Ninjutsu; o alvo continua preso",
+  "acerto": "3d6 + bônus de Ninjutsu; o alvo continua preso",
   "esquivou": "—",
   "sair": "Atletismo + Força no fim de cada turno contra 12",
   "duracao": "instantâneo",
@@ -752,7 +758,8 @@
   "regras": [
    "Exige senbon.",
    "Chutes, socos e cortes jogam o alvo ao alto; o usuário salta acima e arremessa agulhas.",
-   "Depois do ataque o usuário pode ficar na faixa perto do alvo, sem gastar Movimento."
+   "Depois do ataque o usuário pode ficar na faixa perto do alvo, sem gastar Movimento.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -836,7 +843,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada de cada usuário)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada de cada usuário)",
   "regras": [
    "Preparo: etiquetas especiais marcam os cantos da área antes do uso.",
    "Cooperação: até 4 usuários dividem o custo e o manter.",
@@ -925,7 +932,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Uma esfera invisível centrada no usuário sente qualquer movimento dentro dela.",
    "Quem se esconde dentro rola Furtividade contra a Percepção do usuário com desvantagem.",
@@ -984,7 +991,7 @@
   "acerto": "o alvo é sugado para dentro do sapo-cabaça: preso e fora do combate",
   "esquivou": "não sofre nada",
   "sair": "Fortitude no fim de cada turno contra 12; um aliado de fora pode cortar a cabaça (12 de dano)",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige contrato com os sapos: invoca um pequeno sapo-cabaça.",
    "Dentro do estômago selado, o alvo sofre 1d6 por rodada e não vê nem ataca quem está fora.",
@@ -1013,7 +1020,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Precisa de morcegos por perto (caverna, floresta à noite) ou trazidos num pergaminho.",
    "Por ondas ultrassônicas, o usuário comanda o bando até a faixa longe.",
@@ -1161,7 +1168,8 @@
   "regras": [
    "Exige uma espada.",
    "O usuário salta, corta várias vezes e termina com um giro que joga o alvo ao chão.",
-   "O salto passa por cima de obstáculos baixos: ignora cobertura do alvo."
+   "O salto passa por cima de obstáculos baixos: ignora cobertura do alvo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -1220,7 +1228,8 @@
    "Cooperação: até 5 usuários se empilham numa coluna e giram como um tornado.",
    "Exige luvas ou braçadeiras com lâminas retráteis.",
    "O dano sobe um passo para cada 2 usuários além do primeiro (3 usuários = 1d8, 5 = 1d10).",
-   "A coluna se move junto: os usuários gastam o Movimento juntos e só podem mudar uma faixa."
+   "A coluna se move junto: os usuários gastam o Movimento juntos e só podem mudar uma faixa.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 5,
@@ -1391,7 +1400,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Precisa de areia ou pó: o usuário espalha as partículas pela área.",
    "A areia carregada de chakra embaralha os sentidos: dentro dela, técnicas de sensor não funcionam.",
@@ -1573,7 +1582,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige uma foice ou lâmina presa a um cabo ou corrente.",
-   "A lâmina fisga o alvo de longe e o puxa antes do arremesso."
+   "A lâmina fisga o alvo de longe e o puxa antes do arremesso.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -1598,7 +1608,7 @@
   "acerto": "o alvo fica cego, como no fundo de um poço",
   "esquivou": "—",
   "sair": "Kai: Controle de Chakra + bônus de Espírito contra 14",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Uma escuridão ilusória cobre a visão do alvo: ele não vê nada, nem a própria mão.",
    "Por ser só visão, o alvo ainda ouve e pode lutar pelo som com desvantagem.",
@@ -1748,7 +1758,8 @@
    "O usuário arremessa um bastão e o multiplica no ar em cópias sólidas.",
    "Contra um só alvo, o ataque tem vantagem.",
    "As cópias somem depois do golpe; só o bastão original fica.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -1861,7 +1872,7 @@
   "acerto": "3d6 + bônus de Ninjutsu",
   "esquivou": "não sofre nada; quem aparou leva o dano reduzido pelo bônus de Taijutsu ou Kenjutsu",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário molda e faz levitar carbono, do corpo ou de fontes próximas (carvão, cinzas, madeira queimada).",
    "Ao ativar, já ataca com lâminas ou cubos.",
@@ -1948,7 +1959,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "a cena, enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "a cena, enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Técnica proibida: o usuário absorve em parte um cadáver recente (morto há menos de um dia) e o usa como extensão do corpo.",
    "O cadáver age no turno do usuário, com ação e movimento próprios, e pode usar os jutsus que sabia em vida pagando com o chakra do usuário.",
@@ -1983,7 +1994,8 @@
    "Como Reação a um ataque, o usuário deixa no lugar uma cópia feita de ração e foge.",
    "O ataque acerta a cópia e não causa nada; o usuário vai para uma faixa vizinha.",
    "Precisa de ração ou comida à mão.",
-   "Bichos por perto vão comer a cópia: um animal invocado inimigo perde a próxima ação."
+   "Bichos por perto vão comer a cópia: um animal invocado inimigo perde a próxima ação.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -2957,7 +2969,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto tocar, até 3 rodadas (1 de chakra por rodada)",
+  "duracao": "enquanto tocar, até 3 rodadas (2 de chakra por rodada)",
   "regras": [
    "Exige um instrumento (flauta, ocarina) e as duas mãos ocupadas tocando.",
    "O som abre os pontos de chakra do aliado: ele paga 1 a menos em cada jutsu (mínimo 1).",
@@ -2986,7 +2998,7 @@
   "acerto": "a pessoa é empurrada ou puxada uma faixa",
   "esquivou": "—",
   "sair": "Fortitude contra o ataque, a cada uso",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário flutua: voa e ignora terreno ruim, buracos e água.",
    "Como Ação, move como por telecinese um objeto ou pessoa da faixa perto; uma pessoa resiste com Fortitude.",
@@ -3044,7 +3056,7 @@
   "acerto": "2d6 + bônus de Ninjutsu; o alvo fica lento (músculos e tendões cortados)",
   "esquivou": "o dano cai pelo bônus de Taijutsu ou Kenjutsu de quem apara; sem a condição se o dano zerar",
   "sair": "o lento acaba no fim do próximo turno do alvo",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Chakra vira uma lâmina fina na mão que corta por dentro, sem ferir a pele.",
    "Ignora armaduras: a redução de dano delas não vale.",
@@ -3506,7 +3518,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "sensores fazem Percepção contra a Resistência do jutsu para notar quem está suprimido",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O chakra de cada afetado cai a quase nada e some para sensores e barreiras que detectam chakra.",
    "Quem estiver suprimido não usa jutsu: usar qualquer um encerra o efeito para ele.",
@@ -3658,7 +3670,8 @@
    "O clone não ataca sozinho nem usa jutsus: ele acompanha os golpes do usuário.",
    "Enquanto existir, os ataques de Taijutsu e Genjutsu do usuário contra alvo em corpo a corpo têm vantagem.",
    "Frágil: qualquer acerto ou dano de área o desfaz em pétalas; ele não serve de escudo.",
-   "É base das técnicas de clone de pétalas (Dança das Flores, Flor Fantasma, Rastro de Pétalas)."
+   "É base das técnicas de clone de pétalas (Dança das Flores, Flor Fantasma, Rastro de Pétalas).",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Árvore",
   "cooperacao": 1,
@@ -4764,7 +4777,8 @@
   "regras": [
    "Exige uma foice grande (de uma ou várias lâminas).",
    "O usuário salta e desce com a foice com todo o peso do corpo.",
-   "Se o alvo Esquivar, a foice crava no chão: o usuário perde a Reação até o começo do próximo turno."
+   "Se o alvo Esquivar, a foice crava no chão: o usuário perde a Reação até o começo do próximo turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4823,7 +4837,8 @@
   "regras": [
    "Usa as regras das Garras do Gato: só com as garras ativas.",
    "Zigue-zague: o usuário pode mudar uma faixa na direção do alvo sem gastar o Movimento.",
-   "Chuta o alvo para cima e o crava no chão com a garra do pé."
+   "Chuta o alvo para cima e o crava no chão com a garra do pé.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4883,7 +4898,8 @@
    "Usa as regras das Garras do Gato: só com as garras ativas.",
    "Estocadas e chutes em zigue-zague confundem o alvo: o ataque tem vantagem.",
    "Pode mudar uma faixa na direção do alvo sem gastar o Movimento.",
-   "Termina com as duas mãos: se acertar com 10 ou mais acima da defesa, o alvo fica lento até o fim do próximo turno dele."
+   "Termina com as duas mãos: se acertar com 10 ou mais acima da defesa, o alvo fica lento até o fim do próximo turno dele.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4942,7 +4958,8 @@
   "regras": [
    "Usa as regras das Garras do Gato: só com as garras ativas.",
    "O usuário salta, corta várias vezes no ar e desce com as duas mãos.",
-   "Alvo que já estava caído leva +1d6."
+   "Alvo que já estava caído leva +1d6.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5030,7 +5047,8 @@
    "Cria até três imagens do usuário, sem corpo: não atacam, não seguram nada e não fazem sombra nem pegadas.",
    "Cada acerto numa ilusão a desfaz e gasta o ataque.",
    "Quem sente chakra ou vê com olhos especiais não é enganado.",
-   "Básico da Academia: todo ninja o conhece."
+   "Básico da Academia: todo ninja o conhece.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5059,7 +5077,8 @@
   "regras": [
    "Usa as regras do Clone, em escala muito maior: as ilusões enchem a faixa e não somem quando atingidas.",
    "As cópias podem fingir atacar, mas não causam dano; quem perceber isso (um acerto que não fere) ganha vantagem no teste seguinte.",
-   "O usuário pode se esconder entre elas: tem vantagem em Furtividade enquanto durar."
+   "O usuário pode se esconder entre elas: tem vantagem em Furtividade enquanto durar.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5118,7 +5137,8 @@
    "Estilo da Nuvem: exige uma espada (Kenjutsu) e gasta só fôlego, sem chakra.",
    "Um único arco largo, tão rápido que serve de resposta: pode ser usado como Reação a um inimigo que entra em corpo a corpo ou ataca o usuário.",
    "Usado como Ação, tem vantagem.",
-   "Pega quem estiver no arco: até 2 alvos lado a lado em corpo a corpo, um ataque para cada."
+   "Pega quem estiver no arco: até 2 alvos lado a lado em corpo a corpo, um ataque para cada.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5234,7 +5254,8 @@
   "regras": [
    "Estilo da Nuvem: exige uma espada (Kenjutsu) e gasta só fôlego, sem chakra.",
    "Um corte reto e forte contra quem está à frente.",
-   "Quem apara tem a redução cortada pela metade: o golpe passa pela guarda."
+   "Quem apara tem a redução cortada pela metade: o golpe passa pela guarda.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5264,7 +5285,8 @@
    "Estilo da Nuvem: exige uma espada (Kenjutsu) e gasta só fôlego, sem chakra.",
    "Reação quando alguém ataca o usuário pelas costas ou de flanco: um giro forte corta para trás antes.",
    "Se acertar, o ataque do inimigo tem desvantagem.",
-   "Também vale como Ação contra alguém em corpo a corpo, com vantagem se o alvo estava atrás do usuário."
+   "Também vale como Ação contra alguém em corpo a corpo, com vantagem se o alvo estava atrás do usuário.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5323,7 +5345,8 @@
    "Técnica de serpentes gigantes (invocações) ou de quem tem o corpo de cobra.",
    "Não importa o tamanho da presa: a serpente se enrola e aperta.",
    "No começo de cada turno da serpente, o preso leva de novo 1d6 + bônus de Taijutsu.",
-   "A serpente não pode atacar outro alvo enquanto aperta."
+   "A serpente não pode atacar outro alvo enquanto aperta.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5494,7 +5517,7 @@
   "acerto": "o alvo fica preso numa caixa de barreira",
   "esquivou": "não sofre nada",
   "sair": "não se sai com Força: quebrar a caixa exige um ataque de dano 20 ou mais num só golpe",
-  "duracao": "enquanto mantiverem (1 de chakra por rodada cada)",
+  "duracao": "enquanto mantiverem (3 de chakra por rodada cada)",
   "regras": [
    "Cooperação de quatro: cada um ergue um lado da caixa; com menos de quatro, o alvo tem vantagem para Esquivar.",
    "Preso dentro, o alvo não sai nem ataca para fora; jutsus de dentro batem na parede.",
@@ -5557,7 +5580,8 @@
    "Proibido. O usuário assume o rosto, a voz e o corpo de uma vítima morta.",
    "Exige o corpo da vítima, morta há menos de um dia.",
    "O usuário fica com a aparência e os gestos da vítima, mas não com os jutsus nem as lembranças dela.",
-   "Sensores de chakra notam a diferença sem desvantagem."
+   "Sensores de chakra notam a diferença sem desvantagem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -5586,7 +5610,8 @@
   "regras": [
    "Exige um kunai ou lâmina curta.",
    "O usuário puxa e empurra o alvo até chegar às costas dele: o alvo não pode Esquivar.",
-   "Até o fim do próximo turno, o primeiro ataque de um aliado contra esse alvo tem vantagem."
+   "Até o fim do próximo turno, o primeiro ataque de um aliado contra esse alvo tem vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5608,14 +5633,15 @@
   "alvos": "1 alvo",
   "ataque": "Taijutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Taijutsu; o alvo fica preso pelas mordidas",
+  "acerto": "1d6 + bônus de Taijutsu; o alvo fica preso pelas mordidas",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
   "duracao": "instantâneo; preso até sair",
   "regras": [
    "Exige pelo menos três cães ninja invocados ou companheiros perto do usuário.",
    "Os cães saltam e fecham o alvo em arco, de todos os lados: o ataque tem vantagem.",
-   "Enquanto o alvo estiver preso, os cães seguram e não atacam outros."
+   "Enquanto o alvo estiver preso, os cães seguram e não atacam outros.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5698,7 +5724,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem está dentro pode tentar enxergar: Percepção contra a Resistência do jutsu como Ação, só para aquela rodada",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Uma parede densa de névoa vermelha cobre a faixa perto.",
    "Todos dentro, menos o usuário, ficam cegos.",
@@ -5728,7 +5754,7 @@
   "acerto": "o alvo fica preso; no começo de cada turno do usuário, leva 2d6 + bônus de Genjutsu",
   "esquivou": "—",
   "sair": "Kai (a vítima ou um aliado que a toque) contra a Resistência do jutsu; Força não solta",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O alvo vê serpentes saírem do chão e se enrolarem nele; com uma ordem, elas apertam.",
    "O dano é ilusório: não mata (deixa com 1 de vida no mínimo); a dor, sim, é real.",
@@ -5757,7 +5783,7 @@
   "acerto": "o alvo é selado no cristal em animação suspensa: não age, não envelhece e não pode ser ferido",
   "esquivou": "não sofre nada",
   "sair": "selado não sai sozinho; quebrar o cristal de fora exige um golpe de dano 20 ou mais",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Uma barreira de cristal fecha o alvo e o congela no tempo.",
    "Se o usuário parar de pagar, o cristal se desfaz e o alvo volta do ponto onde parou.",
@@ -5786,7 +5812,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário converte o corpo em folhas de papel moldadas com chakra.",
    "Voa (pode mudar de faixa no ar sem chão) e pode se espalhar: ataques contra ele têm desvantagem.",
@@ -5845,7 +5871,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "4d6 + bônus de Ninjutsu; o alvo fica preso",
+  "acerto": "3d6 + bônus de Ninjutsu; o alvo fica preso",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
   "duracao": "instantâneo; preso até sair",
@@ -5874,7 +5900,7 @@
   "alvos": "todos numa faixa perto",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu; o alvo fica preso no tornado",
+  "acerto": "2d6 + bônus de Ninjutsu; o alvo fica preso no tornado",
   "esquivou": "metade do dano e não pega a condição",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
   "duracao": "instantâneo; preso até sair",
@@ -5998,7 +6024,8 @@
    "Usa as regras da Dança do Papel: só com ela ativa.",
    "O papel ganha forma e cor do usuário: as cópias têm corpo, mas qualquer acerto as desfaz.",
    "Uma cópia pode explodir (é feita de selos): ao se desfazer, causa 2d6 a quem estiver em corpo a corpo dela (Esquivar leva metade).",
-   "As cópias não usam jutsus; podem segurar, bloquear passagem e servir de isca."
+   "As cópias não usam jutsus; podem segurar, bloquear passagem e servir de isca.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -6056,7 +6083,8 @@
   "regras": [
    "Exige uma kusarigama (foice com corrente).",
    "O usuário recua para a faixa perto (sem gastar Movimento), gira a foice alto e a faz cair sobre o alvo.",
-   "Ataca na faixa perto, mesmo sem estar em corpo a corpo."
+   "Ataca na faixa perto, mesmo sem estar em corpo a corpo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6085,7 +6113,8 @@
   "regras": [
    "Exige uma kusarigama (foice com corrente).",
    "Cortes laterais e a corrente puxam o alvo da faixa perto para junto do usuário.",
-   "Um giro para cima o corta e o lança: alvo no ar não pode Esquivar até cair (fim do turno)."
+   "Um giro para cima o corta e o lança: alvo no ar não pode Esquivar até cair (fim do turno).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6114,7 +6143,8 @@
   "regras": [
    "Exige uma kusarigama (foice com corrente).",
    "A foice gira em vários cortes e o usuário salta num golpe final com todo o peso.",
-   "Quem apara ainda é empurrado para a faixa perto."
+   "Quem apara ainda é empurrado para a faixa perto.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6143,7 +6173,8 @@
   "regras": [
    "Exige uma kusarigama (foice com corrente).",
    "No ar, a foice gira na vertical acertando várias vezes e joga o alvo no chão.",
-   "Precisa estar no ar (depois de um salto ou de um Movimento)."
+   "Precisa estar no ar (depois de um salto ou de um Movimento).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6172,7 +6203,8 @@
   "regras": [
    "Exige uma espada.",
    "Uma enxurrada de cortes rápidos de todos os ângulos.",
-   "Quem apara reduz o dano só pela metade do bônus: são cortes demais para bloquear todos."
+   "Quem apara reduz o dano só pela metade do bônus: são cortes demais para bloquear todos.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6314,7 +6346,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Uma cirurgia rápida faz o coração de um cadáver bater de novo; o usuário o controla.",
    "Exige um corpo morto há menos de um dia, inteiro.",
@@ -6437,7 +6469,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto tocar (2 de chakra por rodada)",
+  "duracao": "enquanto tocar (3 de chakra por rodada)",
   "regras": [
    "Exige o contrato com os três ogros da flauta (Doki).",
    "Exige uma flauta: o usuário toca enquanto mantém, e só pode falar ou fazer selos se parar.",
@@ -6468,7 +6500,7 @@
   "acerto": "o alvo fica preso (vê correntes e não se mexe)",
   "esquivou": "—",
   "sair": "Kai (a vítima, ou um aliado que a toque, gasta uma Ação: Controle de Chakra + Espírito) contra a Resistência do jutsu; Força não solta",
-  "duracao": "enquanto tocar (2 de chakra por rodada)",
+  "duracao": "enquanto tocar (3 de chakra por rodada)",
   "regras": [
    "Exige uma flauta: o usuário toca enquanto mantém, e só pode falar ou fazer selos se parar.",
    "A ilusão vai pelo som: atinge quem o usuário não vê e quem está escondido, desde que ouça.",
@@ -6528,7 +6560,7 @@
   "acerto": "o alvo passa a obedecer às ordens do usuário (não se fere nem ataca aliados próximos sem novo teste)",
   "esquivou": "—",
   "sair": "Kai (a vítima, ou um aliado que a toque, gasta uma Ação: Controle de Chakra + Espírito) contra a Resistência do jutsu; repete a Vontade sempre que sofrer dano",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "A ilusão entra pela fala: o usuário precisa discursar uma rodada inteira antes (a Ação deste turno e a do anterior).",
    "Ordem contra a natureza do alvo (ferir quem ama, se matar) dá nova Vontade com vantagem.",
@@ -6645,7 +6677,7 @@
   "acerto": "o alvo vê só o lugar falso",
   "esquivou": "—",
   "sair": "dois Kai seguidos contra a Resistência do jutsu: o primeiro só revela a camada de fora",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Usa as regras do Falso Lugar, com uma ilusão escondida dentro da outra.",
    "Quem quebra a primeira camada acha que se libertou: só percebe a segunda com Percepção contra a Resistência do jutsu."
@@ -6673,7 +6705,7 @@
   "acerto": "o alvo vê o lugar falso: portas, armadilhas ou pessoas escondidas não aparecem",
   "esquivou": "—",
   "sair": "Kai (a vítima, ou um aliado que a toque, gasta uma Ação: Controle de Chakra + Espírito) contra a Resistência do jutsu",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Uma ilusão cobre um lugar do tamanho de uma faixa e o faz parecer outro.",
    "Rola uma vez para cada um que entra.",
@@ -6699,7 +6731,7 @@
   "alvos": "1 alvo",
   "ataque": "Genjutsu contra Vontade",
   "evita": "Kai",
-  "acerto": "3d6 + bônus de Genjutsu; o alvo fica preso no botão até a explosão",
+  "acerto": "2d6 + bônus de Genjutsu; o alvo fica preso no botão até a explosão",
   "esquivou": "—",
   "sair": "a explosão encerra o preso no fim do turno do usuário",
   "duracao": "instantâneo",
@@ -6788,7 +6820,7 @@
   "acerto": "o alvo vê cópias falsas do usuário e ataca uma delas (perde o ataque)",
   "esquivou": "—",
   "sair": "dissipar o vapor (Vento) acaba com a miragem; o Kai não funciona, pois é luz real",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Cooperação com uma ostra gigante invocada (contrato), que solta vapor; o usuário dobra a luz no vapor.",
    "Não é genjutsu no corpo da vítima: o Kai não adianta.",
@@ -6846,7 +6878,7 @@
   "acerto": "o alvo fica preso, enrolado por uma árvore",
   "esquivou": "—",
   "sair": "Kai (a vítima, ou um aliado que a toque, gasta uma Ação: Controle de Chakra + Espírito) contra a Resistência do jutsu; Força não solta",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O alvo sente uma árvore crescer e se enrolar no corpo; o usuário surge no tronco, atrás dele.",
    "Preso, o alvo não faz selos.",
@@ -7029,7 +7061,8 @@
   "regras": [
    "Exige uma espada embainhada.",
    "Primeiro um soco no estômago tira o ar do alvo; a espada desce em seguida como guilhotina.",
-   "Se o soco for aparado, a espada ainda desce, mas sem o atordoado."
+   "Se o soco for aparado, a espada ainda desce, mas sem o atordoado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7113,7 +7146,7 @@
   "acerto": "o alvo fica preso pela própria sombra e leva 2d6 + bônus de Ninjutsu no começo de cada turno do usuário",
   "esquivou": "—",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
-  "duracao": "enquanto tocar (2 de chakra por rodada)",
+  "duracao": "enquanto tocar (3 de chakra por rodada)",
   "regras": [
    "Ao som de um instrumento, a sombra do alvo ganha vida e o estrangula.",
    "Exige um instrumento musical; o usuário toca enquanto mantém e não faz selos.",
@@ -7176,7 +7209,8 @@
   "regras": [
    "Estilo solto e imprevisível, no ritmo de uma música que o usuário canta ou ouve.",
    "Quem lê movimentos (antecipa golpes) não ganha nenhuma vantagem contra este estilo.",
-   "Pode ser feito com várias espadas ao mesmo tempo (Kenjutsu no lugar de Taijutsu)."
+   "Pode ser feito com várias espadas ao mesmo tempo (Kenjutsu no lugar de Taijutsu).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7264,7 +7298,8 @@
   "regras": [
    "Exige uma foice presa a um cabo ou corrente.",
    "A foice voa girando, corta o alvo e o cabo o traz de volta até o usuário.",
-   "Se o alvo esquivar, a foice volta vazia para a mão."
+   "Se o alvo esquivar, a foice volta vazia para a mão.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7318,7 +7353,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem estiver diante da pintura pode notar o olhar: Percepção contra a Resistência do jutsu",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário vê e ouve pelos olhos de uma pintura ou mural que preparou antes com seu chakra.",
    "Alcance sem limite dentro do mesmo lugar (prédio, vila); mais longe que isso, não.",
@@ -7351,7 +7386,8 @@
   "regras": [
    "Exige uma espada grande (de duas mãos).",
    "Um corte largo seguido de um chute giratório que tira o alvo de perto.",
-   "Quem apara o corte ainda leva o chute (1d4) e é empurrado."
+   "Quem apara o corte ainda leva o chute (1d4) e é empurrado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7496,7 +7532,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Chute voador com uma perna só e todo o peso do corpo.",
-   "O usuário cai no chão depois: fica caído se o alvo esquivar."
+   "O usuário cai no chão depois: fica caído se o alvo esquivar.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7525,7 +7562,8 @@
   "regras": [
    "Só funciona com o usuário muito bêbado (beber gasta uma Ação; uma vez por cena).",
    "Enquanto bêbado: os ataques de Taijutsu têm vantagem e ataques contra ele têm desvantagem.",
-   "Também enquanto bêbado: não faz selos, não usa ninjutsu nem genjutsu, e não distingue aliado de inimigo com certeza (o mestre pode mudar o alvo num 1 natural)."
+   "Também enquanto bêbado: não faz selos, não usa ninjutsu nem genjutsu, e não distingue aliado de inimigo com certeza (o mestre pode mudar o alvo num 1 natural).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7608,7 +7646,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem procura faz Percepção com desvantagem contra a Furtividade do usuário; sensores de chakra não são enganados",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Vapor d'água curva a luz em volta do usuário e o deixa invisível.",
    "O primeiro ataque contra quem não o notou tem vantagem; depois de atacar, ele é visto até o fim do turno.",
@@ -7640,7 +7678,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Cambalhota até o alvo: muda uma faixa sem gastar o Movimento antes do ataque.",
-   "Série de socos e chutes: se acertar, o alvo não pode usar Reação até o começo do próximo turno."
+   "Série de socos e chutes: se acertar, o alvo não pode usar Reação até o começo do próximo turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7698,7 +7737,8 @@
   "regras": [
    "Usa as regras da Entrada Dinâmica.",
    "Cooperação de dois: os dois chegam juntos pelo ar no mesmo alvo.",
-   "O ataque tem vantagem; quem apara só reduz um dos chutes (metade da redução)."
+   "O ataque tem vantagem; quem apara só reduz um dos chutes (metade da redução).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -7727,7 +7767,8 @@
   "regras": [
    "Usa as regras da Entrada Dinâmica.",
    "Cooperação de dois: os dois chutes viram um só, com a força somada.",
-   "Exige que os dois tenham treinado juntos (mestre e aluno, ou parceiros de longa data)."
+   "Exige que os dois tenham treinado juntos (mestre e aluno, ou parceiros de longa data).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -7756,7 +7797,8 @@
   "regras": [
    "Usa as regras da Entrada Dinâmica.",
    "Investida em alta velocidade: pode mudar até duas faixas na direção do alvo sem gastar o Movimento.",
-   "Depois, o usuário não pode se mover neste turno."
+   "Depois, o usuário não pode se mover neste turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7928,7 +7970,7 @@
   "acerto": "o alvo fica preso no funil e leva 1d6 por rodada",
   "esquivou": "não pega a condição",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O chão afunda num funil de areia que puxa tudo para o centro.",
    "Precisa de chão de terra ou pedra; sobre água ou madeira, não funciona.",
@@ -8015,7 +8057,7 @@
   "acerto": "o alvo afunda até o pescoço e fica preso",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O chão sob o alvo vira lama funda.",
    "Precisa de chão de terra ou pedra; sobre água ou madeira, não funciona.",
@@ -8071,7 +8113,7 @@
   "alvos": "até 3 alvos",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu; o alvo fica preso entre os dentes",
+  "acerto": "2d6 + bônus de Ninjutsu; o alvo fica preso entre os dentes",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
   "duracao": "instantâneo; preso até sair",
@@ -8132,7 +8174,7 @@
   "acerto": "2d6 + bônus de Ninjutsu",
   "esquivou": "não sofre nada; quem aparou leva metade",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário faz rochas levitarem e as controla à distância.",
    "Enquanto mantiver, pode repetir o ataque como Ação bônus em turnos seguintes.",
@@ -8421,7 +8463,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu; o alvo fica preso, empalado",
+  "acerto": "2d6 + bônus de Ninjutsu; o alvo fica preso, empalado",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra a Resistência do jutsu",
   "duracao": "instantâneo",
@@ -8572,7 +8614,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O chakra de terra corre pelo corpo, que escurece e fica duro como diamante.",
    "Reduz em 6 o dano de taijutsu, kenjutsu, bukijutsu, projéteis e jutsus de Terra.",
@@ -8986,7 +9028,7 @@
   "acerto": "golem: 2d6 + bônus de Ninjutsu; caído",
   "esquivou": "não sofre nada",
   "sair": "Levantar gasta o Movimento",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O golem é cuspido da boca ou levantado do chão; é enorme e tem 20 de vida.",
    "Age no turno do usuário com uma Ação e um Movimento próprios; usa as defesas do usuário com +2 em Fortitude.",
@@ -9041,7 +9083,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "4d6 + bônus de Ninjutsu; caído e preso sob a mão de pedra",
+  "acerto": "3d6 + bônus de Ninjutsu; caído e preso sob a mão de pedra",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra 14",
   "duracao": "instantâneo; a mão some quando o alvo sai",
@@ -9338,7 +9380,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "A terra vira areia fina e o usuário cava e some no chão.",
    "Enterrado, só pode ser alvo de jutsus de Terra em área ou de quem o perceba com um sensor.",
@@ -9485,7 +9527,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Para achá-lo: Percepção do inimigo contra o resultado de Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário se funde à terra e à rocha e se move por dentro delas, uma faixa por Movimento.",
    "Atravessa paredes e muros de pedra.",
@@ -9544,7 +9586,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O alvo fica muito leve: pode voar, mudando uma faixa por Movimento, inclusive para cima.",
    "Carrega pesos enormes: um objeto do tamanho de uma casa fica leve o bastante para ser erguido.",
@@ -9776,7 +9818,7 @@
   "alvos": "o primeiro inimigo que pisar na área",
   "ataque": "Ninjutsu contra Reflexos (quando dispara)",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu; preso pelas mordidas",
+  "acerto": "1d6 + bônus de Ninjutsu; preso pelas mordidas",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra 10",
   "duracao": "até disparar (até o fim da cena)",
@@ -9988,7 +10030,8 @@
   "regras": [
    "Exige um bastão (jō).",
    "O usuário gira o bastão rápido em volta do corpo, acertando todos por perto.",
-   "Até o começo do próximo turno, projéteis contra o usuário têm desvantagem: o giro os rebate."
+   "Até o começo do próximo turno, projéteis contra o usuário têm desvantagem: o giro os rebate.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10010,7 +10053,7 @@
   "alvos": "todos numa faixa abaixo dos usuários",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu; caído e preso nos escombros",
+  "acerto": "1d6 + bônus de Ninjutsu; caído e preso nos escombros",
   "esquivou": "metade do dano e não pega a condição",
   "sair": "Atletismo + Força no fim de cada turno contra 12",
   "duracao": "instantâneo",
@@ -10125,7 +10168,7 @@
   "alvos": "todos dentro da caverna ou estrutura",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu; preso nos escombros",
+  "acerto": "1d6 + bônus de Ninjutsu; preso nos escombros",
   "esquivou": "metade do dano e não pega a condição",
   "sair": "Atletismo + Força no fim de cada turno contra 12",
   "duracao": "instantâneo",
@@ -10386,7 +10429,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu; preso entre as rochas",
+  "acerto": "2d6 + bônus de Ninjutsu; preso entre as rochas",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força no fim de cada turno contra 12",
   "duracao": "até sair",
@@ -10506,7 +10549,7 @@
   "acerto": "preso, afundando no pântano",
   "esquivou": "não afunda, mas a faixa é terreno difícil",
   "sair": "Atletismo + Força no fim de cada turno contra 14",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O chão de uma faixa inteira vira pântano.",
    "Quem fica preso afunda: depois de 3 turnos preso, está coberto e não respira (perde 1d6 de vida por turno).",
@@ -10624,7 +10667,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Percebê-lo: Percepção contra o resultado de Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário nada dentro da terra como peixe, uma faixa por Movimento, sem fazer barulho.",
    "Pode deixar só a cabeça para fora para olhar sem ser visto.",
@@ -10687,7 +10730,8 @@
   "regras": [
    "Socos rápidos pulando num pé só, depois o usuário surge atrás do alvo e o derruba com a palma.",
    "Termina com uma pisada de calcanhar: contra o alvo que caiu, +1d6 no dano.",
-   "O usuário termina atrás do alvo, que perde a Reação contra o próximo ataque de um aliado neste turno."
+   "O usuário termina atrás do alvo, que perde a Reação contra o próximo ataque de um aliado neste turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10803,7 +10847,8 @@
   "regras": [
    "Exige um nunchaku.",
    "Uma sequência de golpes de nunchaku termina com uma voadora.",
-   "A voadora final pode ser feita a partir da faixa perto: o usuário entra em corpo a corpo como parte do ataque."
+   "A voadora final pode ser feita a partir da faixa perto: o usuário entra em corpo a corpo como parte do ataque.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10833,7 +10878,8 @@
    "O usuário chuta o alvo para o alto, o agarra no ar e gira com ele de cabeça para o chão.",
    "No ar, o alvo não pode Aparar.",
    "Esforço: depois do golpe, o usuário perde 1d4 de vida.",
-   "Com clones: se um clone do usuário fizer o chute para o alto como Ação dele, o ataque tem vantagem."
+   "Com clones: se um clone do usuário fizer o chute para o alto como Ação dele, o ataque tem vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -11064,7 +11110,7 @@
   "acerto": "o usuário lê os pensamentos e lembranças superficiais do alvo",
   "esquivou": "o alvo percebe a invasão e pode desviar o olhar",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige contato visual: se o alvo fechar os olhos ou desviar o olhar, o jutsu acaba.",
    "A cada rodada, o usuário faz uma pergunta e vê a resposta na mente do alvo, mesmo que ele não fale.",
@@ -11242,7 +11288,8 @@
   "regras": [
    "Cooperação com um animal parceiro: o usuário vem montado nele, o animal golpeia com a pata e o usuário salta e desce com um machado.",
    "Exige um machado e um animal parceiro grande o bastante para ser montado; os dois gastam a Ação.",
-   "Montado, o usuário muda de faixa com o Movimento do animal."
+   "Montado, o usuário muda de faixa com o Movimento do animal.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -11353,7 +11400,7 @@
   "acerto": "quem acertar o usuário em corpo a corpo ou agarrá-lo sofre 1d6 e fica em chamas",
   "esquivou": "—",
   "sair": "Em chamas: gastar uma ação para apagar",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário se cobre de chamas vivas.",
    "Golpes desarmados do usuário deixam o alvo em chamas.",
@@ -11837,7 +11884,7 @@
   "acerto": "1d6 + bônus de Ninjutsu; em chamas",
   "esquivou": "atravessa com metade do dano e sem chamas",
   "sair": "Em chamas: gastar uma ação para apagar",
-  "duracao": "enquanto mantiver (1 de chakra por rodada, até 3 rodadas)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada, até 3 rodadas)",
   "regras": [
    "Um círculo de fogo cerca o usuário e o alvo, separando-os do resto da luta.",
    "Quem tentar sair ou entrar atravessa o fogo e sofre o ataque.",
@@ -11866,7 +11913,7 @@
   "acerto": "3d6 + bônus de Ninjutsu",
   "esquivou": "—",
   "sair": "sai quando escapar da prisão",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige que o alvo esteja preso dentro de uma prisão fechada (por exemplo, a de pilares de Raio).",
    "As chamas enchem a prisão como um forno; não dá para esquivar dentro dela.",
@@ -11978,7 +12025,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar ou Aparar",
-  "acerto": "2d6 + bônus de Ninjutsu; o alvo é jogado uma faixa para longe, ou fica preso no laço (à escolha)",
+  "acerto": "1d6 + bônus de Ninjutsu; o alvo é jogado uma faixa para longe, ou fica preso no laço (à escolha)",
   "esquivou": "não sofre nada; quem aparou leva o dano reduzido pelo bônus de Taijutsu ou Kenjutsu",
   "sair": "Atletismo + Força no fim de cada turno contra 10 (preso); o laço queima 1d4 por turno",
   "duracao": "instantâneo, ou enquanto segurar o laço",
@@ -12613,7 +12660,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma série de golpes termina com um chute duplo para cima.",
-   "Seguir: se acertar, o usuário pode fazer a Grande Bola de Fogo como Ação bônus contra o alvo no ar, que não pode Esquivar."
+   "Seguir: se acertar, o usuário pode fazer a Grande Bola de Fogo como Ação bônus contra o alvo no ar, que não pode Esquivar.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -12899,7 +12947,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Achá-lo: Percepção contra o resultado de Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário entra numa chama e se esconde dentro dela sem se queimar.",
    "Pode sair de qualquer outra chama a até uma faixa de distância, como Movimento.",
@@ -13076,7 +13124,8 @@
   "regras": [
    "Cooperação de três: dois cortam o alvo e o terceiro fecha com um chute em mortal para trás, no mesmo turno.",
    "Exige que dois tenham lâminas; usa o maior bônus de Kenjutsu entre eles.",
-   "Cercado por três, o alvo só pode Aparar um dos golpes: o dano reduzido cai só pelo bônus dele, não zera a queda."
+   "Cercado por três, o alvo só pode Aparar um dos golpes: o dano reduzido cai só pelo bônus dele, não zera a queda.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 3,
@@ -13309,7 +13358,8 @@
    "Cada metade fica com metade da vida e do chakra atuais e age por conta própria, com turno completo.",
    "Um acerto não desfaz uma metade: ela só cai quando a vida chega a zero; se uma cai, a outra segue.",
    "Juntar: as duas em corpo a corpo gastam uma Ação; vida e chakra se somam de volta.",
-   "Enquanto divididas, cada metade tem desvantagem em testes de Fortitude."
+   "Enquanto divididas, cada metade tem desvantagem em testes de Fortitude.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -13427,7 +13477,8 @@
    "Armadilha preparada junto com a Barreira dos Cinco Selos; dispara sozinha quando as etiquetas são arrancadas.",
    "Para cada um que arrancou uma etiqueta, surge uma cópia dele com as mesmas disciplinas, jutsus, vida e chakra atuais.",
    "A cópia luta só contra o original dela.",
-   "Ponto fraco: a cópia é idêntica, mas não aprende; um jutsu que o original nunca usou antes contra ela tem vantagem."
+   "Ponto fraco: a cópia é idêntica, mas não aprende; um jutsu que o original nunca usou antes contra ela tem vantagem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -13594,7 +13645,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu; cego até o fim do próximo turno dele",
+  "acerto": "1d6 + bônus de Ninjutsu; cego até o fim do próximo turno dele",
   "esquivou": "não sofre nada",
   "sair": "—",
   "duracao": "instantâneo",
@@ -13629,7 +13680,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário salta, golpeia com um bastão ou tubo, dá dois tapas e fecha com um chute giratório de cima para baixo.",
-   "Começa no ar: o salto tira o usuário do alcance de uma Reação do alvo antes do golpe."
+   "Começa no ar: o salto tira o usuário do alcance de uma Reação do alvo antes do golpe.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -13688,7 +13740,8 @@
    "Exige uma espada grande e pesada.",
    "O usuário arremessa a espada, que gira até o alvo.",
    "Volta: a espada retorna à mão no fim do turno se o usuário gastar a Ação bônus; senão fica no chão.",
-   "Na volta, pode atingir um segundo alvo no caminho: 1d6 + bônus de Kenjutsu."
+   "Na volta, pode atingir um segundo alvo no caminho: 1d6 + bônus de Kenjutsu.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -13829,7 +13882,7 @@
   "acerto": "golpes com a lâmina causam 3d6 + bônus de Bukijutsu e alcançam a faixa perto",
   "esquivou": "não sofre nada; quem aparou leva o dano reduzido pelo bônus de Taijutsu ou Kenjutsu",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O chakra flui numa lâmina (kunai, espada ou lâmina de chakra) e a estende com um fio cortante invisível.",
    "Com afinidade de Vento, a lâmina corta qualquer coisa: ignora redução de dano de armaduras e escudos.",
@@ -14062,7 +14115,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (5 de chakra por rodada)",
   "regras": [
    "Marcas: o usuário põe a fórmula num objeto, lugar ou pessoa tocados (Ação bônus), ou em kunai que arremessa; as marcas duram até ele desfazê-las.",
    "Ativo, ele se teleporta para qualquer marca sua, sem limite de distância, como Ação bônus ou como Reação a um ataque (o ataque erra).",
@@ -14386,12 +14439,13 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "A cópia some com qualquer acerto",
-  "duracao": "enquanto mantiver (1 de chakra por rodada por cópia), até 3 rodadas",
+  "duracao": "enquanto mantiver (3 de chakra por rodada por cópia), até 3 rodadas",
   "regras": [
    "O usuário molda com lama uma cópia de um inimigo que esteja vendo.",
    "A cópia tem a aparência e as disciplinas do original, e só os jutsus dele de rank C ou menor (pagos pelo usuário).",
    "Age no turno do usuário com Ação e Movimento próprios e luta do lado dele.",
-   "Proibido: no fim, o usuário perde 1d4 de vida por cópia."
+   "Proibido: no fim, o usuário perde 1d4 de vida por cópia.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -14445,7 +14499,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Desfazer: derrubar ou atordoar um dos quatro usuários",
-  "duracao": "enquanto os quatro mantiverem (1 de chakra por rodada cada)",
+  "duracao": "enquanto os quatro mantiverem (3 de chakra por rodada cada)",
   "regras": [
    "Cooperação de quatro: os usuários em quadrado erguem uma barreira sólida entre eles.",
    "Nada entra nem sai, nem ataques; a barreira não tem vida, não se quebra com dano.",
@@ -14504,7 +14558,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Desfazer: derrubar um dos quatro usuários",
-  "duracao": "enquanto os quatro mantiverem (2 de chakra por rodada cada)",
+  "duracao": "enquanto os quatro mantiverem (4 de chakra por rodada cada)",
   "regras": [
    "Cooperação de quatro: só ninjas muito fortes (bônus de Ninjutsu +4 ou mais) conseguem fazer.",
    "A barreira vermelha não se atravessa por cima, por baixo nem por espaço-tempo.",
@@ -14592,7 +14646,7 @@
   "acerto": "quem tocar na barreira sofre 2d6 e fica em chamas",
   "esquivou": "—",
   "sair": "Desfazer: derrubar ou atordoar um dos quatro usuários (de fora)",
-  "duracao": "enquanto os quatro mantiverem (1 de chakra por rodada cada)",
+  "duracao": "enquanto os quatro mantiverem (3 de chakra por rodada cada)",
   "regras": [
    "Cooperação de quatro: os usuários em quadrado erguem uma barreira de chamas violetas.",
    "Nada entra nem sai; a barreira também fecha por cima e por baixo.",
@@ -14625,7 +14679,8 @@
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
    "Algumas frigideiradas, um salto e um soco arrasador por cima.",
-   "Soma o bônus de Força ao dano do soco final."
+   "Soma o bônus de Força ao dano do soco final.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14681,7 +14736,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
-   "Golpes largos e rápidos que deixam rastros da panela no ar: quem Apara rola com desvantagem."
+   "Golpes largos e rápidos que deixam rastros da panela no ar: quem Apara rola com desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14738,7 +14794,8 @@
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
    "Investida: o usuário gira com a panela à frente como um projétil e cruza da faixa perto até o alvo.",
-   "A panela à frente protege: projéteis contra o usuário neste turno têm desvantagem."
+   "A panela à frente protege: projéteis contra o usuário neste turno têm desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14766,7 +14823,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
-   "Frigideiradas seguidas de uma série de chutes: se o alvo Aparar a panela, os chutes ainda causam 1d4."
+   "Frigideiradas seguidas de uma série de chutes: se o alvo Aparar a panela, os chutes ainda causam 1d4.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14795,7 +14853,8 @@
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
    "O usuário salta atrás do alvo golpeando: pode entrar em corpo a corpo a partir da faixa perto como parte do ataque.",
-   "Se o alvo tiver usado o Movimento para se afastar no turno anterior, o ataque tem vantagem."
+   "Se o alvo tiver usado o Movimento para se afastar no turno anterior, o ataque tem vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14907,7 +14966,7 @@
   "acerto": "preso: o corpo não obedece",
   "esquivou": "—",
   "sair": "Kai contra 10",
-  "duracao": "enquanto mantiver (1 de chakra por rodada, até 3 rodadas)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada, até 3 rodadas)",
   "regras": [
    "O alvo acha que o corpo está amarrado e não consegue se mexer nem fazer selos.",
    "Dano físico no alvo dá a ele uma nova tentativa de Kai na hora, sem gastar ação."
@@ -15140,7 +15199,8 @@
   "regras": [
    "O usuário agarra o alvo pelas pernas, gira e o arremessa.",
    "Agarrão: não pode ser Aparado.",
-   "O alvo pode ser arremessado contra outro inimigo na faixa perto: os dois levam o dano e caem."
+   "O alvo pode ser arremessado contra outro inimigo na faixa perto: os dois levam o dano e caem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15168,7 +15228,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Taijutsu puro de um estilo de luta: palmas abertas, socos e chutes em sequência.",
-   "Se o alvo Aparar, o usuário pode emendar um chute como Ação bônus: 1d4 + bônus de Taijutsu."
+   "Se o alvo Aparar, o usuário pode emendar um chute como Ação bônus: 1d4 + bônus de Taijutsu.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15196,7 +15257,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Socos, um gancho que ergue o alvo, e uma segunda rajada por trás enquanto ele cai.",
-   "No ar, o alvo não pode Aparar a segunda rajada: se ele Aparar, ainda leva 1d6 dela."
+   "No ar, o alvo não pode Aparar a segunda rajada: se ele Aparar, ainda leva 1d6 dela.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15218,7 +15280,7 @@
   "alvos": "todos numa faixa",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu; cego até o fim do próximo turno",
+  "acerto": "1d6 + bônus de Ninjutsu; cego até o fim do próximo turno",
   "esquivou": "metade do dano e não pega a condição",
   "sair": "—",
   "duracao": "instantâneo",
@@ -15312,7 +15374,8 @@
   "regras": [
    "O usuário agarra o alvo, passa por trás dele e dá uma cambalhota chutando com os dois pés.",
    "Agarrão: não pode ser Aparado.",
-   "O usuário termina caído de costas, mas levanta sem gastar o Movimento."
+   "O usuário termina caído de costas, mas levanta sem gastar o Movimento.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15366,7 +15429,7 @@
   "acerto": "perde 1d6 de chakra e fica lento",
   "esquivou": "—",
   "sair": "Lento: some no fim do turno se o alvo sair da chuva",
-  "duracao": "enquanto mantiverem (1 de chakra por rodada cada), até 3 rodadas",
+  "duracao": "enquanto mantiverem (3 de chakra por rodada cada), até 3 rodadas",
   "regras": [
    "Cooperação: exige 5 ou mais usuários juntos, que criam uma nuvem de tempestade sobre uma faixa.",
    "A chuva drena chakra de quem está embaixo; o chakra drenado é dividido entre os usuários.",
@@ -15628,7 +15691,7 @@
   "acerto": "3d6 + bônus de Ninjutsu; preso, afundando (repete 1d6 no começo de cada turno do usuário)",
   "esquivou": "metade do dano e não pega a condição",
   "sair": "Atletismo + Força no fim de cada turno contra 14",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Uma lama negra como piche se espalha em volta do usuário.",
    "Quem fica preso afunda: se continuar preso por 3 turnos, está coberto e cai a zero de vida.",
@@ -15718,7 +15781,8 @@
   "regras": [
    "Exige uma espada.",
    "A espada gira em círculo e deixa imagens residuais em forma de lua cheia.",
-   "As imagens confundem: o alvo se defende com desvantagem."
+   "As imagens confundem: o alvo se defende com desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15836,7 +15900,8 @@
   "regras": [
    "Exige uma espada grande.",
    "Um chute abre a guarda, cortes seguidos e um golpe final para cima.",
-   "No ar até o fim do turno: um aliado que ataque o alvo neste turno tem vantagem."
+   "No ar até o fim do turno: um aliado que ataque o alvo neste turno tem vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16065,7 +16130,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário agarra o alvo, o joga para cima com a palma e o esmaga no chão com o cotovelo.",
-   "Agarrão: não pode ser Aparado."
+   "Agarrão: não pode ser Aparado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16294,7 +16360,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Achá-lo: Percepção contra o resultado de Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário se funde a uma sombra próxima.",
    "Pode passar de sombra em sombra, uma faixa por Movimento.",
@@ -16352,7 +16418,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige contrato com sapos.",
    "Um sapo especial é invocado e engole o usuário, que fica protegido dentro do estômago dele.",
@@ -16382,7 +16448,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "Achá-lo: Percepção com desvantagem contra o resultado de Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O chakra desvia a luz em volta do corpo: o usuário fica invisível, sem sombra e sem som de respiração.",
    "Ataques contra ele têm desvantagem; os dele contra quem não o achou têm vantagem.",
@@ -16560,7 +16626,8 @@
   "regras": [
    "Exige uma espada embainhada no começo do turno.",
    "O saque é tão rápido que solta um clarão e uma rajada de vento: o ataque tem vantagem.",
-   "A rajada levanta poeira: até o fim do turno, quem está em corpo a corpo do alvo não enxerga o usuário."
+   "A rajada levanta poeira: até o fim do turno, quem está em corpo a corpo do alvo não enxerga o usuário.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16618,7 +16685,8 @@
   "regras": [
    "Exige uma espada.",
    "Investida: o usuário dispara da faixa perto e corta no caminho, sem gastar o Movimento.",
-   "Termina do outro lado do alvo: pode usar o Movimento depois sem provocar Reação dele."
+   "Termina do outro lado do alvo: pode usar o Movimento depois sem provocar Reação dele.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16647,7 +16715,8 @@
   "regras": [
    "Exige uma espada.",
    "Um saque súbito e poderoso que atravessa o alvo de uma vez.",
-   "Contra alvo lento, caído ou que tenha errado um ataque contra o usuário neste turno, o dano sobe um dado."
+   "Contra alvo lento, caído ou que tenha errado um ataque contra o usuário neste turno, o dano sobe um dado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16676,7 +16745,8 @@
   "regras": [
    "Exige uma espada.",
    "Saca, corta e embainha de novo num só movimento.",
-   "A espada volta à bainha: o próximo Saque Relâmpago ou golpe de saque do usuário tem vantagem."
+   "A espada volta à bainha: o próximo Saque Relâmpago ou golpe de saque do usuário tem vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16706,7 +16776,8 @@
    "Exige uma espada.",
    "O usuário assume a postura de saque, com a espada embainhada.",
    "Enquanto durar, quando um inimigo entrar em corpo a corpo, o usuário pode usar a Reação para um corte: Kenjutsu contra Reflexos, 2d6 + bônus de Kenjutsu.",
-   "Se o usuário se mover, a postura acaba."
+   "Se o usuário se mover, a postura acaba.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16761,7 +16832,7 @@
   "acerto": "ataques com a espada causam um dado a mais",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige uma espada.",
    "O chakra corre sem parar pela lâmina, que fica mais afiada e não lasca nem quebra.",
@@ -16795,7 +16866,8 @@
    "Exige uma espada.",
    "Estilo veloz que emenda saque e estocada.",
    "Se acertar, o usuário pode usar o Movimento para recuar uma faixa sem provocar Reação.",
-   "Pode ser feito com a espada às costas, sem perder a vantagem do saque."
+   "Pode ser feito com a espada às costas, sem perder a vantagem do saque.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16878,7 +16950,7 @@
   "acerto": "preso e caído; perde 4 de chakra por rodada, que vai para os usuários",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 14 no fim de cada turno",
-  "duracao": "enquanto mantiverem (2 de chakra por rodada, pagos por qualquer um deles)",
+  "duracao": "enquanto mantiverem (4 de chakra por rodada, pagos por qualquer um deles)",
   "regras": [
    "Cooperação: exige 5 usuários; o custo é dividido entre eles.",
    "A barreira roxa achata o alvo contra o chão e suga o chakra dele.",
@@ -16913,7 +16985,8 @@
    "Exige tinta e pincel ou pergaminho à mão.",
    "Cada clone age no turno do usuário com uma ação e um movimento; luta com Taijutsu, Kenjutsu e Bukijutsu do usuário, mas não usa jutsus.",
    "Qualquer acerto ou um banho de água desfaz o clone numa poça de tinta.",
-   "O clone não divide chakra nem devolve lembranças; ao se desfazer, só a tinta fica."
+   "O clone não divide chakra nem devolve lembranças; ao se desfazer, só a tinta fica.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16996,7 +17069,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário toca um inseto e liga os sentidos a ele: vê e ouve o que o inseto percebe, a qualquer distância.",
    "O inseto se move como um inseto comum; pode ser mandado a um lugar simples.",
@@ -17087,7 +17160,8 @@
   "regras": [
    "O usuário cruza a distância até o alvo e corta com a kunai de passagem, tão rápido que vira um borrão.",
    "Move de perto até o alvo e termina do outro lado dele, no corpo a corpo ou perto, à escolha, sem provocar reação.",
-   "Exige uma kunai ou lâmina curta."
+   "Exige uma kunai ou lâmina curta.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17231,7 +17305,8 @@
   "regras": [
    "Usar quando um inimigo ataca o usuário com taijutsu no corpo a corpo, no lugar de Aparar.",
    "O usuário ergue o joelho e desce o cotovelo ao mesmo tempo, prendendo o membro que vem.",
-   "Se o teste falhar, o ataque do inimigo acerta normalmente."
+   "Se o teste falhar, o ataque do inimigo acerta normalmente.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17317,7 +17392,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma série de socos termina numa estrela para trás com chute que joga o alvo ao ar; o usuário salta e chuta mais alto.",
-   "O alvo cai no fim do turno do usuário, caído."
+   "O alvo cai no fim do turno do usuário, caído.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17463,7 +17539,8 @@
   "regras": [
    "Exige duas espadas.",
    "O usuário gira o corpo inteiro na horizontal, cortando em sequência tudo ao redor.",
-   "Atinge todos no corpo a corpo, aliados inclusive."
+   "Atinge todos no corpo a corpo, aliados inclusive.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17609,7 +17686,8 @@
   "regras": [
    "Golpe máximo de mestre: o usuário gira tão violento que o ar forma um redemoinho em forma de dragão.",
    "O giro leva o usuário de perto até o corpo a corpo do alvo na mesma Ação.",
-   "Esforço: depois do golpe, o usuário fica lento até o fim do próximo turno."
+   "Esforço: depois do golpe, o usuário fica lento até o fim do próximo turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17637,7 +17715,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Dois chutes, um por cima e um por baixo, e o alvo é cravado no chão.",
-   "Se o alvo Aparar, ainda fica caído."
+   "Se o alvo Aparar, ainda fica caído.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17665,7 +17744,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Um chute descendente que racha o chão.",
-   "Se errar, o chão em volta racha e vira terreno difícil até o fim da cena."
+   "Se errar, o chão em volta racha e vira terreno difícil até o fim da cena.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17693,7 +17773,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Um golpe de calcanhar vindo do alto, só com força física.",
-   "Se o usuário saltou ou caiu de uma altura neste turno, o dano sobe um dado."
+   "Se o usuário saltou ou caiu de uma altura neste turno, o dano sobe um dado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17749,7 +17830,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma rasteira joga o alvo ao ar; chutes giratórios no tronco e no rosto e um chute final o cravam no chão.",
-   "Enquanto está no ar o alvo não pode Aparar: só Esquivar contra este golpe."
+   "Enquanto está no ar o alvo não pode Aparar: só Esquivar contra este golpe.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17777,7 +17859,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário investe e acerta um chute lateral na cabeça.",
-   "Move de perto até o corpo a corpo antes do golpe, na mesma Ação."
+   "Move de perto até o corpo a corpo antes do golpe, na mesma Ação.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17805,7 +17888,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Um soco lança o alvo para o céu; o usuário salta, gira de cabeça e o chuta de volta ao chão.",
-   "O usuário termina no ar e só pousa no fim do turno: não pode usar Movimento depois."
+   "O usuário termina no ar e só pousa no fim do turno: não pode usar Movimento depois.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17860,7 +17944,8 @@
   "duracao": "instantâneo",
   "regras": [
    "No ar, o usuário desfere uma voadora com os dois pés.",
-   "Exige que o usuário esteja no ar: depois de um salto, de uma queda ou de outro golpe que o lançou."
+   "Exige que o usuário esteja no ar: depois de um salto, de uma queda ou de outro golpe que o lançou.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17888,7 +17973,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário se joga para trás, usa o corpo como mola e chuta o alvo de baixo para cima.",
-   "Abre combo: um aliado que ataque o alvo ainda no ar não pode ser evitado com Reação."
+   "Abre combo: um aliado que ataque o alvo ainda no ar não pode ser evitado com Reação.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17916,7 +18002,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário crava o cotovelo no alvo, apoiando o golpe com o outro braço.",
-   "Atravessa escudo ou armadura de pedra comum: o alvo não reduz o dano com eles."
+   "Atravessa escudo ou armadura de pedra comum: o alvo não reduz o dano com eles.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17945,7 +18032,8 @@
   "regras": [
    "Exige uma espada.",
    "Movimentos bruscos, como uma dança, abrem vários cortes de ângulos diferentes.",
-   "Depois do golpe o usuário pode usar o Movimento para recuar uma faixa sem provocar reação."
+   "Depois do golpe o usuário pode usar o Movimento para recuar uma faixa sem provocar reação.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17973,7 +18061,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Dois chutes lançam o alvo ao alto; o usuário monta nos ombros dele e desce girando em cambalhotas até cravá-lo no chão.",
-   "O usuário salta fora no pouso e termina no corpo a corpo ou perto, à escolha."
+   "O usuário salta fora no pouso e termina no corpo a corpo ou perto, à escolha.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18203,7 +18292,8 @@
   "regras": [
    "Cortes de kunai, chutes giratórios, uma joelhada no queixo e um calcanhar girando de cima para baixo.",
    "Exige uma kunai.",
-   "Se o alvo Aparar, o dano cai mas ele ainda fica caído."
+   "Se o alvo Aparar, o dano cai mas ele ainda fica caído.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18430,7 +18520,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma série de golpes de mão em cutelo que termina lançando o alvo para cima.",
-   "Enquanto está no ar o alvo não usa Reação."
+   "Enquanto está no ar o alvo não usa Reação.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18743,7 +18834,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário reveste o corpo de chakra de raio que acelera os nervos.",
    "Enquanto ativa: um Movimento extra por turno, golpes de Taijutsu com um dado a mais de dano e vantagem para Esquivar.",
@@ -20001,7 +20092,7 @@
   "alvos": "todos na faixa cercada",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu e preso por 1 rodada",
+  "acerto": "2d6 + bônus de Ninjutsu e preso por 1 rodada",
   "esquivou": "metade do dano e não fica preso",
   "sair": "Atletismo + Força contra 14 no fim do turno",
   "duracao": "instantâneo",
@@ -20094,7 +20185,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário senta, concentra e projeta uma imagem translúcida de si num lugar combinado, a qualquer distância.",
    "Pela projeção, vê, ouve e fala; ela não toca, não luta e não usa jutsus.",
@@ -20124,7 +20215,7 @@
   "acerto": "o alvo perde a arma de metal, que voa para a mão do usuário",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário magnetiza o que toca e controla esses objetos à distância.",
    "Enquanto mantém: move ou arremessa um objeto magnetizado como Ação bônus (ataque de Bukijutsu), e pode puxar armas de metal dos inimigos perto.",
@@ -20336,7 +20427,8 @@
   "regras": [
    "Exige um guarda-chuva armado (ou arma parecida) carregado de senbon.",
    "O usuário gira a arma e dispara senbon pela base em todas as direções.",
-   "Se as senbon estiverem envenenadas, quem levar dano fica envenenado (Resistência 10)."
+   "Se as senbon estiverem envenenadas, quem levar dano fica envenenado (Resistência 10).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -20361,7 +20453,7 @@
   "acerto": "os alvos ficam presos no labirinto",
   "esquivou": "—",
   "sair": "a cada turno, Percepção contra a Resistência (12): se passar, avança uma faixa para fora; precisa passar duas vezes para sair",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige preparar o terreno com antecedência (uma cena fora de combate).",
    "Muralhas altas se erguem e fecham os alvos num labirinto; eles não veem nem atacam quem está fora.",
@@ -20421,7 +20513,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O corpo do usuário fica envolto num chakra azul que corre e cura sem parar.",
    "No começo de cada turno, recupera 1d6 de vida.",
@@ -20743,7 +20835,8 @@
   "regras": [
    "O usuário salta, acerta três chutes no ar e termina com os dois pés girando como broca.",
    "Se o primeiro chute erra, os outros também erram: é um ataque só.",
-   "Depois de usar, o usuário cai junto do alvo e não pode usar Movimento até o próximo turno."
+   "Depois de usar, o usuário cai junto do alvo e não pode usar Movimento até o próximo turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -20857,12 +20950,13 @@
   "acerto": "a sombra do alvo vira um clone dele que luta a favor do usuário",
   "esquivou": "—",
   "sair": "o clone some com qualquer acerto, quando a luz da lua some ou quando o usuário para de manter",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Só funciona sob a luz da lua.",
    "Cada clone tem a vida 1 e copia as disciplinas do inimigo, mas não os jutsus.",
    "Os clones agem no turno do usuário, com Ação e Movimento próprios.",
-   "Pode criar um clone por inimigo perto."
+   "Pode criar um clone por inimigo perto.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -21030,12 +21124,13 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Mão sobre o ferimento: chakra acelera a cura natural do corpo.",
    "Cura 2d6 de vida a cada rodada mantida.",
    "Fora de combate, uma cena inteira fecha ferimentos graves que o descanso não cura.",
-   "Enquanto mantém, o usuário só pode usar Movimento se levar o paciente junto."
+   "Enquanto mantém, o usuário só pode usar Movimento se levar o paciente junto.",
+   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada cena."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -21063,7 +21158,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário gira com lâminas na mão em alta velocidade, como um pequeno tornado.",
-   "Projéteis contra o usuário até o próximo turno têm desvantagem."
+   "Projéteis contra o usuário até o próximo turno têm desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21092,7 +21188,8 @@
   "regras": [
    "Uma rajada contínua de kunai lançadas com precisão.",
    "Contra alvo lento ou preso, o ataque tem vantagem.",
-   "Gasta até 6 kunai."
+   "Gasta até 6 kunai.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21322,7 +21419,8 @@
   "regras": [
    "O usuário se lança contra o alvo envolto numa aura em forma de fênix.",
    "Pode mudar uma faixa sem gastar Movimento antes do golpe.",
-   "Depois de usar, o usuário perde 1d4 de vida pelo esforço."
+   "Depois de usar, o usuário perde 1d4 de vida pelo esforço.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21409,7 +21507,8 @@
   "regras": [
    "Uma imagem de névoa do usuário aparece perto e se move como ele quiser.",
    "A projeção não ataca nem segura nada; qualquer acerto a desfaz.",
-   "Na hora de usar, o usuário pode trocar de lugar com ela (ficar escondido enquanto a imagem fica no lugar dele)."
+   "Na hora de usar, o usuário pode trocar de lugar com ela (ficar escondido enquanto a imagem fica no lugar dele).",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21463,7 +21562,7 @@
   "acerto": "o alvo luta contra uma cópia ilusória de si mesmo e perde 1d6 de vida por turno",
   "esquivou": "—",
   "sair": "Kai contra a Resistência (14); fora da névoa, a ilusão acaba sozinha",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O usuário arranca a água de plantas, chão e seres vivos da área e a vira névoa.",
    "Quem respira a névoa vê uma cópia de si mesmo e gasta a Ação lutando com ela.",
@@ -21521,7 +21620,7 @@
   "acerto": "o alvo fica dentro de uma barreira que corta seus jutsus de areia, terra e água",
   "esquivou": "—",
   "sair": "a barreira cai se uma das três armas for tirada do lugar ou um usuário parar de manter",
-  "duracao": "enquanto mantiver (1 de chakra por rodada cada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada cada)",
   "regras": [
    "Cooperação de três usuários, cada um com uma arma de chakra cravada no chão em triângulo.",
    "Dentro, nenhum jutsu de areia, terra ou água funciona, nem os que o alvo já tinha ativos.",
@@ -21640,7 +21739,8 @@
    "Um cão ninja usa o pelo que solta para criar cópias de si.",
    "Os clones não lutam: farejam, espalham-se e seguem rastros, e somem com qualquer dano.",
    "Cada clone pode seguir um rastro diferente; quando some, o que farejou volta ao cão.",
-   "Distrair: um inimigo cercado pelos clones tem desvantagem em Percepção."
+   "Distrair: um inimigo cercado pelos clones tem desvantagem em Percepção.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -21755,7 +21855,8 @@
   "regras": [
    "Exige espada larga.",
    "Cortes repetidos e um giro final que atira o alvo para trás.",
-   "Se o alvo Aparar, ainda é empurrado uma faixa."
+   "Se o alvo Aparar, ainda é empurrado uma faixa.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21809,7 +21910,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige um instrumento (ocarina ou flauta) e as duas mãos.",
    "Enquanto toca, cada aliado na faixa faz um Kai grátis no começo do turno contra genjutsu que o prenda, com vantagem.",
@@ -21873,7 +21974,8 @@
    "Jutsu proibido: o usuário passa a própria força vital para trazer alguém de volta.",
    "Serve em quem morreu há no máximo uma hora com o corpo inteiro; o alvo volta com metade da vida.",
    "O usuário morre ao terminar; se for interrompido, perde a vida já gasta e o alvo não volta.",
-   "Pode receber chakra de aliados que o toquem para pagar o custo, mas a vida é sempre a dele."
+   "Pode receber chakra de aliados que o toquem para pagar o custo, mas a vida é sempre a dele.",
+   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada cena."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -21958,7 +22060,8 @@
   "regras": [
    "Um chute aéreo poderoso.",
    "Contra alvo no ar (lançado, saltando ou voando), o ataque tem vantagem.",
-   "Série do Avestruz: depois da Bala Ascendente no mesmo alvo, pode usar como Ação bônus."
+   "Série do Avestruz: depois da Bala Ascendente no mesmo alvo, pode usar como Ação bônus.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21987,7 +22090,8 @@
   "regras": [
    "O usuário salta alto e desce com os dois pés no alvo.",
    "Pode mudar uma faixa sem gastar Movimento no salto, antes do ataque.",
-   "Contra alvo no ar, cai junto com ele: dano sobe um passo."
+   "Contra alvo no ar, cai junto com ele: dano sobe um passo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22126,7 +22230,7 @@
   "acerto": "o alvo sente o corpo pesar e fica lento",
   "esquivou": "—",
   "sair": "Kai contra a Resistência (10); tapar os ouvidos dá vantagem no Kai",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige uma flauta e as duas mãos; dura enquanto o usuário toca.",
    "Quem já está lento pela melodia e falha de novo na rodada seguinte fica preso.",
@@ -22332,7 +22436,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Joelhada girando baixo, chute que afasta e uma pegada que levanta e derruba o alvo.",
-   "Se o alvo estiver sob genjutsu do usuário, o ataque tem vantagem."
+   "Se o alvo estiver sob genjutsu do usuário, o ataque tem vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22361,7 +22466,8 @@
   "regras": [
    "Só contra alvo no ar (lançado ou caindo): o usuário o agarra pela cintura, trava com as pernas e o crava de cabeça no chão.",
    "No ar, o alvo não pode Esquivar nem Aparar.",
-   "Bom depois de um golpe que lance o alvo para cima."
+   "Bom depois de um golpe que lance o alvo para cima.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22474,7 +22580,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O usuário arremessa uma multidão de agulhas sobre a faixa.",
-   "Gasta muitas agulhas (um estoque inteiro)."
+   "Gasta muitas agulhas (um estoque inteiro).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22502,7 +22609,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Alguns cortes, um chute que derruba e uma estocada para baixo com a espada invertida.",
-   "Se o alvo já estava caído antes, o dano sobe um passo."
+   "Se o alvo já estava caído antes, o dano sobe um passo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22733,7 +22841,8 @@
   "duracao": "até sair",
   "regras": [
    "Exige manoplas de metal com garras untadas de veneno.",
-   "O usuário avança: pode mudar uma faixa sem gastar Movimento antes do ataque."
+   "O usuário avança: pode mudar uma faixa sem gastar Movimento antes do ataque.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22821,7 +22930,8 @@
   "regras": [
    "O usuário salta, acerta alguns golpes no ar, agarra o alvo e o crava de costas no chão.",
    "É uma pegada: o alvo não pode Esquivar, só Aparar.",
-   "Abre uma cratera: a faixa vira terreno quebrado."
+   "Abre uma cratera: a faixa vira terreno quebrado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22850,7 +22960,8 @@
   "regras": [
    "Exige um lançador escondido no antebraço carregado com cinco senbon.",
    "Na primeira vez na cena, o alvo não sabe do lançador: o ataque tem vantagem.",
-   "Recarregar gasta uma Ação."
+   "Recarregar gasta uma Ação.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22908,7 +23019,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma série de golpes com a base da palma, o último lançando o alvo para cima.",
-   "No ar, o alvo perde a Reação até cair (fim do turno do usuário)."
+   "No ar, o alvo perde a Reação até cair (fim do turno do usuário).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22933,7 +23045,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário projeta uma imagem de si num lugar que conhece, fora do alcance normal.",
    "A imagem fala, ouve e vê, mas não toca em nada e não usa jutsus.",
@@ -23169,7 +23281,7 @@
   "acerto": "o alvo passa a agir como o usuário mandar",
   "esquivou": "—",
   "sair": "no fim de cada turno, Vontade contra a Resistência (12)",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige um fio de cabelo do alvo, colhido antes por uma marionete (um acerto corpo a corpo dela).",
    "Com um selo, o usuário toma o corpo do alvo como se fosse um boneco: move, ataca e usa as disciplinas dele (não os jutsus).",
@@ -23229,7 +23341,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "o aliado pode cortar os fios quando quiser",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O usuário prende fios de chakra na cabeça, tronco, braços e pernas de um aliado e o move como marionete.",
    "Enquanto mantém, o usuário Esquiva pelo aliado: um Esquivar por rodada com o Atletismo do usuário, sem gastar a Reação do aliado.",
@@ -23316,11 +23428,11 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige uma marionete; o usuário liga a ela fios de chakra e a move como parte do corpo.",
    "A marionete age no turno do usuário com Ação e Movimento próprios, mas sem Reação, e ataca com o Bukijutsu do usuário e as armas escondidas nela.",
-   "A marionete fica até perto do usuário; ele pode controlar mais uma para cada passo de Bukijutsu acima de d6 (1 de chakra por rodada cada).",
+   "A marionete fica até perto do usuário; ele pode controlar mais uma para cada passo de Bukijutsu acima de d6 (2 de chakra por rodada cada).",
    "A marionete tem vida igual a 10 + bônus de Bukijutsu; destruída, precisa de conserto fora de combate.",
    "Se o usuário for atordoado ou preso com as mãos travadas, os fios se soltam."
   ],
@@ -23960,7 +24072,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "arrancar o talismã (um acerto que cause dano no boneco e uma Ação de quem estiver junto) desfaz o controle",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Usa as regras da Técnica da Marionete, sem fios.",
    "Exige preparar o boneco antes com um talismã; o usuário o move só com a vontade.",
@@ -24020,7 +24132,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O usuário faz cair uma chuva com o próprio chakra e sente tudo o que ela toca.",
    "Enquanto chove, sabe onde estão todos na área e quem usa chakra; esconder-se dele exige Furtividade contra a Resistência (14).",
@@ -24405,7 +24517,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar ou Aparar",
-  "acerto": "4d6 + bônus de Ninjutsu; o alvo é lançado uma faixa e fica cego",
+  "acerto": "3d6 + bônus de Ninjutsu; o alvo é lançado uma faixa e fica cego",
   "esquivou": "não sofre nada; quem aparou reduz só metade do normal",
   "sair": "o cego acaba no fim do próximo turno do alvo",
   "duracao": "instantâneo",
@@ -24945,7 +25057,8 @@
   "regras": [
    "Exige a espada na bainha (saque rápido).",
    "O usuário salta para trás, mudando uma faixa para longe do alvo, e no mesmo gesto saca: a onda de choque do corte alcança o alvo na faixa perto.",
-   "O salto não gasta o Movimento do turno."
+   "O salto não gasta o Movimento do turno.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25033,7 +25146,7 @@
   "acerto": "preso dentro de um estômago de sapo e sofre 2d6 de dano ácido no início de cada turno dele",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 14 no fim de cada turno, ou causar 15 de dano na parede do estômago",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Exige contrato com os sapos.",
    "Invocação reversa sobre o inimigo: em vez de chamar o sapo, o usuário manda o alvo para o estômago dele.",
@@ -25214,7 +25327,8 @@
   "regras": [
    "Exige uma prancha e chão de neve ou gelo, e uma arma de cabo retrátil (braço mecânico ou corrente).",
    "Investida: o usuário desliza uma faixa até o alvo antes do golpe, sem gastar o Movimento.",
-   "O cabo agarra o alvo e o esmaga contra um bloco de gelo: +1d6 se houver gelo grande por perto."
+   "O cabo agarra o alvo e o esmaga contra um bloco de gelo: +1d6 se houver gelo grande por perto.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25240,7 +25354,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O chakra de terra corre pela pele e forma uma armadura fina e transparente.",
    "Reduz em 6 todo dano físico e de Terra recebido; o dano de Raio atravessa sem redução.",
@@ -25335,7 +25449,8 @@
    "Cada clone recebe o chakra que o usuário passar a ele e age no turno do usuário, com ação e movimento próprios, usando os jutsus do usuário com esse chakra.",
    "Duros: um acerto de rank D não os desfaz; desfazem-se ao levar um acerto de rank C ou maior ou 10 de dano de uma vez.",
    "Pesados: não andam sobre a água e não podem Esquivar, só Aparar.",
-   "Ao se desfazer viram pedra; o chakra que sobrou não volta ao usuário."
+   "Ao se desfazer viram pedra; o chakra que sobrou não volta ao usuário.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -25481,7 +25596,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige uma espada.",
-   "O usuário salta, emenda uma série de cortes no ar e termina num giro para baixo que crava o alvo no chão."
+   "O usuário salta, emenda uma série de cortes no ar e termina num giro para baixo que crava o alvo no chão.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25569,7 +25685,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Usa as regras da Nevasca de Cerejeiras.",
-   "Muda: quatro saquinhos de etiquetas explosivas jogados à mão na faixa perto; gasta 4 etiquetas."
+   "Muda: quatro saquinhos de etiquetas explosivas jogados à mão na faixa perto; gasta 4 etiquetas.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25598,7 +25715,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige kunai e etiquetas explosivas pequenas (gasta 1 kunai e 1 etiqueta por alvo).",
-   "As etiquetas vêm escondidas entre pétalas: quem não passar Percepção contra 10 antes do ataque tem desvantagem na Esquiva."
+   "As etiquetas vêm escondidas entre pétalas: quem não passar Percepção contra 10 antes do ataque tem desvantagem na Esquiva.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25653,7 +25771,7 @@
   "acerto": "preso, todo envolto em areia",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 12 no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige areia carregada com chakra (uma cabaça de areia) ou chão arenoso.",
    "Base da família da areia: o Bloco de Areia e a Lança de Areia só podem ser usados num alvo preso por este jutsu.",
@@ -25741,7 +25859,7 @@
   "acerto": "preso e cego dentro de uma cúpula de areia fechada",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 12 no fim de cada turno, ou causar 12 de dano na cúpula",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige areia carregada com chakra ou chão arenoso.",
    "Hermética: o preso não respira; a partir da terceira rodada perde 1d6 de vida por rodada.",
@@ -25860,7 +25978,7 @@
   "acerto": "lento enquanto durar, cercado por um redemoinho de areia",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 12 no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige areia carregada com chakra ou chão arenoso.",
    "O redemoinho serve de meio para outros jutsus de areia: o usuário vê e ouve tudo dentro dele, como se estivesse lá.",
@@ -25956,7 +26074,8 @@
    "Cria 1 cópia de si que age no turno do usuário, com ação e movimento próprios, usando os jutsus do usuário com o chakra que recebeu.",
    "Qualquer acerto desfaz o clone; ele pode Esquivar, não Aparar.",
    "Ao se desfazer com um golpe corpo a corpo, a areia gruda em quem bateu: ele fica preso (sair com Atletismo + Força contra 10).",
-   "O chakra que sobrou no clone não volta ao usuário."
+   "O chakra que sobrou no clone não volta ao usuário.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -25982,13 +26101,14 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (5 de chakra por rodada)",
   "regras": [
    "Exige muita areia (um deserto ou o resultado de jutsus de areia anteriores na cena).",
    "O usuário se envolve em areia e forma um gigante de si mesmo que repete cada gesto seu.",
    "Ataques contra o usuário acertam o gigante, que tem 40 de vida; se ele cair, o usuário sai caído na mesma faixa.",
    "Os golpes corpo a corpo do usuário alcançam até a faixa longe e somam +3d6.",
-   "O gigante não pode Esquivar."
+   "O gigante não pode Esquivar.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -26216,7 +26336,7 @@
   "alvos": "1 alvo por leão",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu; à escolha do usuário, o alvo fica caído ou preso sob o leão",
+  "acerto": "2d6 + bônus de Ninjutsu; à escolha do usuário, o alvo fica caído ou preso sob o leão",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 12 no fim de cada turno",
   "duracao": "instantâneo; o leão que prende fica até o alvo sair",
@@ -26337,7 +26457,7 @@
   "acerto": "preso pelos braços e pernas",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra 10 no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige areia carregada com chakra ou chão arenoso.",
    "Versão leve do Caixão de Areia: não serve de base para o Funeral do Deserto."
@@ -26480,7 +26600,7 @@
   "alvos": "todos engolidos pela Torrente de Areia",
   "ataque": "Ninjutsu contra Fortitude",
   "evita": "—",
-  "acerto": "5d6 + bônus de Ninjutsu e preso sob a areia",
+  "acerto": "4d6 + bônus de Ninjutsu e preso sob a areia",
   "esquivou": "—",
   "sair": "Atletismo + Força contra 16 no fim de cada turno",
   "duracao": "instantâneo; preso até sair",
@@ -26602,7 +26722,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige areia ou terra solta por perto.",
    "Areia e pedra se juntam no punho em forma de arma; o usuário escolhe a forma ao ativar e pode trocá-la com outra ação bônus.",
@@ -26633,7 +26753,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige areia no ambiente (deserto ou chão arenoso).",
    "Uma parede de tempestade de areia cobre a faixa e anula outras barreiras de rank B ou menor dentro dela, inclusive barreiras sensoras.",
@@ -26755,7 +26875,8 @@
   "regras": [
    "Uma revoada de corvos feitos de chakra explode do corpo do usuário e cobre a faixa.",
    "Escondido na revoada, o usuário pode mudar de faixa sem ser visto; seu próximo ataque contra quem ficou cego tem vantagem.",
-   "Os corvos não causam dano e somem com um golpe."
+   "Os corvos não causam dano e somem com um golpe.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -26989,7 +27110,7 @@
   "acerto": "preso entre quatro pilares e perde 2d6 de chakra por rodada",
   "esquivou": "sai antes dos pilares se fecharem",
   "sair": "Atletismo + Força contra 14 no fim de cada turno, ou destruir um pilar (15 de dano)",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Quatro pilares sobem do chão em volta do alvo e sugam o chakra dele.",
    "Se o chakra do preso chegar a zero, ele fica atordoado até sair."
@@ -27201,7 +27322,8 @@
   "regras": [
    "Exige uma espada.",
    "Investida: o usuário dispara uma faixa até o alvo antes do corte, sem gastar o Movimento.",
-   "O corte lateral sai num só movimento: se o alvo não viu o usuário se mover, não pode Aparar."
+   "O corte lateral sai num só movimento: se o alvo não viu o usuário se mover, não pode Aparar.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -27351,7 +27473,8 @@
   "regras": [
    "Exige guarda-chuvas com mola carregados de senbon (cada guarda-chuva serve uma vez e precisa ser recarregado no interlúdio).",
    "Os guarda-chuvas são jogados para o alto, giram sobre a faixa e despejam as agulhas de cima.",
-   "Se as agulhas forem envenenadas, quem levar dano fica envenenado (Resistência 10)."
+   "Se as agulhas forem envenenadas, quem levar dano fica envenenado (Resistência 10).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -27437,7 +27560,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige areia.",
    "Uma esfera de areia flutua junto ao usuário e mostra os chakras na área, como um mapa.",
@@ -27467,7 +27590,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário converte o próprio chakra em chakra sensor.",
    "Percebe presença, número e força aproximada de quem tem chakra até a faixa longe, e reconhece chakras que já sentiu.",
@@ -27497,7 +27620,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Usa as regras da Esfera Sensora de Areia.",
    "Muda: a esfera é de água e não precisa de areia; pode ser feita com o próprio chakra ou com água por perto."
@@ -27560,7 +27683,8 @@
    "Exige conhecer o Clone das Sombras Múltiplo; o custo já inclui criar a multidão de clones só para o arremesso.",
    "Usuário e clones jogam shuriken ao mesmo tempo de todas as direções: a Esquiva tem desvantagem.",
    "Clones de passagem: somem logo depois e, como não gastaram nada, não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27592,7 +27716,8 @@
    "Usuário e dois clones atacam de três direções ao mesmo tempo, rápido demais para acompanhar.",
    "Aparar só reduz o dano de um dos três cortes: o dano cai pela metade do bônus de Aparar.",
    "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27623,7 +27748,8 @@
    "Usa as regras do Clone das Sombras: chakra dividido, clones independentes, e ao se desfazer o chakra que sobrou, as memórias e o cansaço voltam ao usuário.",
    "Muda: o clone é feito de lama; o primeiro acerto não o desfaz, ele se refaz no início do turno do usuário.",
    "O segundo acerto antes de se refazer o desfaz de vez.",
-   "Lento na água: Raio desfaz o clone com um acerto só."
+   "Lento na água: Raio desfaz o clone com um acerto só.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27686,7 +27812,8 @@
    "Usuário e quatro clones disparam ao mesmo tempo um ataque de cada elemento.",
    "Defesas de um só elemento (paredes de terra, escudos de água) não param o combo.",
    "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27747,7 +27874,8 @@
    "Usuário e vários clones viram belas moças ao mesmo tempo. Não é genjutsu: Kai não serve.",
    "Só funciona em quem pode se distrair com isso; quem já viu o truque na cena tem vantagem na Vontade.",
    "Os clones somem logo depois e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27778,7 +27906,8 @@
    "Cooperação: um ninja que conheça o Clone das Sombras Múltiplo cria uma corrente de clones de mãos dadas; o outro, com força, a gira como chicote.",
    "Os dois gastam a Ação no mesmo turno.",
    "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 2,
@@ -27810,7 +27939,8 @@
    "Usuário e três clones avançam em arco, cada um com raio correndo pela lâmina.",
    "Raio corta aço: Aparar com arma comum reduz só metade.",
    "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27841,7 +27971,8 @@
    "Usa as regras do Clone das Sombras para um só clone: age sozinho, e ao se desfazer o chakra que sobrou, as memórias e o cansaço voltam ao usuário.",
    "Muda: o clone está carregado de raio. Quando é acertado corpo a corpo ou tocado, explode em eletricidade contra quem o atingiu.",
    "O usuário também pode explodi-lo de propósito como ação bônus, contra quem estiver corpo a corpo com ele.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27908,7 +28039,8 @@
    "Ao se desfazer (por acerto ou por chakra a zero): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (vida paga ao Forçar e vezes que forçou somam no usuário).",
    "Multidão: em vez de clones que agem sozinhos, o usuário pode criar uma massa de clones que ocupa uma faixa inteira; ela dá cobertura, bloqueia passagem e dá vantagem aos jutsus de clone do usuário, mas não ataca por conta própria.",
    "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o dobro do bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28028,7 +28160,8 @@
    "Uma multidão de clones salta e despeja shuriken sobre a faixa; cada clone copia a arma, basta o usuário ter uma.",
    "Fecho: um alvo atingido, à escolha do usuário, leva um calcanhar de um clone e fica caído.",
    "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28060,7 +28193,8 @@
    "Alcança a faixa perto sem gastar Movimento.",
    "Pilha: se o ataque passar a defesa por 5 ou mais, o alvo também fica preso sob os clones até sair.",
    "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28116,7 +28250,7 @@
   "acerto": "preso no triângulo e sem poder usar jutsus",
   "esquivou": "não sofre nada; os clones ficam em campo",
   "sair": "no fim de cada turno, Atletismo + Força contra 14; ou um aliado desfaz um dos três cantos acertando um clone",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Exige conhecer o Clone das Sombras; o custo já inclui os dois clones.",
    "Usuário e dois clones se põem nos três cantos em volta do alvo e fecham um selo triangular.",
@@ -28212,7 +28346,8 @@
    "Usa as regras do Harém; muda: só um clone, e usuário e clone viram dois rapazes em pose comprometedora. Por isso custa menos.",
    "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
    "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28277,7 +28412,8 @@
    "Ao se desfazer (por acerto, por chakra a zero ou quando o usuário quiser, sem gastar ação): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (vida paga ao Forçar e vezes que forçou somam no usuário).",
    "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
    "Base de todos os jutsus de clone das sombras.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28309,7 +28445,8 @@
    "Duas lâminas: quem Esquiva da primeira ainda leva metade do dano da segunda.",
    "O usuário fica livre para agir com o próprio Movimento e Reação.",
    "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28454,7 +28591,7 @@
   "acerto": "preso por cordas negras",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 10, +2 por participante além do primeiro",
-  "duracao": "enquanto mantiverem (1 de chakra por rodada de cada um)",
+  "duracao": "enquanto mantiverem (2 de chakra por rodada de cada um)",
   "regras": [
    "Jutsu de grupo: cada participante gasta a Ação e paga o custo; faz-se um só ataque, com o melhor bônus entre eles.",
    "Com três ou mais participantes, o ataque tem vantagem.",
@@ -28634,7 +28771,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige areia carregada com chakra (uma cabaça de areia) ou chão arenoso.",
    "A areia se move sozinha para bloquear: uma vez por rodada, reduz em 3d6 o dano de um ataque que alcance o usuário.",
@@ -28816,7 +28953,8 @@
    "Usa as regras da Shuriken Multiplicada; muda: uma fūma shuriken vira quatro no ar, todas no mesmo alvo.",
    "Exige uma fūma shuriken.",
    "Quatro lâminas vindo de ângulos diferentes: o ataque tem vantagem e quem evita ainda leva uma delas.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28847,7 +28985,8 @@
    "As cópias são clones da arma: ferem de verdade e somem depois do golpe.",
    "Pode mirar um só alvo: vira ataque único, 3d6 + bônus de Bukijutsu, com vantagem, que se evita com Esquivar ou Aparar.",
    "Base da Fūma Multiplicada.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem."
+   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28994,7 +29133,8 @@
    "Só contra quem não percebeu o usuário: escondido, na névoa, no escuro ou pelas costas.",
    "Sem um som até o golpe: o alvo não tem Reação, e a lâmina vai nos pontos vitais (o dano já inclui +2d6).",
    "Se o alvo perceber o usuário antes do golpe, vira um ataque comum (2d6, contra Reflexos, com Aparar).",
-   "Exige uma lâmina ou as mãos treinadas; no escuro ou na névoa o usuário se guia pelo som."
+   "Exige uma lâmina ou as mãos treinadas; no escuro ou na névoa o usuário se guia pelo som.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -29023,7 +29163,8 @@
   "regras": [
    "Exige uma foice de várias lâminas presa a um cabo ou corrente.",
    "Uma série de golpes de foice; o cabo deixa o ataque alcançar a faixa perto.",
-   "Se acertar, o usuário pode puxar de volta pela corrente em vez de empurrar: o alvo vem para a faixa corpo a corpo."
+   "Se acertar, o usuário pode puxar de volta pela corrente em vez de empurrar: o alvo vem para a faixa corpo a corpo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -29109,7 +29250,8 @@
   "regras": [
    "Exige uma foice de várias lâminas.",
    "Cinco golpes seguidos e um corte final largo que arremessa o alvo.",
-   "Cinco golpes são difíceis de parar: quem Apara reduz só metade do dano."
+   "Cinco golpes são difíceis de parar: quem Apara reduz só metade do dano.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -29224,7 +29366,7 @@
   "acerto": "3d6 + bônus de Ninjutsu; preso e cego dentro do papel",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; fogo ou água do lado de fora desfazem o papel na hora",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige papel carregado de chakra: folhas à mão, ou o próprio corpo desfeito em papel.",
    "Uma tempestade de papel envolve o alvo e o embrulha.",
@@ -29282,7 +29424,7 @@
   "acerto": "preso, enrolado em fumaça sólida",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; vento forte (um jutsu de Vento) dispersa a fumaça na hora",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Só depois de desfazer Clones de Fumaça nesta rodada ou na anterior: a fumaça dos corpos deles se enrola no alvo.",
    "Com 3 ou mais clones desfeitos, a Resistência para sair sobe 2."
@@ -29314,7 +29456,8 @@
   "regras": [
    "Usa as regras do Clone de Fumaça.",
    "Quando um Clone de Fumaça do usuário é desfeito por um acerto, como Reação, a fumaça dele vira até 3 Clones de Fumaça novos na mesma faixa.",
-   "Quem acertou ainda fica cego pela nuvem, como no Clone de Fumaça."
+   "Quem acertou ainda fica cego pela nuvem, como no Clone de Fumaça.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -29344,7 +29487,8 @@
    "Cria 1 cópia de fumaça que age no turno do usuário, com ação e movimento próprios.",
    "Só usa Taijutsu e armas, e o dano dela cai um passo (corpo de fumaça); não usa jutsus.",
    "Qualquer acerto a desfaz em nuvem: quem acertou corpo a corpo fica cego até o fim do próprio turno seguinte.",
-   "Não devolve nada ao se desfazer. Base do Multiclone de Fumaça e da Prisão de Fumaça."
+   "Não devolve nada ao se desfazer. Base do Multiclone de Fumaça e da Prisão de Fumaça.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -29369,7 +29513,7 @@
   "acerto": "preso e cego dentro do dragão",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; vento forte dispersa a fumaça na hora",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige um lançador de fumaça preso ao pulso.",
    "O chakra molda a fumaça contínua num dragão ligado ao braço do usuário.",
@@ -29432,7 +29576,8 @@
    "Exige cobras à mão (invocadas ou não) como base do clone.",
    "Usa as regras do Clone das Sombras, com no máximo 2 clones; também pode copiar um objeto em vez de si.",
    "Ao se desfazer com um golpe corpo a corpo, o clone vira cobras: quem bateu faz Esquivar ou fica preso (no fim de cada turno, Atletismo + Força contra 12).",
-   "Como no Clone das Sombras, o chakra que sobrou, o que o clone viu e o cansaço dele voltam ao usuário."
+   "Como no Clone das Sombras, o chakra que sobrou, o que o clone viu e o cansaço dele voltam ao usuário.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -29457,7 +29602,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige contrato de invocação com as cobras.",
    "Exige uma cobra invocada em campo, a qualquer distância.",
@@ -29522,7 +29667,8 @@
    "Exige um soprador de bolhas na mão.",
    "Uma bolha grande toma a forma do usuário e age no turno dele, com ação e movimento próprios, usando os jutsus de bolha do usuário com o chakra que recebeu.",
    "Não se afasta mais que a faixa perto do usuário.",
-   "Estoura com qualquer acerto e molha quem bateu; o chakra que sobrou vira espuma e se perde."
+   "Estoura com qualquer acerto e molha quem bateu; o chakra que sobrou vira espuma e se perde.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -29547,7 +29693,7 @@
   "acerto": "preso com a cabeça numa bolha: não respira nem fala e perde 1d6 de vida no início de cada turno",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12 para estourar a bolha; um aliado também a estoura com qualquer acerto nela",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Usa as regras do Ninjutsu de Bolhas de Sabão.",
    "Exige um soprador de bolhas na mão.",
@@ -29787,7 +29933,7 @@
   "acerto": "preso e cego dentro de uma bolha cheia de líquido negro",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; um aliado de fora estoura a bolha com 6 de dano",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Usa as regras das Bolhas de Água.",
    "Uma enxurrada de bolhas cerca o alvo e se junta numa só, que se enche de tinta preta.",
@@ -29932,7 +30078,7 @@
   "acerto": "preso dentro de uma bolha enorme",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; um aliado de fora estoura a bolha com 6 de dano",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Usa as regras das Bolhas de Água.",
    "Uma bolha enorme se forma em volta do alvo e o fecha dentro.",
@@ -30054,7 +30200,8 @@
    "Exige uma foice de várias lâminas.",
    "Golpes encadeados com a foice, de dois jeitos, à escolha:",
    "Estocada: um alvo, e o dano sobe um passo.",
-   "Giro: todos os inimigos na faixa corpo a corpo; aí se evita com Esquivar (quem Esquiva leva metade)."
+   "Giro: todos os inimigos na faixa corpo a corpo; aí se evita com Esquivar (quem Esquiva leva metade).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -30172,7 +30319,8 @@
   "regras": [
    "Exige bombas de espinhos (gasta duas por uso).",
    "Várias bombas explodem no ar e espalham espinhos sobre a faixa.",
-   "Os espinhos ficam no chão: até o fim da cena, quem mudar de faixa por ali sem gastar o Movimento inteiro com cuidado leva 1d4."
+   "Os espinhos ficam no chão: até o fim da cena, quem mudar de faixa por ali sem gastar o Movimento inteiro com cuidado leva 1d4.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -30314,7 +30462,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "O espírito deixa o corpo: invisível e intocável; sensores o notam com Percepção contra 14.",
    "Atravessa paredes e voa; cada Movimento muda até duas faixas.",
@@ -30404,7 +30552,7 @@
   "acerto": "não sai da faixa e fica preso",
   "esquivou": "sai da faixa antes de fechar",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; a barreira cai com 20 de dano num golpe",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Usa as regras do Cerco do Fio de Luz.",
    "Muda: três fórmulas de selo lado a lado no chão; além de não sair, quem está dentro fica preso.",
@@ -30433,7 +30581,7 @@
   "acerto": "não consegue sair da faixa",
   "esquivou": "sai da faixa antes de fechar",
   "sair": "quebrar a barreira: 15 de dano num golpe, +10 por participante além do primeiro",
-  "duracao": "enquanto mantiverem (1 de chakra por rodada de cada um)",
+  "duracao": "enquanto mantiverem (3 de chakra por rodada de cada um)",
   "regras": [
    "Usa as regras do Cerco do Fio de Luz.",
    "Muda: vários usuários erguem o cerco juntos; cada um gasta a Ação e paga o custo.",
@@ -30463,7 +30611,7 @@
   "acerto": "não consegue sair da faixa",
   "esquivou": "sai da faixa antes de fechar",
   "sair": "quebrar a barreira com 15 de dano num golpe, ou derrubar o usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Um fio de luz fecha a faixa: ninguém dentro consegue mudar de faixa para fora.",
    "Quem estiver nela ao ser feita pode usar a Reação para Esquivar para fora antes de fechar.",
@@ -30670,7 +30818,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Mistura invocação e terra: o chão de uma faixa vira terra viva que obedece ao usuário.",
    "Uma vez por rodada, como Ação bônus: erguer uma parede (ataques à distância por ela têm desvantagem); abrir um buraco sob um inimigo (Ninjutsu contra Reflexos, Esquivar; se falhar, cai e fica caído); ou levar o usuário por dentro da terra para outra faixa.",
@@ -30872,7 +31020,7 @@
   "alvos": "todos os inimigos numa faixa escolhida",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu e preso",
+  "acerto": "2d6 + bônus de Ninjutsu e preso",
   "esquivou": "metade do dano e não pega a condição",
   "sair": "no fim de cada turno, Atletismo + Força contra 14",
   "duracao": "a faixa fica coberta até o fim da próxima rodada",
@@ -31138,7 +31286,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "4d6 + bônus de Ninjutsu; preso e envenenado",
+  "acerto": "3d6 + bônus de Ninjutsu; preso e envenenado",
   "esquivou": "não sofre nada",
   "sair": "preso: no fim de cada turno, Atletismo + Força contra 14; envenenado: Fortitude no fim de cada turno contra 14",
   "duracao": "instantâneo",
@@ -31174,7 +31322,8 @@
   "regras": [
    "Exige cães ninja companheiros, criados junto do usuário (não invocados).",
    "Usuário e cães atacam juntos com garras e dentes: o ataque tem vantagem.",
-   "Se os cães estiverem feridos, presos ou longe, o jutsu não pode ser usado."
+   "Se os cães estiverem feridos, presos ou longe, o jutsu não pode ser usado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -31286,7 +31435,7 @@
   "acerto": "preso com o usuário dentro da boca de uma cobra gigante",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 14, ou causar 15 de dano na parede",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Exige contrato de invocação com as cobras.",
    "Usuário e alvo ficam fechados juntos: ninguém de fora ajuda nem atrapalha, e os dois lutam a sós, corpo a corpo.",
@@ -31316,7 +31465,7 @@
   "acerto": "preso numa rede de cobras",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12; cortar a rede de fora exige 10 de dano",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige a Serpente de Duas Cabeças em campo.",
    "Das bocas dela saem cobras, duas a duas, e das bocas destas saem mais, numa rede sem fim.",
@@ -31342,7 +31491,7 @@
   "alvos": "1 alvo",
   "ataque": "Taijutsu contra Reflexos",
   "evita": "Aparar",
-  "acerto": "3d6 + bônus de Taijutsu e preso",
+  "acerto": "2d6 + bônus de Taijutsu e preso",
   "esquivou": "o dano cai pelo bônus de Taijutsu ou Kenjutsu de quem apara; sem a condição se o dano zerar",
   "sair": "no fim de cada turno, Atletismo + Força contra 12",
   "duracao": "instantâneo",
@@ -31553,7 +31702,7 @@
   "acerto": "preso pelas mordidas dos cães",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige contrato com os cães ninja e algo com o cheiro do alvo.",
    "Os cães correm por baixo da terra, acham o alvo pelo faro e brotam do chão mordendo e segurando.",
@@ -31703,7 +31852,7 @@
   "acerto": "3d6 + bônus de Ninjutsu; preso e perde 1d6 no início de cada turno",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige o contrato com a donzela de ferro (selada num pergaminho).",
    "Um gato da sorte de ferro, gigante e aberto ao meio, sobe do chão sob o alvo e se fecha, com espinhos por dentro."
@@ -31935,7 +32084,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "4d6 + bônus de Ninjutsu; caído e preso sob o portão",
+  "acerto": "3d6 + bônus de Ninjutsu; caído e preso sob o portão",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 14",
   "duracao": "até sair",
@@ -31967,7 +32116,7 @@
   "acerto": "preso nas paredes de carne",
   "esquivou": "não pega a condição",
   "sair": "no fim de cada turno, Atletismo + Força contra 14, ou causar 15 de dano na parede",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Exige contrato com os sapos.",
    "O usuário invoca só o esôfago de um sapo gigante: paredes de carne viva cobrem a faixa e engolem quem está nela.",
@@ -32027,7 +32176,7 @@
   "acerto": "preso na câmara com o usuário; perde 2d6 no início de cada turno",
   "esquivou": "não sofre nada",
   "sair": "no fim de cada turno, Atletismo + Força contra 12",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige o contrato com a câmara (selada num pergaminho).",
    "Uma câmara de ferro surge em volta do usuário e do alvo; os espinhos e a pressão só ferem o alvo.",
@@ -32116,7 +32265,7 @@
   "acerto": "4d6 + bônus de Ninjutsu; engolido (preso) e envenenado",
   "esquivou": "não sofre nada",
   "sair": "preso: no fim de cada turno, Atletismo + Força contra 14; envenenado: Fortitude no fim de cada turno contra 14",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada)",
   "regras": [
    "Exige contrato com a salamandra gigante.",
    "A salamandra sai do chão debaixo do alvo e o engole, enchendo-o de gás venenoso.",
@@ -32178,7 +32327,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Arrancada: o usuário muda da faixa perto até corpo a corpo sem gastar Movimento.",
-   "O chute vai no joelho: o alvo fica lento mesmo se o dano for zerado ao Aparar."
+   "O chute vai no joelho: o alvo fica lento mesmo se o dano for zerado ao Aparar.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32353,7 +32503,8 @@
   "regras": [
    "Exige uma espada.",
    "Uma série de cortes encadeados que termina num golpe pesado e fundo.",
-   "A ferida atrapalha: o alvo fica lento mesmo se o dano for reduzido ao Aparar, a não ser que caia a zero."
+   "A ferida atrapalha: o alvo fica lento mesmo se o dano for reduzido ao Aparar, a não ser que caia a zero.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32382,7 +32533,8 @@
   "regras": [
    "Exige um par de nunchakus; estilo de luta que os gira com braços e pernas.",
    "Ataca sem tocar o alvo com o corpo: bom contra quem é venenoso, está em chamas ou gruda ao toque.",
-   "Dois bastões: se o alvo Aparar, o segundo ainda causa metade do dano que sobraria sem a redução."
+   "Dois bastões: se o alvo Aparar, o segundo ainda causa metade do dano que sobraria sem a redução.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32499,7 +32651,8 @@
   "regras": [
    "Exige uma espada.",
    "Dois cortes, um salto, e a aterrissagem faz uma placa de pedra saltar do chão sob o alvo, jogando-o para o alto.",
-   "A placa fica em pé como cobertura até o fim da cena."
+   "A placa fica em pé como cobertura até o fim da cena.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32528,7 +32681,8 @@
   "regras": [
    "Jutsu de trio: cada participante gasta a Ação, e os três chutam o mesmo alvo em sequência.",
    "Um só ataque, com vantagem e o melhor bônus de Taijutsu entre eles.",
-   "Precisa de pelo menos dois participantes; com dois, perde a vantagem."
+   "Precisa de pelo menos dois participantes; com dois, perde a vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 3,
@@ -32557,7 +32711,8 @@
   "regras": [
    "Exige uma espada.",
    "O usuário salta alto e cai sobre o alvo, cravando a lâmina e rasgando ao puxá-la.",
-   "Se o ataque passar a defesa por 5 ou mais, o rasgo deixa o alvo lento."
+   "Se o ataque passar a defesa por 5 ou mais, o rasgo deixa o alvo lento.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32582,7 +32737,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada), até 10 minutos",
+  "duracao": "enquanto mantiver (3 de chakra por rodada), até 10 minutos",
   "regras": [
    "Exige uma bola de cristal.",
    "O usuário vê o que a pessoa está fazendo agora, a qualquer distância; só vê, não ouve.",
@@ -32674,7 +32829,8 @@
   "regras": [
    "Dois dedos estocam os pontos de chakra: exige uma mão livre.",
    "Se o alvo foi aparado, o dano cai, mas o bloqueio do chakra só acontece se ainda sobrar dano.",
-   "Acertos seguidos no mesmo alvo se somam: cada um baixa em 2 o custo máximo que ele pode usar (mínimo 2) até o fim da cena se acertado três vezes."
+   "Acertos seguidos no mesmo alvo se somam: cada um baixa em 2 o custo máximo que ele pode usar (mínimo 2) até o fim da cena se acertado três vezes.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32703,7 +32859,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma rajada de socos furiosos: mesmo se o alvo Aparar, ele é jogado para perto.",
-   "Fúria: se o usuário estiver com metade da vida ou menos, o dano sobe para 3d6."
+   "Fúria: se o usuário estiver com metade da vida ou menos, o dano sobe para 3d6.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32726,7 +32883,7 @@
   "alvos": "todos numa faixa",
   "ataque": "Ninjutsu contra Reflexos (usa o maior bônus dos dois)",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu e cego até o fim do próximo turno dele",
+  "acerto": "1d6 + bônus de Ninjutsu e cego até o fim do próximo turno dele",
   "esquivou": "metade do dano e não fica cego",
   "sair": "—",
   "duracao": "instantâneo; o vapor fica 1 rodada",
@@ -32762,7 +32919,8 @@
   "regras": [
    "Exige um punhado de senbon.",
    "Os golpes vêm de todas as direções: quem Aparar reduz o dano só pela metade do seu bônus.",
-   "As agulhas ficam cravadas: o alvo continua lento até gastar uma ação bônus para arrancá-las."
+   "As agulhas ficam cravadas: o alvo continua lento até gastar uma ação bônus para arrancá-las.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32792,7 +32950,8 @@
   "regras": [
    "Exige dezenas de agulhas presas a fios finos.",
    "Os fios ficam esticados na faixa: no turno seguinte, com uma ação bônus, o usuário puxa as agulhas de novo contra um alvo que ainda esteja ali (Bukijutsu contra Reflexos, 1d6).",
-   "Se as agulhas tiverem sinos, o usuário pode usar o som como base para um genjutsu sonoro com vantagem no ataque."
+   "Se as agulhas tiverem sinos, o usuário pode usar o som como base para um genjutsu sonoro com vantagem no ataque.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32907,7 +33066,7 @@
   "acerto": "o alvo fica preso e imita os movimentos do usuário",
   "esquivou": "não fica preso",
   "sair": "Vontade contra a Resistência (12) no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O usuário infunde chakra na sombra do alvo e a achata contra o chão, como um sapo esmagado.",
    "Preso, o alvo repete os gestos do usuário: se o usuário anda, ele anda; se o usuário ataca o ar, ele também.",
@@ -33061,7 +33220,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Investida: o salto leva o usuário de perto até o alvo sem gastar o Movimento.",
-   "O usuário passa por cima e cai do outro lado: no fim, ele está corpo a corpo com o alvo, mas o alvo não pode usar a Reação para Aparar com arma longa."
+   "O usuário passa por cima e cai do outro lado: no fim, ele está corpo a corpo com o alvo, mas o alvo não pode usar a Reação para Aparar com arma longa.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -33178,7 +33338,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige uma espada grande de duas mãos.",
-   "Chute, cortes laterais, outro chute e uma estocada final: se o alvo Aparar, ele ainda é empurrado para perto."
+   "Chute, cortes laterais, outro chute e uma estocada final: se o alvo Aparar, ele ainda é empurrado para perto.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -33263,7 +33424,7 @@
   "acerto": "o alvo fica preso dentro da jaula",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (12) no fim de cada turno, com desvantagem",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige a Transformação: Bastão Adamantino ativa; o bastão se multiplica em barras que formam uma jaula.",
    "As barras não quebram com dano: só se sai pela força, por espaço-tempo ou se o usuário soltar.",
@@ -33296,7 +33457,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige o Bastão Adamantino na mão: o usuário salta, golpeia duas vezes e o bastão cresce sobre a cabeça do alvo no último golpe.",
-   "Se o alvo Aparar, ainda sofre o dano reduzido, mas não fica atordoado."
+   "Se o alvo Aparar, ainda sofre o dano reduzido, mas não fica atordoado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33386,7 +33548,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige o Bastão Adamantino na mão.",
-   "Um chute no estômago e o bastão se estica de repente: alcança um alvo na faixa perto como se fosse corpo a corpo."
+   "Um chute no estômago e o bastão se estica de repente: alcança um alvo na faixa perto como se fosse corpo a corpo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33444,7 +33607,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Cooperação de três: cada um arremessa uma fūma shuriken no mesmo turno.",
-   "Se o alvo Aparar, só reduz o dano de uma das três: o dano cai pela metade do bônus dele."
+   "Se o alvo Aparar, só reduz o dano de uma das três: o dano cai pela metade do bônus dele.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 3,
@@ -33560,7 +33724,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Quem usa é uma criatura invocada de contrato macaco; ela vira um bastão para o invocador.",
    "O bastão não quebra e o portador o usa como arma pesada: +1d6 no dano de Bukijutsu.",
@@ -33591,7 +33755,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem procurar testa Percepção com desvantagem contra o Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada), até 10 minutos",
+  "duracao": "enquanto mantiver (3 de chakra por rodada), até 10 minutos",
   "regras": [
    "O usuário fica invisível: ataques contra ele têm desvantagem e os dele têm vantagem.",
    "Cheiro e som continuam: cães ninja e quem ouvir de perto não sofrem a desvantagem.",
@@ -33716,7 +33880,8 @@
   "regras": [
    "Usa as regras das Presas Cruzadas.",
    "As lâminas estão ligadas por corrente: ao cruzar o alvo, a corrente se enrola nele.",
-   "Enquanto o alvo está preso, os dois usuários ficam segurando a corrente e não usam as mãos para outra coisa."
+   "Enquanto o alvo está preso, os dois usuários ficam segurando a corrente e não usam as mãos para outra coisa.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33745,7 +33910,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Cooperação: os dois atacam o mesmo alvo por lados opostos, no mesmo turno.",
-   "Vindo de dois lados ao mesmo tempo, o golpe não pode ser Aparado."
+   "Vindo de dois lados ao mesmo tempo, o golpe não pode ser Aparado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33774,7 +33940,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Cooperação: os dois se põem um de cada lado do alvo e golpeiam juntos, no mesmo turno.",
-   "Preso entre os dois, o alvo não pode Aparar."
+   "Preso entre os dois, o alvo não pode Aparar.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -34068,7 +34235,8 @@
   "regras": [
    "O bastão sai do pergaminho e se divide em três partes ligadas por corrente.",
    "Depois do golpe, o bastão gira em guarda: até o próximo turno, ataques corpo a corpo contra o usuário têm desvantagem.",
-   "A corrente dobra o alcance: o usuário pode atacar quem está na faixa perto, mas sem a guarda."
+   "A corrente dobra o alcance: o usuário pode atacar quem está na faixa perto, mas sem a guarda.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34127,7 +34295,8 @@
   "regras": [
    "O usuário salta e gira no ar, espalhando armas em todas as direções.",
    "Exige armas de arremesso suficientes (um pergaminho ou bolsa cheia).",
-   "Como gira no ar, até o próximo turno o usuário não pode ser alvo de investidas corpo a corpo."
+   "Como gira no ar, até o próximo turno o usuário não pode ser alvo de investidas corpo a corpo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34186,7 +34355,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma bola explosiva gigante sai de um pergaminho e é chutada até os inimigos.",
-   "Ela rola antes de explodir: o usuário pode atrasar a explosão até o começo do próximo turno dele, e quem estiver na faixa nesse momento é atacado."
+   "Ela rola antes de explodir: o usuário pode atrasar a explosão até o começo do próximo turno dele, e quem estiver na faixa nesse momento é atacado.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34215,7 +34385,8 @@
   "duracao": "até sair ou o usuário soltar",
   "regras": [
    "Uma corrente com pesos nas pontas sai do pergaminho e se enrola no alvo.",
-   "Enquanto o alvo está preso, o usuário segura a corrente: com o Movimento, pode puxá-lo para corpo a corpo."
+   "Enquanto o alvo está preso, o usuário segura a corrente: com o Movimento, pode puxá-lo para corpo a corpo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34244,7 +34415,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Armas ligadas por fios se empilham no ar e o usuário as chuta como uma só lança.",
-   "Os fios trazem as armas de volta: o usuário pode repetir o ataque no próximo turno sem novo pergaminho."
+   "Os fios trazem as armas de volta: o usuário pode repetir o ataque no próximo turno sem novo pergaminho.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34273,7 +34445,8 @@
   "duracao": "instantâneo; as esferas giram até o próximo turno",
   "regras": [
    "O usuário gira um pergaminho em volta de si e bolas cravejadas saem rodando.",
-   "Até o próximo turno do usuário, quem o atacar corpo a corpo sofre 1d6."
+   "Até o próximo turno do usuário, quem o atacar corpo a corpo sofre 1d6.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34302,7 +34475,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Várias esferas saem do pergaminho e explodem ao tocar.",
-   "Não podem ser Aparadas: bloquear com arma faz explodir do mesmo jeito."
+   "Não podem ser Aparadas: bloquear com arma faz explodir do mesmo jeito.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34331,7 +34505,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Dois pergaminhos abertos no chão, sob o alvo, disparam armas para cima.",
-   "Os pergaminhos precisam ser jogados no chão antes, com uma ação bônus: no turno seguinte, o alvo que ainda estiver sobre eles tem desvantagem na Esquiva."
+   "Os pergaminhos precisam ser jogados no chão antes, com uma ação bônus: no turno seguinte, o alvo que ainda estiver sobre eles tem desvantagem na Esquiva.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34361,7 +34536,8 @@
   "regras": [
    "Cinco bolas cravejadas prendem o alvo no lugar e a bola gigante presa por fios desaba por cima.",
    "Pesada demais para Aparar: só se evita esquivando.",
-   "Se o alvo já estava caído ou lento, a Esquiva tem desvantagem."
+   "Se o alvo já estava caído ou lento, a Esquiva tem desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34390,7 +34566,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O pergaminho, girado em círculo, vira um martelo de corrente com uma bola enorme na ponta.",
-   "Pesado demais para Aparar; alcança a faixa perto pela corrente."
+   "Pesado demais para Aparar; alcança a faixa perto pela corrente.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34419,7 +34596,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Usa as regras dos Dragões Gêmeos, mas atinge toda a faixa.",
-   "As armas estão presas a correntes: quem é atingido fica enroscado e lento."
+   "As armas estão presas a correntes: quem é atingido fica enroscado e lento.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34448,7 +34626,8 @@
   "duracao": "instantâneo",
   "regras": [
    "O pergaminho é jogado e aberto no alto, sobre os inimigos, e faz chover kunai.",
-   "As kunai cobrem o chão da faixa: quem corre por ela até o fim da cena gasta o Movimento inteiro para sair."
+   "As kunai cobrem o chão da faixa: quem corre por ela até o fim da cena gasta o Movimento inteiro para sair.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34477,7 +34656,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Dois pergaminhos presos por fios aos dedos despejam kunai sem parar.",
-   "Se o alvo Aparar, o fluxo continua: ele reduz o dano só pela metade do bônus."
+   "Se o alvo Aparar, o fluxo continua: ele reduz o dano só pela metade do bônus.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34506,7 +34686,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma série de golpes de tonfa e, no meio, um bastão tirado de um pergaminho jogado ao ar.",
-   "A troca de arma surpreende: quem Aparar só reduz o dano pela metade do bônus."
+   "A troca de arma surpreende: quem Aparar só reduz o dano pela metade do bônus.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34536,7 +34717,8 @@
   "regras": [
    "Esferas são espalhadas pela faixa e explodem depois, disparando agulhas.",
    "A explosão acontece no começo do próximo turno do usuário e pega quem estiver na faixa nesse momento.",
-   "Quem vê as esferas pode sair da faixa antes; quem não percebeu (Percepção contra o Bukijutsu do usuário) tem desvantagem na Esquiva."
+   "Quem vê as esferas pode sair da faixa antes; quem não percebeu (Percepção contra o Bukijutsu do usuário) tem desvantagem na Esquiva.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34565,7 +34747,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Armas presas por fios aos dedos fluem contra o alvo numa corrente só.",
-   "O usuário guia o fluxo: se o alvo Esquivar, com a Reação o usuário refaz o ataque contra ele com 2d6."
+   "O usuário guia o fluxo: se o alvo Esquivar, com a Reação o usuário refaz o ataque contra ele com 2d6.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34594,7 +34777,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Num mortal para trás, o usuário abre o pergaminho no ar e despeja lâminas de todo tipo.",
-   "O mortal conta como Movimento: o usuário termina uma faixa mais longe do alvo."
+   "O mortal conta como Movimento: o usuário termina uma faixa mais longe do alvo.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34682,7 +34866,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige as pinças do Kuchiyose: Shiomaneki.",
-   "Investida: o usuário corre da faixa perto até o alvo sem gastar o Movimento, com a pinça aberta mirando a cabeça."
+   "Investida: o usuário corre da faixa perto até o alvo sem gastar o Movimento, com a pinça aberta mirando a cabeça.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34741,7 +34926,8 @@
   "duracao": "instantâneo; a guarda dura até o próximo turno",
   "regras": [
    "Uma maça de duas pontas, do tamanho de uma pessoa, sai do pergaminho.",
-   "Girando a maça, o usuário rebate projéteis: até o próximo turno, projéteis e arremessos contra ele têm desvantagem."
+   "Girando a maça, o usuário rebate projéteis: até o próximo turno, projéteis e arremessos contra ele têm desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34771,7 +34957,8 @@
   "regras": [
    "Dois pergaminhos sobem em espiral e o usuário, entre eles, saca e lança dezenas de armas com precisão.",
    "As armas estão presas a fios: se o alvo Esquivar, com a Reação o usuário puxa as armas de volta e ataca de novo com 1d6.",
-   "Exige os dois pergaminhos de armas."
+   "Exige os dois pergaminhos de armas.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34801,7 +34988,8 @@
   "regras": [
    "Usa as regras dos Dragões Gêmeos, mas atinge toda a faixa.",
    "As armas vêm escondidas dentro de um dragão de fumaça: a vantagem vem de não se verem as armas.",
-   "Sensores e quem estiver com a visão protegida ignoram a vantagem."
+   "Sensores e quem estiver com a visão protegida ignoram a vantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34830,7 +35018,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Golpes de tonfa, depois o bastão de três partes joga o alvo para cima e o acerta na queda.",
-   "Se o alvo já estava caído ou lento, o dano sobe para 3d6."
+   "Se o alvo já estava caído ou lento, o dano sobe para 3d6.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -35156,7 +35345,8 @@
   "regras": [
    "Gasta uma etiqueta explosiva: o tapa a cola no rosto do alvo e o arremessa.",
    "A etiqueta explode quando ele cai, já longe do usuário; o dano já conta a explosão.",
-   "Se o alvo Aparar, a etiqueta não gruda e o dano é só do tapa (1d6 + bônus)."
+   "Se o alvo Aparar, a etiqueta não gruda e o dano é só do tapa (1d6 + bônus).",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -35360,12 +35550,13 @@
   "acerto": "4d6 + bônus de Ninjutsu",
   "esquivou": "não sofre nada",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada), até 3 rodadas",
+  "duracao": "enquanto mantiver (4 de chakra por rodada), até 3 rodadas",
   "regras": [
    "Surge um clone gigante feito de água fervente e óleo, com a forma do usuário.",
    "O clone age no turno do usuário: com a Ação dele (não a do usuário) ataca um alvo a até perto.",
    "Frágil por fora: qualquer acerto o desfaz, mas ao se desfazer ele explode em vapor e todos corpo a corpo com ele sofrem 2d6 (Esquivar: metade).",
-   "Água ou vento de rank A ou maior apagam o clone sem a explosão."
+   "Água ou vento de rank A ou maior apagam o clone sem a explosão.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -35481,7 +35672,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada para todos)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada para todos)",
   "regras": [
    "Precisa de água no ambiente (rio, lago, chuva, poça grande) na faixa do usuário ou perto.",
    "Quantos: até o bônus de Ninjutsu em clones sólidos, idênticos ao usuário.",
@@ -35489,7 +35680,8 @@
    "Força reduzida: os clones usam os dados do usuário um passo abaixo e causam metade do dano.",
    "Agem no turno do usuário, com Ação e Movimento próprios; usam os jutsus de Suiton do usuário pagando com o chakra dele.",
    "Frágeis: qualquer acerto desfaz o clone em água. Ele pode Esquivar, não Aparar.",
-   "Diferente do Clone das Sombras, nada volta ao usuário quando o clone se desfaz."
+   "Diferente do Clone das Sombras, nada volta ao usuário quando o clone se desfaz.",
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -35515,7 +35707,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário espalha um fio de água pelo chão até a faixa longe.",
    "Sente tudo o que toca ou pisa na água: posição, peso aproximado e movimento, mesmo de quem está invisível ou escondido.",
@@ -35632,7 +35824,7 @@
   "acerto": "preso numa esfera de água, sem fazer selos",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (12) no fim de cada turno",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Usa as regras da Prisão de Água, mas sem precisar da mão do usuário na esfera.",
    "Uma bolha grande se divide em prisões menores quando os alvos chegam perto.",
@@ -35662,7 +35854,7 @@
   "acerto": "preso numa esfera de água: não faz selos nem se move",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (10) no fim de cada turno, com desvantagem",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "A água vem do ambiente ou é cuspida pelo usuário.",
    "O usuário precisa manter a mão dentro da esfera: não se move nem usa aquela mão enquanto a prisão dura.",
@@ -36018,7 +36210,7 @@
   "acerto": "preso dentro da esfera gigante: não faz selos e perde 2 de chakra por rodada",
   "esquivou": "metade da duração; sai da esfera no fim do próprio turno",
   "sair": "Atletismo + Força contra a Resistência (16) no fim de cada turno, com desvantagem",
-  "duracao": "enquanto mantiver (2 de chakra por rodada)",
+  "duracao": "enquanto mantiver (5 de chakra por rodada)",
   "regras": [
    "Exige uma grande massa de água no campo, como a da Grande Onda Explosiva.",
    "A água vira uma prisão gigante; o usuário fica dentro e nada livre, com Movimento dobrado.",
@@ -36402,7 +36594,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem procurar testa Percepção contra o Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Uma garoa fina cobre a faixa; o usuário e os aliados nela ficam escondidos.",
    "Ataques contra quem está escondido na garoa têm desvantagem; atacar de dentro revela só quem atacou.",
@@ -36432,7 +36624,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem procurar testa Percepção com desvantagem contra o Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Exige chuva; pagando +2, o usuário a chama sobre a faixa onde está.",
    "O usuário se mistura à chuva e pode chegar corpo a corpo de um inimigo sem ser visto.",
@@ -36462,7 +36654,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "quem procurar testa Percepção contra o Ninjutsu do usuário",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "O usuário se funde a qualquer água, mesmo uma poça rasa, e some.",
    "Com o Movimento, passa de uma água a outra dentro da faixa perto.",
@@ -36640,7 +36832,7 @@
   "acerto": "3d6 + bônus de Ninjutsu",
   "esquivou": "metade do dano",
   "sair": "—",
-  "duracao": "enquanto mantiver (2 de chakra por rodada), até 3 rodadas",
+  "duracao": "enquanto mantiver (4 de chakra por rodada), até 3 rodadas",
   "regras": [
    "Uma água-viva gigante de água surge e serve de montaria ao usuário.",
    "Ao surgir, e em cada turno seguinte com a ação bônus do usuário, ela chicoteia uma faixa à escolha dele.",
@@ -36812,7 +37004,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu e preso dentro da serpente até o fim do próximo turno",
+  "acerto": "2d6 + bônus de Ninjutsu e preso dentro da serpente até o fim do próximo turno",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra a Resistência (12) no fim do turno",
   "duracao": "instantâneo",
@@ -37078,7 +37270,7 @@
   "acerto": "preso, envolto pela gelatina",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (12) no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Uma substância gelatinosa e resistente escorre até o alvo e muda de forma para envolvê-lo.",
    "Golpes físicos contra a gelatina não a quebram; fogo ou Raiton de rank B ou maior a desfaz.",
@@ -37196,7 +37388,7 @@
   "acerto": "preso pelos tentáculos",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (10) no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Tentáculos de água saem das costas do usuário e se torcem em volta do alvo.",
    "Com a ação bônus, o usuário aperta: o preso sofre 1d6.",
@@ -38434,7 +38626,7 @@
   "acerto": "preso pelos fios",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (10) no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Fios finos de água saem das palmas e se espalham como teia.",
    "Enquanto o alvo está preso, o usuário sente pelos fios cada movimento dele: o alvo não consegue se esconder nem usar Kawarimi sem o usuário saber."
@@ -38460,7 +38652,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu e preso pelos espinhos até o fim do próximo turno",
+  "acerto": "1d6 + bônus de Ninjutsu e preso pelos espinhos até o fim do próximo turno",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra a Resistência (10) no fim do turno",
   "duracao": "instantâneo",
@@ -38940,7 +39132,8 @@
   "regras": [
    "Exige uma montaria e um machado.",
    "Montado, o usuário salta do lombo do animal e corta de cima: alcança um alvo na faixa perto sem gastar o Movimento.",
-   "Vindo do alto, se o alvo Aparar, a redução do dano cai pela metade."
+   "Vindo do alto, se o alvo Aparar, a redução do dano cai pela metade.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -38970,7 +39163,8 @@
   "regras": [
    "Exige um machado grande.",
    "O machado gira, corta na ida e na volta e retorna à mão do usuário no mesmo turno.",
-   "Na ida e na volta pode atingir dois alvos diferentes na mesma faixa."
+   "Na ida e na volta pode atingir dois alvos diferentes na mesma faixa.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39080,7 +39274,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu; preso no tornado e depois caído",
+  "acerto": "1d6 + bônus de Ninjutsu; preso no tornado e depois caído",
   "esquivou": "não sofre nada",
   "sair": "—",
   "duracao": "instantâneo",
@@ -39139,7 +39333,7 @@
   "alvos": "1 alvo",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "3d6 + bônus de Ninjutsu e preso entre os tornados até o fim do próximo turno",
+  "acerto": "2d6 + bônus de Ninjutsu e preso entre os tornados até o fim do próximo turno",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra a Resistência (12) no fim do turno",
   "duracao": "instantâneo",
@@ -39205,7 +39399,8 @@
   "regras": [
    "Exige um tantō.",
    "Uma série de cortes rápidos fechada por um corte de cima para baixo.",
-   "Se o alvo Aparar, o corte final ainda pega: sofre 1d6 mesmo aparando."
+   "Se o alvo Aparar, o corte final ainda pega: sofre 1d6 mesmo aparando.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39235,7 +39430,8 @@
   "regras": [
    "Golpe de serpentes invocadas gigantes (ou de quem as monta).",
    "A serpente rasteja até os alvos, mergulha e passa através deles: termina do outro lado da faixa.",
-   "Pode mergulhar no chão e voltar à tona: até o próximo turno, ataques contra ela têm desvantagem."
+   "Pode mergulhar no chão e voltar à tona: até o próximo turno, ataques contra ela têm desvantagem.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39320,7 +39516,7 @@
   "acerto": "2d6 + bônus de Ninjutsu e preso pelo cabelo",
   "esquivou": "não sofre nada",
   "sair": "Atletismo + Força contra a Resistência (12) no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "O chakra acelera o crescimento do cabelo, que o usuário controla como cordas e agulhas.",
    "Escudo: em vez de atacar, o cabelo envolve o usuário; como Reação, reduz o dano de um ataque em 2d6.",
@@ -39495,7 +39691,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (2 de chakra por rodada)",
   "regras": [
    "Correntes de ar saindo das palmas sustentam o usuário no ar.",
    "Ele plana, sobe e muda de direção à vontade: cruza abismos e água e ignora terreno difícil.",
@@ -39727,7 +39923,7 @@
   "alvos": "todos numa faixa, perto ou longe",
   "ataque": "Ninjutsu contra Reflexos",
   "evita": "Esquivar",
-  "acerto": "2d6 + bônus de Ninjutsu e cego até o fim do próximo turno",
+  "acerto": "1d6 + bônus de Ninjutsu e cego até o fim do próximo turno",
   "esquivou": "metade do dano e não fica cego",
   "sair": "—",
   "duracao": "instantâneo",
@@ -40173,7 +40369,7 @@
   "acerto": "preso e cego dentro do domo",
   "esquivou": "sai do domo antes de fechar",
   "sair": "Atletismo + Força contra a Resistência (12) no fim de cada turno, ou fogo de rank B ou maior",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Papéis escuros sem fim cercam a faixa e fecham um domo.",
    "Quem está dentro não vê nem é visto de fora; o usuário sente pelo vento onde cada um está.",
@@ -40291,7 +40487,7 @@
   "acerto": "preso e cego dentro do domo de areia",
   "esquivou": "—",
   "sair": "Kai (Controle de Chakra + bônus de Espírito contra 12), ou Atletismo + Força contra 12 no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Uma tempestade de areia em forma de domo cerca o alvo e o impede de fugir.",
    "Mistura ninjutsu e genjutsu: dentro, o alvo vê ilusões; por isso se resiste com Vontade e pode-se sair com Kai.",
@@ -40730,7 +40926,7 @@
   "acerto": "preso nas teias",
   "esquivou": "não fica preso",
   "sair": "Atletismo + Força contra a Resistência (12) no fim de cada turno",
-  "duracao": "enquanto mantiver (1 de chakra por rodada)",
+  "duracao": "enquanto mantiver (3 de chakra por rodada)",
   "regras": [
    "Exige contrato com aranhas; o usuário chama aranhas de vento que tecem fios no ar.",
    "Com a ação bônus, as aranhas disparam teia de novo ou tecem uma faixa: quem entra nela testa Reflexos ou fica preso.",
@@ -40912,7 +41108,8 @@
   "regras": [
    "Exige lâminas curtas (facas de punho ou similares).",
    "Dois cortes cruzados no peito e um terceiro para cima jogam o alvo no ar.",
-   "Com chakra de vento nas lâminas (como a Lâmina de Vácuo), o dano sobe +1d6."
+   "Com chakra de vento nas lâminas (como a Lâmina de Vácuo), o dano sobe +1d6.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -40942,7 +41139,8 @@
   "regras": [
    "Exige lâminas de punho.",
    "Socos e cortes alternados, fechados por um gancho que ergue o alvo.",
-   "Se o alvo Aparar, o gancho ainda o desequilibra: ele perde a Reação até o próximo turno dele."
+   "Se o alvo Aparar, o gancho ainda o desequilibra: ele perde a Reação até o próximo turno dele.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -41121,7 +41319,8 @@
   "regras": [
    "Um soco joga o alvo de lado; o usuário pede desculpas e o abraça com força de quebrar costas.",
    "O abraço é uma pegada: não pode ser Aparado.",
-   "Se o soco inicial for aparado, o abraço vem mesmo assim."
+   "Se o soco inicial for aparado, o abraço vem mesmo assim.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -41150,7 +41349,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Um chute joga o alvo para o alto, outro o acerta no rosto e uma voadora o crava no chão.",
-   "No ar, o alvo só pode Aparar o primeiro chute: se aparar, ainda sofre 1d6 dos seguintes."
+   "No ar, o alvo só pode Aparar o primeiro chute: se aparar, ainda sofre 1d6 dos seguintes.",
+   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
