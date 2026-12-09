@@ -31,10 +31,10 @@ Este livro não traz um jutsu para cada jeito de usar outro jutsu. Quem sabe o R
 
 | Manobra | Como se monta |
 |---|---|
-| Execução dupla (dois Rasengan, dois Chidori) | O mesmo jutsu duas vezes: Complexidade +1, custo dobrado, os dados se dividem entre os dois ataques (arredonda para cima) e cada ataque tem o próprio teste. |
+| Execução dupla (dois Rasengan, dois Chidori) | O mesmo jutsu duas vezes: Complexidade +1, custo dobrado, os dados se dividem entre os dois ataques (arredonda para baixo, nunca cria dano), o bônus de disciplina entra uma vez só, no primeiro ataque, e cada ataque tem o próprio teste. |
 | Ataque com clones (combo, chute, arremesso, queda) | O principal é o golpe do ninja. Cada clone que age soma +1d6, no máximo 3 clones por manobra, e cada um conta como complemento. Dois contra um no corpo a corpo já dá vantagem. |
 | Jutsu com ajuda de um clone | Um complemento só: o clone prende, distrai ou abre a guarda (condição leve). |
-| Tamanho (Rasengan gigante) | Complexidade +1, +2 de chakra por passo de dano, até o teto do rank. |
+| Tamanho (Rasengan gigante) | Complexidade +1, +2 de chakra por passo. Um passo soma 1 dado de dano do mesmo tipo (nunca troca d6 por d8), até o teto do rank. |
 | Cooperação com um parceiro | Cada um usa o próprio jutsu. A dificuldade cai 3 e o custo é de cada um. |
 | Jutsu em queda, no ar ou contra alvo caído | O Mestre dá vantagem ou +1d6; não custa complemento, é só cenário. |
 

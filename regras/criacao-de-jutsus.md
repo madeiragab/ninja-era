@@ -49,7 +49,7 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 |---|---|---|
 | Fogo | Em chamas: 1d4 no começo do turno do alvo, até gastar uma Ação para apagar | Vence Vento |
 | Água | Molhado: ataques de Raio contra o alvo têm vantagem; empurra uma faixa quando é onda | A água vem do ambiente ou do usuário (se vier só do usuário, +1 PP) |
-| Vento | Empurra uma faixa e pode derrubar (caído) | Vence Raio |
+| Vento | Empurra uma faixa; derrubar (caído) custa 1 PP | Vence Raio |
 | Raio | Perfurante: ignora a redução de dano de armadura e escudo comuns | Vence Terra |
 | Terra | Sólido: cria cobertura ou terreno difícil com o golpe | Vence Água |
 | Yin | Afeta mente e espírito: pode mirar Vontade | Base do genjutsu |
@@ -62,7 +62,7 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Extra | PP |
 |---|---|
 | Área: todos numa faixa | +1 |
-| Área: duas faixas vizinhas | +2 |
+| Área: duas faixas vizinhas (o dobro do alcance de uma faixa) | +2 |
 | Área: em volta do usuário (corpo a corpo e perto) | +1 |
 | Área: o campo todo | +3 |
 | Vários alvos (até 3) | +1 |
@@ -104,7 +104,7 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 Complexidade = valor do rank (tabela 1)
 +1 se tiver elemento · +1 por elemento a mais (Fusão) · −1 se depender de outro jutsu.
 
-Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 16. Acima disso, o que passa de 16 se paga com ajuda: cada colega que sabe um dos elementos, cada jutsu parecido estudado no interlúdio ou cada fonte de pesquisa na campanha reduz a dificuldade em 3.
+Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 16, calculado antes dos descontos. Depois disso, cada colega que sabe um dos elementos, cada jutsu parecido estudado no interlúdio ou cada fonte de pesquisa na campanha reduz a dificuldade em 3, até o mínimo de 5.
 
 | Etapa | Quando | Teste |
 |---|---|---|
@@ -115,7 +115,7 @@ Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 16
 | 5. Prova | sempre | a disciplina do jutsu, gastando o chakra do jutsu, num alvo de treino |
 
 - Ritmo: duas etapas por interlúdio. Grau 3 ou mais: três. O Mestre pode juntar etapas numa cena.
-- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre). Cada jutsu aceita no máximo 1 Faísca.
+- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre). Cada jutsu aceita no máximo 1 Faísca, e o custo de chakra nunca cai abaixo de 1.
 - Falhou: perde o interlúdio e sofre o preço da etapa (Natureza: dano do elemento, 1d4 por rank; Forma: chakra gasto sem resultado; Prova: chakra gasto).
 - Falhou duas vezes seguidas na mesma etapa: a etapa não passa. O jogador recomeça no interlúdio seguinte e precisa mudar algo (uma Limitação que devolve PP, menos Complexidade ou ajuda de outro ninja). Falhar nunca conclui a etapa.
 - Tirou 1: culatra. O preço dobra e a etapa tem de ser refeita.
