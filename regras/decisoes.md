@@ -220,3 +220,4 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 - Criação de jutsus elementais (orçamento em PP, etapas com teste, Complexidade, dependência de outro jutsu, usos incomuns): regras/criacao-de-jutsus.md. Aprovado.
 - Jutsu só tem ficha própria se muda natureza, forma ou funcionamento. Variações de execução (com clones, em queda, em dupla, tamanho) são manobras: combinar dois jutsus, execução dupla, clones agem sozinhos, tamanho com +2 de chakra por passo. Proposta, no capítulo Manobras do Livro II.
 - Dano de ataque limitado a 1d6 por PP menos a forma: A 4d6, nunca 5d6.
+- Manobras refeitas (regras/manobras.md): combinação improvisada de coisas que o ninja já sabe, com Complexidade, teste, ajuda de aliados, teto de PP e manobra de assinatura. Criação de jutsus (regras/criacao-de-jutsus.md) e Manobras entram no Livro II como capítulos; o livro é gerado por regras/livro2.py a partir dos dois .md.

@@ -71,6 +71,7 @@ capa=f'''
   <ol>
     <li><a href="#ler"><span>序</span>Como ler um jutsu</a></li>
     <li><a href="#manobras"><span>技</span>Manobras: combinar o que você já sabe</a></li>
+    <li><a href="#criar"><span>創</span>Criar o seu próprio jutsu</a></li>
     {chr(10).join("    "+x for x in sumario).strip()}
   </ol>
 </section>
@@ -89,6 +90,36 @@ capa=f'''
   <div class="nota"><b>Acima do rank:</b> um jutsu acima do rank natural do seu Grau pode ser aprendido e usado, com custo maior e risco (Manual, capítulo nove).</div>
 </section>
 '''
-import os
-MAN=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'man.html'),encoding='utf-8').read()
+import os,re
+HERE=os.path.dirname(os.path.abspath(__file__))
+def md2html(md,sid,kanji,sub):
+    L=md.split(chr(10));out=[];i=0;title=''
+    def inl(s): return html.escape(s)
+    while i<len(L):
+        l=L[i]
+        if l.startswith('# '):
+            title=l[2:].strip();out.append(f'  <div class="cab"><span class="hanko" lang="ja">{kanji}</span><div><h2>{inl(title)}</h2><p>{inl(sub)}</p></div></div>')
+        elif l.startswith('## '): out.append(f'  <h3>{inl(re.sub(r"^\d+\.\s*","",l[3:].strip()))}</h3>')
+        elif l.startswith('### '): out.append(f'  <p><b>{inl(l[4:].strip())}</b></p>')
+        elif l.startswith('|'):
+            rows=[]
+            while i<len(L) and L[i].startswith('|'):
+                if not re.match(r'^[|:\-\s]+$',L[i]): rows.append([c.strip() for c in L[i].strip().strip('|').split('|')])
+                i+=1
+            i-=1
+            th=''.join(f'<th>{inl(c)}</th>' for c in rows[0]); tr=''.join('<tr>'+''.join(f'<td>{inl(c)}</td>' for c in r)+'</tr>' for r in rows[1:])
+            out.append(f'  <div class="tabela"><table><tr>{th}</tr>{tr}</table></div>')
+        elif l.startswith('- '):
+            its=[]
+            while i<len(L) and L[i].startswith('- '): its.append(L[i][2:].strip());i+=1
+            i-=1
+            out.append('  <ul class="lista">'+''.join(f'<li>{inl(x)}</li>' for x in its)+'</ul>')
+        elif l.strip(): out.append(f'  <p>{inl(l.strip())}</p>')
+        i+=1
+    return f'<section class="pagina" id="{sid}">'+chr(10)+chr(10).join(out)+chr(10)+'</section>'
+def lemd(n): return open(os.path.join(HERE,n),encoding='utf-8').read()
+cri=lemd('criacao-de-jutsus.md').split('## 10.')[0]
+cri=re.sub(r'Escopo:.*?(?=Princípio)','Escopo: habilidades dos cinco elementos e de Yin/Yang. Invocação, kekkei genkai, dōjutsu e Modo Sábio ficam de fora.'+chr(10)+chr(10),cri,flags=re.S)
+cri=cri.replace('# Criação de jutsus elementais (aprovado)','# Criar o seu próprio jutsu')
+MAN=md2html(lemd('manobras.md'),'manobras','技','Combinar o que você já sabe')+chr(10)+chr(10)+md2html(cri,'criar','創','Elementos, etapas e usos incomuns')
 open(dest,'w',encoding='utf-8').write(head+capa+'\n'+MAN+'\n'+'\n\n'.join(secs)+'\n'+script)
