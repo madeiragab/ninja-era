@@ -197,3 +197,11 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 ## Em aberto
 - Presença (carisma) como terceiro atributo de mente.
 - Como se sobe de patente.
+
+## Água, Controle e jutsus acima do rank
+- Água: quem domina anda sobre ela. Fora de combate 1 de chakra por hora; em combate sem custo.
+- Chakra chega a 0 na água: afunda na hora. Nadando: metade do movimento, sem selos, arremesso com desvantagem, Atletismo dif. 8 por rodada (falhou: 1d4 de vida). Voltar para cima: ação bônus, precisa de 1+ de chakra.
+- Marca de Controle em cada jutsu: nenhuma (só selos/forma: Academia, Kage Bunshin), Árvore (molda chakra direto: Shunshin, chakra na lâmina, bisturi, cura básica), Água (mantém chakra fluindo ou custa 5+: Invocação, cura avançada, grandes elementais). Sem o treino, não aprende.
+- Rank natural por Grau: 1 = E e D, 2 = C, 3 = B, 4 = A, 5 = S. Qualquer um tenta até A; S só a partir do Grau 4.
+- Distância = ranks acima do natural. Aprender: +3 sucessos e +2 de dificuldade por distância, uma tentativa por interlúdio, falha = 1d4 de vida por distância.
+- Usar acima do rank: +2 de chakra por distância e teste de Controle de Chakra dif. 8 + 2 por distância. Falhou: chakra gasto, sem jutsu. Tirou 1: sai pela culatra. Penalidade some ao chegar no Grau do rank.
