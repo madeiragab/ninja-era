@@ -289,7 +289,7 @@
    "Exige uma arma grande de haste ou foice.",
    "Vários golpes terminam num corte de cima após um salto.",
    "Contra um alvo caído ou preso, o dano sobe um passo (2d8).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -434,7 +434,7 @@
    "Estilo de luta de força bruta: golpes largos que derrubam defesas.",
    "Quem apara um golpe deste estilo reduz o dano só pela metade do seu bônus.",
    "Base do estilo: Cabeçada da Montanha e Fúria Bruta só podem ser aprendidas por quem conhece este.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -464,7 +464,7 @@
    "Usa as regras do Punho Arhat.",
    "Dois socos abrem a guarda e uma cabeçada de baixo para cima lança o alvo.",
    "Se o alvo aparar, não fica atordoado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -494,7 +494,7 @@
    "Usa as regras do Punho Arhat.",
    "Cotovelada, agarrão, arrasto pelo chão e arremesso.",
    "Se o alvo for arremessado contra outra pessoa, ela também faz Esquivar ou leva 1d6 e fica caída.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -613,7 +613,7 @@
    "Exige um tantō curto ou lâmina de assassino.",
    "Contra um alvo que não notou o usuário, o ataque tem vantagem e o dano sobe um passo (2d8).",
    "Cortes silenciosos: não fazem barulho que alerte quem está longe.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -759,7 +759,7 @@
    "Exige senbon.",
    "Chutes, socos e cortes jogam o alvo ao alto; o usuário salta acima e arremessa agulhas.",
    "Depois do ataque o usuário pode ficar na faixa perto do alvo, sem gastar Movimento.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -1169,7 +1169,7 @@
    "Exige uma espada.",
    "O usuário salta, corta várias vezes e termina com um giro que joga o alvo ao chão.",
    "O salto passa por cima de obstáculos baixos: ignora cobertura do alvo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -1229,7 +1229,7 @@
    "Exige luvas ou braçadeiras com lâminas retráteis.",
    "O dano sobe um passo para cada 2 usuários além do primeiro (3 usuários = 1d8, 5 = 1d10).",
    "A coluna se move junto: os usuários gastam o Movimento juntos e só podem mudar uma faixa.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 5,
@@ -1583,7 +1583,7 @@
   "regras": [
    "Exige uma foice ou lâmina presa a um cabo ou corrente.",
    "A lâmina fisga o alvo de longe e o puxa antes do arremesso.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4778,7 +4778,7 @@
    "Exige uma foice grande (de uma ou várias lâminas).",
    "O usuário salta e desce com a foice com todo o peso do corpo.",
    "Se o alvo Esquivar, a foice crava no chão: o usuário perde a Reação até o começo do próximo turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4838,7 +4838,7 @@
    "Usa as regras das Garras do Gato: só com as garras ativas.",
    "Zigue-zague: o usuário pode mudar uma faixa na direção do alvo sem gastar o Movimento.",
    "Chuta o alvo para cima e o crava no chão com a garra do pé.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4899,7 +4899,7 @@
    "Estocadas e chutes em zigue-zague confundem o alvo: o ataque tem vantagem.",
    "Pode mudar uma faixa na direção do alvo sem gastar o Movimento.",
    "Termina com as duas mãos: se acertar com 10 ou mais acima da defesa, o alvo fica lento até o fim do próximo turno dele.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -4959,7 +4959,7 @@
    "Usa as regras das Garras do Gato: só com as garras ativas.",
    "O usuário salta, corta várias vezes no ar e desce com as duas mãos.",
    "Alvo que já estava caído leva +1d6.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5138,7 +5138,7 @@
    "Um único arco largo, tão rápido que serve de resposta: pode ser usado como Reação a um inimigo que entra em corpo a corpo ou ataca o usuário.",
    "Usado como Ação, tem vantagem.",
    "Pega quem estiver no arco: até 2 alvos lado a lado em corpo a corpo, um ataque para cada.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5255,7 +5255,7 @@
    "Estilo da Nuvem: exige uma espada (Kenjutsu) e gasta só fôlego, sem chakra.",
    "Um corte reto e forte contra quem está à frente.",
    "Quem apara tem a redução cortada pela metade: o golpe passa pela guarda.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5286,7 +5286,7 @@
    "Reação quando alguém ataca o usuário pelas costas ou de flanco: um giro forte corta para trás antes.",
    "Se acertar, o ataque do inimigo tem desvantagem.",
    "Também vale como Ação contra alguém em corpo a corpo, com vantagem se o alvo estava atrás do usuário.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5346,7 +5346,7 @@
    "Não importa o tamanho da presa: a serpente se enrola e aperta.",
    "No começo de cada turno da serpente, o preso leva de novo 1d6 + bônus de Taijutsu.",
    "A serpente não pode atacar outro alvo enquanto aperta.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5611,7 +5611,7 @@
    "Exige um kunai ou lâmina curta.",
    "O usuário puxa e empurra o alvo até chegar às costas dele: o alvo não pode Esquivar.",
    "Até o fim do próximo turno, o primeiro ataque de um aliado contra esse alvo tem vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -5641,7 +5641,7 @@
    "Exige pelo menos três cães ninja invocados ou companheiros perto do usuário.",
    "Os cães saltam e fecham o alvo em arco, de todos os lados: o ataque tem vantagem.",
    "Enquanto o alvo estiver preso, os cães seguram e não atacam outros.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6084,7 +6084,7 @@
    "Exige uma kusarigama (foice com corrente).",
    "O usuário recua para a faixa perto (sem gastar Movimento), gira a foice alto e a faz cair sobre o alvo.",
    "Ataca na faixa perto, mesmo sem estar em corpo a corpo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6114,7 +6114,7 @@
    "Exige uma kusarigama (foice com corrente).",
    "Cortes laterais e a corrente puxam o alvo da faixa perto para junto do usuário.",
    "Um giro para cima o corta e o lança: alvo no ar não pode Esquivar até cair (fim do turno).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6144,7 +6144,7 @@
    "Exige uma kusarigama (foice com corrente).",
    "A foice gira em vários cortes e o usuário salta num golpe final com todo o peso.",
    "Quem apara ainda é empurrado para a faixa perto.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6174,7 +6174,7 @@
    "Exige uma kusarigama (foice com corrente).",
    "No ar, a foice gira na vertical acertando várias vezes e joga o alvo no chão.",
    "Precisa estar no ar (depois de um salto ou de um Movimento).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6204,7 +6204,7 @@
    "Exige uma espada.",
    "Uma enxurrada de cortes rápidos de todos os ângulos.",
    "Quem apara reduz o dano só pela metade do bônus: são cortes demais para bloquear todos.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -6291,7 +6291,7 @@
   "duracao": "fumaça por 2 rodadas",
   "regras": [
    "Exige um lançador de pulso carregado com granadas (ou várias bombas de fumaça).",
-   "A faixa fica coberta de fumaça: todos dentro ficam cegos enquanto estiverem nela, mesmo quem esquivou.",
+   "A faixa fica coberta de fumaça: quem esquiva não é atingido pela explosão, mas quem entra ou fica na faixa fica cego enquanto a fumaça durar.",
    "Vento forte dissipa a fumaça na hora."
   ],
   "controle": "—",
@@ -7062,7 +7062,7 @@
    "Exige uma espada embainhada.",
    "Primeiro um soco no estômago tira o ar do alvo; a espada desce em seguida como guilhotina.",
    "Se o soco for aparado, a espada ainda desce, mas sem o atordoado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7210,7 +7210,7 @@
    "Estilo solto e imprevisível, no ritmo de uma música que o usuário canta ou ouve.",
    "Quem lê movimentos (antecipa golpes) não ganha nenhuma vantagem contra este estilo.",
    "Pode ser feito com várias espadas ao mesmo tempo (Kenjutsu no lugar de Taijutsu).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7299,7 +7299,7 @@
    "Exige uma foice presa a um cabo ou corrente.",
    "A foice voa girando, corta o alvo e o cabo o traz de volta até o usuário.",
    "Se o alvo esquivar, a foice volta vazia para a mão.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7387,7 +7387,7 @@
    "Exige uma espada grande (de duas mãos).",
    "Um corte largo seguido de um chute giratório que tira o alvo de perto.",
    "Quem apara o corte ainda leva o chute (1d4) e é empurrado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7533,7 +7533,7 @@
   "regras": [
    "Chute voador com uma perna só e todo o peso do corpo.",
    "O usuário cai no chão depois: fica caído se o alvo esquivar.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7563,7 +7563,7 @@
    "Só funciona com o usuário muito bêbado (beber gasta uma Ação; uma vez por cena).",
    "Enquanto bêbado: os ataques de Taijutsu têm vantagem e ataques contra ele têm desvantagem.",
    "Também enquanto bêbado: não faz selos, não usa ninjutsu nem genjutsu, e não distingue aliado de inimigo com certeza (o mestre pode mudar o alvo num 1 natural).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7679,7 +7679,7 @@
   "regras": [
    "Cambalhota até o alvo: muda uma faixa sem gastar o Movimento antes do ataque.",
    "Série de socos e chutes: se acertar, o alvo não pode usar Reação até o começo do próximo turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -7738,7 +7738,7 @@
    "Usa as regras da Entrada Dinâmica.",
    "Cooperação de dois: os dois chegam juntos pelo ar no mesmo alvo.",
    "O ataque tem vantagem; quem apara só reduz um dos chutes (metade da redução).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -7768,7 +7768,7 @@
    "Usa as regras da Entrada Dinâmica.",
    "Cooperação de dois: os dois chutes viram um só, com a força somada.",
    "Exige que os dois tenham treinado juntos (mestre e aluno, ou parceiros de longa data).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -7798,7 +7798,7 @@
    "Usa as regras da Entrada Dinâmica.",
    "Investida em alta velocidade: pode mudar até duas faixas na direção do alvo sem gastar o Movimento.",
    "Depois, o usuário não pode se mover neste turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10031,7 +10031,7 @@
    "Exige um bastão (jō).",
    "O usuário gira o bastão rápido em volta do corpo, acertando todos por perto.",
    "Até o começo do próximo turno, projéteis contra o usuário têm desvantagem: o giro os rebate.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10731,7 +10731,7 @@
    "Socos rápidos pulando num pé só, depois o usuário surge atrás do alvo e o derruba com a palma.",
    "Termina com uma pisada de calcanhar: contra o alvo que caiu, +1d6 no dano.",
    "O usuário termina atrás do alvo, que perde a Reação contra o próximo ataque de um aliado neste turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10848,7 +10848,7 @@
    "Exige um nunchaku.",
    "Uma sequência de golpes de nunchaku termina com uma voadora.",
    "A voadora final pode ser feita a partir da faixa perto: o usuário entra em corpo a corpo como parte do ataque.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10879,7 +10879,7 @@
    "No ar, o alvo não pode Aparar.",
    "Esforço: depois do golpe, o usuário perde 1d4 de vida.",
    "Com clones: se um clone do usuário fizer o chute para o alto como Ação dele, o ataque tem vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -11289,7 +11289,7 @@
    "Cooperação com um animal parceiro: o usuário vem montado nele, o animal golpeia com a pata e o usuário salta e desce com um machado.",
    "Exige um machado e um animal parceiro grande o bastante para ser montado; os dois gastam a Ação.",
    "Montado, o usuário muda de faixa com o Movimento do animal.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -12661,7 +12661,7 @@
   "regras": [
    "Uma série de golpes termina com um chute duplo para cima.",
    "Seguir: se acertar, o usuário pode fazer a Grande Bola de Fogo como Ação bônus contra o alvo no ar, que não pode Esquivar.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -13125,7 +13125,7 @@
    "Cooperação de três: dois cortam o alvo e o terceiro fecha com um chute em mortal para trás, no mesmo turno.",
    "Exige que dois tenham lâminas; usa o maior bônus de Kenjutsu entre eles.",
    "Cercado por três, o alvo só pode Aparar um dos golpes: o dano reduzido cai só pelo bônus dele, não zera a queda.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 3,
@@ -13681,7 +13681,7 @@
   "regras": [
    "O usuário salta, golpeia com um bastão ou tubo, dá dois tapas e fecha com um chute giratório de cima para baixo.",
    "Começa no ar: o salto tira o usuário do alcance de uma Reação do alvo antes do golpe.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -13741,7 +13741,7 @@
    "O usuário arremessa a espada, que gira até o alvo.",
    "Volta: a espada retorna à mão no fim do turno se o usuário gastar a Ação bônus; senão fica no chão.",
    "Na volta, pode atingir um segundo alvo no caminho: 1d6 + bônus de Kenjutsu.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14120,7 +14120,8 @@
    "Marcas: o usuário põe a fórmula num objeto, lugar ou pessoa tocados (Ação bônus), ou em kunai que arremessa; as marcas duram até ele desfazê-las.",
    "Ativo, ele se teleporta para qualquer marca sua, sem limite de distância, como Ação bônus ou como Reação a um ataque (o ataque erra).",
    "Leva junto quem ou o que estiver tocando, até o tamanho de uma casa.",
-   "Depois de ativo, cada teleporte não custa mais nada além da manutenção."
+   "Depois de ativo, cada teleporte não custa mais nada além da manutenção.",
+   "Como Reação, o teleporte defensivo segue a regra de defesas automáticas: a primeira vez na luta é de graça, as seguintes pedem teste."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -14680,7 +14681,7 @@
    "Exige uma frigideira (ou panela) grande e firme.",
    "Algumas frigideiradas, um salto e um soco arrasador por cima.",
    "Soma o bônus de Força ao dano do soco final.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14737,7 +14738,7 @@
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
    "Golpes largos e rápidos que deixam rastros da panela no ar: quem Apara rola com desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14795,7 +14796,7 @@
    "Exige uma frigideira (ou panela) grande e firme.",
    "Investida: o usuário gira com a panela à frente como um projétil e cruza da faixa perto até o alvo.",
    "A panela à frente protege: projéteis contra o usuário neste turno têm desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14824,7 +14825,7 @@
   "regras": [
    "Exige uma frigideira (ou panela) grande e firme.",
    "Frigideiradas seguidas de uma série de chutes: se o alvo Aparar a panela, os chutes ainda causam 1d4.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -14854,7 +14855,7 @@
    "Exige uma frigideira (ou panela) grande e firme.",
    "O usuário salta atrás do alvo golpeando: pode entrar em corpo a corpo a partir da faixa perto como parte do ataque.",
    "Se o alvo tiver usado o Movimento para se afastar no turno anterior, o ataque tem vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15200,7 +15201,7 @@
    "O usuário agarra o alvo pelas pernas, gira e o arremessa.",
    "Agarrão: não pode ser Aparado.",
    "O alvo pode ser arremessado contra outro inimigo na faixa perto: os dois levam o dano e caem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15229,7 +15230,7 @@
   "regras": [
    "Taijutsu puro de um estilo de luta: palmas abertas, socos e chutes em sequência.",
    "Se o alvo Aparar, o usuário pode emendar um chute como Ação bônus: 1d4 + bônus de Taijutsu.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15258,7 +15259,7 @@
   "regras": [
    "Socos, um gancho que ergue o alvo, e uma segunda rajada por trás enquanto ele cai.",
    "No ar, o alvo não pode Aparar a segunda rajada: se ele Aparar, ainda leva 1d6 dela.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15375,7 +15376,7 @@
    "O usuário agarra o alvo, passa por trás dele e dá uma cambalhota chutando com os dois pés.",
    "Agarrão: não pode ser Aparado.",
    "O usuário termina caído de costas, mas levanta sem gastar o Movimento.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15782,7 +15783,7 @@
    "Exige uma espada.",
    "A espada gira em círculo e deixa imagens residuais em forma de lua cheia.",
    "As imagens confundem: o alvo se defende com desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -15901,7 +15902,7 @@
    "Exige uma espada grande.",
    "Um chute abre a guarda, cortes seguidos e um golpe final para cima.",
    "No ar até o fim do turno: um aliado que ataque o alvo neste turno tem vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16131,7 +16132,7 @@
   "regras": [
    "O usuário agarra o alvo, o joga para cima com a palma e o esmaga no chão com o cotovelo.",
    "Agarrão: não pode ser Aparado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16627,7 +16628,7 @@
    "Exige uma espada embainhada no começo do turno.",
    "O saque é tão rápido que solta um clarão e uma rajada de vento: o ataque tem vantagem.",
    "A rajada levanta poeira: até o fim do turno, quem está em corpo a corpo do alvo não enxerga o usuário.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16686,7 +16687,7 @@
    "Exige uma espada.",
    "Investida: o usuário dispara da faixa perto e corta no caminho, sem gastar o Movimento.",
    "Termina do outro lado do alvo: pode usar o Movimento depois sem provocar Reação dele.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16716,7 +16717,7 @@
    "Exige uma espada.",
    "Um saque súbito e poderoso que atravessa o alvo de uma vez.",
    "Contra alvo lento, caído ou que tenha errado um ataque contra o usuário neste turno, o dano sobe um dado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16746,7 +16747,7 @@
    "Exige uma espada.",
    "Saca, corta e embainha de novo num só movimento.",
    "A espada volta à bainha: o próximo Saque Relâmpago ou golpe de saque do usuário tem vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16777,7 +16778,7 @@
    "O usuário assume a postura de saque, com a espada embainhada.",
    "Enquanto durar, quando um inimigo entrar em corpo a corpo, o usuário pode usar a Reação para um corte: Kenjutsu contra Reflexos, 2d6 + bônus de Kenjutsu.",
    "Se o usuário se mover, a postura acaba.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -16867,7 +16868,7 @@
    "Estilo veloz que emenda saque e estocada.",
    "Se acertar, o usuário pode usar o Movimento para recuar uma faixa sem provocar Reação.",
    "Pode ser feito com a espada às costas, sem perder a vantagem do saque.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17161,7 +17162,7 @@
    "O usuário cruza a distância até o alvo e corta com a kunai de passagem, tão rápido que vira um borrão.",
    "Move de perto até o alvo e termina do outro lado dele, no corpo a corpo ou perto, à escolha, sem provocar reação.",
    "Exige uma kunai ou lâmina curta.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17306,7 +17307,7 @@
    "Usar quando um inimigo ataca o usuário com taijutsu no corpo a corpo, no lugar de Aparar.",
    "O usuário ergue o joelho e desce o cotovelo ao mesmo tempo, prendendo o membro que vem.",
    "Se o teste falhar, o ataque do inimigo acerta normalmente.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17393,7 +17394,7 @@
   "regras": [
    "Uma série de socos termina numa estrela para trás com chute que joga o alvo ao ar; o usuário salta e chuta mais alto.",
    "O alvo cai no fim do turno do usuário, caído.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17540,7 +17541,7 @@
    "Exige duas espadas.",
    "O usuário gira o corpo inteiro na horizontal, cortando em sequência tudo ao redor.",
    "Atinge todos no corpo a corpo, aliados inclusive.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17687,7 +17688,7 @@
    "Golpe máximo de mestre: o usuário gira tão violento que o ar forma um redemoinho em forma de dragão.",
    "O giro leva o usuário de perto até o corpo a corpo do alvo na mesma Ação.",
    "Esforço: depois do golpe, o usuário fica lento até o fim do próximo turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17716,7 +17717,7 @@
   "regras": [
    "Dois chutes, um por cima e um por baixo, e o alvo é cravado no chão.",
    "Se o alvo Aparar, ainda fica caído.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17745,7 +17746,7 @@
   "regras": [
    "Um chute descendente que racha o chão.",
    "Se errar, o chão em volta racha e vira terreno difícil até o fim da cena.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17774,7 +17775,7 @@
   "regras": [
    "Um golpe de calcanhar vindo do alto, só com força física.",
    "Se o usuário saltou ou caiu de uma altura neste turno, o dano sobe um dado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17831,7 +17832,7 @@
   "regras": [
    "Uma rasteira joga o alvo ao ar; chutes giratórios no tronco e no rosto e um chute final o cravam no chão.",
    "Enquanto está no ar o alvo não pode Aparar: só Esquivar contra este golpe.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17860,7 +17861,7 @@
   "regras": [
    "O usuário investe e acerta um chute lateral na cabeça.",
    "Move de perto até o corpo a corpo antes do golpe, na mesma Ação.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17889,7 +17890,7 @@
   "regras": [
    "Um soco lança o alvo para o céu; o usuário salta, gira de cabeça e o chuta de volta ao chão.",
    "O usuário termina no ar e só pousa no fim do turno: não pode usar Movimento depois.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17945,7 +17946,7 @@
   "regras": [
    "No ar, o usuário desfere uma voadora com os dois pés.",
    "Exige que o usuário esteja no ar: depois de um salto, de uma queda ou de outro golpe que o lançou.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17974,7 +17975,7 @@
   "regras": [
    "O usuário se joga para trás, usa o corpo como mola e chuta o alvo de baixo para cima.",
    "Abre combo: um aliado que ataque o alvo ainda no ar não pode ser evitado com Reação.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18003,7 +18004,7 @@
   "regras": [
    "O usuário crava o cotovelo no alvo, apoiando o golpe com o outro braço.",
    "Atravessa escudo ou armadura de pedra comum: o alvo não reduz o dano com eles.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18033,7 +18034,7 @@
    "Exige uma espada.",
    "Movimentos bruscos, como uma dança, abrem vários cortes de ângulos diferentes.",
    "Depois do golpe o usuário pode usar o Movimento para recuar uma faixa sem provocar reação.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18062,7 +18063,7 @@
   "regras": [
    "Dois chutes lançam o alvo ao alto; o usuário monta nos ombros dele e desce girando em cambalhotas até cravá-lo no chão.",
    "O usuário salta fora no pouso e termina no corpo a corpo ou perto, à escolha.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18293,7 +18294,7 @@
    "Cortes de kunai, chutes giratórios, uma joelhada no queixo e um calcanhar girando de cima para baixo.",
    "Exige uma kunai.",
    "Se o alvo Aparar, o dano cai mas ele ainda fica caído.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18521,7 +18522,7 @@
   "regras": [
    "Uma série de golpes de mão em cutelo que termina lançando o alvo para cima.",
    "Enquanto está no ar o alvo não usa Reação.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18839,7 +18840,7 @@
    "O usuário reveste o corpo de chakra de raio que acelera os nervos.",
    "Enquanto ativa: um Movimento extra por turno, golpes de Taijutsu com um dado a mais de dano e vantagem para Esquivar.",
    "Quem acerta o usuário com golpe desarmado leva 1d4 de choque.",
-   "Manter mais raio: pagando 4 por rodada em vez de 2, o usuário também ganha uma Ação bônus extra para golpes de Taijutsu.",
+   "Manter mais raio: pagando 5 por rodada em vez de 3, o usuário também ganha uma Ação bônus extra para golpes de Taijutsu.",
    "Base de vários golpes (Cotovelada, Guilhotina, Bomba Liger, Direto Relâmpago e outros)."
   ],
   "controle": "Água",
@@ -20428,7 +20429,7 @@
    "Exige um guarda-chuva armado (ou arma parecida) carregado de senbon.",
    "O usuário gira a arma e dispara senbon pela base em todas as direções.",
    "Se as senbon estiverem envenenadas, quem levar dano fica envenenado (Resistência 10).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -20836,7 +20837,7 @@
    "O usuário salta, acerta três chutes no ar e termina com os dois pés girando como broca.",
    "Se o primeiro chute erra, os outros também erram: é um ataque só.",
    "Depois de usar, o usuário cai junto do alvo e não pode usar Movimento até o próximo turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21130,7 +21131,7 @@
    "Cura 2d6 de vida a cada rodada mantida.",
    "Fora de combate, uma cena inteira fecha ferimentos graves que o descanso não cura.",
    "Enquanto mantém, o usuário só pode usar Movimento se levar o paciente junto.",
-   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada cena."
+   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada luta."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -21159,7 +21160,7 @@
   "regras": [
    "O usuário gira com lâminas na mão em alta velocidade, como um pequeno tornado.",
    "Projéteis contra o usuário até o próximo turno têm desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21189,7 +21190,7 @@
    "Uma rajada contínua de kunai lançadas com precisão.",
    "Contra alvo lento ou preso, o ataque tem vantagem.",
    "Gasta até 6 kunai.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21420,7 +21421,7 @@
    "O usuário se lança contra o alvo envolto numa aura em forma de fênix.",
    "Pode mudar uma faixa sem gastar Movimento antes do golpe.",
    "Depois de usar, o usuário perde 1d4 de vida pelo esforço.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21856,7 +21857,7 @@
    "Exige espada larga.",
    "Cortes repetidos e um giro final que atira o alvo para trás.",
    "Se o alvo Aparar, ainda é empurrado uma faixa.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21975,7 +21976,7 @@
    "Serve em quem morreu há no máximo uma hora com o corpo inteiro; o alvo volta com metade da vida.",
    "O usuário morre ao terminar; se for interrompido, perde a vida já gasta e o alvo não volta.",
    "Pode receber chakra de aliados que o toquem para pagar o custo, mas a vida é sempre a dele.",
-   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada cena."
+   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada luta."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -22061,7 +22062,7 @@
    "Um chute aéreo poderoso.",
    "Contra alvo no ar (lançado, saltando ou voando), o ataque tem vantagem.",
    "Série do Avestruz: depois da Bala Ascendente no mesmo alvo, pode usar como Ação bônus.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22091,7 +22092,7 @@
    "O usuário salta alto e desce com os dois pés no alvo.",
    "Pode mudar uma faixa sem gastar Movimento no salto, antes do ataque.",
    "Contra alvo no ar, cai junto com ele: dano sobe um passo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22437,7 +22438,7 @@
   "regras": [
    "Joelhada girando baixo, chute que afasta e uma pegada que levanta e derruba o alvo.",
    "Se o alvo estiver sob genjutsu do usuário, o ataque tem vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22467,7 +22468,7 @@
    "Só contra alvo no ar (lançado ou caindo): o usuário o agarra pela cintura, trava com as pernas e o crava de cabeça no chão.",
    "No ar, o alvo não pode Esquivar nem Aparar.",
    "Bom depois de um golpe que lance o alvo para cima.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22581,7 +22582,7 @@
   "regras": [
    "O usuário arremessa uma multidão de agulhas sobre a faixa.",
    "Gasta muitas agulhas (um estoque inteiro).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22610,7 +22611,7 @@
   "regras": [
    "Alguns cortes, um chute que derruba e uma estocada para baixo com a espada invertida.",
    "Se o alvo já estava caído antes, o dano sobe um passo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22842,7 +22843,7 @@
   "regras": [
    "Exige manoplas de metal com garras untadas de veneno.",
    "O usuário avança: pode mudar uma faixa sem gastar Movimento antes do ataque.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22931,7 +22932,7 @@
    "O usuário salta, acerta alguns golpes no ar, agarra o alvo e o crava de costas no chão.",
    "É uma pegada: o alvo não pode Esquivar, só Aparar.",
    "Abre uma cratera: a faixa vira terreno quebrado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -22961,7 +22962,7 @@
    "Exige um lançador escondido no antebraço carregado com cinco senbon.",
    "Na primeira vez na cena, o alvo não sabe do lançador: o ataque tem vantagem.",
    "Recarregar gasta uma Ação.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -23020,7 +23021,7 @@
   "regras": [
    "Uma série de golpes com a base da palma, o último lançando o alvo para cima.",
    "No ar, o alvo perde a Reação até cair (fim do turno do usuário).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25058,7 +25059,7 @@
    "Exige a espada na bainha (saque rápido).",
    "O usuário salta para trás, mudando uma faixa para longe do alvo, e no mesmo gesto saca: a onda de choque do corte alcança o alvo na faixa perto.",
    "O salto não gasta o Movimento do turno.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25328,7 +25329,7 @@
    "Exige uma prancha e chão de neve ou gelo, e uma arma de cabo retrátil (braço mecânico ou corrente).",
    "Investida: o usuário desliza uma faixa até o alvo antes do golpe, sem gastar o Movimento.",
    "O cabo agarra o alvo e o esmaga contra um bloco de gelo: +1d6 se houver gelo grande por perto.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25597,7 +25598,7 @@
   "regras": [
    "Exige uma espada.",
    "O usuário salta, emenda uma série de cortes no ar e termina num giro para baixo que crava o alvo no chão.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25686,7 +25687,7 @@
   "regras": [
    "Usa as regras da Nevasca de Cerejeiras.",
    "Muda: quatro saquinhos de etiquetas explosivas jogados à mão na faixa perto; gasta 4 etiquetas.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -25716,7 +25717,7 @@
   "regras": [
    "Exige kunai e etiquetas explosivas pequenas (gasta 1 kunai e 1 etiqueta por alvo).",
    "As etiquetas vêm escondidas entre pétalas: quem não passar Percepção contra 10 antes do ataque tem desvantagem na Esquiva.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -27323,7 +27324,7 @@
    "Exige uma espada.",
    "Investida: o usuário dispara uma faixa até o alvo antes do corte, sem gastar o Movimento.",
    "O corte lateral sai num só movimento: se o alvo não viu o usuário se mover, não pode Aparar.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -27474,7 +27475,7 @@
    "Exige guarda-chuvas com mola carregados de senbon (cada guarda-chuva serve uma vez e precisa ser recarregado no interlúdio).",
    "Os guarda-chuvas são jogados para o alto, giram sobre a faixa e despejam as agulhas de cima.",
    "Se as agulhas forem envenenadas, quem levar dano fica envenenado (Resistência 10).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -27682,7 +27683,7 @@
   "regras": [
    "Exige conhecer o Clone das Sombras Múltiplo; o custo já inclui criar a multidão de clones só para o arremesso.",
    "Usuário e clones jogam shuriken ao mesmo tempo de todas as direções: a Esquiva tem desvantagem.",
-   "Clones de passagem: somem logo depois e, como não gastaram nada, não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -27715,7 +27716,7 @@
    "Exige uma espada e conhecer o Clone das Sombras; o custo já inclui os dois clones.",
    "Usuário e dois clones atacam de três direções ao mesmo tempo, rápido demais para acompanhar.",
    "Aparar só reduz o dano de um dos três cortes: o dano cai pela metade do bônus de Aparar.",
-   "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -27780,7 +27781,7 @@
    "Exige conhecer o Clone das Sombras e uma bala de fogo; o custo já inclui os dois clones.",
    "Dois clones cospem óleo em espiral enquanto o usuário cospe fogo: forma um redemoinho de chamas.",
    "As chamas grudam: quem ficar em chamas sofre 1d6 por rodada em vez de 1d4.",
-   "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27811,7 +27812,7 @@
    "Exige dominar os cinco elementos e conhecer o Clone das Sombras; o custo já inclui os quatro clones.",
    "Usuário e quatro clones disparam ao mesmo tempo um ataque de cada elemento.",
    "Defesas de um só elemento (paredes de terra, escudos de água) não param o combo.",
-   "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -27905,7 +27906,7 @@
   "regras": [
    "Cooperação: um ninja que conheça o Clone das Sombras Múltiplo cria uma corrente de clones de mãos dadas; o outro, com força, a gira como chicote.",
    "Os dois gastam a Ação no mesmo turno.",
-   "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -27938,7 +27939,7 @@
    "Exige uma lâmina que conduza chakra e conhecer o Clone das Sombras; o custo já inclui os três clones.",
    "Usuário e três clones avançam em arco, cada um com raio correndo pela lâmina.",
    "Raio corta aço: Aparar com arma comum reduz só metade.",
-   "Clones de passagem: somem logo depois e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -28159,7 +28160,7 @@
    "Exige conhecer o Multiclone das Sombras; o custo já inclui os clones. Jutsu proibido pelo gasto de chakra.",
    "Uma multidão de clones salta e despeja shuriken sobre a faixa; cada clone copia a arma, basta o usuário ter uma.",
    "Fecho: um alvo atingido, à escolha do usuário, leva um calcanhar de um clone e fica caído.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -28192,7 +28193,7 @@
    "Os clones se amontoam sobre o alvo; o usuário agarra um deles e os outros se seguram em fila, formando um chicote vivo que o esmaga no chão.",
    "Alcança a faixa perto sem gastar Movimento.",
    "Pilha: se o ataque passar a defesa por 5 ou mais, o alvo também fica preso sob os clones até sair.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -28225,7 +28226,7 @@
    "Exige uma espada.",
    "Os clones cercam o alvo e atacam juntos, forçando-o a saltar; o usuário verdadeiro já o espera no alto.",
    "Golpe de cima, no meio do salto: o ataque tem vantagem.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28286,7 +28287,7 @@
    "Exige uma espada.",
    "Vários clones atacam com espadas; o ataque tem vantagem.",
    "No meio do ataque o usuário real some: até atacar de novo, quem quiser mirá-lo precisa antes encontrá-lo com Percepção contra 12 (gasta a Ação bônus ou o Movimento).",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28316,7 +28317,7 @@
    "Usa as regras do Harém; muda: usuário e clones viram rapazes bonitos.",
    "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
    "Não é genjutsu: Kai não serve.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28345,7 +28346,7 @@
   "regras": [
    "Usa as regras do Harém; muda: só um clone, e usuário e clone viram dois rapazes em pose comprometedora. Por isso custa menos.",
    "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -28377,7 +28378,7 @@
    "Usa as regras do Harém; muda: só um clone, e usuário e clone viram duas moças em pose comprometedora. Por isso custa menos.",
    "Clone e Transformação no mesmo instante: cada um vira uma pessoa diferente.",
    "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28413,7 +28414,8 @@
    "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
    "Base de todos os jutsus de clone das sombras.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
+   "Cada clone nasce com pelo menos 1 de chakra (o dividido arredonda para baixo); o total de clones nunca passa do bônus de Ninjutsu."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28444,7 +28446,7 @@
    "Um clone avança com um Raikiri em cada mão: ele muda até a faixa corpo a corpo e ataca sem gastar o Movimento do usuário.",
    "Duas lâminas: quem Esquiva da primeira ainda leva metade do dano da segunda.",
    "O usuário fica livre para agir com o próprio Movimento e Reação.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
   ],
@@ -28476,7 +28478,7 @@
    "Exige conhecer o Rasengan Invisível e o Clone das Sombras; o custo já inclui o clone.",
    "Usuário e clone golpeiam juntos e abrem distância: antes do ataque, o usuário recua uma faixa sem gastar Movimento.",
    "O Rasengan some no trajeto e reaparece no alvo: ataque contra Percepção, e não dá para Esquivar o que não se vê.",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28537,7 +28539,7 @@
    "Exige conhecer o Clone das Sombras; o custo já inclui os clones. Também exige a Transformação.",
    "O usuário agarra um clone, que vira uma fūma shuriken, e o arremessa; não precisa ter a arma.",
    "Segundo golpe: se o alvo evitar a shuriken, o clone se destransforma ao passar e ataca pelo lado (o alvo já gastou a Reação).",
-   "Clones de passagem: somem logo depois do golpe e não devolvem chakra, memória nem cansaço."
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -29134,7 +29136,7 @@
    "Sem um som até o golpe: o alvo não tem Reação, e a lâmina vai nos pontos vitais (o dano já inclui +2d6).",
    "Se o alvo perceber o usuário antes do golpe, vira um ataque comum (2d6, contra Reflexos, com Aparar).",
    "Exige uma lâmina ou as mãos treinadas; no escuro ou na névoa o usuário se guia pelo som.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -29164,7 +29166,7 @@
    "Exige uma foice de várias lâminas presa a um cabo ou corrente.",
    "Uma série de golpes de foice; o cabo deixa o ataque alcançar a faixa perto.",
    "Se acertar, o usuário pode puxar de volta pela corrente em vez de empurrar: o alvo vem para a faixa corpo a corpo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -29251,7 +29253,7 @@
    "Exige uma foice de várias lâminas.",
    "Cinco golpes seguidos e um corte final largo que arremessa o alvo.",
    "Cinco golpes são difíceis de parar: quem Apara reduz só metade do dano.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -30201,7 +30203,7 @@
    "Golpes encadeados com a foice, de dois jeitos, à escolha:",
    "Estocada: um alvo, e o dano sobe um passo.",
    "Giro: todos os inimigos na faixa corpo a corpo; aí se evita com Esquivar (quem Esquiva leva metade).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -30320,7 +30322,7 @@
    "Exige bombas de espinhos (gasta duas por uso).",
    "Várias bombas explodem no ar e espalham espinhos sobre a faixa.",
    "Os espinhos ficam no chão: até o fim da cena, quem mudar de faixa por ali sem gastar o Movimento inteiro com cuidado leva 1d4.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -31323,7 +31325,7 @@
    "Exige cães ninja companheiros, criados junto do usuário (não invocados).",
    "Usuário e cães atacam juntos com garras e dentes: o ataque tem vantagem.",
    "Se os cães estiverem feridos, presos ou longe, o jutsu não pode ser usado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32328,7 +32330,7 @@
   "regras": [
    "Arrancada: o usuário muda da faixa perto até corpo a corpo sem gastar Movimento.",
    "O chute vai no joelho: o alvo fica lento mesmo se o dano for zerado ao Aparar.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32504,7 +32506,7 @@
    "Exige uma espada.",
    "Uma série de cortes encadeados que termina num golpe pesado e fundo.",
    "A ferida atrapalha: o alvo fica lento mesmo se o dano for reduzido ao Aparar, a não ser que caia a zero.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32534,7 +32536,7 @@
    "Exige um par de nunchakus; estilo de luta que os gira com braços e pernas.",
    "Ataca sem tocar o alvo com o corpo: bom contra quem é venenoso, está em chamas ou gruda ao toque.",
    "Dois bastões: se o alvo Aparar, o segundo ainda causa metade do dano que sobraria sem a redução.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32652,7 +32654,7 @@
    "Exige uma espada.",
    "Dois cortes, um salto, e a aterrissagem faz uma placa de pedra saltar do chão sob o alvo, jogando-o para o alto.",
    "A placa fica em pé como cobertura até o fim da cena.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32682,7 +32684,7 @@
    "Jutsu de trio: cada participante gasta a Ação, e os três chutam o mesmo alvo em sequência.",
    "Um só ataque, com vantagem e o melhor bônus de Taijutsu entre eles.",
    "Precisa de pelo menos dois participantes; com dois, perde a vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 3,
@@ -32712,7 +32714,7 @@
    "Exige uma espada.",
    "O usuário salta alto e cai sobre o alvo, cravando a lâmina e rasgando ao puxá-la.",
    "Se o ataque passar a defesa por 5 ou mais, o rasgo deixa o alvo lento.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32830,7 +32832,7 @@
    "Dois dedos estocam os pontos de chakra: exige uma mão livre.",
    "Se o alvo foi aparado, o dano cai, mas o bloqueio do chakra só acontece se ainda sobrar dano.",
    "Acertos seguidos no mesmo alvo se somam: cada um baixa em 2 o custo máximo que ele pode usar (mínimo 2) até o fim da cena se acertado três vezes.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32860,7 +32862,7 @@
   "regras": [
    "Uma rajada de socos furiosos: mesmo se o alvo Aparar, ele é jogado para perto.",
    "Fúria: se o usuário estiver com metade da vida ou menos, o dano sobe para 3d6.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32920,7 +32922,7 @@
    "Exige um punhado de senbon.",
    "Os golpes vêm de todas as direções: quem Aparar reduz o dano só pela metade do seu bônus.",
    "As agulhas ficam cravadas: o alvo continua lento até gastar uma ação bônus para arrancá-las.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -32951,7 +32953,7 @@
    "Exige dezenas de agulhas presas a fios finos.",
    "Os fios ficam esticados na faixa: no turno seguinte, com uma ação bônus, o usuário puxa as agulhas de novo contra um alvo que ainda esteja ali (Bukijutsu contra Reflexos, 1d6).",
    "Se as agulhas tiverem sinos, o usuário pode usar o som como base para um genjutsu sonoro com vantagem no ataque.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -33221,7 +33223,7 @@
   "regras": [
    "Investida: o salto leva o usuário de perto até o alvo sem gastar o Movimento.",
    "O usuário passa por cima e cai do outro lado: no fim, ele está corpo a corpo com o alvo, mas o alvo não pode usar a Reação para Aparar com arma longa.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -33339,7 +33341,7 @@
   "regras": [
    "Exige uma espada grande de duas mãos.",
    "Chute, cortes laterais, outro chute e uma estocada final: se o alvo Aparar, ele ainda é empurrado para perto.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -33458,7 +33460,7 @@
   "regras": [
    "Exige o Bastão Adamantino na mão: o usuário salta, golpeia duas vezes e o bastão cresce sobre a cabeça do alvo no último golpe.",
    "Se o alvo Aparar, ainda sofre o dano reduzido, mas não fica atordoado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33549,7 +33551,7 @@
   "regras": [
    "Exige o Bastão Adamantino na mão.",
    "Um chute no estômago e o bastão se estica de repente: alcança um alvo na faixa perto como se fosse corpo a corpo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33608,7 +33610,7 @@
   "regras": [
    "Cooperação de três: cada um arremessa uma fūma shuriken no mesmo turno.",
    "Se o alvo Aparar, só reduz o dano de uma das três: o dano cai pela metade do bônus dele.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 3,
@@ -33881,7 +33883,7 @@
    "Usa as regras das Presas Cruzadas.",
    "As lâminas estão ligadas por corrente: ao cruzar o alvo, a corrente se enrola nele.",
    "Enquanto o alvo está preso, os dois usuários ficam segurando a corrente e não usam as mãos para outra coisa.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33911,7 +33913,7 @@
   "regras": [
    "Cooperação: os dois atacam o mesmo alvo por lados opostos, no mesmo turno.",
    "Vindo de dois lados ao mesmo tempo, o golpe não pode ser Aparado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -33941,7 +33943,7 @@
   "regras": [
    "Cooperação: os dois se põem um de cada lado do alvo e golpeiam juntos, no mesmo turno.",
    "Preso entre os dois, o alvo não pode Aparar.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 2,
@@ -34236,7 +34238,7 @@
    "O bastão sai do pergaminho e se divide em três partes ligadas por corrente.",
    "Depois do golpe, o bastão gira em guarda: até o próximo turno, ataques corpo a corpo contra o usuário têm desvantagem.",
    "A corrente dobra o alcance: o usuário pode atacar quem está na faixa perto, mas sem a guarda.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34296,7 +34298,7 @@
    "O usuário salta e gira no ar, espalhando armas em todas as direções.",
    "Exige armas de arremesso suficientes (um pergaminho ou bolsa cheia).",
    "Como gira no ar, até o próximo turno o usuário não pode ser alvo de investidas corpo a corpo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34356,7 +34358,7 @@
   "regras": [
    "Uma bola explosiva gigante sai de um pergaminho e é chutada até os inimigos.",
    "Ela rola antes de explodir: o usuário pode atrasar a explosão até o começo do próximo turno dele, e quem estiver na faixa nesse momento é atacado.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34386,7 +34388,7 @@
   "regras": [
    "Uma corrente com pesos nas pontas sai do pergaminho e se enrola no alvo.",
    "Enquanto o alvo está preso, o usuário segura a corrente: com o Movimento, pode puxá-lo para corpo a corpo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34416,7 +34418,7 @@
   "regras": [
    "Armas ligadas por fios se empilham no ar e o usuário as chuta como uma só lança.",
    "Os fios trazem as armas de volta: o usuário pode repetir o ataque no próximo turno sem novo pergaminho.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34446,7 +34448,7 @@
   "regras": [
    "O usuário gira um pergaminho em volta de si e bolas cravejadas saem rodando.",
    "Até o próximo turno do usuário, quem o atacar corpo a corpo sofre 1d6.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34476,7 +34478,7 @@
   "regras": [
    "Várias esferas saem do pergaminho e explodem ao tocar.",
    "Não podem ser Aparadas: bloquear com arma faz explodir do mesmo jeito.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34506,7 +34508,7 @@
   "regras": [
    "Dois pergaminhos abertos no chão, sob o alvo, disparam armas para cima.",
    "Os pergaminhos precisam ser jogados no chão antes, com uma ação bônus: no turno seguinte, o alvo que ainda estiver sobre eles tem desvantagem na Esquiva.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34537,7 +34539,7 @@
    "Cinco bolas cravejadas prendem o alvo no lugar e a bola gigante presa por fios desaba por cima.",
    "Pesada demais para Aparar: só se evita esquivando.",
    "Se o alvo já estava caído ou lento, a Esquiva tem desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34567,7 +34569,7 @@
   "regras": [
    "O pergaminho, girado em círculo, vira um martelo de corrente com uma bola enorme na ponta.",
    "Pesado demais para Aparar; alcança a faixa perto pela corrente.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34597,7 +34599,7 @@
   "regras": [
    "Usa as regras dos Dragões Gêmeos, mas atinge toda a faixa.",
    "As armas estão presas a correntes: quem é atingido fica enroscado e lento.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34627,7 +34629,7 @@
   "regras": [
    "O pergaminho é jogado e aberto no alto, sobre os inimigos, e faz chover kunai.",
    "As kunai cobrem o chão da faixa: quem corre por ela até o fim da cena gasta o Movimento inteiro para sair.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34657,7 +34659,7 @@
   "regras": [
    "Dois pergaminhos presos por fios aos dedos despejam kunai sem parar.",
    "Se o alvo Aparar, o fluxo continua: ele reduz o dano só pela metade do bônus.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34687,7 +34689,7 @@
   "regras": [
    "Uma série de golpes de tonfa e, no meio, um bastão tirado de um pergaminho jogado ao ar.",
    "A troca de arma surpreende: quem Aparar só reduz o dano pela metade do bônus.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34718,7 +34720,7 @@
    "Esferas são espalhadas pela faixa e explodem depois, disparando agulhas.",
    "A explosão acontece no começo do próximo turno do usuário e pega quem estiver na faixa nesse momento.",
    "Quem vê as esferas pode sair da faixa antes; quem não percebeu (Percepção contra o Bukijutsu do usuário) tem desvantagem na Esquiva.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34748,7 +34750,7 @@
   "regras": [
    "Armas presas por fios aos dedos fluem contra o alvo numa corrente só.",
    "O usuário guia o fluxo: se o alvo Esquivar, com a Reação o usuário refaz o ataque contra ele com 2d6.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34778,7 +34780,7 @@
   "regras": [
    "Num mortal para trás, o usuário abre o pergaminho no ar e despeja lâminas de todo tipo.",
    "O mortal conta como Movimento: o usuário termina uma faixa mais longe do alvo.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34867,7 +34869,7 @@
   "regras": [
    "Exige as pinças do Kuchiyose: Shiomaneki.",
    "Investida: o usuário corre da faixa perto até o alvo sem gastar o Movimento, com a pinça aberta mirando a cabeça.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34927,7 +34929,7 @@
   "regras": [
    "Uma maça de duas pontas, do tamanho de uma pessoa, sai do pergaminho.",
    "Girando a maça, o usuário rebate projéteis: até o próximo turno, projéteis e arremessos contra ele têm desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34958,7 +34960,7 @@
    "Dois pergaminhos sobem em espiral e o usuário, entre eles, saca e lança dezenas de armas com precisão.",
    "As armas estão presas a fios: se o alvo Esquivar, com a Reação o usuário puxa as armas de volta e ataca de novo com 1d6.",
    "Exige os dois pergaminhos de armas.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -34989,7 +34991,7 @@
    "Usa as regras dos Dragões Gêmeos, mas atinge toda a faixa.",
    "As armas vêm escondidas dentro de um dragão de fumaça: a vantagem vem de não se verem as armas.",
    "Sensores e quem estiver com a visão protegida ignoram a vantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 3 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 3 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -35019,7 +35021,7 @@
   "regras": [
    "Golpes de tonfa, depois o bastão de três partes joga o alvo para cima e o acerta na queda.",
    "Se o alvo já estava caído ou lento, o dano sobe para 3d6.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -35346,7 +35348,7 @@
    "Gasta uma etiqueta explosiva: o tapa a cola no rosto do alvo e o arremessa.",
    "A etiqueta explode quando ele cai, já longe do usuário; o dano já conta a explosão.",
    "Se o alvo Aparar, a etiqueta não gruda e o dano é só do tapa (1d6 + bônus).",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39133,7 +39135,7 @@
    "Exige uma montaria e um machado.",
    "Montado, o usuário salta do lombo do animal e corta de cima: alcança um alvo na faixa perto sem gastar o Movimento.",
    "Vindo do alto, se o alvo Aparar, a redução do dano cai pela metade.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39164,7 +39166,7 @@
    "Exige um machado grande.",
    "O machado gira, corta na ida e na volta e retorna à mão do usuário no mesmo turno.",
    "Na ida e na volta pode atingir dois alvos diferentes na mesma faixa.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39400,7 +39402,7 @@
    "Exige um tantō.",
    "Uma série de cortes rápidos fechada por um corte de cima para baixo.",
    "Se o alvo Aparar, o corte final ainda pega: sofre 1d6 mesmo aparando.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -39431,7 +39433,7 @@
    "Golpe de serpentes invocadas gigantes (ou de quem as monta).",
    "A serpente rasteja até os alvos, mergulha e passa através deles: termina do outro lado da faixa.",
    "Pode mergulhar no chão e voltar à tona: até o próximo turno, ataques contra ela têm desvantagem.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -41109,7 +41111,7 @@
    "Exige lâminas curtas (facas de punho ou similares).",
    "Dois cortes cruzados no peito e um terceiro para cima jogam o alvo no ar.",
    "Com chakra de vento nas lâminas (como a Lâmina de Vácuo), o dano sobe +1d6.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -41140,7 +41142,7 @@
    "Exige lâminas de punho.",
    "Socos e cortes alternados, fechados por um gancho que ergue o alvo.",
    "Se o alvo Aparar, o gancho ainda o desequilibra: ele perde a Reação até o próximo turno dele.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -41320,7 +41322,7 @@
    "Um soco joga o alvo de lado; o usuário pede desculpas e o abraça com força de quebrar costas.",
    "O abraço é uma pegada: não pode ser Aparado.",
    "Se o soco inicial for aparado, o abraço vem mesmo assim.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -41350,7 +41352,7 @@
   "regras": [
    "Um chute joga o alvo para o alto, outro o acerta no rosto e uma voadora o crava no chão.",
    "No ar, o alvo só pode Aparar o primeiro chute: se aparar, ainda sofre 1d6 dos seguintes.",
-   "Esforço: o primeiro uso na luta é de graça; cada uso seguinte custa 2 de vida."
+   "Esforço: o primeiro uso de qualquer técnica física na luta é de graça (uma por luta); cada uso seguinte custa 2 de vida."
   ],
   "controle": "—",
   "cooperacao": 1,

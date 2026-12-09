@@ -67,8 +67,10 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Área: o campo todo | +3 |
 | Vários alvos (até 3) | +1 |
 | Vários alvos (até 5) | +2 |
-| Condição leve que não é do elemento (lento, cego até o fim do próximo turno, caído) | +1 |
-| Atordoado por 1 rodada | +1 |
+| Condição leve que não é do elemento (lento, caído) | +1 |
+| Cego até o fim do próximo turno | +2 |
+| Atordoado até o fim do próximo turno | +2 |
+| Paralisado, perde a Ação ou atordoado por mais de uma rodada | +3 |
 | Condição até o fim da cena | +1 além da condição |
 | Persegue: ataca de novo no turno seguinte | +1 |
 | Ação bônus ou Reação em vez de Ação | +1 (Defesa já é Reação) |
@@ -76,7 +78,7 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Dano contínuo 1d6 por rodada enquanto mantiver | +1 |
 | Duração: a cena inteira | +1 |
 | Terreno afetado por faixa a mais | +1 |
-| Alcance | 0 (corpo a corpo, perto e longe custam igual) |
+| Alcance | 0 em corpo a corpo e perto; longe +1 |
 
 ## 5. Limitações (devolvem PP, no máximo 2)
 
@@ -102,7 +104,7 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 Complexidade = valor do rank (tabela 1)
 +1 se tiver elemento · +1 por elemento a mais (Fusão) · −1 se depender de outro jutsu.
 
-Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade.
+Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 16. Acima disso, o que passa de 16 se paga com ajuda: cada colega que sabe um dos elementos, cada jutsu parecido estudado no interlúdio ou cada fonte de pesquisa na campanha reduz a dificuldade em 3.
 
 | Etapa | Quando | Teste |
 |---|---|---|
@@ -113,9 +115,9 @@ Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade.
 | 5. Prova | sempre | a disciplina do jutsu, gastando o chakra do jutsu, num alvo de treino |
 
 - Ritmo: duas etapas por interlúdio. Grau 3 ou mais: três. O Mestre pode juntar etapas numa cena.
-- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre).
+- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre). Cada jutsu aceita no máximo 1 Faísca.
 - Falhou: perde o interlúdio e sofre o preço da etapa (Natureza: dano do elemento, 1d4 por rank; Forma: chakra gasto sem resultado; Prova: chakra gasto).
-- Falhou duas vezes seguidas na mesma etapa: a etapa passa, mas o jutsu nasce com uma Limitação escolhida pelo Mestre (e ela devolve PP normalmente).
+- Falhou duas vezes seguidas na mesma etapa: a etapa não passa. O jogador recomeça no interlúdio seguinte e precisa mudar algo (uma Limitação que devolve PP, menos Complexidade ou ajuda de outro ninja). Falhar nunca conclui a etapa.
 - Tirou 1: culatra. O preço dobra e a etapa tem de ser refeita.
 - Fim: o jutsu entra na ficha como jutsu aprendido (Grau de domínio inicial). Sempre que o jogador anota o uso, vale a Resistência do rank.
 
