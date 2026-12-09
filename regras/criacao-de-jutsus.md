@@ -1,0 +1,179 @@
+# Criação de jutsus elementais (aprovado)
+
+Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei), kekkei genkai, dōjutsu e Modo Sábio ficam de fora. O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
+
+Princípio: um jutsu criado vira uma ficha igual à do Livro II e obedece à mesma economia (custo, dano, Resistência por rank). Não dá para criar algo melhor do que um jutsu do livro do mesmo rank.
+
+## 1. Orçamento
+
+O jogador escolhe o rank que quer. O rank dá o orçamento em Pontos de Poder (PP), o custo de chakra, a Resistência e a Complexidade.
+
+| Rank | PP | Chakra | Resistência | Complexidade | Dif. de cada etapa |
+|---|---|---|---|---|---|
+| E | 1 | 1 | 6 | 1 | 5 |
+| D | 2 | 2 | 8 | 1 | 5 |
+| C | 3 | 4 | 10 | 2 | 8 |
+| B | 4 | 6 | 12 | 3 | 11 |
+| A | 5 | 8 | 14 | 4 | 14 |
+| S | 7 | 12 | 16 | 5 | 17 |
+
+- Dif. da etapa = 2 + 3 × Complexidade (Fácil 5 · Média 8 · Difícil 11 · Muito difícil 14 · Quase impossível 17).
+- 1 PP de dano = 1d6. É a conta do livro: D 1d6, C 2d6, B 3d6, A 4d6, S 6d6 (o ataque gasta 1 PP na forma).
+- Custo 5 ou mais pede a marca de Controle Água (regra já existente). Rank acima do natural do Grau segue as regras de "jutsus acima do rank".
+
+## 2. Núcleo: o que a habilidade faz
+
+Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou efeito.
+
+| Núcleo | PP | O que dá | Teste e defesa |
+|---|---|---|---|
+| Ataque | 1 | Dano: 1d6 por PP restante | Ninjutsu contra Reflexos (Fortitude se for pressão, sufocar ou veneno) |
+| Prender | 2 | Alvo preso enquanto mantiver (1 de chakra por rodada; 2 se tiver 4+ PP) | Ninjutsu contra Reflexos; escapar: Atletismo + Força contra a Resistência |
+| Defesa (Reação) | 1 | Reduz 1d6 de dano por PP restante, de um ataque | automática |
+| Barreira ou cobertura | 0 | Aguenta 5 de dano por PP gasto; dá cobertura | automática |
+| Clone sólido | 3 | Um clone que age sozinho (usa as regras do Clone das Sombras se depender dele) | dura até desfazer |
+| Clone frágil (água, terra, vento…) | 2 | Cai com qualquer dano; engana, flanqueia | dura enquanto mantiver |
+| Terreno | 2 | Muda uma faixa: lama, buraco, muro, névoa, brasas (terreno difícil ou cobertura) | automática |
+| Movimento | 2 | Uma faixa extra ou um Movimento especial (pisar na lava, mergulhar na terra) | Atletismo ou automática |
+| Suporte | 2 | +1 passo de dado numa ação, ou uma condição boa, em você ou aliado | enquanto mantiver |
+| Sentido | 2 | Percebe o que toca o elemento (vibração na terra, corrente na água, raio no ar) | Percepção contra Furtividade |
+| Utilidade | 1 | Um efeito pequeno e útil: acender, secar, iluminar, cortar corda, aquecer | automática |
+
+## 3. Elemento
+
+- Exige aptidão ou elemento dominado (regras de Elementos). Sem isso, não existe etapa de Natureza para tentar.
+- Dois elementos: só quem domina os dois. A Fusão soma os dois traços, não cria um terceiro elemento. Madeira, Gelo, Lava, Tempestade e outros continuam sendo kekkei genkai e não saem daqui.
+- Cada elemento dá um traço de graça (não custa PP):
+
+| Elemento | Traço grátis | Observação |
+|---|---|---|
+| Fogo | Em chamas: 1d4 no começo do turno do alvo, até gastar uma Ação para apagar | Vence Vento |
+| Água | Molhado: ataques de Raio contra o alvo têm vantagem; empurra uma faixa quando é onda | A água vem do ambiente ou do usuário (se vier só do usuário, +1 PP) |
+| Vento | Empurra uma faixa e pode derrubar (caído) | Vence Raio |
+| Raio | Perfurante: ignora a redução de dano de armadura e escudo comuns | Vence Terra |
+| Terra | Sólido: cria cobertura ou terreno difícil com o golpe | Vence Água |
+| Yin | Afeta mente e espírito: pode mirar Vontade | Base do genjutsu |
+| Yang | Afeta corpo e matéria: dá substância (clones sólidos, construtos) | Base dos clones |
+
+- Ciclo de vantagem do livro continua: contra o elemento vencido, +1 passo no dano.
+
+## 4. Extras (custam PP)
+
+| Extra | PP |
+|---|---|
+| Área: todos numa faixa | +1 |
+| Área: duas faixas vizinhas | +2 |
+| Área: em volta do usuário (corpo a corpo e perto) | +1 |
+| Área: o campo todo | +3 |
+| Vários alvos (até 3) | +1 |
+| Vários alvos (até 5) | +2 |
+| Condição leve que não é do elemento (lento, cego até o fim do próximo turno, caído) | +1 |
+| Atordoado por 1 rodada | +1 |
+| Condição até o fim da cena | +1 além da condição |
+| Persegue: ataca de novo no turno seguinte | +1 |
+| Ação bônus ou Reação em vez de Ação | +1 (Defesa já é Reação) |
+| Não dá para Esquivar (só Aparar) | +1 |
+| Dano contínuo 1d6 por rodada enquanto mantiver | +1 |
+| Duração: a cena inteira | +1 |
+| Terreno afetado por faixa a mais | +1 |
+| Alcance | 0 (corpo a corpo, perto e longe custam igual) |
+
+## 5. Limitações (devolvem PP, no máximo 2)
+
+| Limitação | PP devolvidos |
+|---|---|
+| Exige fonte no ambiente (água, areia, chão de terra) | 1 |
+| Mão presa ou usuário parado enquanto mantiver | 1 |
+| Preparo (um pergaminho, ou uma Ação antes) | 1 |
+| Só funciona contra alvo já preso, em chamas, molhado, etc. | 1 |
+| Recuo: o usuário sofre 1d6 | 1 |
+| Cooperação: cada ninja a mais que precisa saber e agir | 1 por ninja |
+| Carrega: usar gasta a Ação e também a ação do próximo turno | 1 |
+
+## 6. Dependência de outro jutsu
+
+- Escolha um jutsu que o criador já sabe (exemplo: Clone das Sombras).
+- O novo jutsu ganha +2 de chakra no custo e a Complexidade cai 1 (mínimo 1).
+- Ele herda as regras do jutsu base. Com o Clone das Sombras: chakra dividido, experiência compartilhada, e cansaço e chakra voltam ao usuário quando o clone se desfaz.
+- Dá para depender de um só jutsu por vez.
+
+## 7. Complexidade e etapas
+
+Complexidade = valor do rank (tabela 1)
++1 se tiver elemento · +1 por elemento a mais (Fusão) · −1 se depender de outro jutsu.
+
+Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade.
+
+| Etapa | Quando | Teste |
+|---|---|---|
+| 1. Conceito | sempre | Investigação + Intelecto |
+| 2. Natureza | se tiver elemento | Controle de Chakra + Espírito |
+| 3. Fusão | só com 2 elementos | Controle de Chakra + Espírito, com desvantagem |
+| 4. Forma | sempre | Ninjutsu (a disciplina do jutsu) |
+| 5. Prova | sempre | a disciplina do jutsu, gastando o chakra do jutsu, num alvo de treino |
+
+- Ritmo: duas etapas por interlúdio. Grau 3 ou mais: três. O Mestre pode juntar etapas numa cena.
+- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre).
+- Falhou: perde o interlúdio e sofre o preço da etapa (Natureza: dano do elemento, 1d4 por rank; Forma: chakra gasto sem resultado; Prova: chakra gasto).
+- Falhou duas vezes seguidas na mesma etapa: a etapa passa, mas o jutsu nasce com uma Limitação escolhida pelo Mestre (e ela devolve PP normalmente).
+- Tirou 1: culatra. O preço dobra e a etapa tem de ser refeita.
+- Fim: o jutsu entra na ficha como jutsu aprendido (Grau de domínio inicial). Sempre que o jogador anota o uso, vale a Resistência do rank.
+
+## 8. Usos incomuns
+
+- O Núcleo diz o que o jutsu faz sem teste. Qualquer outra coisa que o elemento permita é um uso incomum.
+- O jogador descreve o truque. O Mestre classifica e rola-se a disciplina do jutsu + atributo contra a dificuldade.
+
+| Classe | Exemplo | Dif. |
+|---|---|---|
+| Variação: o mesmo efeito, outro formato | Bola de fogo vira parede de chamas | 8 |
+| Desvio: a natureza do elemento para outro fim | Usar o fogo para sinalizar, aquecer uma lâmina, secar roupas | 11 |
+| Façanha: um resultado grande ou estranho | Superaquecer o ar para criar miragem | 14 |
+| Absurdo: só com Grau alto e o Mestre concordando | Incendiar a chuva | 17 |
+
+- Custo: o chakra do jutsu (o Mestre pode cortar pela metade se o efeito for menor).
+- Teto: o efeito nunca vale mais PP do que o jutsu tem. É adaptação, não jutsu novo.
+- Criatividade: uma ideia boa e que usa o cenário dá vantagem ou −3 na dificuldade. Ideia repetida contra o mesmo inimigo perde isso.
+- Falhou: chakra gasto, nada acontece. Tirou 1: culatra pequena (1d6 no usuário ou o efeito contra o aliado).
+- Acertou o mesmo truque duas vezes: vira Truque na ficha do jutsu, sem teste.
+
+### Verbos por elemento (para o jogador e o Mestre pensarem)
+
+| Elemento | Verbos |
+|---|---|
+| Fogo | queimar, iluminar, aquecer, esquentar metal, fumaça, explodir gás, sinalizar, secar, derreter cera e corda |
+| Água | molhar, encharcar, névoa, correnteza, afogar, apagar, espelhar, conduzir raio, nadar, pressão |
+| Vento | cortar, empurrar, sugar, levar som ou cheiro, planar, dispersar fumaça, tapar fôlego |
+| Raio | chocar, acelerar nervos, ofuscar, sentir corrente, ligar e queimar aparelhos, faísca, perfurar |
+| Terra | moldar, endurecer, afundar, cobrir, sentir vibração, escavar, camuflar, desmoronar |
+| Yin | enganar, aterrorizar, sentir o espírito, esconder |
+| Yang | dar corpo, curar o que é físico, reforçar, criar substância |
+
+## 9. Exemplo de criação
+
+Gabriel quer um jato de fogo em arco, rank C, Fogo dominado.
+- Orçamento C: 3 PP. Ataque 1 PP. Área "uma faixa" +1 PP. Sobra 1 PP: 1d6 de dano. Em chamas vem de graça (Fogo).
+- Custo 4 de chakra. Complexidade 2 + 1 (elemento) = 3. Cada etapa: dificuldade 11.
+- Etapas: Conceito (Investigação + Intelecto), Natureza (Controle de Chakra + Espírito), Forma e Prova (Ninjutsu).
+- Ficha: Ninjutsu contra Reflexos; 1d6 + bônus; em chamas; todos numa faixa perto; quem esquiva leva metade e não pega a condição.
+
+## 10. Calibração com o Livro II
+
+| Jutsu do livro | Rank do livro | Pelo método | Resultado |
+|---|---|---|---|
+| Rasengan | A | Ataque 1 + 4d6 = 5 PP = A | bate |
+| Chidori | A | Ataque 1 + 4d6 = 5 PP, perfurante de graça | bate |
+| Katon: Gōkakyū no Jutsu | C | Ataque 1 + 2d6 = 3 PP | bate |
+| Fūton: Daitoppa | C | Ataque 1 + área 1 + 1d6 = 3 PP | bate |
+| Katon: Hōsenka no Jutsu | C | Ataque 1 + 3 alvos 1 + 1d6 = 3 PP | bate |
+| Suirō no Jutsu | C | Prender 2 + Ataque 1 = 3 PP | bate |
+| Doton: Doroku Gaeshi | C | Barreira: 3 PP × 5 = aguenta 15 | bate |
+| Kage Bunshin no Jutsu | B | Clone sólido 3 + vários clones 1 = 4 PP | bate |
+| Fūton: Shinkūha | B | Ataque 1 + em volta do usuário 1 + 2d6 = 4 PP | bate |
+| Magen: Narakumi no Jutsu | D | Ataque 1 + atordoado 1 = 2 PP | bate |
+| Katon: Gōka Mekkyaku | B | Ataque 1 + duas faixas 2 + 2d6 = 5 PP = A | livro generoso em 1 |
+| Raiton: Raijū Tsuiga | C | Ataque 1 + atordoado 1 + persegue 1 + 2d6 = 5 PP = A | livro generoso em 2 |
+| Suiton: Suirō Juzu Shibari no Jutsu | B | Prender 2 + Ataque 1 + área 1 + sem mão (0) = 4 PP = B | bate |
+| Suiton: Hōmatsu no Jutsu — Kōshu | B | Defesa 1 + 3d6 = 4 PP, +1 pela área = 5 PP = A | livro generoso em 1 |
+
+Os que diferem são entradas do livro que ficaram generosas (o ranking do livro foi feito sem esta conta). Na conferência final, ou se ajusta o rank, ou se ajusta a ficha.

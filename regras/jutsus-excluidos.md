@@ -1,0 +1,1624 @@
+# Jutsus que ficam fora do Livro II
+
+1341 jutsus exigem kekkei genkai, clã, olho especial, modo sábio, bijū ou habilidade única, ou derivam de um que exige. Ficam para o livro de clãs e kekkei genkai.
+
+
+## marca (966)
+
+- Accelerated Armed Revolving Heaven — marca: Hiden
+- Adamantine Power: Acala — marca: Kekkei
+- Adamantine Sealing Chains — marca: Hiden
+- Adamantine Sealing Chains: Spiral Formation — marca: Hiden
+- Aerobatic Strike — marca: Scientific Ninja Tool
+- Air Gold Dust Protective Wall — marca: Kekkei
+- Alder — marca: Kekkei
+- All is Suffering — marca: Kekkei
+- All-Killing Ash Bones — marca: Kekkei
+- Allied Shinobi Forces Technique — marca: Hiden
+- Amaterasu — marca: Dōjutsu
+- Amaterasu: Dual Layer — marca: Dōjutsu
+- Amaterasu: Flame Wrapping Fire — marca: Dōjutsu
+- Amaterasu: Lingering Fire — marca: Dōjutsu
+- Amaterasu: Wailing Sky — marca: Dōjutsu
+- Ame no Ohabari — marca: Dōjutsu
+- Amenominaka — marca: Dōjutsu
+- Amenotejikara — marca: Dōjutsu
+- Amenotejikara: Chidori — marca: Dōjutsu
+- Amenotejikara: Instant — marca: Dōjutsu
+- Animal Cursed Seal — marca: Senjutsu
+- Animal Path — marca: Dōjutsu
+- Ankorodō Hiden Ninjutsu: Mochi Release: Infinite Dumplings — marca: Hiden
+- Annihilation — marca: Dōjutsu
+- Armour of Sticky Gold — marca: Hiden
+- Art (jutsu) — marca: Hiden
+- Ascension and Fall — marca: Senjutsu
+- Asura Attack — marca: Dōjutsu
+- Asura Path — marca: Dōjutsu
+- Attack of the Twin Demons — marca: Kekkei
+- Azure Stream — marca: Hiden
+- Banshō Kokuin — marca: Dōjutsu
+- Banshō Ten'in — marca: Dōjutsu
+- Barrage of Gentle Fists — marca: Hiden
+- Beast-Human Fury Kicks — marca: Hiden
+- Beast-Human Needle Senbon — marca: Hiden
+- Bee Bomb Technique — marca: Hiden
+- Bee Honey Technique — marca: Hiden
+- Beeswax Clone — marca: Hiden
+- Big Ball Rasenshuriken — marca: Senjutsu
+- Big Ball: Tailed Beast Rasenshuriken — marca: Senjutsu
+- Big Truth-Seeking Ball — marca: Senjutsu
+- Biguro — marca: Hiden
+- Black Dream — marca: Dōjutsu
+- Black Holy Hammer — marca: Dōjutsu
+- Black Iron Fist — marca: Kekkei
+- Black Needle Stab — marca: Dōjutsu
+- Black Receiver — marca: Dōjutsu
+- Black Secret Technique: Black Iron — marca: Kekkei
+- Black Spider Lily — marca: Hiden
+- Blasting Ice Crystal — marca: Kekkei
+- Blaze Release: Dragon Flame Release Song Technique — marca: Dōjutsu
+- Blaze Release: Flame Formation Wall Technique — marca: Dōjutsu
+- Blaze Release: Great Fireball Technique — marca: Dōjutsu
+- Blaze Release: Honoikazuchi — marca: Dōjutsu
+- Blaze Release: Kagutsuchi — marca: Dōjutsu
+- Blaze Release: Kagutsuchi — Flying Flame — marca: Dōjutsu
+- Blaze Release: Kagutsuchi — Heaven Step — marca: Dōjutsu
+- Blaze Release: Kagutsuchi — Porcupine — marca: Dōjutsu
+- Blaze Release: Susanoo Kagutsuchi — marca: Dōjutsu
+- Blaze Release: Susanoo Ōdachi — marca: Dōjutsu
+- Blaze Release: Yasaka Magatama — marca: Dōjutsu
+- Blocking Technique Absorption Seal — marca: Dōjutsu
+- Blood Dragon Ascension — marca: Dōjutsu
+- Blood Dragon Bullet — marca: Dōjutsu
+- Blood Transformation Technique — marca: Dōjutsu
+- Body Controlling Technique — marca: Dōjutsu
+- Body Oxidation Technique — marca: Kekkei
+- Boil Release: Flower Repentance Technique — marca: Kekkei
+- Boil Release: Skilled Mist Technique — marca: Kekkei
+- Boil Release: Steam Explosion — marca: Kekkei
+- Boil Release: Unrivalled Strength — marca: Kekkei
+- Bone Pellet — marca: Kekkei
+- Boruto Rush — marca: Hiden
+- Boruto Strike — marca: Hiden
+- Broadaxe — marca: Senjutsu
+- Bug Bite — marca: Hiden
+- Burial Arm Attack — marca: Dōjutsu
+- Burning Legs — marca: Kekkei
+- Butterfly Mode — marca: Hiden
+- C0 — marca: Hiden
+- C1 — marca: Hiden
+- C2 — marca: Hiden
+- C3 — marca: Hiden
+- C4 — marca: Hiden
+- Calamity Flame — marca: Dōjutsu
+- Calorie Control — marca: Hiden
+- Carpet Bombing — marca: Hiden
+- Cat Covering — marca: Hiden
+- Cat God Possession: Monster Cat Beckoning Technique — marca: Hiden
+- Cat Surprise — marca: Hiden
+- Cellular Regeneration Absorption — marca: Senjutsu
+- Cellular Regeneration Ejection — marca: Senjutsu
+- Certain-Kill Ice Spears — marca: Kekkei
+- Chain — marca: Senjutsu
+- Chain Pull — marca: Dōjutsu
+- Chain Rope — marca: Dōjutsu
+- Chained Heaven — marca: Dōjutsu
+- Chakra Burning — marca: Senjutsu
+- Chakra Edible Creation — marca: Dōjutsu
+- Chakra Ghost Technique — marca: Dōjutsu
+- Chakra Threads (Fūma) — marca: Hiden
+- Chakra Transfer Technique — marca: Ninshū
+- Charge! Konohamaru Platoon — marca: Hiden
+- Chibaku Tensei — marca: Dōjutsu
+- Chibaku Tensei: Heavenly Fall — marca: Dōjutsu
+- Chibaku Tensei: Kirin Twin Birth — marca: Dōjutsu
+- Chidori: Star Crusher — marca: Dōjutsu
+- Chubby Go-Round — marca: Hiden
+- Chubby Megaton — marca: Hiden
+- Claw Mark — marca: Shinjutsu
+- Clay Clone — marca: Hiden
+- Clethra — marca: Kekkei
+- Clone Trap — marca: Juinjutsu
+- Coercion Sharingan — marca: Dōjutsu
+- Cold Attack of the Demon Blade — marca: Hiden
+- Collaboration: Ultimate Art — marca: Hiden
+- Combination Art — marca: Hiden
+- Combined Killing Art — marca: Hiden
+- Combo Attack: Shinra Tensei — marca: Dōjutsu
+- Complete Body Susanoo: Kishin — marca: Dōjutsu
+- Copy Ninjutsu — marca: Dōjutsu
+- Crazy Butterfly Kick — marca: Hiden
+- Crazy Butterfly Punch — marca: Hiden
+- Crazy Hair Technique — marca: Senjutsu
+- Creative Destruction — marca: Hiden
+- Cruelty — marca: Dōjutsu
+- Crushing Rage: Rasengan — marca: Senjutsu
+- Crystal Armour — marca: Kekkei
+- Crystal Release: Crimson Fruit — marca: Kekkei
+- Crystal Release: Crystal Encampment Wall — marca: Kekkei
+- Crystal Release: Crystal Imprisonment Wave — marca: Kekkei
+- Crystal Release: Crystal Lance — marca: Kekkei
+- Crystal Release: Crystal Needles — marca: Kekkei
+- Crystal Release: Crystal Pentagonal Prison — marca: Kekkei
+- Crystal Release: Crystal Wheel — marca: Kekkei
+- Crystal Release: Growing Crystal Thorns — marca: Kekkei
+- Crystal Release: Jade Crystal Blade — marca: Kekkei
+- Crystal Release: Jade Crystal Hexagonal Pillars — marca: Kekkei
+- Crystal Release: Jade Crystal Labyrinth Technique — marca: Kekkei
+- Crystal Release: Jade Crystal Mirror — marca: Kekkei
+- Crystal Release: Jade Crystal Prison Technique — marca: Kekkei
+- Crystal Release: Jade Crystal Wall Eighth Formation — marca: Kekkei
+- Crystal Release: Shuriken Wild Dance — marca: Kekkei
+- Crystal Release: String of Glory — marca: Kekkei
+- Crystal Release: Tearing Crystal Falling Dragon — marca: Kekkei
+- Crystal Release: The Gods' Crossings Technique — marca: Kekkei
+- Crystal: Giant Hexagonal Shuriken — marca: Kekkei
+- Crystal: Hexagonal Shuriken: Wild Dance — marca: Kekkei
+- Culminated Feelings: Wind Lightning Cherry Blossom Formation — marca: Dōjutsu
+- Curse Mandala — marca: Hiden
+- Curse Technique: Body Controlling Manipulated Blood — marca: Hiden
+- Curse Technique: Death Controlling Possessed Blood — marca: Hiden
+- Cursed Doll — marca: Juinjutsu
+- Cursed Seal of Earth — marca: Senjutsu
+- Cursed Seal of Heaven — marca: Senjutsu
+- Cursed Seal: Killing Shout — marca: Senjutsu
+- Cursed Tongue Eradication Seal — marca: Juinjutsu
+- Cypress — marca: Kekkei
+- Daihakoten — marca: Dōjutsu
+- Daikokuten — marca: Dōjutsu
+- Daikokuten: Collapse — marca: Dōjutsu
+- Daikokuten: Disaster — marca: Dōjutsu
+- Daikokuten: Divine Descent — marca: Dōjutsu
+- Daikokuten: Falling Star — marca: Dōjutsu
+- Daikokuten: Karma Flame — marca: Dōjutsu
+- Daikokuten: Shokatsu — marca: Dōjutsu
+- Daikokuten: Sukunahikona: Twin Crash — marca: Dōjutsu
+- Daikokuten: Triple — marca: Dōjutsu
+- Dance of the Camellia — marca: Kekkei
+- Dance of the Clematis: Flower — marca: Kekkei
+- Dance of the Clematis: Vine — marca: Kekkei
+- Dance of the False Cleavers — marca: Kekkei
+- Dance of the Genji — marca: Kekkei
+- Dance of the Larch — marca: Kekkei
+- Dance of the Seedling Fern — marca: Kekkei
+- Dance of the Willow — marca: Kekkei
+- Dark Cloud — marca: Scientific Ninja Tool
+- Dark Release: Inhaling Maw — marca: Kekkei
+- Dark Release: Judgment — marca: Kekkei
+- Deer Butterfly Seal Binding — marca: Hiden
+- Demonic Illusion: Mirage Crow — marca: Dōjutsu
+- Demonic Illusion: Mirror Heaven and Earth Change — marca: Dōjutsu
+- Demonic Illusion: Nail Paralysis — marca: Dōjutsu
+- Demonic Illusion: Shackling Stakes Technique — marca: Dōjutsu
+- Demonic Illusion: Toad Confrontation Chant — marca: Senjutsu
+- Demonic Illusion: Triple Funeral — marca: Dōjutsu
+- Demonic Mirror Clone Technique — marca: Kekkei
+- Demonic Mirroring Ice Crystals — marca: Hiden
+- Demonic Mirroring Ice Murder — marca: Hiden
+- Demonic Mirroring Ice Wall — marca: Hiden
+- Demonic Mirroring Thin Ice — marca: Hiden
+- Demonic Statue Chains — marca: Dōjutsu
+- Demonic Statue of the Outer Path (jutsu) — marca: Dōjutsu
+- Demonic Statue of the Outer Path: Palm — marca: Dōjutsu
+- Desert Layered Imperial Funeral Seal — marca: Juinjutsu
+- Destruction Beam — marca: Scientific Ninja Tool
+- Destructive Beauty — marca: Hiden
+- Destructive Shock — marca: Dōjutsu
+- Deutzia — marca: Kekkei
+- Deva Path — marca: Dōjutsu
+- Divine Might: Thousand Blades of Hearts - Instant Falcon Thunder Burial — marca: Dōjutsu
+- Divine Sword: Sword of Nunoboko — marca: Senjutsu
+- Dragon Life Reincarnation — marca: Kekkei
+- Drilling Bee — marca: Senjutsu
+- Drilling Hand of Sage Lightning — marca: Senjutsu
+- Drowning Water Blob Technique — marca: Hiden
+- Dust Release: Detachment of the Primitive World Technique — marca: Kekkei
+- Dust Release: Detachment of the Primitive World Technique Area — marca: Kekkei
+- Dust Release: Split Detachment of the Primitive World Technique — marca: Kekkei
+- Dōjutsu: Inferno — marca: Dōjutsu
+- Dōjutsu: Powerful Calm — marca: Dōjutsu
+- Dōjutsu: Prison Flame Annihilation — marca: Dōjutsu
+- Earth Grudge Fear — marca: Hiden
+- Earth Grudge Fear: Final Shot — marca: Hiden
+- Earth-Tearing Foot — marca: Dōjutsu
+- Eight Trigrams Aerial Attack — marca: Hiden
+- Eight Trigrams Aiki Palm — marca: Hiden
+- Eight Trigrams Breaching Vacuum Palm — marca: Hiden
+- Eight Trigrams Four Sky Palms — marca: Hiden
+- Eight Trigrams Grid Palm — marca: Hiden
+- Eight Trigrams Lion Palm — marca: Hiden
+- Eight Trigrams Mountain Crusher — marca: Hiden
+- Eight Trigrams One Hundred Twenty-Eight Palms — marca: Hiden
+- Eight Trigrams Palms Great Revolving Heaven — marca: Hiden
+- Eight Trigrams Palms Revolving Heaven — marca: Hiden
+- Eight Trigrams Palms Revolving Heaven: Sever — marca: Hiden
+- Eight Trigrams Palms Storm Dance — marca: Hiden
+- Eight Trigrams Palms Twin Handed Back — marca: Hiden
+- Eight Trigrams Palms Vacuum Heaven — marca: Hiden
+- Eight Trigrams Sect Palm Wave — marca: Hiden
+- Eight Trigrams Sixteen Palms — marca: Hiden
+- Eight Trigrams Sixty-Four Palms — marca: Hiden
+- Eight Trigrams Spirit Sixty-Four Palms — marca: Hiden
+- Eight Trigrams Thirty-Two Palms — marca: Hiden
+- Eight Trigrams Three-Hundred-Sixty-One Style — marca: Hiden
+- Eight Trigrams Twin Lions Crumbling Attack — marca: Hiden
+- Eight Trigrams Vacuum Lion Palm — marca: Hiden
+- Eight Trigrams Vacuum Palm — marca: Hiden
+- Eight Trigrams Vacuum Wall Palm — marca: Hiden
+- Eighty Gods Vacuum Attack — marca: Kekkei
+- Engraved Tsukuyomi — marca: Dōjutsu
+- Erupting Falling Stomp — marca: Kekkei
+- Erupting Formation Body — marca: Kekkei
+- Erupting Propulsion Fist — marca: Kekkei
+- Erupting Revolving Arm — marca: Kekkei
+- Erupting Revolving Foot — marca: Kekkei
+- Erupting Strong Foot — marca: Kekkei
+- Erupting Thrust Cannon — marca: Kekkei
+- Eruption Legs — marca: Scientific Ninja Tool
+- Evasion Technique — marca: Dōjutsu
+- Evil Deeds — marca: Dōjutsu
+- Evil Disturbance Waltz — marca: Dōjutsu
+- Evilest Assassins — marca: Dōjutsu
+- Expansive Truth-Seeking Ball — marca: Kekkei
+- Exploding Human Technique — marca: Dōjutsu
+- Exploding Tree Spear — marca: Kekkei
+- Explosion Release: Defence Technique — marca: Kekkei
+- Explosion Release: Impact — marca: Kekkei
+- Explosion Release: Instantaneous Incineration — marca: Kekkei
+- Explosion Release: Landmine Fist — marca: Kekkei
+- Explosion Release: Quick Explosive Kick — marca: Kekkei
+- Explosive Clay — marca: Hiden
+- Explosive Clay Dolls — marca: Hiden
+- Explosive Clay: Snake — marca: Hiden
+- Explosive Clay: Twin Birds — marca: Hiden
+- Explosive Landmines — marca: Hiden
+- Face Copying Technique — marca: Hiden
+- Fang Insects Fang — marca: Hiden
+- Fang Rotating Fang — marca: Hiden
+- Fantasy — marca: Dōjutsu
+- Favourable Wind — marca: Dōjutsu
+- Fierce Snake — marca: Hiden
+- Fiery Paper Star of God — marca: Dōjutsu
+- Fighting Tongue Bind — marca: Senjutsu
+- Fighting Tongue Slash — marca: Senjutsu
+- Final Move — marca: Hiden
+- Fire Rat's Fur Coat — marca: Dōjutsu
+- Fire Release: Big Flame Bullet — marca: Senjutsu
+- Fire Release: Great Fire Annihilation: Dust — marca: Kekkei
+- Fire Release: Great Fire Annihilation: Earth — marca: Dōjutsu
+- Fire Release: Great Fire Annihilation: Heaven — marca: Dōjutsu
+- Fire Release: Great Fire Heavenly Prison — marca: Hiden
+- Fire Release: Great Flame Technique — marca: Hiden
+- Fire Release: Heavenly Prison — marca: Hiden
+- Fire Release: Two-Headed Dragon Fire: Heaven — marca: Kekkei
+- Five-Mountain Jump — marca: Kekkei
+- Flaming Arrow Warhead — marca: Dōjutsu
+- Flaming Arrow of Amazing Ability — marca: Dōjutsu
+- Flight of the Obliterating Water — marca: Hiden
+- Floating Bugs — marca: Hiden
+- Flower Ninja Art — marca: Hiden
+- Flower Ninja Art: Many Blooming Flowers — marca: Hiden
+- Flower Ninja Art: Many Releasing Flowers — marca: Hiden
+- Flower Ninja Art: Mirror Flower Water — marca: Hiden
+- Flower Shuriken: Falling Blossoms and Scattering Leaves — marca: Hiden
+- Flower–Fruit Mountain — marca: Kekkei
+- Forbidden Individual Curse Tag — marca: Juinjutsu
+- Forbidden Technique: Gedō Seal — marca: Juinjutsu
+- Formation Ino–Shika–Chō — marca: Hiden
+- Frog — marca: Kekkei
+- Frog Kata — marca: Senjutsu
+- Frog Kata: Dual Gale — marca: Senjutsu
+- Frog Kata: Frog Throw — marca: Senjutsu
+- Frog Kata: Heaven Return — marca: Senjutsu
+- Frog Kata: Roaring Attack — marca: Senjutsu
+- Frog Strike — marca: Senjutsu
+- Front Lotus: Eight Trigrams Palms Revolving Heaven — marca: Hiden
+- Fugai's Howl — marca: Gelel
+- Fury — marca: Hiden
+- Future Telling — marca: Dōjutsu
+- Gedō Seal: Release — marca: Juinjutsu
+- Gelel Beast Mode — marca: Gelel
+- Gelel Blast — marca: Gelel
+- Gelel Laser — marca: Gelel
+- Gelel Rasengan — marca: Gelel
+- Genes of the First — marca: Kekkei
+- Genjutsu Cursed Seal — marca: Juinjutsu
+- Genjutsu: Ketsuryūgan — marca: Dōjutsu
+- Genjutsu: Sharingan — marca: Dōjutsu
+- Gentle Fist — marca: Hiden
+- Gentle Fist Art One Blow Body — marca: Hiden
+- Gentle Fist Art: Exorcism — marca: Hiden
+- Gentle Fist Instruction — marca: Hiden
+- Gentle Fist: Tenketsu Needle — marca: Hiden
+- Gentle Phoenix Spiralling Twin Lion Fists — marca: Hiden
+- Gentle Step Tailed Beast Twin Lion Fists — marca: Hiden
+- Gentle Step Twin Lion Fists — marca: Hiden
+- Gentle Step Twin Palms — marca: Hiden
+- Gentle Wind Spiralling Twin Lion Fists: Snow White — marca: Hiden
+- Giant Insect Fang: Sixty-Four Palms — marca: Hiden
+- Giant Tree Strong Drop — marca: Kekkei
+- God: Nativity of a World of Trees — marca: Dōjutsu
+- Goemon Hellfire — marca: Senjutsu
+- Gold Dust Cloud Spear: Thrust Away — marca: Kekkei
+- Gold Dust Drizzle — marca: Kekkei
+- Gold Dust Imperial Funeral — marca: Kekkei
+- Gold Dust Press — marca: Kekkei
+- Gold Dust Strong Spear — marca: Kekkei
+- Gold Dust Twin Spear — marca: Kekkei
+- Gold Dust World Method Ball — marca: Kekkei
+- Golden Wheel Reincarnation Explosion — marca: Dōjutsu
+- Gozu Tennō — marca: Hiden
+- Great Burial Bullet — marca: Dōjutsu
+- Great Crushing Funeral — marca: Scientific Ninja Tool
+- Great Gunpowder Attack — marca: Scientific Ninja Tool
+- Great Sand Eater — marca: Dōjutsu
+- Great Snake Thrust — marca: Senjutsu
+- Great Tree Spear — marca: Kekkei
+- Great Tree World Method — marca: Kekkei
+- Great Twin Circles — marca: Dōjutsu
+- Ground Splitting — marca: Senjutsu
+- Gunpowder Fist — marca: Scientific Ninja Tool
+- Hanabi Style: Eight Trigrams Sixty-Four Palms — marca: Hiden
+- Hanabi Style: Revolving Heaven — marca: Hiden
+- Heaven and Earth Exploding Funeral — marca: Dōjutsu
+- Heaven-Bending Bomb Assault — marca: Dōjutsu
+- Heavenly Advent — marca: Senjutsu
+- Heavenly Chidori: Cherry Blossom — marca: Dōjutsu
+- Heavenly Foot of Pain: Kirin — marca: Dōjutsu
+- Heavenly Ice Chamber — marca: Dōjutsu
+- Heavenly Insertion Hammering Star — marca: Dōjutsu
+- Heavenly Kick Wild Dance — marca: Hiden
+- Heavenly Palm Wild Dance — marca: Hiden
+- Heavenly Prison Fire Sword — marca: Hiden
+- Hidden Shadow Snake Burial — marca: Hiden
+- Hiden: Hiding in Scale Powder Technique — marca: Hiden
+- Hiden: Scale Powder Enfolding Attack Technique — marca: Hiden
+- Hiden: Scale Powder Technique — marca: Hiden
+- Hinokagutsuchi — marca: Dōjutsu
+- Hokage-Style Sixty-Year-Old Technique — Kakuan Entering Society with Bliss-Bringing Hands — marca: Kekkei
+- Holly — marca: Kekkei
+- Horizon Meteor — marca: Dōjutsu
+- Horror of Akatsuki — marca: Dōjutsu
+- Human Beast Mixture Transformation — Three-Headed Wolf — marca: Hiden
+- Human Bullet Big Tank — marca: Hiden
+- Human Bullet Yo-Yo — marca: Hiden
+- Human Cocoon Technique — marca: Hiden
+- Human Path — marca: Dōjutsu
+- Human Shadow Simulation Technique — marca: Hiden
+- Hundred Furious Palms — marca: Hiden
+- Hundred Puppet Soul Binding — marca: Juinjutsu
+- Hunt — marca: Senjutsu
+- Hurricane Thunderclap — Majestic Attire Sword Stroke — marca: Dōjutsu
+- Hydrification Technique — marca: Hiden
+- Hyūga Great Combo Palm — marca: Hiden
+- Hyūga Main Family's Juinjutsu — marca: Juinjutsu
+- Hyūga: Great Revolving Heaven — marca: Hiden
+- Ice Release: Crystal Wall — marca: Kekkei
+- Ice Release: Earthen Consecutive Chains of Ice — marca: Kekkei
+- Ice Release: Frozen Capturing Field — marca: Kekkei
+- Ice Release: Ice Peak Crumbling — marca: Kekkei
+- Ice Release: Ice Rock Dome of Magnificent Nothingness — marca: Kekkei
+- Ice Release: Ice-Breaking Sledgehammer — marca: Kekkei
+- Ice Release: Icicle Combo — marca: Kekkei
+- Ice Release: Icicle Swallow — marca: Kekkei
+- Ice Release: Ten Thousand Ice Petals — marca: Kekkei
+- Ice Release: Whirlwind — marca: Kekkei
+- Ice Sword Technique — marca: Kekkei
+- Ice-Breaking Fist — marca: Kekkei
+- Immortal Body — marca: Hiden
+- Impaling Spear Tree — marca: Kekkei
+- Indra's Arrow — marca: Dōjutsu
+- Infinite Tsukuyomi — marca: Dōjutsu
+- Insect Clone Technique — marca: Hiden
+- Insect Deception Technique — marca: Hiden
+- Insect Jamming Technique — marca: Hiden
+- Insect Jar Technique — marca: Hiden
+- Insect Pillar — marca: Hiden
+- Insect Pillar Technique — marca: Hiden
+- Insect Rope Technique — marca: Hiden
+- Instant Lightning: Combination Tag — marca: Senjutsu
+- Instant Path — marca: Senjutsu
+- Internal Weapon — marca: Dōjutsu
+- Iron Mountain Leaning — marca: Hiden
+- Iron Sand Body — marca: Kekkei
+- Iron Sand Chain World — marca: Kekkei
+- Iron Sand Clone — marca: Kekkei
+- Iron Sand Drizzle — marca: Kekkei
+- Iron Sand Funeral — marca: Kekkei
+- Iron Sand Gathering Assault — marca: Kekkei
+- Iron Sand Gathering Assault: Drop — marca: Kekkei
+- Iron Sand Gathering Assault: Giant Hammer — marca: Kekkei
+- Iron Sand Gathering Assault: Wedge — marca: Kekkei
+- Iron Sand Marking — marca: Kekkei
+- Iron Sand Mountain Range — marca: Kekkei
+- Iron Sand Scattered Showers — marca: Kekkei
+- Iron Sand Sky Wings — marca: Kekkei
+- Iron Sand Wall — marca: Kekkei
+- Iron Sand Wave — marca: Kekkei
+- Iron Sand Weaponry — marca: Kekkei
+- Iron Sand World Method — marca: Kekkei
+- Iron Sand World Method: Earth Break — marca: Kekkei
+- Iron Sand: Black Iron Wings — marca: Kekkei
+- Iwagakure Kinjutsu — marca: Hiden
+- Izanagi — marca: Dōjutsu
+- Izanami — marca: Dōjutsu
+- Jade Crystal Clone Technique — marca: Kekkei
+- Jar of Poison Technique — marca: Hiden
+- Jet Booster Jump — marca: Senjutsu
+- Jibakugan — marca: Dōjutsu
+- Kagutsuchi Rasengan — marca: Dōjutsu
+- Kamira's Illusion — marca: Gelel
+- Kamui — marca: Dōjutsu
+- Kamui Lightning Cutter — marca: Dōjutsu
+- Kamui Running — marca: Dōjutsu
+- Kamui Running: Brutal — marca: Dōjutsu
+- Kamui Shuriken — marca: Dōjutsu
+- Kanzeon Lotus King — marca: Kekkei
+- Kara Savagery — marca: Dōjutsu
+- Kick Attack Crash — marca: Dōjutsu
+- Kido's Juinjutsu — marca: Juinjutsu
+- Killing Cursed Seal — marca: Juinjutsu
+- Kongukan — marca: Hiden
+- Konoha Jōseki Formation — marca: Hiden
+- Konoha: True Thousand Hokage Hands — marca: Senjutsu
+- Kotoamatsukami — marca: Dōjutsu
+- Kotoamatsukami: Afterglow — marca: Dōjutsu
+- Kotoamatsukami: Beam of Light — marca: Dōjutsu
+- Kunoichi Rumble — marca: Hiden
+- Kāma — marca: Shinjutsu
+- Kāma Rasengan — marca: Shinjutsu
+- Kāma: Destruction — marca: Shinjutsu
+- Kāma: Discharge — marca: Shinjutsu
+- Kāma: Great Burial Wave — marca: Shinjutsu
+- Kāma: Spiral — marca: Shinjutsu
+- Labyrinth Genjutsu — marca: Scientific Ninja Tool
+- Lacquer Bloom — marca: Dōjutsu
+- Last Resort: Eight Gates Crumbling Attack — marca: Hiden
+- Lava Release Chakra Mode — marca: Kekkei
+- Lava Release: Ash Stone Seal Technique — marca: Kekkei
+- Lava Release: Dissolving Exploding Acid — marca: Kekkei
+- Lava Release: Expanding Flame Rings — marca: Kekkei
+- Lava Release: Fiery Rock Bullet — marca: Kekkei
+- Lava Release: Melting Apparition Technique — marca: Kekkei
+- Lava Release: Melting Apparition Technique: Flowing Crest — marca: Kekkei
+- Lava Release: Planet-Branding Blast — marca: Kekkei
+- Lava Release: Quicklime Congealing Technique — marca: Kekkei
+- Lava Release: Rubber Ball — marca: Kekkei
+- Lava Release: Rubber Defence — marca: Kekkei
+- Lava Release: Rubber Rope — marca: Kekkei
+- Lava Release: Rubber Wall — marca: Kekkei
+- Lava Release: Scorching Armoured Fist — marca: Kekkei
+- Lava Release: Scorching Flow Fist — marca: Kekkei
+- Lava Release: Scorching Flow Peak Rock — marca: Kekkei
+- Lava Release: Scorching Flower Great Crumbling — marca: Kekkei
+- Lava Release: Scorching Kick — marca: Kekkei
+- Lava Release: Scorching Stream Rock Technique — marca: Kekkei
+- Lightning Cutter: Swift — marca: Dōjutsu
+- Lightning Release: Lighting Flash — marca: Dōjutsu
+- Lightning Transmission — marca: Kekkei
+- Lightning Wood Flow Palm — marca: Kekkei
+- Limbo: Border Jail — marca: Dōjutsu
+- Limbo: Tengai Shinsei — marca: Dōjutsu
+- Localised Reincarnation Explosion — marca: Dōjutsu
+- Long Range Mind's Eye of the Kagura — marca: Hiden
+- Magnet Iron Grain Seal Palm — marca: Kekkei
+- Magnet Release: Body Control — marca: Kekkei
+- Magnet Release: Conserving Bee Twin Blades — marca: Kekkei
+- Magnet Release: Gold Dust Imperial Funeral — marca: Kekkei
+- Magnet Release: Gold Dust Imperial Funeral Sending — marca: Kekkei
+- Magnet Release: Lightning God Self — marca: Kekkei
+- Magnet Release: Spiral Jet Black — marca: Senjutsu
+- Magnetic Iron Sand Sealing Blade — marca: Kekkei
+- Majestic Attire: Susanoo — marca: Dōjutsu
+- Mangekyō Sharingan (jutsu) — marca: Dōjutsu
+- Mangekyō Shark Sword — marca: Dōjutsu
+- Married Couple Combination: Adamantine Impact — marca: Dōjutsu
+- Mayfly — marca: Kekkei
+- Mayfly: Antlion — marca: Kekkei
+- Melting Lightning Burst — marca: Kekkei
+- Memory Blocking Technique — marca: Hiden
+- Mimetic Insects: Crawl — marca: Hiden
+- Mind Body Confusion Technique — marca: Hiden
+- Mind Body Disturbance Technique — marca: Hiden
+- Mind Body Switch Technique — marca: Hiden
+- Mind Body Transmission Formation — marca: Hiden
+- Mind Body Transmission Technique — marca: Hiden
+- Mind Clone Switch Technique — marca: Hiden
+- Mind Disturbance Dance Performance Technique — marca: Hiden
+- Mind Mystical Palm Transmission Technique — marca: Hiden
+- Mind Puppet Switch Cursed Seal Technique — marca: Hiden
+- Mind's Eye of the Kagura — marca: Hiden
+- Molten Wave — marca: Dōjutsu
+- Morning Moon — marca: Senjutsu
+- Mortality of All Creation — marca: Senjutsu
+- Moulded Beauty — marca: Hiden
+- Mud Release: Bottomless Mud Hole — marca: Kekkei
+- Mud Release: Landslide — marca: Kekkei
+- Mud Release: Mud Doll — marca: Kekkei
+- Mud Release: Muddy Water Wall — marca: Kekkei
+- Multi-Size Technique — marca: Hiden
+- Multiple Connected Feet — marca: Kekkei
+- Multiple Connected Fists — marca: Kekkei
+- Multiple Connected Fists: Rakshasa — marca: Kekkei
+- Multiple Connected Whirlwinds — marca: Kekkei
+- Multiple Lotus Nonself Connected Cannons — marca: Senjutsu
+- Multiple Wood Release Clone Technique — marca: Kekkei
+- Mysterious Peacock Method — marca: Hiden
+- Naraka Path — marca: Dōjutsu
+- Naruto Region Combo — marca: Senjutsu
+- Net Shadow Paralysis Technique — marca: Hiden
+- New: Summoning Three-Way Deadlock — marca: Dōjutsu
+- Newly Invented: Lightning Swift Rasengan — marca: Hiden
+- Nosedive — marca: Senjutsu
+- Object Manipulation Technique — marca: Dōjutsu
+- Omnipotence — marca: Shinjutsu
+- Onikuma Clan's Hijutsu — marca: Hiden
+- Opening and Closing of the Universe — marca: Dōjutsu
+- Origami Replacement Technique — marca: Dōjutsu
+- Origin of Ninshū — marca: Dōjutsu
+- Orochimaru's Juinjutsu — marca: Senjutsu
+- Outer Path — marca: Dōjutsu
+- Outer Path — Samsara of Heavenly Life Technique — marca: Dōjutsu
+- Overwhelm: Rasengan — marca: Senjutsu
+- Overwind Raid — marca: Scientific Ninja Tool
+- Pacification of the Grounds — marca: Senjutsu
+- Pair's Kamui — marca: Dōjutsu
+- Palm Bottom — marca: Hiden
+- Pampas — marca: Kekkei
+- Parasite Demon Demolition Technique — marca: Kekkei
+- Parasitic Bugs — marca: Hiden
+- Parasitic Destruction Insect Fang — marca: Hiden
+- Parasitic Destruction Insect Technique — marca: Hiden
+- Parasitic Destruction Insects: Arrowhead Swarm — marca: Hiden
+- Parasitic Destruction Insects: Bind — marca: Hiden
+- Parasitic Destruction Insects: Eclipse — marca: Hiden
+- Parasitic Destruction Insects: Hail — marca: Hiden
+- Parasitic Destruction Insects: Hollow — marca: Hiden
+- Parasitic Destruction Insects: Pupa — marca: Hiden
+- Parasitic Destruction Insects: Round Mass — marca: Hiden
+- Parasitic Destruction Insects: Spear — marca: Hiden
+- Parasitic Destruction Insects: Whirl — marca: Hiden
+- Parasitic Giant Insect — Bug Bite — marca: Hiden
+- Partial Multi-Size Leg Technique — marca: Hiden
+- Partial Multi-Size Technique — marca: Hiden
+- Partial Super Multi-Size Technique — marca: Hiden
+- Piston Fist — marca: Senjutsu
+- Piston Fist: Style One — marca: Senjutsu
+- Piston Fist: Style Zero — marca: Senjutsu
+- Plasma Ball — marca: Gelel
+- Poison Cloud Technique — marca: Hiden
+- Pressurisation — marca: Senjutsu
+- Preta Path — marca: Dōjutsu
+- Prison Flame Funeral — marca: Dōjutsu
+- Prisoner Cursed Seal — marca: Juinjutsu
+- Protecting Eight Trigrams One Hundred Twenty-Eight Palms — marca: Hiden
+- Protecting Eight Trigrams Sixty-Four Palms — marca: Hiden
+- Psycho Mind Transmission — marca: Hiden
+- Pulverisation — marca: Senjutsu
+- Puppet Curse — marca: Juinjutsu
+- Puppet Reincarnation — marca: Dōjutsu
+- Puppet White Attack — marca: Kekkei
+- Puppet: Iron Sand Prison Mass — marca: Kekkei
+- Rabbit Hair Needle — marca: Kekkei
+- Raging Thunder — marca: Gelel
+- Rasengan: "Ensemble" — marca: Senjutsu
+- Rasengan: "Unison" — marca: Shinjutsu
+- Red Orbs — marca: Gelel
+- Reflection — marca: Shinjutsu
+- Resonance Blast — marca: Kekkei
+- Reverse Scale — marca: Scientific Ninja Tool
+- Revolving Blade Dance — marca: Scientific Ninja Tool
+- Rinne Six Paths — marca: Dōjutsu
+- Rising Sun — marca: Dōjutsu
+- Rising Thorn — marca: Scientific Ninja Tool
+- Rivalling Wills — marca: Kekkei
+- Rock Hive — marca: Hiden
+- Root Explosive Entombment — marca: Kekkei
+- Rotating Funeral — marca: Dōjutsu
+- Runway Booster — marca: Scientific Ninja Tool
+- Sage Art Wood Release: True Several Thousand Hands — marca: Senjutsu
+- Sage Art: Amphibian Technique — marca: Senjutsu
+- Sage Art: Big Ball Spiralling Drop: Instant Lightning — marca: Senjutsu
+- Sage Art: Five Fire Gods' Fan of Flames — marca: Senjutsu
+- Sage Art: Five Fire Gods' Fan of Flames: True Fire — marca: Senjutsu
+- Sage Art: Frog Call — marca: Senjutsu
+- Sage Art: Frog Call Spiral — marca: Senjutsu
+- Sage Art: Gate of the Great God — marca: Senjutsu
+- Sage Art: Goemon — marca: Senjutsu
+- Sage Art: Great Snake Lightning — marca: Senjutsu
+- Sage Art: Great Snake Lightning: White Snake — marca: Senjutsu
+- Sage Art: Ink-Splatter Rasenshuriken — marca: Senjutsu
+- Sage Art: Inorganic Reincarnation — marca: Senjutsu
+- Sage Art: Lava Release Rasenshuriken — marca: Senjutsu
+- Sage Art: Lightning Cage Border Jail — marca: Dōjutsu
+- Sage Art: Magnet Release Rasengan — marca: Senjutsu
+- Sage Art: Many Ultra-Big Ball Spiralling Serial Spheres — marca: Senjutsu
+- Sage Art: Scattering Rage Technique — marca: Senjutsu
+- Sage Art: Storm Release Light Fang — marca: Senjutsu
+- Sage Art: Super Tailed Beast Rasenshuriken — marca: Senjutsu
+- Sage Art: White Rage Technique — marca: Senjutsu
+- Sage Art: Wind Release Dust Cloud — marca: Senjutsu
+- Sage Art: Wood Release: Ground Pulse — marca: Senjutsu
+- Sage Art: Wood Release: Wood Dragon Dance Performance — marca: Senjutsu
+- Sage Art: Yin Release Lightning Dispatch — marca: Senjutsu
+- Sage Combo — marca: Senjutsu
+- Sage Mode — marca: Senjutsu
+- Sage Transformation — marca: Senjutsu
+- Sasuke Uchiha's Space–Time Dōjutsu — marca: Dōjutsu
+- Scale Fragment — marca: Scientific Ninja Tool
+- Scale Powder — marca: Hiden
+- Scale Powder Blasting — marca: Hiden
+- Scale Wrapping Rotating Flight — marca: Hiden
+- Scientific Ninja Tool: Ever-Changing — marca: Scientific Ninja Tool
+- Scientific Ninja Tool: Orca and Powerful Breath — marca: Scientific Ninja Tool
+- Scientific Ninja Tool: Purple Electricity — marca: Scientific Ninja Tool
+- Scorch Release: Extremely Steaming Murder — marca: Kekkei
+- Scorch Release: Fireball Barrage — marca: Kekkei
+- Scorch Release: Fireball Dance — marca: Kekkei
+- Scorch Release: Great Steaming Explosive Blast — marca: Kekkei
+- Scorch Release: Halo Hurricane Jet Black Arrow Style Zero — marca: Dōjutsu
+- Scorching River Great Eruption — marca: Kekkei
+- Sea of Trees Erosion — marca: Kekkei
+- Sealing Technique: Rōen Kodon — marca: Hiden
+- Secret Technique Stone Needles — marca: Hiden
+- Secret Technique: Insect Arm — marca: Hiden
+- Secret Technique: Insect Bog — marca: Hiden
+- Secret Technique: Insect Cocoon — marca: Hiden
+- Secret Technique: Insect Gathering — marca: Hiden
+- Secret Technique: Insect Sphere — marca: Hiden
+- Secret Technique: Insect Tornado — marca: Hiden
+- Secret Technique: Insect Wall — marca: Hiden
+- Secret Technique: Mist Rain — marca: Hiden
+- Secret Technique: Mouth Seal Technique — marca: Hiden
+- Secret Technique: Sealing Release — marca: Hiden
+- Secret Technique: Summoning: Mugen Castle — marca: Hiden
+- Secret Technique: Tree Blood Barrier — marca: Hiden
+- Self-Cursing Seal — marca: Juinjutsu
+- Self-Destruction — marca: Scientific Ninja Tool
+- Sensing Transmission — marca: Hiden
+- Seven Lightnings of the Heavenly Realm — marca: Dōjutsu
+- Shadow Bind Combo — marca: Hiden
+- Shadow Bind Technique: Check — marca: Senjutsu
+- Shadow Bind: Crush — marca: Hiden
+- Shadow Cage Technique — marca: Hiden
+- Shadow Clone: Super Tailed Beast Rasenshuriken — marca: Senjutsu
+- Shadow Clutch Technique — marca: Hiden
+- Shadow Demon Binding Technique — marca: Hiden
+- Shadow Gathering Technique — marca: Hiden
+- Shadow Hell Technique — marca: Hiden
+- Shadow Human Bullet Tank — marca: Hiden
+- Shadow Imitation Field Technique — marca: Hiden
+- Shadow Imitation Shadow Bind Technique — marca: Hiden
+- Shadow Imitation Shuriken Technique — marca: Hiden
+- Shadow Imitation Technique — marca: Hiden
+- Shadow Imitation Technique: Ryūō — marca: Hiden
+- Shadow Mirror Body Changing Method — marca: Hiden
+- Shadow Network Technique — marca: Hiden
+- Shadow Pressure Palm Technique — marca: Hiden
+- Shadow Sewing Technique — marca: Hiden
+- Shadow Sewing Technique: Piece Set — marca: Hiden
+- Shadow Sewing Technique: Round Shadow — marca: Hiden
+- Shadow Sheep Cloud Technique — marca: Hiden
+- Shadow Smokescreen Technique — marca: Hiden
+- Shadow Stabbing Technique — marca: Hiden
+- Shadow Stabbing Technique: Narigin — marca: Hiden
+- Shadow–Neck Binding Technique — marca: Hiden
+- Shape Transformation: Pressure — marca: Scientific Ninja Tool
+- Shape Transformation: Strike — marca: Scientific Ninja Tool
+- Sharingan: Negative Confusion — marca: Dōjutsu
+- Shin Uchiha's Space–Time Dōjutsu — marca: Dōjutsu
+- Shinra Tensei — marca: Dōjutsu
+- Short Range Mind's Eye of the Kagura — marca: Hiden
+- Shrine Seal — marca: Hiden
+- Sickle Weasel Explosion — marca: Hiden
+- Silver Wheel Reincarnation Explosion — marca: Dōjutsu
+- Six Paths Sage Mode — marca: Senjutsu
+- Six Paths Senjutsu — marca: Senjutsu
+- Six Paths Technique — marca: Dōjutsu
+- Six Paths Ten-Tails Coffin Seal — marca: Dōjutsu
+- Six Paths of Pain — marca: Dōjutsu
+- Six Paths: Cross Lantern — marca: Senjutsu
+- Six Paths: Five Balls — marca: Senjutsu
+- Six Paths: Kunitsukami — marca: Senjutsu
+- Six Paths: Shinra Tenkyō — marca: Dōjutsu
+- Six Paths: Super Tailed Beast Rasenshuriken — marca: Senjutsu
+- Six Paths: Super Truth-Seeking Serial Balls — marca: Senjutsu
+- Six Paths: True Several Rasenshuriken — marca: Senjutsu
+- Six Paths: Ultra-Big Ball Rasenshuriken — marca: Senjutsu
+- Six Red Yang Formation — marca: Dōjutsu
+- Six Red Yang Formation: Blazing Annihilation — marca: Dōjutsu
+- Slashing Shadow — marca: Dōjutsu
+- Smokescreen — marca: Gelel
+- Snake (jutsu) — marca: Senjutsu
+- Soaring Shine Falling Bullet — marca: Hiden
+- Soft Neck Throw — marca: Hiden
+- Soft Physique Modification — marca: Hiden
+- Sound Four's Cursed Seals — marca: Senjutsu
+- Spider Bind — marca: Hiden
+- Spider Cocoon — marca: Hiden
+- Spider Drop — marca: Hiden
+- Spider Sticking Spit — marca: Hiden
+- Spider Sticky Gold — marca: Hiden
+- Spider War Bow: Terrible Split — marca: Hiden
+- Spider Web Area — marca: Hiden
+- Spider Web Flower — marca: Hiden
+- Spider Web Unrolling — marca: Hiden
+- Spindle Formation — marca: Hiden
+- Spiralling Tower Technique — marca: Kekkei
+- Spirit Reflection Technique — marca: Kekkei
+- Spontaneous Tree Summoning — marca: Kekkei
+- Stake Chains — marca: Dōjutsu
+- Starch Syrup Gun — marca: Senjutsu
+- Steam Dash — marca: Kekkei
+- Steel Blades Technique — marca: Kekkei
+- Steel Release: Impervious Armour — marca: Kekkei
+- Steel Release: Steel Projectile — marca: Kekkei
+- Steel Release: Steel Shield Technique — marca: Kekkei
+- Storm Release Secret Technique: Demon Dragon Storm — marca: Kekkei
+- Storm Release: Azure Eagle Blade — marca: Kekkei
+- Storm Release: Black Hunting — marca: Kekkei
+- Storm Release: Laser Circus — marca: Kekkei
+- Storm Release: Thunder Cloud Inner Wave — marca: Kekkei
+- Strange Mask Exploding Flame — marca: Hiden
+- Strange Transmission Distant Shadow — marca: Senjutsu
+- Strong Spear Tree — marca: Kekkei
+- Successive Shots Iron Sand Drizzle — marca: Kekkei
+- Suicide Bombing Clone — marca: Hiden
+- Sukunahikona — marca: Dōjutsu
+- Sukunahikona: Canopy Box Drop — marca: Dōjutsu
+- Sukunahikona: Chaos Bloom — marca: Dōjutsu
+- Sukunahikona: God Hunter — marca: Dōjutsu
+- Sukunahikona: Instant Appearance — marca: Dōjutsu
+- Sukunahikona: Mighty Thrashing — marca: Dōjutsu
+- Sukunahikona: Rain of Early Summer — marca: Dōjutsu
+- Sukunahikona: Rapid Succession — marca: Dōjutsu
+- Sukunahikona: Scale Fragment — marca: Dōjutsu
+- Summoning Rinnegan — marca: Dōjutsu
+- Summoning Technique — Fall — marca: Dōjutsu
+- Summoning: Demonic Statue of the Outer Path — marca: Dōjutsu
+- Summoning: Giant Clam: Boiling Break — marca: Hiden
+- Summoning: Impure World Reincarnation Hokage — marca: Kekkei
+- Super Beast Flying Hammer — marca: Kekkei
+- Super Compression Rasengan — marca: Senjutsu
+- Super Multi-Size Technique — marca: Hiden
+- Super Tailed Beast Big Ball Rasenshuriken — marca: Senjutsu
+- Super: Human Bullet Tank — marca: Hiden
+- Superb Turn — marca: Hiden
+- Susanoo — marca: Dōjutsu
+- Susanoo: Attack — marca: Dōjutsu
+- Susanoo: Blade of Yachihoko — marca: Dōjutsu
+- Susanoo: Captive Slash — marca: Dōjutsu
+- Susanoo: Chidori — marca: Dōjutsu
+- Susanoo: Crush — marca: Dōjutsu
+- Susanoo: Dance of Two Swords — marca: Dōjutsu
+- Susanoo: Dance of the Sword — marca: Dōjutsu
+- Susanoo: Destruction — marca: Dōjutsu
+- Susanoo: Fist — marca: Dōjutsu
+- Susanoo: Great Fireball Technique — marca: Dōjutsu
+- Susanoo: Kamui Lightning Cutter — marca: Dōjutsu
+- Susanoo: Lightning Battle Formation — marca: Dōjutsu
+- Susanoo: Lightning Flame Flash — marca: Dōjutsu
+- Susanoo: Rotating Flame — marca: Dōjutsu
+- Susanoo: Sever — marca: Dōjutsu
+- Susanoo: Slash — marca: Dōjutsu
+- Susanoo: Smash — marca: Dōjutsu
+- Susanoo: Tear — marca: Dōjutsu
+- Susanoo: Tsukumo — marca: Dōjutsu
+- Susanoo: Twin Flames — marca: Dōjutsu
+- Susanoo: Twin Gods Lightning Advent — marca: Dōjutsu
+- Swarming Art — marca: Hiden
+- Swift Release: Shadowless Flight — marca: Kekkei
+- Sword of Kagutsuchi — marca: Dōjutsu
+- Sword of Kagutsuchi: Sever — marca: Dōjutsu
+- Sword of Kagutsuchi: Stabbing Flame — marca: Dōjutsu
+- Sword of Kagutsuchi: Violent — marca: Dōjutsu
+- Sword of Nunoboko: Mow — marca: Senjutsu
+- Sword of Totsuka: Serial Slashes — marca: Dōjutsu
+- Sword of Totsuka: Slashing Rise — marca: Dōjutsu
+- Tail Chasing Fang Fang Rotating Fang — marca: Hiden
+- Tailed Beast Ball Rasenshuriken — marca: Senjutsu
+- Takamimusubinokami — marca: Dōjutsu
+- Takemikazuchi — marca: Dōjutsu
+- Takigakure Style: Watercutting Sword — marca: Hiden
+- Temporal Rewind — marca: Dōjutsu
+- Ten Directions — marca: Shinjutsu
+- Ten-Finger Drilling Bullets — marca: Kekkei
+- Tengai Shinsei — marca: Dōjutsu
+- Tengai Shinsei: Pierce — marca: Dōjutsu
+- Tenhōjimetsu — marca: Dōjutsu
+- Tenrō-Style Ninjutsu: Beast-Human Transformation Technique — marca: Hiden
+- Tenseigan Chakra Mode — marca: Dōjutsu
+- The Immortals Rushing Madly Ahead — marca: Hiden
+- The Inheritance of the Will of Fire — marca: Kekkei
+- Thistle — marca: Kekkei
+- Thorn — marca: Kekkei
+- Thorn Explosion — marca: Scientific Ninja Tool
+- Thousand Bee Stings Technique — marca: Hiden
+- Thousand Flying Water Needles of Death — marca: Hiden
+- Threaded Tree — marca: Kekkei
+- Thunder Sabre — marca: Gelel
+- Tiger Lily — marca: Kekkei
+- Tight Binding Golden Chain Technique — marca: Hiden
+- Toad Spying Technique — marca: Scientific Ninja Tool
+- Top Transformed Buddha — marca: Kekkei
+- Tornado Lightning — marca: Gelel
+- Tornado of Water Technique: Magnum — marca: Hiden
+- Torrent: Hydrification Technique — marca: Hiden
+- Torsion Flower — marca: Kekkei
+- Tracking Crimson Bullet — marca: Shinjutsu
+- Tracking Technique — marca: Dōjutsu
+- Transcription Seal: Amaterasu — marca: Dōjutsu
+- Transcription Seal: Izanagi — marca: Dōjutsu
+- Transmission Wood — marca: Kekkei
+- True Eight Trigrams Sixty-Four Palms — marca: Hiden
+- True Several Thousand Hands: Spiralling Praying Palms — marca: Senjutsu
+- True Shadow Seizing Technique — marca: Hiden
+- True: Chibaku Tensei — marca: Dōjutsu
+- True: Tailed Beast Rasenshuriken — marca: Senjutsu
+- Truth-Seeking Ball — marca: Senjutsu
+- Truth-Seeking Ball: Cycle — marca: Senjutsu
+- Truth-Seeking Body Flicker — marca: Senjutsu
+- Truth-Seeking Chaos Bullets — marca: Senjutsu
+- Truth-Seeking Kick — marca: Senjutsu
+- Truth-Seeking Ruined Earth — marca: Senjutsu
+- Truth-Seeking Umbrella — marca: Senjutsu
+- Truth-Seeking: Pure Shadow — marca: Senjutsu
+- Truth-Seeking: Saving Light — marca: Senjutsu
+- Truth-Seeking: Sever — marca: Senjutsu
+- Truth-Seeking: Shining Deity — marca: Senjutsu
+- Tsuchigumo Style: Forbidden Life Technique Release: Creation of Heaven and Earth — marca: Hiden
+- Tsukuyomi — marca: Dōjutsu
+- Tsukuyomi Mode — marca: Dōjutsu
+- Twisted Truth-Seeking — marca: Senjutsu
+- Typhoon Release: Consecutive Bursting Strong Winds — marca: Kekkei
+- Typhoon Release: Great Consecutive Bursting Extreme Winds — marca: Kekkei
+- Uchiha Cherry Blossom Thunderclap — marca: Kekkei
+- Uchiha Style: Dance of the Sun Halo – Flame Formation — marca: Dōjutsu
+- Ultimate Art (game) — marca: Hiden
+- Ultimate Death Beyond Terror — marca: Hiden
+- Ultimate Summoning Beast's Genjutsu — marca: Dōjutsu
+- Ultra-Big Ball Rasengan: Heaven Destruction — marca: Shinjutsu
+- Unknown Ability — marca: Dōjutsu
+- Uzumaki Twin Striking Palms — marca: Hiden
+- Vanishing Many Spiralling Serial Spheres — marca: Shinjutsu
+- Very Hiden: Venomous Insect Venom — marca: Hiden
+- Violent Arm — marca: Scientific Ninja Tool
+- Watchful Eye's Torrent — marca: Hiden
+- Water Droplet Reflection Sight — marca: Dōjutsu
+- Water Gun Technique — marca: Hiden
+- Water Gun Technique: One-Hand Magnum — marca: Hiden
+- Water Gun Technique: Two-Handed Magnum — marca: Hiden
+- Water Gun: Quick Shot — marca: Hiden
+- Water Gun: Two Guns — marca: Hiden
+- Water Needle — marca: Hiden
+- Water Release: Great Water Arm Technique — marca: Hiden
+- Water Release: Great Water Arm Technique: Half-Moon Cut — marca: Hiden
+- Water Release: Great Water Leg Technique — marca: Hiden
+- Water Release: Hydrification Exploding Funeral Technique — marca: Hiden
+- Water Release: Scattering Bullets Technique — marca: Hiden
+- Water Release: Tate Eboshi — marca: Hiden
+- Water Release: Water Dragon Whirlpool Technique — marca: Hiden
+- Water Release: Water Mirror Technique — marca: Hiden
+- Water Release: Water Shield — marca: Hiden
+- Weather Manipulation — marca: Hiden
+- White Haze Heavenly Dance — marca: Hiden
+- White Spirit Release — marca: Hiden
+- Wide Range Bombing — marca: Hiden
+- Wild Serpent — marca: Hiden
+- Willow — marca: Kekkei
+- Wind Cyclone of Lightning — marca: Hiden
+- Wind Demon Rotating Special Attack Bullet — marca: Shinjutsu
+- Wind Release: Repeated Rasenshuriken — marca: Senjutsu
+- Windmill — marca: Kekkei
+- Wood Clone Technique — marca: Kekkei
+- Wood Clone: Kick — marca: Kekkei
+- Wood Pillar Climb — marca: Kekkei
+- Wood Pillar Sky Kick — marca: Kekkei
+- Wood Pillar Spin Kick — marca: Kekkei
+- Wood Release Secret Technique: Nativity of a World of Trees — marca: Hiden
+- Wood Release: Adamantine Beckoning Tree — marca: Kekkei
+- Wood Release: Adamantine Fist — marca: Kekkei
+- Wood Release: Advent of a World of Flowering Trees — marca: Kekkei
+- Wood Release: All Creation — marca: Kekkei
+- Wood Release: Beams — marca: Kekkei
+- Wood Release: Circular Pillar Prison Technique — marca: Kekkei
+- Wood Release: Complete Capture — marca: Kekkei
+- Wood Release: Cutting Technique — marca: Kekkei
+- Wood Release: Cypress Nail — marca: Kekkei
+- Wood Release: Firmament Splinter — marca: Kekkei
+- Wood Release: Foo Dog Heads — marca: Kekkei
+- Wood Release: Four-Pillar House Technique — marca: Kekkei
+- Wood Release: Four-Pillar Prison Technique — marca: Kekkei
+- Wood Release: Great Forest Crumbling — marca: Kekkei
+- Wood Release: Great Forest Technique — marca: Kekkei
+- Wood Release: Great Spear Tree — marca: Kekkei
+- Wood Release: Great Tree Crumbling Attack — marca: Kekkei
+- Wood Release: Great Tree Roaring Nativity — marca: Kekkei
+- Wood Release: Great Wooden Mallet — marca: Kekkei
+- Wood Release: Hand Tool Manipulation — marca: Kekkei
+- Wood Release: Hotei Technique — marca: Kekkei
+- Wood Release: Hōbi Technique — marca: Kekkei
+- Wood Release: Kakashi — marca: Kekkei
+- Wood Release: Nativity of Trees — marca: Kekkei
+- Wood Release: Nativity of a Sea of Trees — marca: Kekkei
+- Wood Release: Pillar Crush — marca: Kekkei
+- Wood Release: Revolt of Hell — marca: Dōjutsu
+- Wood Release: Ruptured Earth — marca: Kekkei
+- Wood Release: Serial Pillar Houses Technique — marca: Kekkei
+- Wood Release: Smothering Binding Technique — marca: Kekkei
+- Wood Release: Stocks — marca: Kekkei
+- Wood Release: Thousand Core Piercing Technique — marca: Kekkei
+- Wood Release: Transformation — marca: Kekkei
+- Wood Release: Tree Bind Flourishing Burial — marca: Kekkei
+- Wood Release: Tree of Flight — marca: Kekkei
+- Wood Release: Wild Picket Technique — marca: Kekkei
+- Wood Release: Wood Dragon Technique — marca: Kekkei
+- Wood Release: Wood Fetters Technique — marca: Kekkei
+- Wood Release: Wood Human Technique — marca: Kekkei
+- Wood Release: Wood Locking Wall — marca: Kekkei
+- Wood Release: Wood Spikes Ring — marca: Kekkei
+- Wood Release: Wooden Mallet — marca: Kekkei
+- Wood Release: Wooden Spear Heavenly Tear — marca: Kekkei
+- Wood Release: World of Trees Wall — marca: Kekkei
+- Wood Stab Palm — marca: Kekkei
+- Yachihoko — marca: Dōjutsu
+- Yachihoko no Kami — marca: Kekkei
+- Yachihoko: Dazzling Flames of Rebellion — marca: Dōjutsu
+- Yasaka Magatama — marca: Dōjutsu
+- Yasaka Magatama: Tailed Beast Noka — marca: Dōjutsu
+- Yin–Yang Release (jutsu) — marca: Senjutsu
+- Yomotsu Hirasaka — marca: Kekkei
+- Zelkova — marca: Kekkei
+- Ōhirume — marca: Dōjutsu
+- Ōtsutsuki Teleportation — marca: Shinjutsu
+
+## exige (171)
+
+- Acrobat — exige: his unique
+- Almighty Sakura — exige: inner sakura
+- Anger of the Sky and the Cherry Blossom and the Earth — exige: inner sakura
+- Baryon Mode — exige: kurama
+- Black Lightning — exige: secret technique
+- Black Secret Technique Flame Filling Flower — exige: secret technique
+- Black Secret Technique Machine One Shot — exige: secret technique
+- Black Secret Technique Machine Two Shot — exige: secret technique
+- Black Secret Technique Manipulated Flame Scorpion Play — exige: secret technique
+- Black Secret Technique Revolving Flame Arson — exige: secret technique
+- Black Secret Technique — Machine Triple Shot — exige: secret technique
+- Black Secret Technique: Salamander — exige: secret technique
+- Black Secret Technique: Three Great Kyōgen — exige: secret technique
+- Black Secret Technique: Three Great Tragedies — exige: secret technique
+- Bloody Mist Absorption Technique — exige: samehada
+- Bloody Mist Sword Art: Bone Mutilation — exige: unique to
+- By Brute Force — exige: samehada
+- Cat Chakra Claw — exige: unique to
+- Cha Barrage — exige: inner sakura
+- Chidori Current: Black Heaven Collision — exige: six paths
+- Clone Combo — exige: inner sakura
+- Combination Secret Technique — exige: secret technique
+- Continuous Tailed Beast Balls — exige: tailed beast
+- Cooperation Tailed Beast Ball — exige: tailed beast
+- Creation of All Things Technique — exige: ōtsutsuki
+- Cursed Strength — exige: cursed seal
+- Dance of the Fireball — exige: cursed seal
+- Dark Sealing Method — exige: cursed seal
+- Deep Crimson Spiral — exige: rinnegan
+- Demonic Flute: Three Subordinates Interment Melody — exige: cursed seal
+- Destruction of Evil Seal — exige: jinchūriki
+- Dharma Power Seal — exige: tailed beast
+- Earth Release: Erupting Rock Mountain Cannon — exige: cursed seal
+- Eternal Rival (Ultimate Ninja 3) — exige: sharingan
+- Evil Sealing Method — exige: cursed seal
+- Fairy Tale Destruction — exige: inner sakura
+- Fairy Tale Get — exige: inner sakura
+- Falling Fire Scatter — exige: cursed seal
+- Fire Release: Flying Flame Bullet — exige: cursed seal
+- Flight — exige: cursed seal
+- Four-Corner Sealing Barrier — exige: tailed beast
+- Freight Bundle Bubble — exige: tailed beast
+- Gale Bullet — exige: cursed seal
+- Great Cat Claw Attack — exige: tailed beast
+- Great Dance Slash — exige: samehada
+- Great Roar — exige: tailed beast
+- Hands of Flame — exige: jinchūriki
+- Heaven's Blessing — exige: inner sakura
+- Heel Falling Attack — exige: nine-tails
+- Hell Dark Formation — exige: cursed seal
+- Hero of the Sharingan — exige: sharingan
+- Human Bullet Tank — exige: unique to
+- Hungry Shark Drop — exige: samehada
+- Improvised Secret Technique: Lightning Ball Shuriken Technique — exige: secret technique
+- Ink Creation — exige: unique ability
+- Inner Sakura — exige: inner sakura
+- Kurama Arm Attack — exige: kurama
+- Kurama Claw Slice — exige: kurama
+- Kurama Great Crumbling — exige: kurama
+- Kurama Great Rotating Attack — exige: kurama
+- Kurama Twin Palms Attack — exige: kurama
+- Kurama's Shroud — exige: kurama
+- Leaf Whirlwind — exige: sharingan
+- Lightning (jutsu) — exige: tailed beast
+- Lion Combo — exige: unique to
+- Mach Boomerang — exige: kurama
+- Menacing Shark — exige: samehada
+- Miniature Tailed Beast Ball Sniper Shot — exige: tailed beast
+- Monkey Flame Arson — exige: tailed beast
+- Multiple Infinite Embraces — exige: nine-tails
+- Narutimate Blaster — exige: kurama
+- Narutimate Tornado — exige: kurama
+- Nine Masked Beasts — exige: nine-tails
+- Nine-Tailed Fox Barrage — exige: jinchūriki
+- Nine-Tailed Fox Rapid Combo — exige: one-tail
+- Nine-Tailed Naruto Wild Attack — exige: jinchūriki
+- Nine-Tails Beam — exige: nine-tails
+- Nine-Tails Chakra Bomb — exige: nine-tails
+- Nine-Tails Chakra Mode — exige: nine-tails
+- Nine-Tails Surge — exige: nine-tails
+- Nine-Tails Swirling Orbs — exige: nine-tails
+- Nine-Tails Twister — exige: nine-tails
+- Nine-Tails' Claw: Fission — exige: nine-tails
+- Nine-Tails' Claw: Great Rampage — exige: nine-tails
+- Nine-Tails' Power — exige: nine-tails
+- Octopus Leg Clone Technique — exige: sharingan
+- Outcry of Earth — exige: inner sakura
+- Paper Person of God Technique — exige: sharingan
+- Past Vision Sharing — exige: byakugan
+- Peerless Great Wind Formation — exige: cursed seal
+- Planetary Rasengan — exige: nine-tails
+- Possession — exige: unique ability
+- Puppet Technique: Spear — exige: sharingan
+- Rampaging Barrage — exige: jinchūriki
+- Rasengan: Flash — exige: kurama
+- Red Chakra — exige: jinchūriki
+- Red Secret Technique: Machinery Triangles — exige: secret technique
+- Red Secret Technique: Performance of a Hundred Puppets — exige: secret technique
+- Red Secret Technique: Red Sea — exige: secret technique
+- Reverse White Secret Technique: The Uematsu Collection of Ten Puppets — exige: secret technique
+- Samehada Colliding Explosion — exige: samehada
+- Samehada Wild Dance — exige: samehada
+- Samehada's Gonna Shank Ya! — exige: samehada
+- Samurai Sabre Technique — exige: unique to
+- Sand Shuriken — exige: tailed beast
+- Scattering Tailed Beast Balls — exige: tailed beast
+- Sealing Tag Barrier — exige: sage of
+- Sealing Technique: Octopus Hold — exige: unique to
+- Sealing Technique: Phantom Dragons Nine Consuming Seals — exige: tailed beast
+- Silent Fist — exige: unique to
+- Six Paths Chakra: Rebirth — exige: six paths
+- Six Paths Yang Power — exige: six paths
+- Six Paths Yin Power — exige: six paths
+- Six Paths — Chibaku Tensei — exige: six paths
+- Six Paths: Flame Extinction Hand — exige: six paths
+- Spear of Heaven Nine-Tails Beam — exige: nine-tails
+- Spiralling Absorption Sphere — exige: chakra arms
+- Spiralling Strife Spheres — exige: nine-tails
+- Strength of a Hundred Seal — exige: sage of
+- String Bean Binding Illusion — exige: kurama
+- Substitute Technique — exige: unique to
+- Summoning: Nine-Tails — exige: nine-tails
+- Super Inner Sakura — exige: inner sakura
+- Super Mini-Tailed Beast Ball — exige: tailed beast
+- Super Pressure — exige: jinchūriki
+- Tail Releasing Method — exige: jinchūriki
+- Tailed Beast Ball — exige: tailed beast
+- Tailed Beast Chakra Arms — exige: tailed beast
+- Tailed Beast Combo — exige: tailed beast
+- Tailed Beast Eight Twists — exige: tailed beast
+- Tailed Beast Flash Bullet — exige: tailed beast
+- Tailed Beast Full Charge — exige: tailed beast
+- Tailed Beast Heavy Cannon — exige: tailed beast
+- Tailed Beast Lariat — exige: tailed beast
+- Tailed Beast Planetary Rasenshuriken — exige: tailed beast
+- Tailed Beast Rasengan — exige: tailed beast
+- Tailed Beast Removal Technique — exige: tailed beast
+- Tailed Beast Replication — exige: tailed beast
+- Tailed Beast Sealing — exige: tailed beast
+- Tailed Beast Seventeen Whirlwinds Attack — exige: tailed beast
+- Tailed Beast Spiralling Double: Style One — exige: tailed beast
+- Tailed Beast Tail — exige: tailed beast
+- Tailed Beast Telepathy — exige: tailed beast
+- Tailed Beast Transfer Technique — exige: tailed beast
+- Tearing Air Heavenly Light Slashing Flash Style Zero — exige: nine-tails
+- Tenpenchii — exige: natural energy
+- The Great Sakura — exige: inner sakura
+- Three-Tailed Rasengan — exige: nine-tails
+- Thrusting Shark — exige: samehada
+- Time Reservoir — exige: ōtsutsuki
+- Torii Seal — exige: nine-tails
+- Tornado Rasengan — exige: kurama
+- Truth-Seeking Scorched Earth — exige: truth-seeking
+- Two Lights Beams of Kumogakure — exige: jinchūriki
+- Two-Tailed Cat Flame Incineration Slash — exige: tailed beast
+- Uncontrollable Power — exige: jinchūriki
+- Water Release: Bubbles Technique — Galaxy — exige: tailed beast
+- Water Release: Great Water Drill — exige: samehada
+- Water Release: Great Whirlpool Enfolding Technique — exige: samehada
+- Water Release: Water Shark Blade — exige: samehada
+- Water Release: Water Shark Wild Sphere Technique — exige: samehada
+- Water Release: Waterfall Prison — exige: samehada
+- Wave Break — exige: samehada
+- White Secret Technique Secret Art: Collection of Illusions — exige: secret technique
+- White Secret Technique: The Chikamatsu Collection of Ten Puppets — exige: secret technique
+- White Secret Technique: The Chikamatsu Collection of Ten Puppets: Earth Attack — exige: secret technique
+- White Secret Technique: The Chikamatsu Collection of Ten Puppets: Heaven Attack — exige: secret technique
+- Whole Body One Shot — exige: nine-tails
+- Wind Release: Infinite Sand Cloud — Great Breakthrough — exige: tailed beast
+- Wisdom Wolf Decay — exige: unique to
+- Yellow Flash (Naruto) — exige: kurama
+
+## só usado pelo clã (95)
+
+- 16 Hit Combo — só usado pelo clã Yamanaka
+- Absolute: Fang Passing Fang — só usado pelo clã Inuzuka
+- Afterglow — só usado pelo clã Uchiha
+- Afterimage Clone — só usado pelo clã Uchiha
+- Amanohabaya — só usado pelo clã Ōtsutsuki
+- Amenomihashira — só usado pelo clã Ōtsutsuki
+- Amenosubaruboshinomikoto — só usado pelo clã Ōtsutsuki
+- Amenosubaruboshinomikoto: Gyokkō — só usado pelo clã Ōtsutsuki
+- Amenosubaruboshinomikoto: Ryūgū — só usado pelo clã Ōtsutsuki
+- Beast Human Clone — só usado pelo clã Inuzuka
+- Binding Snake Glare Spell — só usado pelo clã Uchiha
+- Black Passing Secret Fang Technique Machine One Shot — só usado pelo clã Inuzuka
+- Body Flicker Technique — só usado pelo clã Uchiha
+- Butterfly Bullet Bombing — só usado pelo clã Akimichi
+- Chakra Hair Trap Technique — só usado pelo clã Yamanaka
+- Chakra Lock-On — só usado pelo clã Yamanaka
+- Chunk Slash — só usado pelo clã Hōzuki
+- Circle Wild Dance — só usado pelo clã Yamanaka
+- Clawing Swift Wolf Fang — só usado pelo clã Inuzuka
+- Clone Flicker — só usado pelo clã Uchiha
+- Clone Great Explosion — só usado pelo clã Uchiha
+- Crow Clone Technique — só usado pelo clã Uchiha
+- Dance of the Kusanagi — só usado pelo clã Uchiha
+- Desert: Hand — só usado pelo clã Ōtsutsuki
+- Divine Retribution — só usado pelo clã Uchiha
+- Early Sacrifice — só usado pelo clã Uchiha
+- Evernight — só usado pelo clã Uchiha
+- Evil Releasing Method — só usado pelo clã Uchiha
+- Explosive Flower — só usado pelo clã Yamanaka
+- Explosive Parachute — só usado pelo clã Nara
+- Falling Chain — só usado pelo clã Uchiha
+- Fang Beheading Fang — só usado pelo clã Inuzuka
+- Fang Heaven Wolf — só usado pelo clã Inuzuka
+- Fang Violent Fang — só usado pelo clã Inuzuka
+- Fang Wolf Fang — só usado pelo clã Inuzuka
+- Fierce Attack Wind Sphere — só usado pelo clã Ōtsutsuki
+- Flash Slice — só usado pelo clã Ōtsutsuki
+- Four Legs Technique — só usado pelo clã Inuzuka
+- Furious Smelting — só usado pelo clã Ōtsutsuki
+- Furious Smelting (game) — só usado pelo clã Ōtsutsuki
+- Furious Smelting: Scythe — só usado pelo clã Ōtsutsuki
+- Furious Smelting: Whirlwind — só usado pelo clã Ōtsutsuki
+- God of Tides — só usado pelo clã Ōtsutsuki
+- Great Rotating Pushing Kick (Failed…) — só usado pelo clã Uchiha
+- Green Rain Ground Levelling — só usado pelo clã Uchiha
+- Hands of Bonds — só usado pelo clã Ōtsutsuki
+- Headbutt (game) — só usado pelo clã Hōzuki
+- Heaven Twin Fang — só usado pelo clã Inuzuka
+- IQ200 — só usado pelo clã Nara
+- Instant — só usado pelo clã Uchiha
+- Instant Earth Burial — só usado pelo clã Ōtsutsuki
+- Inukaitakerunomikoto — só usado pelo clã Ōtsutsuki
+- Long-Distance Bombing — só usado pelo clã Uchiha
+- Manipulated Shuriken Wire Binding — só usado pelo clã Uchiha
+- Manipulating Windmill Triple Blades — só usado pelo clã Uchiha
+- Meteorite Rasengan — só usado pelo clã Ōtsutsuki
+- Moonlight — só usado pelo clã Uchiha
+- Naka Shrine Pass Technique — só usado pelo clã Uchiha
+- Ninja Art: Moonlight Beauty — só usado pelo clã Yamanaka
+- Ninja Art: New Moon Flower Wheel — só usado pelo clã Yamanaka
+- Ninja Art: Ten Thousand Flowers Profusion — só usado pelo clã Yamanaka
+- Offering Flowers Funeral — só usado pelo clã Yamanaka
+- Owl Drop — só usado pelo clã Uchiha
+- Passing Fang — só usado pelo clã Inuzuka
+- Peerless Hurricane Formation — só usado pelo clã Uchiha
+- Petal Diversion: Chakra Rope — só usado pelo clã Yamanaka
+- Petal Diversion: Flower Fireworks — só usado pelo clã Yamanaka
+- Petal-Dancing Flower Garden — só usado pelo clã Yamanaka
+- Piercing Funeral Foot — só usado pelo clã Ōtsutsuki
+- Puppet-Cursing Sphere — só usado pelo clã Ōtsutsuki
+- Sealing Technique: Tiger Vision Staring Bullet — só usado pelo clã Yamanaka
+- Secret Ingredient — só usado pelo clã Akimichi
+- Sensing Barrier Pass Technique — só usado pelo clã Uchiha
+- Shadow Clone Kick — só usado pelo clã Uchiha
+- Shark-Slaying Slash — só usado pelo clã Hoshigaki
+- Shrike — só usado pelo clã Uchiha
+- Shuriken: Double Knockdown Technique — só usado pelo clã Uchiha
+- Skewering Headbutt (Me) — só usado pelo clã Uchiha
+- Soaring Bird Crusher — só usado pelo clã Uchiha
+- Spiralling Bullet — só usado pelo clã Ōtsutsuki
+- Spiralling Combo — só usado pelo clã Ōtsutsuki
+- Summoning: Blue Snake Ring Prison — só usado pelo clã Uchiha
+- Summoning: Lightning Flash Blade Creation — só usado pelo clã Uchiha
+- Summoning: Ten-Tails — só usado pelo clã Uchiha
+- Super Beast Imitating Drawing — só usado pelo clã Yamanaka
+- Super Fang Wolf Fang — só usado pelo clã Inuzuka
+- Sword of Kusanagi: Hawk Flash — só usado pelo clã Uchiha
+- Teleportation Seal — só usado pelo clã Ōtsutsuki
+- Two Calm Kusanagi — só usado pelo clã Uchiha
+- Uchiha Shurikenjutsu: Spring Storm — só usado pelo clã Uchiha
+- Uchiha Style Shurikenjutsu: Hazy Wheel — só usado pelo clã Uchiha
+- Unstoppable Blade Shuriken — só usado pelo clã Hōzuki
+- Wild Boar Spin — só usado pelo clã Uchiha
+- Wolf River — só usado pelo clã Inuzuka
+- Ōdachi Mow Down — só usado pelo clã Ōtsutsuki
+
+## deriva de jutsu excluído (85)
+
+- Acid Permeation — deriva de Wisdom Wolf Decay
+- Agonizing Thorn Technique (Simply Put a Kanchō) — deriva de Skewering Headbutt (Me)
+- Ballistic Waterwheel — deriva de Human Bullet Tank
+- Barrier Shattering Technique — deriva de Chakra Transfer Technique
+- Baryon Bullet Barrage — deriva de Baryon Mode
+- Baryon Rasengan — deriva de Baryon Mode
+- Baryon Tail Breaker — deriva de Baryon Mode
+- Baryon: Scarlet Flash — deriva de Baryon Mode
+- Black Rain — deriva de Black Receiver
+- Body Flicker Technique: Flame Slash — deriva de Afterimage Clone
+- Body Replacement Technique — deriva de Body Flicker Technique
+- Chidori Katana: Crescent Shadow — deriva de Body Flicker Technique
+- Climbing Sparrow — deriva de Super Beast Imitating Drawing
+- Combo Small Birds — deriva de Super Beast Imitating Drawing
+- Crimson Flash Colliding Fist — deriva de Baryon Mode
+- Crimson Impact — deriva de Baryon Mode
+- Crimson Iron Cannon Blade — deriva de Water Gun Technique
+- Demon Fox Cloak — deriva de Tailed Beast Chakra Arms
+- Dharma Power Sealing Technique: Sen no Rikyū — deriva de Dharma Power Seal
+- Dying Wail Fist — deriva de Sound Four's Cursed Seals
+- Early Summer Rain — deriva de Samurai Sabre Technique
+- Empty Crash — deriva de Partial Multi-Size Technique
+- Fang Passing Fang — deriva de Passing Fang
+- Fire Release: Prison Flame Mask — deriva de Earth Grudge Fear
+- Fire Release: Wind Release: Blazing Wind Wild Wave — deriva de Earth Grudge Fear
+- Flash — deriva de Samurai Sabre Technique
+- Flying Thunder God Technique (Boruto) — deriva de Ōtsutsuki Teleportation
+- Flying Thunder God: Space–Time Hurricane Flash Sequential Steps: Style Zero — deriva de Nine-Tails Chakra Mode
+- Green Impact — deriva de Leaf Whirlwind
+- Heal Bite — deriva de Chakra Transfer Technique
+- Hellfire Gale — deriva de Earth Grudge Fear
+- Human Bullet Heavy Tank — deriva de Human Bullet Tank
+- Ink Lariat — deriva de Ink Creation
+- Katsuyu: Immense Network Healing — deriva de Strength of a Hundred Seal
+- Landslide Assault — deriva de Sound Four's Cursed Seals
+- Leaf Coiling Whirlwind — deriva de Leaf Whirlwind
+- Leaf Great Combo Attack — deriva de Leaf Whirlwind
+- Leaf Great Whirlwind — deriva de Leaf Whirlwind
+- Leaf Hot Wind — deriva de Leaf Whirlwind
+- Leaf Shuriken — deriva de Leaf Whirlwind
+- Leaf Strong Whirlwind — deriva de Leaf Whirlwind
+- Leaf Taijutsu: Whirlwind Furious Feet — deriva de Leaf Whirlwind
+- Leaf Windstorm — deriva de Leaf Whirlwind
+- Leaping Bullet Shell Tower — deriva de Shadow Stroke
+- Leech Gap — deriva de Wisdom Wolf Decay
+- Lightning Bolt — deriva de Acrobat
+- Lightning Flash Lion Combo — deriva de Lion Combo
+- Lightning Release: Black Panther — deriva de Black Lightning
+- Lightning Release: Black Thunder — deriva de Black Lightning
+- Lion Flame Bullet — deriva de Lion Combo
+- Love Roar — deriva de Body Flicker Technique
+- Miasma Stroke — deriva de Tailed Beast Chakra Arms
+- Mini-Rasenshuriken — deriva de Tailed Beast Chakra Arms
+- Naruto Uzumaki Five Thousand Combo — deriva de Kurama Arm Attack
+- Ninja Art Creation Rebirth — Strength of a Hundred Technique — deriva de Strength of a Hundred Seal
+- Noisy Riot: Super Beast Imitating Drawing Picture Scroll — deriva de Super Beast Imitating Drawing
+- Orochimaru-Style Body Replacement Technique — deriva de Body Replacement Technique
+- Pinching Rage: Rasengan — deriva de Sage Mode
+- Right Pinching Melody — deriva de Sound Four's Cursed Seals
+- Rupture — deriva de Samurai Sabre Technique
+- Sand Formation Combo — deriva de Body Flicker Technique
+- Secret Sword: Snowstorm Beheading — deriva de Samurai Sabre Technique
+- Severed Inscription — deriva de Samurai Sabre Technique
+- Snake Skin Sword Stroke — deriva de Orochimaru-Style Body Replacement Technique
+- Space–Time Technique Formula: Underworld Turnover — deriva de Sound Four's Cursed Seals
+- Super Beast Flying Combo — deriva de Super Beast Imitating Drawing
+- Super Beast Imitating Drawing: A Hundred Demons Wandering at Night — deriva de Super Beast Imitating Drawing
+- Super Beast Imitating Drawing: Armour Collection — deriva de Super Beast Imitating Drawing
+- Super Beast Imitating Drawing: Dragon — deriva de Super Beast Imitating Drawing
+- Super Beast Imitating Drawing: Flight — deriva de Super Beast Imitating Drawing
+- Super Beast Imitating Drawing: White Sketch — deriva de Super Beast Imitating Drawing
+- Super God Imitating Drawing — deriva de Super Beast Imitating Drawing
+- Super Open Hand Slap — deriva de Multi-Size Technique
+- Tearing Fang — deriva de Passing Fang
+- Telegram Flash — deriva de Chakra Transfer Technique
+- Three Demon Gods — deriva de Chakra Edible Creation
+- Three-Tails' Rampage — deriva de Tailed Beast Ball
+- Turbulent Four Seasons — deriva de Body Flicker Technique
+- Twinkling Maiden's Heart — deriva de Inner Sakura
+- Uchiha Style: Four Directions Slash — deriva de Body Flicker Technique
+- Ukon's Mad Dance — deriva de Sound Four's Cursed Seals
+- Violent — Leaf Adamantine-Strength Whirlwind — deriva de Leaf Strong Whirlwind
+- Water Release: Bubbles Technique — Great River — deriva de Leech Gap
+- Wind Release: Great Wind Mask — deriva de Earth Grudge Fear
+- Yin Seal: Release — deriva de Strength of a Hundred Seal
+
+## clã (10)
+
+- Assimilation: Rock Tank — clã: Akimichi
+- Body Alteration — clã: Akimichi
+- Body Fluid Shedding Technique — clã: Hōzuki
+- Dead Demon Consuming Seal — clã: Uzumaki
+- Double Human Bullet Tank — clã: Akimichi
+- Eight Trigrams Sealing Style — clã: Uzumaki
+- Human Beast Combination Transformation: Double-Headed Wolf — clã: Inuzuka
+- Shadow Stroke — clã: Akimichi
+- Spiked Human Bullet Tank — clã: Akimichi
+- Uchiha Imprisonment Sealing — clã: Uchiha
+
+## natureza de kekkei genkai (7)
+
+- Ice Prison Technique — natureza de kekkei genkai
+- Ice Release: Black Dragon Blizzard — natureza de kekkei genkai
+- Ice Release: One Horned White Whale — natureza de kekkei genkai
+- Ice Release: Swallow Snow Storm — natureza de kekkei genkai
+- Ice Release: Tearing Dragon Fierce Tiger — natureza de kekkei genkai
+- Ice Release: Twin Dragon Blizzard — natureza de kekkei genkai
+- Ice Release: Wolf Fang Avalanche Technique — natureza de kekkei genkai
+
+## deriva de Yin Seal (2)
+
+- Creation Rebirth — deriva de Yin Seal: Release
+- Fire Leaping Windhole — deriva de Yin Seal: Release
+
+## deriva de Demonic Illusion (1)
+
+- Genjutsu: Yaksha Shark and Birds — deriva de Demonic Illusion: Mirage Crow
+
+## deriva de Puppet Technique (1)
+
+- Puppet Technique: Combo Attack — deriva de Puppet Technique: Spear
+
+## deriva de Genjutsu (1)
+
+- Secret Taijutsu: Super Fire Release Illusion Great Shuriken Two-Stage Technique — deriva de Genjutsu: Sharingan
+
+## deriva de White Secret Technique (1)
+
+- Three Jewels Suction Crushing — deriva de White Secret Technique: The Chikamatsu Collection of Ten Puppets
+
+## deriva de Lightning Release (1)
+
+- Double Black Panther — deriva de Lightning Release: Black Panther
+
+## Tirados na revisão, jutsu por jutsu (215)
+
+- Air Sand Protective Wall — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Anātman — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Arm of Shukaku — Usa o poder do Shukaku (bijū/jinchūriki).
+- Armour of Sand — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Auger — Exige o corpo mecânico do Mecha-Naruto.
+- Baryon Rasengan: Heaven Pierce — Exige o Modo Bárion (bijū/jinchūriki).
+- Bashōsen: Coil of Earth — Exige o Bashōsen, ferramenta única do Sábio dos Seis Caminhos.
+- Bashōsen: Coil of Fire — Exige o Bashōsen, ferramenta única do Sábio dos Seis Caminhos.
+- Bashōsen: Coil of Lightning — Exige o Bashōsen, ferramenta única do Sábio dos Seis Caminhos.
+- Bashōsen: Coil of Water — Exige o Bashōsen, ferramenta única do Sábio dos Seis Caminhos.
+- Bashōsen: Coil of Wind — Exige o Bashōsen, ferramenta única do Sábio dos Seis Caminhos.
+- Bell Barrier Technique — Exige o sino sagrado da sacerdotisa, objeto único.
+- Biting Cut — Exige o corpo modificado com células de cobra (corpo único).
+- Blastsword Technique: Blasting Bridle Repeating Death — Exige a Shibuki, uma das Sete Espadas (arma única).
+- Blastsword: Consecutive Slashes — Exige a Shibuki, uma das Sete Espadas (arma única).
+- Blastsword: Earth Rupture — Exige a Shibuki, uma das Sete Espadas (arma única).
+- Bluntsword: Spin Strike — Exige a Kabutowari, uma das Sete Espadas (arma única).
+- Body Recreation Technique — Exige as Cobras Clonadas feitas do DNA de Orochimaru (corpo único).
+- Brilliant Fluttering Wings — Exige a forma de bijū (jinchūriki do Chōmei).
+- Caged Heat Arson Prison — Técnica do corpo de um Ōtsutsuki.
+- Car Mode — Exige o corpo mecânico do Mecha-Naruto.
+- Cat Claw — Exige a forma transformada da jinchūriki do Matatabi.
+- Cat Fire Bowl — Exige a forma de bijū (jinchūriki do Matatabi).
+- Cat Flame Roaring Fire — Exige a forma de bijū (jinchūriki do Matatabi).
+- Chakra Entity — Técnica secreta de família (hiden).
+- Chakra Liquid — Exige canhões embutidos no corpo do usuário (corpo único).
+- Claw of Shukaku — Técnica do próprio Shukaku (bijū).
+- Clone Snakes — Feitas das células e do DNA de Orochimaru implantados no usuário (corpo único).
+- Clone Snakes: Serpent Technique — Exige as Cobras Clonadas feitas do DNA de Orochimaru (corpo único).
+- Cocoon — Exige o poder do Chōmei (bijū/jinchūriki).
+- Concealed Sand Picture Cat — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Coral Palm — Exige a forma transformada do jinchūriki do Isobu.
+- Coral Ripples Rising — Coral vem do poder do Isobu (jinchūriki).
+- Coral Rising Attack — Coral vem do poder do Isobu (jinchūriki).
+- Crimson Earth — Exige a broca mecânica no braço do usuário (corpo único).
+- Crushing Collision — Técnica do Dez-Caudas (bijū).
+- Cry of the Raijin — Técnica do corpo de um Ōtsutsuki.
+- Dark Medicine — Exige técnica secreta de clã (medicina sombria de um clã, transmitida por gerações).
+- Death Technique: Heart Sever — Usa os restos de Orochimaru no corpo do usuário (corpo único).
+- Decapitating Airwaves — Exige tubos implantados nos braços (corpo único).
+- Decapitating Reciprocation — Exige tubos implantados nos braços (corpo único).
+- Demonic Rush — Usa o chakra da Kurama (jinchūriki).
+- Desert Attack: Destruction Funeral — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Desert Attack: Heavenly Funeral — Usa a areia e a forma do Shukaku (jinchūriki).
+- Desert Suspension — Areia de Gaara (Shukaku) ou areia de ferro (Estilo Magnético, kekkei genkai).
+- Desert Wave — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Destructive Jinrai — Técnica de um Ōtsutsuki.
+- Dramingo — Exige a forma de bijū (jinchūriki do Son Gokū).
+- Dummy Balloon — Exige o corpo mecânico do Mecha-Naruto.
+- Dust Cloud Sandstorm — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Earth Cutter — Exige a Kubikiribōchō, uma das Sete Espadas (arma única).
+- Eight Branches Technique — Exige o corpo de serpente branca único de um personagem.
+- Electric Eye Laser — Exige o corpo mecânico único de um personagem.
+- Erupting Dust Sand — Exige o controle de areia único de um jinchūriki.
+- Erupting Interment Dust — Exige o controle de areia único de um jinchūriki.
+- Eternal Lightning — Técnica de um Ōtsutsuki.
+- Eternal Rival (Ultimate Ninja Storm Revolution) — Usa o Tigre Diurno, técnica dos Oito Portões (Hachimon).
+- Event Recording — Habilidade do corpo único de um personagem.
+- Exclusive Summoning: Zero-Tails — Exige uma fera de chakra única (Zero Caudas).
+- Execution by Kiss — Habilidade de absorção única de um personagem.
+- Exploding Sand Boulder — Exige o controle de areia único de um jinchūriki.
+- Exploding Sasumata Attack — Técnica própria de uma invocação, com arma única.
+- Explosion: Ice Mountain Destruction — Exige o braço mecânico único de um personagem.
+- Extreme Decapitating Airwaves — Exige tubos implantados nos braços (corpo único).
+- Falling Vortex Interment — Exige o controle de areia único de um jinchūriki.
+- Falling Wrapping Thrust — Exige o manto de bijū de um jinchūriki.
+- Fang's Rush — Exige as espadas lendárias únicas Kiba.
+- Fangs of Lightning — Exige as espadas lendárias únicas Kiba.
+- Feather Bombardment — Habilidade natural de um animal único, não um jutsu de ninja.
+- Feather Launching — Habilidade natural de um animal único, não um jutsu de ninja.
+- Feigning Sleep Technique — Exige ser jinchūriki.
+- Fire Rat — Exige a cauda da bijū Duas Caudas (jinchūriki).
+- Fire Release: Blast Wave Wild Dance — Exige dōjutsu (Mangekyō Sharingan).
+- Fire Release: Intelligent Hard Work — Exige o corpo único de um personagem (as máscaras de coração).
+- First Axe Strike — Exige a espada lendária única Kabutowari.
+- Flame Combo — Exige o corpo-marionete do Sasori.
+- Flaming Fang: Petrification Poison — Habilidade natural de um animal único, não um jutsu de ninja.
+- Flea Shuriken — Habilidade natural de um animal único, não um jutsu de ninja.
+- Flight Mode — Exige o corpo mecânico único de um personagem.
+- Flowing Wall Sand — Exige o controle de areia único de um jinchūriki.
+- Flying Single Foot — Exige o manto de bijū de um jinchūriki.
+- Forward Trampling Jump — Exige a transformação em bijū de um jinchūriki.
+- Four Snakes Intimidating Thrust — Exige a cobra do umbigo, corpo modificado único.
+- Front Lotus — Exige abrir os Oito Portões.
+- Front Lotus Guy Version — Exige abrir os Oito Portões.
+- Front Lotus of Love and Youth — Exige abrir os Oito Portões.
+- Furious Tail Strike — Exige chakra de bijū (manto de caudas).
+- Giant Sphere — Habilidade natural de um animal único, não um jutsu de ninja.
+- Gold and Silver Training: Treasured Tools Wild Dance — Exige Bashōsen e Shichiseiken, ferramentas únicas do Sábio dos Seis Caminhos.
+- Great Entrance of Burning Spirit — Exige abrir os Oito Portões.
+- Great Sand Downpour — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Great Snake Binding — Exige a cobra do umbigo, corpo modificado único.
+- Great Snake Charmer Technique — Exige o corpo de serpente único de um personagem.
+- Great Strike Outburst — Exige a transformação em bijū de um jinchūriki.
+- Great Trample Circle — Exige a transformação em bijū de um jinchūriki.
+- Great Wild Snake — Habilidade natural de um animal único, não um jutsu de ninja.
+- Green Egg Bombs — Habilidade natural de um animal único, não um jutsu de ninja.
+- Grudge Sand Cloud Rend — Exige ser jinchūriki.
+- Grudge Sand Cloud Tear — Exige ser jinchūriki.
+- Hair Binding Technique — Exige o corpo único de um clã alienígena (Ōtsutsuki).
+- Headbutt — Exige a transformação em bijū de um jinchūriki.
+- Heavy Hammer Spark — Exige o corpo mecânico do Mecha-Naruto.
+- Hero of the Hidden Sand — Exige o Estilo Calor (Shakuton), kekkei genkai.
+- Horn Breaking — Técnica de bijū (Cinco Caudas).
+- Host Transformation — Exige ser jinchūriki.
+- Hot Sand Waterfall Funeral — Exige a forma do Shukaku (bijū).
+- Hurricane Head Butt — Exige o corpo robótico do Mecha-Naruto.
+- Hypnotic Genjutsu: Wild Beast Communication — Técnica secreta do clã Kodon, que depende de uma substância produzida pelo corpo do clã.
+- Illusionary Mist — Técnica de bijū (Três Caudas).
+- Infinite Wild Dance — Exige abrir os Oito Portões.
+- Inuzuka Clan Glory — Técnica secreta do clã Inuzuka.
+- Iron Armour Seal — Serve só para selar bijū em jinchūriki.
+- Kaima Form — Exige um corpo modificado por experimento, único de poucos personagens.
+- Kuramitsuha — Exige o corpo do Zetsu Negro e o poder de Kaguya Ōtsutsuki.
+- Leaf Springtime of Life Lotus — Exige abrir os Oito Portões.
+- Leaping Flame Blowing Step — Exige a transformação em bijū (Duas Caudas).
+- Magatsuhi no Kami — exige corpo único de personagem (Zetsu Negro e Kaguya)
+- Mecha-Naruto Taijutsu Combo — Exige o corpo robótico do Mecha-Naruto.
+- Mechanical Wings — Exige o corpo mecânico do Mecha-Naruto.
+- Mental Replacement Device — Exige o corpo robótico do Mecha-Naruto.
+- Mingling Arm Flying Thrust — Exige as asas da bijū Sete Caudas (jinchūriki).
+- Missile — Exige o corpo mecânico único de um personagem.
+- Monstrous Sand Arm — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Monstrous Sand Arm: Breakthrough — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Monstrous Sand Arm: Gripping Crush — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Mouse Hairball — Técnica de jinchūriki, ligada ao poder da Duas Caudas.
+- Mystic Safety Bell Seal: Release — Poder único da sacerdotisa Shion e de seu sino.
+- Naruto Beam — Exige o corpo robótico do Mecha-Naruto.
+- Naruto Punch — Exige o corpo robótico do Mecha-Naruto.
+- Negative Emotions Sensing — Habilidade da bijū Nove Caudas e de seus jinchūriki.
+- Octopus Hug — Exige as caudas da bijū Oito Caudas (jinchūriki).
+- One-Man Front Lotus — Exige abrir os Oito Portões.
+- Parasite Clone — Exige o corpo do Zetsu Branco.
+- Piercing Burning Emotions — Exige abrir os Oito Portões.
+- Piercing Separation Spring — Exige a transformação na bijū Três Caudas (jinchūriki).
+- Prison Sand Burial — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Protective Sphere of Light — Poder único da sacerdotisa Shion e de seu sino.
+- Puppet: Rotation Attack — Exige o corpo de marionete único do Mukade, movido pelo chakra do Ryūmyaku.
+- Quicksand Waterfall Flow — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Quicksand Waterfall Flow: Poison — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Raging Snakes — Exige a forma verdadeira de serpente do Orochimaru e a espada Kusanagi.
+- Regeneration Ability — Exige as células de um personagem (corpo único, kekkei genkai).
+- Revolt of the Demon World — Exige a marca amaldiçoada e as criaturas invocadas por ela.
+- Rocket Rasengan — Exige o corpo mecânico único de um personagem.
+- Rough Sea Barrier — Exige bijū ou jinchūriki.
+- Rough Sea Splash — Exige bijū ou jinchūriki.
+- Ruining Sand Waterfall Burial — Exige bijū ou jinchūriki.
+- Rumoured Endeavour Star — Exige abrir os Oito Portões.
+- Sadistic Combination — Exige o corpo único de um personagem (máscaras com corações).
+- Sand Cloud Dark Coffin — Exige bijū ou jinchūriki.
+- Sand Cruel Pursuit Interment — Exige bijū ou jinchūriki.
+- Sand Spear — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Sand Taijutsu Tsunami — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Scale Senbon — Depende da forma de corpo modificado (Transformação do Demônio Marinho).
+- Scorching Heat Sand Binding Coffin — Areia de Gaara, ligada ao Shukaku (jinchūriki).
+- Secret Anaesthesia — Exige técnica secreta de clã (medicina sombria de um clã, transmitida por gerações).
+- Seven Swords of the Bloody Mist — Exige as sete espadas lendárias da Névoa, armas únicas de seus portadores.
+- Severed Land — Exige a Kubikiribōchō, espada única.
+- Shadow Arms — Exige uma fera de chakra única (Zero Caudas).
+- Sky-Slashing Wave — Exige tubos implantados nos braços (corpo único).
+- Sleeping Snake Blade Slash — Exige a Espada Kusanagi, arma única.
+- Slithering Snake Mode — Exige um corpo modificado com células de serpente (corpo único).
+- Snake Mouth Poison Mist Technique — Exige o corpo modificado único de um personagem (cauda de serpente).
+- Snake Reconnection Technique — Exige o corpo modificado único de um personagem.
+- Spear Attack Shining Horn — Exige bijū ou jinchūriki.
+- Spore Technique — Exige o corpo do Zetsu Branco.
+- Sticky Bite — Exige bijū ou jinchūriki.
+- Stomach Reflection — Exige bijū ou jinchūriki.
+- Strengthening Prescription: Chakra Injection — Exige técnica secreta de clã (medicina sombria de um clã, transmitida por gerações).
+- Sword of Kusanagi: Blades from All Directions — Exige a Espada Kusanagi, arma única.
+- Sword of Kusanagi: One-Stab Death — Exige a Espada Kusanagi, arma única.
+- Tail Sweep — exige o manto de chakra de uma bijū (jinchūriki)
+- Ten-Tails Fission — exige ser a bijū Dez Caudas
+- Third Eye — exige areia ou pó de ouro próprios (areia do Shukaku ou Liberação Magnética, kekkei genkai)
+- Three-Tails Chakra: Release — exige ligação com a bijū Três Caudas
+- Three-Tails Mini Clone — exige ser a bijū Três Caudas
+- Thunder Laser Scan — Exige o corpo mecânico único de um personagem.
+- Thunderswords Technique: Remote Control — exige as espadas Kiba (arma única)
+- Thunderswords Technique: Thunderbolt — exige as espadas Kiba (arma única)
+- Towards the Setting Sun — Exige abrir os Oito Portões.
+- Twinsword Technique: Crushing Hammer — exige a espada Hiramekarei (arma única)
+- Twinsword Technique: Cut to Pieces — exige a espada Hiramekarei (arma única)
+- Two Rays of Light Among the Clouds — Exige Bashōsen e Benihisago, ferramentas únicas do Sábio dos Seis Caminhos.
+- Two-Tails Exploding Orbs — exige ser a bijū Duas Caudas
+- Uchiha Return — exige o leque Gunbai (arma única)
+- Ultimate Poison Scattering — Exige a transformação na bijū Seis Caudas (jinchūriki).
+- Ultimately Hard Absolute Attack: Sand Waterfall Spear Interment — exige a areia própria ligada ao Shukaku (bijū)
+- Ultimately Hard Absolute Attack: Spear of Shukaku — exige a areia própria ligada ao Shukaku (bijū)
+- Ultimately Hard Absolute Defence: Shield of Shukaku — exige a areia própria ligada ao Shukaku (bijū)
+- Unite — exige um corpo mecânico único de personagem
+- Uzumaki Sealing Technique — técnica secreta do clã Uzumaki (hiden)
+- Water Release: Great Water Mass Bullet — exige ser a bijū Três Caudas ou seu jinchūriki
+- Water Vortex Thunderclap — Técnica de um Ōtsutsuki (Sábio dos Seis Caminhos).
+- Waterfall Binding Sand — exige a areia própria ligada ao Shukaku (bijū)
+- Waving Pursuit Sand — exige a areia própria ligada ao Shukaku (bijū)
+- Waving Sand Waterfall Spread — Exige a areia do Gaara (ligada ao Shukaku/Estilo Magnético, kekkei genkai).
+- Welcoming Approach: Thousand-Armed Murder — técnica secreta dos monges do Templo do Fogo, exige chakra especial do grupo
+- Whirling Snake Tail — Exige a cobra do umbigo, corpo modificado único.
+- Whirlwind Sweep — exige transformação em bijū (jinchūriki)
+- White Snake — Exige o corpo verdadeiro de serpente branca do Orochimaru.
+- White Snake Charmer Technique — Exige o corpo de serpente branca único de um personagem.
+- White Snake Possession — exige o corpo único de um personagem
+- White: Assimilation: Poison Mist — Exige o corpo de um Zetsu Branco.
+- Will Materialisation — exige corpo único de personagem
+- Wind Cutter Technique — exige as espadas curtas próprias da técnica (arma única)
+- Wind Release: Dragon Blade Rasengan — Exige a Lâmina do Dragão, arma única de um personagem.
+- Wind Release: Drilling Air Bullet — exige ser a bijū Shukaku
+- Wind Release: Drilling Air Bullet Pellet — exige ser a bijū Shukaku
+- Wind Release: Pressure Damage — exige o corpo único de um personagem (máscaras de coração)
+- Wind Release: Sand Buckshot — exige areia do Shukaku e a bijū Shukaku
+- Wind Return — exige as espadas curtas próprias da técnica (arma única)
+- Windmill (Hanabi) — técnica secreta do clã Hyūga (hiden) e exige Byakugan
+- Wing Beheading — exige transformação em bijū (jinchūriki)
+- Wing Rotation — exige transformação em bijū (jinchūriki)
+- Wrapping Flame Cat Fire — exige transformação em bijū (jinchūriki)
+
+## Oito Portões, fora por enquanto (17)
+
+- Barrier Gate Five Seals Technique: Castle Closing Eight Gates
+- Crane Wing Formation (Eight Gates)
+- Daytime Tiger
+- Eight Gates
+- Eight Gates Released Formation
+- Evening Elephant
+- Intense Passion: Ferocious Tiger Lotus Peacock Attack
+- Leaf Roaring Flame Hurricane
+- Little Toe Attack
+- Morning Peacock
+- Night Guy
+- Reverse Lotus
+- Self-Taught: Instant Attack
+- Seven Heavens Breathing Method
+- True Reverse Lotus
+- Ultimate Reverse Lotus
+- Youth Leaf Lotus Attack
+
+## Revisão de 09/12
+- Voltou ao livro: Chōchōōdama Rasengan (exige chakra acima do teto).
+- Fora (Modo Sábio ou bijū dominado): Fūton: Rasenshuriken, Chōōdama Rasenshuriken, Rasenshuriken: Daidai: Tsui no Geki.
+- Seguem fora: Cursed Sand Puppet, Bunretsu, Kabutowari, Kiba (Raiga e Sandāgēto), Nuibari (3 técnicas).

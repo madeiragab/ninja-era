@@ -1,0 +1,92 @@
+import json,sys,html,collections
+from icones import *
+sys.stdout.reconfigure(encoding='utf-8')
+L,man,dest=sys.argv[1:4]
+J=[r for r in json.load(open(L,encoding='utf-8')) if not r.get('excluir')]
+for r in J:
+    if r['custo']>=5 or r['tipo']=='Invocação': r['controle']='Água'
+M=open(man,encoding='utf-8').read().split('\n')
+head='\n'.join(M[:M.index('<div class="livro">')+1])
+script='\n'.join(M[next(i for i,l in enumerate(M) if l.startswith('</div>') and i>700):])
+e=html.escape
+RK='EDCBAS'; CAT=['Ataque','Prender','Defesa','Ilusão','Clone','Movimento','Suporte','Cura','Selamento','Invocação','Sensor','Utilidade']
+CAPS=[('fogo','火','Estilo Fogo','Katon',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Fogo'),
+('agua','水','Estilo Água','Suiton',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Água'),
+('vento','風','Estilo Vento','Fūton',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Vento'),
+('raio','雷','Estilo Raio','Raiton',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Raio'),
+('terra','土','Estilo Terra','Doton',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Terra'),
+('yinyang','陰陽','Yin e Yang','O espírito e o corpo',lambda r:r['tipo']=='Ninjutsu' and r['elemento'] in('Yin','Yang','Yin-Yang')),
+('ninjutsu','忍','Ninjutsu sem elemento','Chakra puro, forma e selos',lambda r:r['tipo']=='Ninjutsu'),
+('genjutsu','幻','Genjutsu','Ilusões',lambda r:r['tipo']=='Genjutsu'),
+('taijutsu','体','Taijutsu','O corpo como arma',lambda r:r['tipo']=='Taijutsu'),
+('kenjutsu','剣','Kenjutsu','A lâmina na mão',lambda r:r['tipo']=='Kenjutsu'),
+('bukijutsu','武','Bukijutsu','Kunai, shuriken, fios e armas ninja',lambda r:r['tipo']=='Bukijutsu'),
+('marionete','傀','Marionetes','Kugutsu no Jutsu',lambda r:r['tipo']=='Marionete'),
+('invocacao','召','Invocação','Contratos e criaturas',lambda r:r['tipo']=='Invocação'),
+('fuinjutsu','封','Fūinjutsu','Selos e selamentos',lambda r:r['tipo']=='Fūinjutsu'),
+('barreira','結','Barreiras','Kekkai',lambda r:r['tipo']=='Barreira'),
+('medico','医','Ninjutsu médico','Curar e ferir por dentro',lambda r:r['tipo']=='Ninjutsu médico'),
+('espaco','時','Espaço-tempo','Atravessar a distância',lambda r:r['tipo']=='Espaço-tempo')]
+CTL={'—':'','Árvore':'木 Árvore','Água':'水 Água'}
+def item(r):
+    meta=[r['uso'],f"{r['custo']} de chakra" if r['custo'] else 'sem chakra',r['alcance']]
+    if r.get('defesa') and r['defesa'] not in('—',''): meta.append('contra '+r['defesa'])
+    if r['dano'] not in('—',''): meta.append('dano '+r['dano'])
+    if r['tipo']!='Ninjutsu' and r['elemento']!='—': meta.append(r['elemento'])
+    if CTL[r['controle']]: meta.append(CTL[r['controle']])
+    if r.get('cooperacao',1)>1: meta.append(f"{r['cooperacao']} ninjas")
+    jp=' '.join(x for x in [f"<i>{e(r['romaji'])}</i>" if r['romaji'] and r['romaji']!=r['nome_pt'] else '', f"<span lang=\"ja\">{e(r.get('kanji',''))}</span>" if r.get('kanji') else ''] if x)
+    return f'<li><span class="rk">{r["rank"]}</span><b>{e(r["nome_pt"])}</b> {jp}<small>{e(" · ".join(meta))}</small>{e(r["efeito"])}</li>'
+usados=set();secs=[];sumario=[]
+for i,(sid,k,tit,sub,f) in enumerate(CAPS):
+    xs=[r for r in J if r['id'] not in usados and f(r)]
+    for r in xs: usados.add(r['id'])
+    if not xs: continue
+    sumario.append(f'<li><a href="#{sid}"><span>{k}</span>{tit} <small>({len(xs)})</small></a></li>')
+    s=[f'<section class="pagina" id="{sid}">',f'  <div class="cab"><span class="hanko" lang="ja">{k}</span><div><h2>{tit}</h2><p>{e(sub)} · {len(xs)} jutsus</p></div></div>']
+    g=collections.defaultdict(list)
+    for r in xs: g[r['categoria']].append(r)
+    for c in sorted(g,key=lambda c:CAT.index(c) if c in CAT else 99):
+        s.append(f'  <h3>{ic(CATICO.get(c,"c-utilidade"))}{c}</h3>\n  <ul class="jutsus">')
+        s+=['    '+cartao2(r,e) for r in sorted(g[c],key=lambda r:(RK.index(r['rank']),r['nome']))]
+        s.append('  </ul>')
+    s.append('</section>'); secs.append('\n'.join(s))
+assert len(usados)==len(J),(len(usados),len(J))
+css=CSS
+head=head.replace('</head>',css+'\n</head>').replace('<div class="livro">',SPRITE+'\n<div class="livro">').replace('<title>Manual do Ninja · Ninja Era</title>','<title>Jutsus · Ninja Era</title>')
+capa=f'''
+<header class="capa" aria-label="Capa: Jutsus, Livro II de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo">
+    <small>Ninja Era · Livro II</small>
+    <h1>Jutsus</h1>
+  </div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">術の巻</div>
+  <img src="imagens/capa.webp" width="640" height="951" alt="Um ninja faz um selo com as mãos">
+  <div class="rodape-capa"><span>{len(J)} jutsus</span><span class="hanko" lang="ja" aria-hidden="true">術</span></div>
+</header>
+
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Os jutsus que qualquer ninja pode aprender</p></div></div>
+  <ol>
+    <li><a href="#ler"><span>序</span>Como ler um jutsu</a></li>
+    {chr(10).join("    "+x for x in sumario).strip()}
+  </ol>
+</section>
+
+<section class="pagina" id="ler">
+  <div class="cab"><span class="hanko" lang="ja">序</span><div><h2>Como ler um jutsu</h2><p>O que cada linha diz</p></div></div>
+  <p>Este livro traz os <b>{len(J)} jutsus</b> que qualquer ninja pode aprender, de todas as obras: mangá, anime, filmes, novels e jogos. Os que exigem kekkei genkai, olho especial, técnica secreta de clã, modo sábio, bijū ou os Oito Portões ficam para outros livros.</p>
+  <p>Os jutsus estão separados por tipo; o ninjutsu, também por elemento. Dentro de cada capítulo, por categoria (ataque, prender, defesa…) e, em cada categoria, do rank mais baixo ao mais alto.</p>
+'''+LEGENDA+'''
+  <div class="tabela tabrank"><table>
+    <tr><th>Rank</th><th>E</th><th>D</th><th>C</th><th>B</th><th>A</th><th>S</th></tr>
+    <tr><td>Custo base</td><td>1</td><td>2</td><td>4</td><td>6</td><td>8</td><td>12</td></tr>
+    <tr><td>Dano base</td><td>—</td><td>1d6</td><td>2d6</td><td>3d6</td><td>4d6</td><td>6d6</td></tr>
+    <tr><td>Grau natural</td><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+  </table></div>
+  <div class="nota"><b>Acima do rank:</b> um jutsu acima do rank natural do seu Grau pode ser aprendido e usado, com custo maior e risco (Manual, capítulo nove).</div>
+</section>
+'''
+open(dest,'w',encoding='utf-8').write(head+capa+'\n'+'\n\n'.join(secs)+'\n'+script)
+print(len(J),{s.split('"')[3]:s.count('<li><span class="rk">') for s in secs})

@@ -205,3 +205,16 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 - Rank natural por Grau: 1 = E e D, 2 = C, 3 = B, 4 = A, 5 = S. Qualquer um tenta até A; S só a partir do Grau 4.
 - Distância = ranks acima do natural. Aprender: +3 sucessos e +2 de dificuldade por distância, uma tentativa por interlúdio, falha = 1d4 de vida por distância.
 - Usar acima do rank: +2 de chakra por distância e teste de Controle de Chakra dif. 8 + 2 por distância. Falhou: chakra gasto, sem jutsu. Tirou 1: sai pela culatra. Penalidade some ao chegar no Grau do rank.
+
+## Livro II: lista de jutsus
+- Entram todos os jutsus de todas as obras (mangá, anime, filmes, novels, jogos), de qualquer rank. Fonte: Narutopedia (pesquisa em regras/pesquisa-jutsus.*).
+- Ficam fora (outros livros): kekkei genkai, dōjutsu, hiden de clã, modo sábio, bijū/jinchūriki, corpo ou arma únicos, e os Oito Portões (por enquanto). Lista em regras/jutsus-excluidos.md.
+- Jutsu sem nome oficial ganha nome criado.
+- Rank dado pela força (E a S), com os ranks oficiais como âncora. Custo base E 1 · D 2 · C 4 · B 6 · A 8 · S 12; dano D 1d6 · C 2d6 · B 3d6 · A 4d6 · S 6d6 (+ bônus da disciplina). Custo 5+ ou Invocação pede Controle Água.
+- Organização: ninjutsu por elemento, o resto por tipo; dentro, por categoria e rank. Dados em regras/jutsus-livro2.json.
+
+## Livro II: ficha, Rasengan gigante e criação (aprovado)
+- Ficha de jutsu: nome japonês + tradução curta, rank, custo, alvos, ataque, como evitar, acerto, esquivou, sair da condição, duração, regras próprias. Clone das Sombras: chakra dividido, experiência compartilhada, cansaço e chakra voltam ao usuário.
+- Rasengan Gigante (Chōōdama) é jutsu normal, sem exigência. Rasengan Colossal (Chōchōōdama) exige chakra acima do teto do dado (Modo Sábio, bijū ou equivalente), custo 16. Toda a família Rasenshuriken fica fora do Livro II: o Rasenshuriken exige Modo Sábio e o Gigante exige, no mínimo, bijū dominado.
+- Edo Tensei fica em Invocação (S, 12) e não entra na criação de jutsus.
+- Criação de jutsus elementais (orçamento em PP, etapas com teste, Complexidade, dependência de outro jutsu, usos incomuns): regras/criacao-de-jutsus.md. Aprovado.
