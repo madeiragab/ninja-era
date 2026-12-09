@@ -1622,3 +1622,7 @@
 - Voltou ao livro: Chōchōōdama Rasengan (exige chakra acima do teto).
 - Fora (Modo Sábio ou bijū dominado): Fūton: Rasenshuriken, Chōōdama Rasenshuriken, Rasenshuriken: Daidai: Tsui no Geki.
 - Seguem fora: Cursed Sand Puppet, Bunretsu, Kabutowari, Kiba (Raiga e Sandāgēto), Nuibari (3 técnicas).
+
+## Revisão do GPT (09/12)
+- Saíram por restrição (8): Uchiha Flame Formation, Kusanagi (Kū no Tachi e Chidorigatana), Chōchōōdama Rasengan, Sajinmau Rasengan, Ryūmyaku Sōsa, Gōryūka e Chō Gōryūka.
+- Saíram por serem manobras (33): variações do Rasengan, golpes e combos com clones, Gōkakyū: Rakka e Itei Toonna. O capítulo Manobras do Livro II explica como fazer cada uma com o que já se sabe.

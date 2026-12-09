@@ -218,3 +218,5 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 - Rasengan Gigante (Chōōdama) é jutsu normal, sem exigência. Rasengan Colossal (Chōchōōdama) exige chakra acima do teto do dado (Modo Sábio, bijū ou equivalente), custo 16. Toda a família Rasenshuriken fica fora do Livro II: o Rasenshuriken exige Modo Sábio e o Gigante exige, no mínimo, bijū dominado.
 - Edo Tensei fica em Invocação (S, 12) e não entra na criação de jutsus.
 - Criação de jutsus elementais (orçamento em PP, etapas com teste, Complexidade, dependência de outro jutsu, usos incomuns): regras/criacao-de-jutsus.md. Aprovado.
+- Jutsu só tem ficha própria se muda natureza, forma ou funcionamento. Variações de execução (com clones, em queda, em dupla, tamanho) são manobras: combinar dois jutsus, execução dupla, clones agem sozinhos, tamanho com +2 de chakra por passo. Proposta, no capítulo Manobras do Livro II.
+- Dano de ataque limitado a 1d6 por PP menos a forma: A 4d6, nunca 5d6.

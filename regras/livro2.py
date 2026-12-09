@@ -70,6 +70,7 @@ capa=f'''
   <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Os jutsus que qualquer ninja pode aprender</p></div></div>
   <ol>
     <li><a href="#ler"><span>序</span>Como ler um jutsu</a></li>
+    <li><a href="#manobras"><span>技</span>Manobras: combinar o que você já sabe</a></li>
     {chr(10).join("    "+x for x in sumario).strip()}
   </ol>
 </section>
@@ -88,5 +89,6 @@ capa=f'''
   <div class="nota"><b>Acima do rank:</b> um jutsu acima do rank natural do seu Grau pode ser aprendido e usado, com custo maior e risco (Manual, capítulo nove).</div>
 </section>
 '''
-open(dest,'w',encoding='utf-8').write(head+capa+'\n'+'\n\n'.join(secs)+'\n'+script)
-print(len(J),{s.split('"')[3]:s.count('<li><span class="rk">') for s in secs})
+import os
+MAN=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'man.html'),encoding='utf-8').read()
+open(dest,'w',encoding='utf-8').write(head+capa+'\n'+MAN+'\n'+'\n\n'.join(secs)+'\n'+script)
