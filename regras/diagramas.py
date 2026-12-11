@@ -32,3 +32,47 @@ def progresso_risco(aria,cap=''):
     b+=t(300,140,'o desafio termina quando o objetivo é alcançado ou o risco chega ao limite',13,TX,'middle',400,True)
     b+=t(110+5*84-10,58,'objetivo',12,INK,'end')+t(110+4*105+10,106,'limite',12,INK,'end') if False else ''
     return _fig(160,aria,b,cap)
+
+# ---- ícones de tinta (60x60) e vinhetas ----
+def _ic(d,extra=''):
+    return f'<g fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">{d}</g>{extra}'
+ICONES={
+'kunai':_ic('<path d="M30 6 38 24 30 44 22 24Z" fill="#1b1714"/><path d="M30 44V52"/><circle cx="30" cy="55" r="3"/>'),
+'shuriken':_ic('<path d="M30 4 36 24 56 30 36 36 30 56 24 36 4 30 24 24Z" fill="#1b1714"/>',f'<circle cx="30" cy="30" r="4" fill="#ece6d8"/>'),
+'pergaminho':_ic('<rect x="12" y="12" width="36" height="36" rx="2" fill="#ece6d8"/><path d="M12 12c-6 0-6 8 0 8M48 40c6 0 6 8 0 8M20 24h20M20 32h20M20 40h12"/>',f'<circle cx="30" cy="30" r="0"/>'),
+'katana':_ic('<path d="M8 52 50 10"/><path d="M44 8 52 16"/><path d="M12 48 8 52" stroke-width="5"/>',f'<path d="M40 14l6 6" stroke="{VM}" stroke-width="3"/>'),
+'colete':_ic('<path d="M16 8 24 12h12l8-4 10 12-8 6v26H14V26L6 20Z" fill="#ece6d8"/><path d="M30 12v42M22 30h-2M40 30h-2"/>'),
+'marionete':_ic('<circle cx="30" cy="22" r="6"/><path d="M30 28v14M30 34l-9 6M30 34l9 6M30 42l-6 12M30 42l6 12M30 4v12M16 4l10 18M44 4 34 22"/>'),
+'balanca':_ic('<path d="M30 8v44M16 52h28M10 18h40"/><path d="M10 18 4 34h12ZM50 18 44 34h12Z"/>'),
+'torre':_ic('<path d="M22 54V26l8-10 8 10v28ZM14 26h32M18 20h24M26 54v-10h8v10"/>'),
+'ponte':_ic('<path d="M4 38h52M4 44h52M10 38v14M50 38v14M16 38v6M24 38v6M32 38v6M40 38v6M4 24c10 14 42 14 52 0" />'),
+'ampulheta':_ic('<path d="M16 8h28M16 52h28M18 8c0 14 24 14 24 22S18 38 18 52M42 8c0 14-24 14-24 22s24 8 24 22"/>',f'<path d="M24 46h12" stroke="{VM}" stroke-width="3"/>'),
+'etiqueta':_ic('<rect x="14" y="6" width="32" height="48" rx="2" fill="#ece6d8"/><path d="M22 18h16M22 26h16M30 32v14"/>',f'<path d="M20 12h20" stroke="{VM}" stroke-width="3"/>'),
+'dado':_ic('<path d="M30 4 54 20v22L30 56 6 42V20Z" fill="#ece6d8"/><path d="M6 20 30 34 54 20M30 34v22"/>'),
+'fogueira':_ic('<path d="M30 8c8 10 14 16 8 28-3 6-13 6-16 0-5-10 4-14 8-28Z"/><path d="M10 54l40-8M10 46l40 8"/>',f'<path d="M30 28c4 5 4 9 0 11-4-2-4-6 0-11Z" fill="{VM}" stroke="none"/>'),
+'mascara':_ic('<path d="M10 12h40v18c0 14-8 22-20 24C18 52 10 44 10 30Z" fill="#ece6d8"/><path d="M20 26h8M32 26h8M26 40h8"/>'),
+'ferradura':_ic('<path d="M16 8v34c0 10 28 10 28 0V8"/><path d="M16 20h-4M44 20h4M16 32h-4M44 32h4"/>'),
+}
+def vinheta(nomes,cap=''):
+    n=len(nomes);gap=600/(n+1);b=''
+    for i,nm in enumerate(nomes):
+        b+=f'<g transform="translate({int(gap*(i+1)-30)},10) scale(0.95)">{ICONES[nm]}</g>'
+    b+=f'<path d="M40 82c120-7 200 5 520-2" stroke="{INK}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/>'
+    return _fig(92,'Vinheta decorativa em tinta: '+', '.join(nomes),b,cap)
+def barras_duplas(itens,aria,leg,cap='',esc=None):
+    """itens: [(rótulo,a,b)] duas barras por linha; leg=(nomeA,nomeB)"""
+    m=esc or max(max(a,b) for _,a,b in itens);h=56+len(itens)*40;b=''
+    b+=f'<rect x="162" y="8" width="14" height="12" fill="{AZ}" opacity="0.5"/>'+t(182,19,leg[0],12.5,INK,'start')+f'<rect x="300" y="8" width="14" height="12" fill="{VM}" opacity="0.8"/>'+t(320,19,leg[1],12.5,INK,'start')
+    for i,(r,x,y) in enumerate(itens):
+        yy=34+i*40;w1=max(4,int(360*x/m));w2=max(4,int(360*y/m))
+        b+=t(150,yy+22,r,13.5,INK,'end')+f'<rect x="162" y="{yy}" width="{w1}" height="14" rx="2" fill="{AZ}" opacity="0.5"/>'+t(162+w1+6,yy+12,str(x),12.5,INK,'start')+f'<rect x="162" y="{yy+17}" width="{w2}" height="14" rx="2" fill="{VM}" opacity="0.8"/>'+t(162+w2+6,yy+29,str(y),12.5,INK,'start',700)
+    return _fig(h,aria,b+f'<path d="M162 28V{h-8}" stroke="{INK}" stroke-width="1.5"/>',cap)
+def grau_escada(aria,cap=''):
+    ms=[('−4','× 0,0625',0.0625),('−3','× 0,125',0.125),('−2','× 0,25',0.25),('−1','× 0,5',0.5),('igual','× 1',1),('+1','× 2',2),('+2','× 4',4),('+3','× 8',8),('+4','× 16',16)]
+    import math
+    b=t(300,18,'Diferença de Grau em relação ao grupo',14,INK,'middle',700);base=170
+    for i,(g,l,v) in enumerate(ms):
+        h=int(14+(math.log2(v)+4)*12);x=34+i*60
+        b+=f'<rect x="{x}" y="{base-h}" width="44" height="{h}" rx="3" fill="{VM if v>1 else (INK if v==1 else AZ)}" opacity="{0.9 if v>=1 else 0.6}"/>'+t(x+22,base-h-6,l,11.5,INK,'middle',700)+t(x+22,base+16,g,12.5)
+    b+=f'<path d="M24 {base}H580" stroke="{INK}" stroke-width="1.5"/>'
+    return _fig(198,aria,b,cap)
