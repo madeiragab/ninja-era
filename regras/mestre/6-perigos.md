@@ -26,6 +26,8 @@ No Manual, Reflexos, Fortitude, Vontade e Percepção são **defesas fixas** (4 
 | Procurar o perigo | Investigação + bônus de Intelecto | DT de detecção |
 | Orientar-se | Conhecimento Ninja + bônus de Intelecto | DT do caso |
 
+**Vontade passiva e ativa.** A **Vontade passiva** continua sendo a **defesa fixa** do Manual (4 + bônus de Espírito), usada quando alguém **ataca** a mente do personagem (um Genjutsu, por exemplo). A **resistência ativa** só entra quando **o efeito enfrentado** pede um teste: um perigo ambiental com DT, ou o Kai de um efeito sustentado (a DT vem da ficha do jutsu). Qual das duas vale depende do efeito, e a ficha diz.
+
 **Regra de uso:** quando uma ficha do Livro V diz "Reflexos DT 8", leia: **teste de Atletismo + Agilidade contra 8**. "Fortitude DT 11": **Vigor + bônus de Vigor contra 11**. "Percepção DT 11": **Percepção fixa 11 ou mais percebe; do contrário, Investigação + Intelecto contra 11.** Toda ficha do capítulo traz **o dado** do teste, nunca só o nome da defesa.
 
 ### Como a exposição dura
