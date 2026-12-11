@@ -125,7 +125,7 @@ Uma tempestade vem da ilha. Use o **modelo 01** da seção 44, **ajustado** para
 | Remar | 1 oportunidade | Atletismo + atributo, DT 8 | +1 progresso | +1 risco | Sem limite |
 | Proteger o barco | 1 oportunidade | Atletismo + Vigor, DT 8 | Remove 1 risco | Nada | Uma vez por rodada |
 
-**Dimensionamento (seção 45):** 12 oportunidades; E = 4,0; razão 1,33, **Normal**. A chance só de progresso é 81,9%, e **com o risco** (3 sucessos antes de 7 falhas) é **62,3%**; esse é o número a considerar. A ação Proteger só ajuda.
+**Dimensionamento (seção 45):** 12 oportunidades; E = 4,0; razão 1,33, **Normal**. A chance só de progresso é 81,9%, e **com o risco** (3 sucessos antes de 7 falhas) é **62,3%**; esse é o número a considerar. **Ele vale para uma estratégia só de tentativas de avanço** (Orientar e Remar). Proteger gasta uma oportunidade que poderia dar progresso: usá-la remove risco, mas atrasa o progresso, e o efeito líquido depende do momento (compensa quando o risco já está alto; atrapalha no começo). Qualquer outra escolha muda a chance.
 
 **Resultados.** **Completo:** chegam ao cais secos. **Parcial** (risco 7 com 2 de progresso): chegam com o **barco avariado**, que precisa de **2 horas de reparo** (seção 31, Conhecimento Ninja DT 8) antes da volta. **Falha** (risco 7 com menos de 2): derivam e chegam **meio dia atrasados**; os bandidos foram avisados e **ganham a emboscada**: o grupo **não tem reação na primeira rodada** do combate e perde a chance de Furtividade.
 
@@ -190,27 +190,34 @@ Uma tempestade vem da ilha. Use o **modelo 01** da seção 44, **ajustado** para
 | Estabilizar | 1 oportunidade + 1 de chakra | Controle de Chakra + Espírito, DT 11 | +1 progresso | +1 instabilidade | Sem limite |
 | Proteger | 1 oportunidade | Vontade ativa (Controle + Espírito), DT 8 | Remove 1 instabilidade | Nada | Uma vez por rodada |
 
-**Completo:** 4 de progresso, o selo se estabiliza e o farol acende. **Parcial:** 2 ou 3: o selo se estabiliza **até a próxima maré grande**, e o relógio ganha uma casa pendente. **Falha:** o selo se desliga de vez. **Instabilidade 4:** surto de chakra (perigo C, **2d6 em área**, uma vez, resistência Vontade ativa DT 8) e o desafio termina.
+**Completo:** 4 de progresso, o selo se estabiliza e o farol acende. **Parcial:** 2 ou 3: o selo se estabiliza **até a próxima maré grande**, e o relógio ganha **uma casa pendente**, que **avança quando a maré grande chega** (cerca de um mês de campanha), a menos que o grupo conclua antes uma missão de reparo definitivo. **Falha:** o selo se desliga de vez. **Instabilidade 4:** surto de chakra (perigo C, **2d6 em área**, uma vez, resistência Vontade ativa DT 8) e o desafio termina.
 
 ### Resultados da missão, pagamento e relógio
 
-| Resultado | O que aconteceu | Pagamento | Relógio "As ilhas se desligam" |
-|---|---|---|---|
-| Completo | Pescadores libertados, selo estável, Daigo preso ou derrotado | 300 ryō por ninja (900) | **Recua 1** (de 1 para 0) |
-| Parcial | Pescadores libertados, **mas** Daigo escapa **ou** o selo é provisório | **2/3** do pagamento (600) | Não muda |
-| Abandono | A equipe desiste no meio | Nada, e a reputação cai | **Avança 1** |
-| Falha | Os pescadores não voltam, e o farol continua apagado | Nada | **Avança 2** |
+**Objetivos.** **Principal:** libertar os pescadores. **Secundários:** (a) estabilizar o selo e (b) neutralizar Daigo (prendê-lo ou derrotá-lo). O resultado vem do principal e de quantos secundários foram cumpridos.
 
-Se **Daigo escapa**, ele reaparece como **inimigo recorrente**. Se confrontam Saeko, ela nega e o conselho se divide: o relógio **avança 1**.
+| Resultado | Condição | Pagamento por ninja | Relógio "As ilhas se desligam" |
+|---|---|---|---|
+| Completo | Principal e **os dois** secundários | 300 ryō | **Recua 1** (de 1 para 0) |
+| Bom | Principal e **um** secundário | 300 ryō | Não muda; se o selo ficou provisório, a casa pendente entra quando a maré grande chegar |
+| Parcial | Só o principal | **2/3**, 200 ryō | Não muda |
+| Abandono | A equipe desiste no meio | Nada, e a reputação cai | **Avança 1** |
+| Falha | Os pescadores não voltam | Nada | **Avança 2** |
+
+Exemplo: libertar os pescadores e falhar de vez no selo, com Daigo preso, é **Bom**. Libertar os pescadores sem selo e com Daigo solto é **Parcial**. Com três ninjas, multiplique por três (900, 900, 600). Se **Daigo escapa**, ele reaparece como **inimigo recorrente**. Se confrontam Saeko, ela nega e o conselho se divide: o relógio **avança 1**.
 
 ### Versão solo
 
 Para um protagonista acompanhado de **Mirei e Tamo**, os combatentes são 1 + 0,25 + 0,5 = **1,75**. Orçamentos: **Fácil 1,3125; Normal 1,75; Difícil 2,625; Extrema 3,5**. O combate original (3,15) passaria do Difícil, então use esta configuração:
 
-- **Onda 1:** o esquadrão reduzido a **dois** Bandidos (2 segmentos, PA 2 × 0,5 × 0,6 = **0,6**).
-- **Onda 2:** **Ryo**, imediato do Capitão (a ficha do **Genin rival** do Livro IV, nível 3, Comum), com **×1,2** pelo nível (+2 contra o nível 1): **1,2**, mais o desgaste 0,25 × 0,6 = 0,15, total **1,35**.
+- **Onda 1:** o esquadrão reduzido a **dois** Bandidos. Pela regra do Livro IV, uma unidade coletiva **nunca vale menos que o dobro do PA de um integrante**: 2 × 0,5 = **1,0** (a conta 2 × 0,5 × 0,6 = 0,6 não vale).
+- **Onda 2:** **Ryo**, imediato do Capitão (a ficha do **Genin rival** do Livro IV, nível 3, Comum), com **×1,2** pelo nível: **1,2**, mais o desgaste 0,25 × 1,0 = 0,25, total **1,45**.
 
-Resultado: entre **Fácil (1,3125)** e **Normal (1,75)**. Daigo **não está** na ilha na versão solo; ele aparece depois, no arco seguinte. A travessia usa os mesmos números, com Mirei ajudando em Orientar (ela dá vantagem, sem rolar).
+Resultado: **1,45**, entre **Fácil (1,3125)** e **Normal (1,75)**. Daigo **não está** na ilha na versão solo; ele aparece depois, no arco seguinte, e o adversário principal é **Ryo**.
+
+**Travessia solo.** Contribuem **o protagonista e Tamo** (Mirei só dá vantagem ao Orientar do protagonista, sem rolar). São **2 participantes, 4 rodadas, 8 oportunidades**, com **Progresso 4 e Risco 6**. Chance de fazer 4 sucessos antes de 6 falhas, se o protagonista usa Orientar com vantagem (p = 5/9) e Tamo usa Remar (p = 1/3): **51,1%**. Sem a ajuda de Mirei: 25,9%. Esse valor também é só para tentativas de avanço.
+
+**Encerramento solo.** **Principal:** libertar os pescadores. **Secundários:** estabilizar o selo e **derrotar ou fazer Ryo fugir**. A tabela acima vale, com pagamento **por ninja elegível**: o protagonista é o único (300 ryō no Completo e no Bom, 200 no Parcial); **Mirei e Tamo são NPCs e não recebem parte**.
 
 ### Interlúdio posterior
 

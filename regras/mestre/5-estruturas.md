@@ -95,7 +95,7 @@ Use o dano normal do ataque ou da técnica e **desconte a RE**: **dano estrutura
 
 ### Reparar estruturas
 
-Um objeto ou estrutura que **não** está Destruído se repara assim. Uma **hora de trabalho** com o **material adequado** e um teste de **Conhecimento Ninja** (ou de uma perícia de ofício que o mestre aceite) contra a DT da categoria: Comum 8, Resistente 11, Reforçado 14, Fortificado ou Excepcional 17.
+Um objeto ou estrutura que **não** está Destruído se repara assim. Uma **hora de trabalho** com o **material adequado** e um teste de **Conhecimento Ninja** (ou de uma perícia de ofício que o mestre aceite) contra a DT da categoria: Comum 8, Resistente 11, Reforçado 14, Fortificado ou Excepcional 17. **Objetos Frágeis e Extremamente frágeis** se reparam de forma **automática**, sem teste, com uma hora de trabalho e material adequado: recuperam toda a VE.
 
 | Resultado | VE recuperada |
 |---|---|

@@ -18,6 +18,8 @@ Sete etapas, nesta ordem.
 
 Duas regras de ofício: **nunca crie um minigame para algo que uma rolagem resolve** (seção 3), e **nunca deixe o jogo parar por uma falha**: a falha custa tempo, recurso ou acesso, nunca o fim da história.
 
+**Atributos alternativos.** Os testes dos modelos usam as associações do Manual **ou** outras que a atividade justifique (por exemplo, Atletismo + Vigor para aguentar o esforço de uma travessia, em vez de Força ou Agilidade). **Minigames permitem essas associações alternativas quando o mestre as justifica pela atividade**, sem mudar os testes convencionais fora do minigame.
+
 ### Como uma ação vira regra
 
 Toda ação de um minigame tem seis campos. Preencha todos antes de começar.
@@ -78,7 +80,7 @@ Mistério. **Descobertas 5, Rodadas 5, estrutura de informação oculta.**
 |---|---|---|---|---|---|
 | Examinar o local | 1 oportunidade | Investigação + Intelecto, DT 8 | +1 descoberta | O tempo avança 1 rodada sem ganho | Uma vez por local |
 | Interrogar | 1 oportunidade | Influência, DT 11 | +1 descoberta e uma pista | O NPC desconfia: a próxima conversa tem desvantagem | Uma vez por NPC |
-| Sentir o rastro | 1 oportunidade | Percepção fixa ou técnica sensorial | +1 descoberta | Nada | Exige capacidade sensorial |
+| Sentir o rastro | 1 oportunidade | **Percepção fixa 11 ou mais** (ou técnica sensorial que alcance a pista) | +1 descoberta | Nada | Exige capacidade sensorial; **uma vez por pista distinta**, sem repetir descobertas sobre a mesma informação |
 
 **Completo:** 5 descobertas, o caso se resolve. **Parcial:** 3 ou 4 descobertas: sabem **onde**, mas não **quem**. **Falha:** menos de 3: o rastro esfria, mas as informações **fundamentais não somem**, só custam mais tempo.
 
@@ -91,6 +93,8 @@ Competição e equipe. **3 etapas; pontuação individual e coletiva; tabela de 
 | Resolver a prova | 1 oportunidade | Perícia da etapa, DT 11 | +2 pontos da equipe | +1 risco | 1 por participante por etapa |
 | Cooperar | 1 oportunidade | Influência, DT 8 | Dá vantagem a um colega | Nada | Uma vez por etapa |
 | Arriscar | 1 oportunidade | Perícia, DT 14 | +4 pontos | +2 riscos | Uma vez por etapa |
+
+**Pontuação individual:** cada participante anota **os pontos que ele próprio ganhou** (Resolver +2, Arriscar +4); a **pontuação da equipe** é a soma. **Classificação do promovido:** em sucesso parcial, é promovido quem tiver **mais pontos individuais**; em empate, o júri decide pelo julgamento, a cooperação e a liderança (cada Cooperar bem-sucedido conta como critério de desempate).
 
 **Completo:** 12 pontos ou mais e risco abaixo de 3: classificados. **Parcial:** 8 a 11 pontos: a equipe passa, mas só **um** participante é promovido. **Falha:** menos de 8 ou risco 3: eliminados. A promoção considera julgamento e responsabilidade, não só pontos.
 
@@ -150,9 +154,9 @@ Informação oculta e desafio mental. **Descobertas 4, Progresso 5, Risco 4.**
 |---|---|---|---|---|---|
 | Observar | 1 oportunidade | Percepção fixa ou Investigação + Intelecto, DT 11 | +1 descoberta | +1 risco | Sem limite |
 | Resistir | 1 oportunidade | Vontade ativa (Controle + Espírito), DT 11 | +1 progresso | +1 risco | Sem limite |
-| Dissipar | 1 oportunidade | Controle de Chakra + Espírito, DT 8 + 2 por rank acima | Com 4 descobertas, **+3 progresso** | Nada | Exige as 4 descobertas |
+| Dissipar | 1 oportunidade | Controle de Chakra + Espírito, DT 8 + 2 por rank acima | Com 4 descobertas, **+3 progresso** | Nada | Exige as 4 descobertas; só para um fenômeno ilusório excepcional |
 
-**Completo:** 5 de progresso, a ilusão cai. **Parcial:** 3 ou 4: o personagem age com **desvantagem** até o fim da cena. **Falha:** menos: a ilusão **segue a ficha original** (o minigame **não** a torna impossível de dissipar). **Risco 4:** o personagem fica Atordoado por 1 rodada.
+**Completo:** 5 de progresso, a ilusão cai. **Parcial:** 3 ou 4: o personagem age com **desvantagem** até o fim da cena. **Falha:** menos: a ilusão **segue a ficha original**. **O Kai convencional do Livro II continua disponível em qualquer momento** (o teste de saída da ficha do jutsu, que costuma ser Controle de Chakra + bônus de Espírito contra a DT do jutsu): o minigame **não bloqueia** o Kai, apenas oferece um caminho extra para ilusões excepcionais. As descobertas podem dar vantagem ao Kai. **Risco 4:** o personagem fica Atordoado por 1 rodada.
 
 ### 10. Desenvolvimento de um projeto ninja
 
@@ -163,6 +167,8 @@ Pesquisa e fabricação. **Progresso 8, Recursos limitados, Tempo em interlúdio
 | Pesquisar | 1 interlúdio | Conhecimento Ninja ou Intelecto, DT 11 | +2 progresso | Perde 1 recurso | Uma vez por interlúdio |
 | Fazer protótipo | 1 interlúdio + materiais | Ofício que o mestre aceite, DT 11 | +3 progresso | Perde os materiais | Uma vez por interlúdio |
 | Pedir ajuda | 1 interlúdio | Influência, DT 8 | Vantagem em uma ação | Nada | Uma vez por projeto |
+
+**Parâmetros do exemplo (modifique em outros projetos):** começa com **3 recursos**, prazo máximo de **4 interlúdios**. **Esgotamento:** com 0 recursos e sem o projeto pronto, ele **pausa**: só continua com novos recursos (uma missão, ryō, um aliado). **Estouro do prazo:** o resultado é definido pelo progresso naquele momento.
 
 **Completo:** 8 progresso, o projeto é concluído **respeitando os orçamentos dos Livros II e III**. **Parcial:** 5 a 7: o projeto funciona, **com uma limitação**. **Falha:** menos de 5: recomeça com os materiais restantes.
 

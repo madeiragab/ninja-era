@@ -21,7 +21,7 @@ No Manual, Reflexos, Fortitude, Vontade e Percepção são **defesas fixas** (4 
 |---|---|---|
 | Evitar um golpe, queda ou desabamento | Atletismo + bônus de Agilidade (a esquiva do Manual) | DT de resistência do perigo |
 | Resistir com o corpo (veneno, frio, calor, fôlego) | Dado de Vigor + bônus de Vigor (a Fortitude ativa do Manual) | DT de resistência |
-| Resistir com a mente (medo, pressão sobrenatural) | Controle de Chakra + bônus de Espírito (a Vontade ativa do Manual) | DT de resistência |
+| Resistir com a mente (medo, pressão sobrenatural) | Controle de Chakra + bônus de Espírito (a **Vontade ativa**: a mesma conta do teste de saída, o **Kai**, dos jutsus do Livro II, onde a DT vem da ficha do jutsu) | DT de resistência |
 | Perceber o perigo sem procurar | **Percepção fixa** (defesa): se for igual ou maior que a DT de detecção, **percebe sem rolar** | DT de detecção |
 | Procurar o perigo | Investigação + bônus de Intelecto | DT de detecção |
 | Orientar-se | Conhecimento Ninja + bônus de Intelecto | DT do caso |
@@ -61,7 +61,7 @@ Cada rodada sem acesso ao ar consome **1** de fôlego. Zerada a reserva, o perso
 - **Estabilizar:** tirar o personagem do perigo e gastar **uma ação de Medicina, DT 8**, o mesmo teste do Manual. **Despertar sozinho:** fora do perigo, o contador desce 1 por turno; ele **desperta quando o contador chega a 2**.
 - **Queda por 0 PV:** quando a **vida chega a 0**, valem as regras normais do Manual (inconsciente, "sem socorro", Ferimentos Graves). As duas situações **não se somam**: quem já está inconsciente por afogamento e chega a 0 PV segue as regras normais de 0 PV.
 
-**Recuperar o fôlego.** A reserva é um **recurso abstrato** e **recupera 1 por turno com acesso livre ao ar**, até o máximo. É **independente** da exposição, que desce 1 por turno pelo Livro IV. Um **minigame não reinicia** a reserva, a menos que a ficha do minigame diga.
+**Recuperar o fôlego.** A reserva é um **recurso abstrato** e **recupera 1 por turno com acesso livre ao ar**, até o máximo. É **independente** da exposição, que desce 1 por turno pelo Livro IV. Um **minigame não reinicia** a reserva, e **iniciar uma nova etapa também não**. Ela só volta quando a **situação ficcional** permite (alcançar o ar, uma bolha de ar, uma capacidade que respira por baixo da água), e nesse caso o mestre diz em que momento.
 
 **Exemplo.** Vigor d8, fôlego 4. Rodadas 1 a 4: sem teste. Rodada 5: exposição 1. Rodada 6: exposição 2, desvantagem. Rodada 7: 3d6. Rodada 8: Atordoado, com Fortitude ativa. Rodada 9: inconsciência e metade da vida. Um companheiro tira o personagem da água e usa Medicina DT 8: ele estabiliza. Jutsus e capacidades que permitem respirar modificam a regra. Os números são **unidades de jogo**, sem relação com apneia real.
 
@@ -192,7 +192,7 @@ Qualquer fenômeno pode virar uma **descrição simples**, um **perigo individua
 
 | Terreno | Tipo | Efeito mecânico |
 |---|---|---|
-| Lama, areia profunda, floresta densa | Difícil | Mudar uma faixa gasta o **movimento inteiro**; o Impulso **não** dá movimento extra. Em viagem, o tempo narrativo sobe **50%** |
+| Lama, areia profunda, floresta densa | Difícil | Mudar uma faixa gasta o **movimento inteiro**; o **Impulso convencional** (1 de chakra, ação bônus) **não** dá movimento extra. **Jutsus, estilos marciais e características especiais que dão movimento extra seguem as próprias fichas** e só são limitados se a ficha disser. Em viagem, o tempo narrativo sobe **50%** |
 | Gelo, pântano, montanhas | Muito difícil | Como o difícil, **e** exige **Atletismo + atributo, DT 8**, para mudar de faixa; falha: perde o movimento ou fica **Caído**. Em viagem, o tempo narrativo **dobra** |
 | Água | Aquático | Quem não anda sobre a água nada: Atletismo + atributo; ver afogamento |
 | Escuridão | Visão | **Desvantagem** em testes e ataques que dependem da visão |
