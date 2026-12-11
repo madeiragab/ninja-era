@@ -1,6 +1,6 @@
 # Criação de jutsus elementais (aprovado)
 
-Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei), kekkei genkai, dōjutsu e Modo Sábio ficam de fora. O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
+Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei), kekkei genkai, dōjutsu e Modo Sábio ficam de fora. A criação comum não inventa nem compra linhagem; quem já tem uma pode criar técnicas que dependam dela (capítulo de Clãs). O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
 
 Princípio: um jutsu criado vira uma ficha igual à do Livro II e obedece à mesma economia (custo, dano, Resistência por rank). Não dá para criar algo melhor do que um jutsu do livro do mesmo rank.
 
@@ -19,6 +19,8 @@ O jogador escolhe o rank que quer. O rank dá o orçamento em Pontos de Poder (P
 
 - Dif. da etapa = 2 + 3 × Complexidade (Fácil 5 · Média 8 · Difícil 11 · Muito difícil 14 · Quase impossível 17).
 - 1 PP de dano = 1d6. É a conta do livro: D 1d6, C 2d6, B 3d6, A 4d6, S 6d6 (o ataque gasta 1 PP na forma).
+- **Teto de dano:** os dados de dano nunca passam da conta acima para o rank, nem com PP devolvidos por Limitações. Esses PP vão para condições, área, alcance ou duração. Rank E **não tem ataque direto** (sem dano).
+- Uma técnica sempre tem pelo menos uma forma de resistência ou prevenção (Resistência, Barreira ou Esquivar/Aparar).
 - Custo 5 ou mais pede a marca de Controle Água (regra já existente). Rank acima do natural do Grau segue as regras de "jutsus acima do rank".
 
 ## 2. Núcleo: o que a habilidade faz
@@ -27,8 +29,8 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 
 | Núcleo | PP | O que dá | Teste e defesa |
 |---|---|---|---|
-| Ataque | 1 | Dano: 1d6 por PP restante | Ninjutsu contra Reflexos (Fortitude se for pressão, sufocar ou veneno) |
-| Prender | 2 | Alvo preso enquanto mantiver (1 de chakra por rodada; 2 se tiver 4+ PP) | Ninjutsu contra Reflexos; escapar: Atletismo + Força contra a Resistência |
+| Ataque | 1 | Dano: 1d6 por PP restante, até o teto do rank | A disciplina da natureza da técnica (Ninjutsu, Taijutsu, Bukijutsu…) contra Reflexos (Fortitude se for pressão, sufocar ou veneno); o atributo é o da disciplina |
+| Prender | 2 | Alvo preso enquanto mantiver (manutenção mínima do rank: E e D 1, C 2, B 3, A 4, S 5, das regras globais) | Ninjutsu contra Reflexos; escapar: Atletismo + Força contra a Resistência |
 | Defesa (Reação) | 1 | Reduz 1d6 de dano por PP restante, de um ataque | automática |
 | Barreira ou cobertura | 0 | Aguenta 5 de dano por PP gasto; dá cobertura | automática |
 | Clone sólido | 3 | Um clone que age sozinho; segue direto as regras globais de clones (chakra dividido, experiência, limite de ataques, Forçar compartilhado) | dura até desfazer |
@@ -39,11 +41,13 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Suporte, por rodada | 2 | +1 passo de dado em uma ação por rodada, por até 3 rodadas | 3 rodadas |
 | Suporte sustentado | 3 | +1 passo de dado numa ação por rodada, ou uma condição boa, em você ou aliado | enquanto mantiver |
 | Sentido | 2 | Percebe o que toca o elemento (vibração na terra, corrente na água, raio no ar) | Percepção contra Furtividade |
-| Utilidade | 1 | Um efeito pequeno e útil: acender, secar, iluminar, cortar corda, aquecer | automática |
+| Utilidade | 1 | Um efeito pequeno e útil: acender, secar, iluminar, cortar corda, aquecer (não cura) | automática |
+| Cura (Yang) | 2 | Recupera 1d6 de vida de um alvo tocado, +1d6 por PP extra até o dano do rank; instantânea ou mantida até 3 rodadas; só Ninjutsu médico ou Yang; não fecha Ferimento Grave; conta nas 3 rodadas de cura por alvo | automática |
+| Ilusão (Yin) | 2 | O alvo que percebe o gatilho (ver, ouvir ou tocar a ilusão) faz um teste de Vontade contra a Resistência do rank; falhando, sofre uma condição (cego, atordoado, convencido) por 1 rodada, até 3 se mantida; acaba com dano ou com uma Ação de Controle de Chakra do alvo, e quem a detecta a vê como ilusão | Genjutsu contra Vontade |
 
 ## 3. Elemento
 
-- Exige aptidão ou elemento dominado (regras de Elementos). Sem isso, não existe etapa de Natureza para tentar.
+- Pode-se estudar e conceber a técnica com aptidão, mas concluir a execução e usá-la normalmente exige o elemento dominado (regras de Elementos). Sem aptidão, não existe etapa de Natureza para tentar.
 - Dois elementos: só quem domina os dois. A Fusão soma os dois traços, não cria um terceiro elemento. Madeira, Gelo, Lava, Tempestade e outros continuam sendo kekkei genkai e não saem daqui.
 - Cada elemento dá um traço de graça (não custa PP):
 
@@ -75,11 +79,12 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Atordoado até o fim do próximo turno | +2 |
 | Paralisado, ou atordoado por mais de uma rodada (perder a Ação é Atordoado: um preço só) | +3 |
 | Condição até o fim da cena | +1 além da condição |
-| Persegue: ataca de novo no turno seguinte | +1 |
+| Persegue: um segundo ataque no turno seguinte, uma vez só, com novo teste ofensivo, sem chakra extra; o dado repetido conta no teto de dano do rank | +1 |
+| Dano residual: metade do dano mesmo se o alvo esquiva (não vem de graça em área) | +1 |
 | Ação bônus ou Reação em vez de Ação | +1 (Defesa já é Reação) |
 | Não dá para Esquivar (só Aparar) | +1 |
 | Não dá para Esquivar nem Aparar (o alvo só tem a resistência da ficha) | +3 |
-| Dano contínuo 1d6 por rodada enquanto mantiver | +1 |
+| Dano contínuo 1d6 por rodada enquanto mantiver, no máximo 3 rodadas | +1 |
 | Duração: a cena inteira | +1 |
 | Terreno afetado por faixa a mais | +1 |
 | Alcance | 0 em corpo a corpo e perto; longe +1 |

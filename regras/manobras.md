@@ -43,7 +43,7 @@ Este livro não traz um jutsu para cada jeito de usar outro jutsu. Quem sabe o R
 
 - Todo clone corporal segue o Clone das Sombras: chakra dividido com o usuário, experiência compartilhada, e o cansaço e o chakra voltam ao usuário quando ele se desfaz.
 - O clone gasta chakra dele na manobra. Se acaba, o clone se desfaz na hora.
-- Clones de objetos (armas e shuriken multiplicados) não têm experiência: não devolvem nada além do chakra que sobrou.
+- Clones de objetos (armas e shuriken multiplicados) não têm experiência nem chakra próprio e não devolvem nada ao se desfazer.
 
 ## 6. Manobra de assinatura
 

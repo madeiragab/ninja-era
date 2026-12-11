@@ -10,9 +10,9 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Todo clone, de qualquer jutsu, segue o Clone das Sombras. Só o Clone de Tinta e os de objetos são exceção, e a ficha diz.
 - O chakra do clone sai da divisão feita na criação. Quando ele acaba, o clone se desfaz e o chakra que sobrou e o cansaço voltam ao usuário.
 - Clone feito na criação de jutsus, mesmo que seja de pedra, água ou outro material, segue as mesmas regras de chakra, experiência e cansaço.
-- Clones de objetos (armas e shuriken multiplicados) não têm experiência nem chakra próprio.
+- Clones de objetos (armas e shuriken multiplicados) não têm experiência, reserva de chakra própria nem devolvem chakra ao se desfazer.
 - No máximo 2 invocações agindo por conta própria ao mesmo tempo. Elas já estão **dentro** do limite geral de entidades, não somadas a ele.
-- Invocações não são clones: têm Ação própria, mas o chakra do contrato é do invocador.
+- Invocações não são clones: têm Ação própria, e os jutsus da criatura gastam o chakra do contrato do invocador, dentro do limite de usos do contrato. Transferir chakra com uma invocação nunca dá ao invocador mais do que ele perdeu.
 
 ## 2. Substituição e defesas automáticas
 
@@ -32,15 +32,16 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 |---|---|
 | Em chamas, molhado, empurrado (traço do elemento) | de graça |
 | Caído, lento, derrubado | 1 PP |
-| Atordoado até o fim do próximo turno do alvo | 2 PP |
+| Atordoado por 1 rodada (perder a Ação é Atordoado) | 2 PP |
 | Cego | 2 PP |
 | Preso | 2 PP (é o próprio Núcleo Prender) |
-| Atordoado por mais de uma rodada, paralisado, ou perde a Ação | 3 PP |
+| Atordoado por várias rodadas, ou paralisado | 3 PP ou mais |
 | Várias condições | somam o preço de cada uma |
 | Condição que persiste sem manutenção | o alvo faz um teste de resistência no fim de cada turno |
 
+- Condição que persiste pede um teste de resistência por turno: Espírito + Controle de Chakra contra a Resistência do rank do jutsu (ou a da ficha).
 - Uma técnica que causa dano cheio e ainda aplica condição paga isso em dados: cada PP de condição acima do primeiro tira 1d6 do dano (a ficha já mostra o dano final).
-- Todo jutsu traz de graça uma condição leve de 1 PP, a do seu elemento ou uma só de sua escolha; as que passam disso se pagam. Isso vale nas fichas e na criação.
+- Todo jutsu traz **um único** benefício gratuito: uma condição leve de 1 PP, a do seu elemento ou uma só de sua escolha. O traço elemental ocupa esse benefício; o que passa disso se paga. Vale nas fichas e na criação.
 - Esta tabela vale também para a criação de jutsus.
 - Defesa automática (reduzir dano sem teste) é diferente de anular o ataque. Qualquer defesa personalizada que anule um ataque usa o contador global da seção 2.
 
@@ -63,21 +64,26 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Só quantos clones o Grau do usuário atacam por completo por rodada (Grau 1: 1, Grau 3: 3, Grau 5: 5). Os outros se movem, ajudam, seguram, distraem ou entram na manobra. Todos mantêm a reação.
 - O chakra individual é (chakra atual − custo) ÷ (clones + 1), arredondado para baixo. O original fica com o resto. Quem ficaria com menos de 1 não é criado.
 - Os clones dividem o contador de Forçar do original: o custo crescente conta pelo total de usos de todos eles. O uso conta **na hora, uma única vez** (não de novo quando o clone se desfaz), e a vida paga é comprometida na hora: nenhum clone força gastando vida que o original ou outro clone já comprometeu. Na dissipação voltam só as consequências ainda não aplicadas.
+- A gratuidade e o custo em vida do esforço físico (seção 6) são do original e dos clones juntos, contados na hora.
+- Tajū Kage Bunshin: o custo de chakra é alto de propósito. Os clones individuais (cada um com 1 de chakra no mínimo) pedem uma reserva acima do normal; quem não tem faz só a formação coletiva, que é uma multidão abstrata sem chakra nem ações próprias.
+- A formação coletiva tem o +1d6 por 3 clones como bônus próprio e não conta no limite de bônus externos; os mesmos clones não somam também o bônus de clones da manobra.
 - Clone ajudar, segurar, distrair ou atacar gasta a ação do próprio clone; a mesma entidade não ajuda, prende e ataca na mesma rodada sem pagar cada ação. Os ataques do Clone de Tinta também contam no limite de ataques completos.
 - Formação coletiva (Tajū Kage Bunshin e semelhantes): a multidão pode agir como **uma** resolução só, um ataque conjunto com +1d6 a cada 3 clones (no máximo +2d6) ou uma área; não multiplica ataques individuais.
 - Treinar com clones dá, no máximo, **1 tentativa extra por interlúdio**, não importa quantas vezes o jutsu seja feito.
 - Equipamento copiado desaparece com o clone. Pílula, pergaminho ou item consumível de um clone sai do estoque real do original.
-- O original dissipa um clone como Ação livre, mesmo preso ou sob genjutsu, se o enxergar ou sentir. Ao se dissipar, o chakra volta ao original sem passar do teto de chakra dele (o que passa se perde).
+- O original dissipa um clone como Ação livre, mesmo preso ou sob genjutsu, se o enxergar ou sentir. Se o original cai inconsciente, os clones se desfazem. Ao se dissipar, o chakra volta ao original sem passar do teto de chakra dele (o que passa se perde).
 - Invocações não criam outras invocações. Cada marionete além da primeira gasta 1 ação do controlador por rodada para agir.
 
 ## 8. Chakra
 
-- Recuperação fora de luta: um descanso de pelo menos uma hora devolve o chakra todo. Uma luta começa no primeiro ataque ou teste de combate e acaba quando ninguém age contra ninguém por uma rodada inteira. Entrar e sair da luta não gera recuperação. Com menos de uma hora de pausa vale a rolagem do Manual, uma só por intervalo entre lutas de verdade.
+- Recuperação fora de luta: um descanso de pelo menos uma hora devolve o chakra todo. Uma luta começa no primeiro ataque ou teste de combate e acaba quando ninguém age contra ninguém por uma rodada inteira. Entrar e sair da luta não gera recuperação. A luta só acaba quando a ameaça acabou de verdade, não numa pausa para se preparar, curar ou se reposicionar; enquanto for o mesmo confronto, os contadores de defesa automática e de esforço físico não reiniciam. Com menos de uma hora de pausa vale a rolagem do Manual, uma só por intervalo entre lutas de verdade.
 - Ordem do início do turno: efeitos de início, manutenção dos sustentados, recuperação natural (só se não mantém nada), ações.
 - Chakra acima do teto (itens e pílulas) vale só até o fim da cena, não se guarda, não se transfere e não se divide com clones.
 - Transferir chakra: quem recebe nunca ganha mais do que quem deu perdeu.
 - Forçar: a vida paga é custo direto, não dano, e nenhuma resistência ou barreira a reduz. Só se força até o que a vida aguenta. O jutsu acontece antes de cair inconsciente.
 - Lesões no sistema de chakra: vale a de maior gravidade. Uma nova lesão só agrava a anterior em 1 nível.
+- Turnos adicionais não reiniciam recuperação natural de chakra, reações, contadores por rodada, regeneração, duração de condições nem benefícios de uso único. A manutenção dos sustentados é cobrada **uma vez por rodada**, não por turno recebido.
+- Carregar chakra à mão continua permitido durante um sustentado comum; só um jutsu marcado como concentração, que prende a Ação principal, impede.
 - Descansos longos só funcionam um por período de 24 horas, contado a partir do último.
 - Forçar até 0 de vida usa as regras normais de queda, Ferimento Grave e estabilização do Manual. Só o 1 no Vigor impede o jutsu.
 - Quedas na mesma luta: a partir da segunda, quem volta de pé recebe 1 dia de exaustão.
@@ -87,8 +93,9 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 
 - Vantagem e desvantagem não se acumulam. Uma anula a outra.
 - Bônus temporários de passo de dado não passam do teto do Grau. Bônus permanentes também não.
-- Abaixo de d4, o personagem não pode usar aquele dado: a perícia ou disciplina fica sem treino. Acima de d12, o passo é perdido.
-- Acerto em cheio (superar a defesa por 5 ou mais) vale só em ataques e rola 1 dado do tipo de dano do ataque a mais, uma vez por ataque, sem amplificar.
+- Abaixo de d4, o personagem não pode usar aquele dado: a perícia ou disciplina fica sem treino. Acima de d12, o passo é perdido. **Exceção: Forçar tem piso no d4**, nunca impede o jutsu por si só.
+- Acerto em cheio (superar a defesa por 5 ou mais) vale só em ataques. Ordem: dados normais, depois as amplificações deles, e por último o dado de acerto em cheio (1 dado do tipo de dano do ataque, uma vez por ataque, sem amplificar).
+- Um ataque com vários impactos (leque de projéteis, golpe em sequência) é um ataque com uma defesa. Ataques mecanicamente independentes têm teste e defesa próprios.
 - Cálculo do dano: dados base, dados extras, passos de dado, bônus fixos, reduções e resistências. Um ataque que acerta e foi só reduzido causa no mínimo 1; esquiva, imunidade e barreira que absorve tudo podem zerar o dano.
 - A reação volta no começo do turno de quem a tem (é assim também no Manual). Quem ganha um turno extra não ganha outra reação por ele.
 - Ações extras: no máximo 1 ação principal extra, 1 ação bônus extra e 1 reação extra, somando todas as fontes. Uma ação extra não dá outra ação extra.
@@ -99,24 +106,24 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 | Condição | Efeito | Acaba |
 |---|---|---|
 | Caído | Desvantagem em ataques; levantar custa o Movimento | Ao levantar |
-| Lento | Gasta 2 Movimentos para mudar uma faixa | Fim do próximo turno |
+| Lento | O Movimento rende meia faixa: o progresso acumula, e dois Movimentos mudam uma faixa (ou gaste a Ação para completar). Não equivale a Preso | Fim do próximo turno |
 | Preso | Não se move; escapar gasta o Movimento, com teste de Atletismo + Força contra a Resistência (a ficha diz se for diferente) | Ao escapar ou ao fim da técnica |
-| Cego | Desvantagem em ataque e Percepção | Fim do próximo turno |
+| Cego | Desvantagem em ataque e nos testes ativos de Percepção; a defesa de Percepção cai 2 | Fim do próximo turno |
 | Atordoado | Perde a Ação no turno | Fim do próximo turno do alvo |
 | Paralisado | Perde Ação, Movimento, Reação e qualquer Ação bônus que peça gesto ou movimento | 1 rodada |
 | Em chamas | 1d4 no começo do turno do alvo; de graça dura 1 rodada, e o jutsu pode pagar +1 PP por 3 rodadas; acaba antes com uma Ação | 1 ou 3 rodadas |
 | Molhado | Ataques de Raio contra ele têm vantagem | Fim da cena ou secar |
-| Envenenado | 1d4 no começo do turno do alvo; não cura pelo descanso curto | Antídoto, ou o fim da cena se a ficha não disser outra coisa |
-| Surdo | Desvantagem em Percepção de som e não ouve ordens | Fim do próximo turno |
+| Envenenado | Dano no começo do turno do alvo pela gravidade que a ficha indicar, como no Manual: fraco 1, forte 2, letal 4 (sem indicação, fraco) | Antídoto, ou o fim da cena se a ficha não disser outra coisa |
+| Surdo | Desvantagem nos testes ativos de Percepção de som; a defesa de Percepção cai 2; não ouve ordens | Fim do próximo turno |
 
 - Condições iguais não se somam; "derrubado" e "caído" são a mesma.
-- Depois que um controle forte (atordoado, paralisado, preso) acaba, quem tenta aplicar **qualquer** controle forte no alvo tem desvantagem até o fim do turno seguinte do alvo. Trocar de condição não contorna.
+- A proteção começa **na hora em que o alvo sofre** um controle forte (atordoado, paralisado, preso) e vai até o fim do turno seguinte ao do término dele: quem tenta aplicar **qualquer** controle forte nesse intervalo tem desvantagem. Trocar de condição ou encadear não contorna.
 - Dano contínuo da mesma fonte não se acumula.
 
 ## 11. Domínio, treino e jutsus iniciais
 
-- **Domínio.** Cada jutsu que o ninja sabe tem Domínio 0 (aprendido), 1 ou 2. Para subir, gaste uma tentativa de treino do interlúdio com o jutsu e passe num teste de Controle de Chakra + Espírito, dificuldade 8 + 3 × o rank do jutsu acima de E. Domínio 1: custo −1 de chakra. Domínio 2 (só do Grau 3 em diante): custo −2 no total. O custo nunca cai abaixo de 1.
+- **Domínio.** Cada jutsu que o ninja sabe tem Domínio 0 (aprendido), 1 ou 2. Para subir, gaste uma tentativa de treino do interlúdio com o jutsu e passe num teste de Controle de Chakra + Espírito, dificuldade pela tabela: E 5, D 8, C 11, B 13, A 15, S 16. Domínio 1: custo −1 de chakra. Domínio 2 (só do Grau 3 em diante): custo −2 no total. O custo nunca cai abaixo de 1.
 - **Teto de descontos.** Domínio, Faísca e linhagem somados nunca baixam o custo para menos de 50% do original (arredondado para cima).
-- **Treino por interlúdio.** Cada personagem tem 2 tentativas por interlúdio (3 do Grau 3 em diante), gastas entre aprender um jutsu, treinar Controle de Chakra, dominar um jutsu, uma etapa de criação e treinar com clones. Mudar o nome da atividade não devolve tentativa. O treino com clones soma só 1 tentativa extra (seção 7).
+- **Treino por interlúdio.** Cada personagem tem 2 tentativas por interlúdio (3 do Grau 3 em diante), gastas entre aprender um jutsu, treinar Controle de Chakra, dominar um jutsu, dominar um elemento, uma etapa de criação e treinar com clones. É um orçamento só para tudo isso. Mudar o nome da atividade não devolve tentativa. O treino com clones soma só 1 tentativa extra (seção 7).
 - **Jutsus iniciais.** Quem sai da Academia sabe os 3 da Academia, mais 2 jutsus de rank D à escolha (do elemento que domina ou sem elemento) e a Técnica de clã, se tiver clã. O independente sabe os 3 e escolhe 3 jutsus de rank D em vez de 2.
 - **Aprender acima da capacidade.** Poder tentar não é conseguir: acima do rank, o teste pode ser impossível sem ajuda. Auxílio, pergaminho ou mestre reduzem a dificuldade em 2 cada, no máximo 4, e a dificuldade nunca passa do teto do Grau do Manual.

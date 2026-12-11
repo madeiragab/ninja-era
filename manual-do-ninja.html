@@ -329,7 +329,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <figure class="fig"><img src="imagens/manual/chakra.webp" width="900" height="600" alt="Duas mãos fazem um selo enquanto a energia vermelha gira em volta dos dedos"><figcaption>Metade corpo, metade mente.</figcaption></figure>
   <h3>Na luta</h3>
   <ul>
-    <li><b>Primeira luta do dia, descansado:</b> o personagem começa com o máximo do dado de Chakra. Com d6, começa com 6.</li>
+    <li><b>Acordou descansado:</b> começa o dia com o máximo do dado de Chakra (com d6, 6). Entrar numa luta nunca muda a reserva: vale o chakra que sobrou do que foi gasto desde o último descanso.</li>
     <li><b>Subida:</b> no começo de cada turno, o chakra sobe de acordo com o Grau (Grau 1: +1; Grau 5: +5).</li>
     <li><b>Carregar:</b> o personagem pode gastar a ação do turno carregando chakra. Rola dois dados de Chakra: fora de perigo, fica com o maior; em perigo direto, com o menor. Soma o resultado.</li>
     <li><b>Teto:</b> na luta, o chakra nunca passa do máximo do dado de Chakra. Só itens e jutsus específicos furam esse teto, como as pílulas de soldado.</li>
@@ -393,7 +393,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <p>Nada proíbe um ninja de usar um jutsu sem chakra suficiente. Ele pode <b>forçar</b>: o que falta, o <b>excesso</b>, sai da vida.</p>
   <figure class="fig"><img src="imagens/manual/limite.webp" width="900" height="600" alt="Um ninja exausto, de joelho no chão rachado, junta o último fio de energia na mão"><figcaption>O chakra acabou. O jutsu ainda pode sair.</figcaption></figure>
   <h3>A escalada</h3>
-  <p>Cada vez que força no mesmo dia, fica pior. A contagem só zera com um descanso longo.</p>
+  <p>Cada vez que força no mesmo dia, fica pior. A contagem só zera com um descanso longo. Forçar é a exceção ao dado abaixo do d4: por causa dele o dado nunca cai além do d4.</p>
   <figure class="diag"><svg viewBox="0 0 600 175" role="img" aria-label="Primeira vez no dia: custa o excesso uma vez, o jutsu sai normal. Segunda: o dobro, menos 1 passo. Terceira: o triplo, menos 2 passos. Quarta em diante: e assim por diante, até o d4.">
     <g font-family="Georgia,serif">
     <rect x="0" y="10" width="146" height="165" fill="#a8231c" opacity=".2"/><rect x="151" y="45" width="146" height="130" fill="#a8231c" opacity=".42"/>
@@ -452,7 +452,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <h3>Reações</h3>
   <ul>
     <li><b>Esquivar:</b> role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra.</li>
-    <li><b>Aparar</b> (corpo a corpo e arremesso): o golpe entra, mas o dano cai pelo bônus de Taijutsu ou de Kenjutsu.</li>
+    <li><b>Aparar</b> (corpo a corpo e arremesso): o golpe entra, mas o dano cai pelo bônus de Taijutsu ou de Kenjutsu. Se o dano zerar, não pega a condição que depende de dano causado; as que dependem de contato ou de simples acerto pegam do mesmo jeito.</li>
   </ul>
   <h3>Acerto em cheio</h3>
   <p>Quem passa a defesa por <b>5 ou mais</b> soma <b>+1 dado de dano</b>.</p>
@@ -461,6 +461,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <li>Contra um alvo caído, preso ou surpreendido.</li>
     <li>Dois contra um no corpo a corpo.</li>
     <li>Quem é emboscado não tem reação na primeira rodada.</li>
+    <li>Em grupo, cada um fica numa faixa em relação a cada outro. A distância entre A e B e entre B e C não pode contradizer a de A e C: ao chegar perto de um, o personagem pode se afastar de outro. O Mestre mantém esse esquema na mesa.</li>
   </ul>
   <h3>Vida, queda e morte</h3>
   <p><b>Vida</b> no nível 1: 10 + o máximo do dado de Vigor. A cada nível depois: + metade do bônus de Vigor, arredondada para cima.</p>
@@ -526,11 +527,12 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <tr><td><b>4</b></td><td>13–16</td><td>+4</td><td>d12</td><td>Só o do jutsu</td><td>A</td></tr>
     <tr><td><b>5</b></td><td>17–20</td><td>+5</td><td>d12</td><td>Só o do jutsu</td><td>S</td></tr>
   </table></div>
+  <div class="nota"><b>Especializações de Ninjutsu.</b> Fūinjutsu, Ninjutsu médico e Marionete usam o dado de Ninjutsu: não são disciplinas à parte. Cada passo extra nelas exige Ninjutsu no mesmo passo ou acima, e treinam com as mesmas tentativas de interlúdio. Ninjutsu médico soma Medicina para curar; selos de Fūinjutsu e fios de Marionete pedem Controle de Chakra.</div>
   <div class="nota"><b>Na carreira inteira</b> são 10 passos de atributo e 27 de disciplina e perícia. Dá para levar dois atributos ao d12 e um terceiro ao d8 (4 + 4 + 2 passos), e umas seis disciplinas e perícias ao d12, nunca tudo: no nível 20 o ninja ainda tem pontos fracos.</div>
   <h3>Jutsus acima do seu rank</h3>
   <p>O <b>rank de jutsu</b> da tabela é o natural do Grau. Dá para aprender acima dele: qualquer um tenta até o <b>rank A</b>; o <b>rank S</b>, só a partir do Grau 4. Cada rank acima do natural é <b>1 de distância</b>, e tudo pesa por distância.</p>
   <ul>
-    <li><b>Aprender:</b> o treino normal pede 3 sucessos com dificuldade 8. Acima do rank, <b>+3 sucessos e +2 de dificuldade</b> por distância, uma tentativa por interlúdio. A dificuldade nunca passa do que o Grau alcança: <b>12 no Grau 1, 15 no Grau 2, 18 do Grau 3 em diante</b>. Aprender com um mestre ou por pergaminho reduz a dificuldade em 2. Cada falha custa <b>1d4 de vida por distância</b>: o chakra escapa do controle.</li>
+    <li><b>Aprender:</b> o treino normal pede 3 sucessos com dificuldade 8. Cada tentativa de aprender é um teste de <b>Controle de Chakra + Espírito</b>. Acima do rank, <b>+3 sucessos e +2 de dificuldade</b> por distância, uma tentativa por interlúdio. A dificuldade nunca passa do que o Grau alcança: <b>12 no Grau 1, 15 no Grau 2, 18 do Grau 3 em diante</b>. Aprender com um mestre ou por pergaminho reduz a dificuldade em 2. Cada falha custa <b>1d4 de vida por distância</b>: o chakra escapa do controle.</li>
     <li><b>Usar:</b> custa <b>+2 de chakra</b> por distância e pede um teste de Controle de Chakra, dificuldade 8 + 2 por distância (no máximo 12, 15 ou 18, como no aprendizado). Falhou, o chakra é gasto e o jutsu não sai. Tirou 1, sai pela culatra: o próprio ninja sofre o efeito ou o dano.</li>
     <li><b>Quando passa:</b> ao chegar no Grau do rank, o jutsu vira normal, sem treinar de novo.</li>
   </ul>
@@ -549,9 +551,9 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <li><b>Descanso longo</b> (uma noite de sono, cerca de 8 horas): o chakra volta ao máximo do dado, a contagem de forçar zera e o personagem recupera <b>metade da vida máxima</b>. Só vale <b>um descanso longo por período de 24 horas</b>, contado a partir do último.</li>
   </ul>
   <h3>Exaustão</h3>
-  <p>Quem forçou fica exausto por <b>um dia para cada vez que forçou</b> naquele dia. Forçou três vezes, são três dias com desvantagem nos testes de corpo, <b>nos testes de Controle de Chakra e ao carregar chakra</b>. Usar um jutsu que não pede teste não sofre a penalidade. Cada descanso longo conta um dia.</p>
+  <p>A exaustão é um <b>contador único de dias restantes</b>: cada fonte (forçar, pílulas, venenos) soma os seus dias, e a mesma consequência não conta duas vezes. Quem forçou fica exausto por <b>um dia para cada vez que forçou</b> naquele dia. Forçou três vezes, são três dias com desvantagem nos testes de corpo, <b>nos testes de Controle de Chakra e ao carregar chakra</b>. Usar um jutsu que não pede teste não sofre a penalidade. Cada descanso longo conta um dia.</p>
   <h3>Ferimentos Graves</h3>
-  <p>Cada Ferimento Grave some depois de <b>uma semana</b> de repouso, ou de um dia com os cuidados de um ninja médico. Enquanto houver algum, o personagem não recupera vida acima da metade.</p>
+  <p>Cada Ferimento Grave some depois de <b>uma semana</b> de repouso, ou de um dia com os cuidados de um ninja médico. Um jutsu de cura mantido, como a Palma Mística, é a exceção avançada: fecha o ferimento numa cena inteira de cura fora do combate. Enquanto houver algum, o personagem não recupera vida acima da metade.</p>
   <h3>Armas básicas</h3>
   <p>Todo Genin sai da Academia com <b>5 kunai, 10 shuriken</b> e uma arma à escolha da tabela. O resto do arsenal está no livro <i>Arsenal e Equipamento</i>.</p>
   <table>
@@ -687,13 +689,13 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <div class="tabela"><table>
     <tr><th>Item</th><th>Uso</th><th>Efeito</th></tr>
     <tr><td>Elixir da vila oculta</td><td>Ação</td><td>Recupera toda a vida.</td></tr>
-    <tr><td>Pílula do teto rompido</td><td>Ação</td><td>O chakra vai ao dobro do máximo do dado até o fim da luta. Depois, 3 dias de exaustão.</td></tr>
+    <tr><td>Pílula do teto rompido</td><td>Ação</td><td>Recupera chakra até o dobro do máximo do dado na hora, e esse teto dobrado vale até o fim da luta; o que passar do máximo some depois. Depois, 3 dias de exaustão.</td></tr>
     <tr><td>Selo de cura em massa</td><td>Ação</td><td>Todos os aliados em qualquer faixa recuperam 4d8 de vida.</td></tr>
     <tr><td>Unguento do mestre médico</td><td>1 dia</td><td>Cura uma lesão no sistema de chakra de gravidade 4.</td></tr>
-    <tr><td>Panaceia</td><td>Ação</td><td>Cura qualquer veneno e toda a exaustão.</td></tr>
+    <tr><td>Panaceia</td><td>Ação</td><td>Cura qualquer veneno e toda a exaustão. Não zera a contagem de forçar nem cura lesão do sistema de chakra.</td></tr>
     <tr><td>Pergaminho de vitalidade</td><td>1 hora</td><td>Remove todos os Ferimentos Graves de uma pessoa.</td></tr>
     <tr><td>Selo de barreira</td><td>Ação</td><td>Até o fim da luta, aliados na mesma faixa ganham +2 de Reflexos.</td></tr>
-    <tr><td>Pílula do fluxo contínuo</td><td>Ação</td><td>Até o fim da luta, o chakra sobe +2 a mais por turno.</td></tr>
+    <tr><td>Pílula do fluxo contínuo</td><td>Ação</td><td>Até o fim da luta, o chakra sobe +2 a mais por turno, inclusive enquanto mantém um jutsu sustentado (única exceção à regra de não recuperar). Não acumula com outra pílula de chakra.</td></tr>
     <tr><td>Selo do Kage</td><td>Mostrar</td><td>Autoridade do Kage: vantagem em Influência com qualquer ninja da vila e acesso a qualquer arquivo dela.</td></tr>
     <tr><td>Selo do juramento <i>(Kage das Sombras)</i></td><td>1 hora, num voluntário</td><td>Quem carrega o selo não consegue revelar os segredos da organização, nem sob tortura ou jutsu.</td></tr>
   </table></div>

@@ -13,7 +13,7 @@ Ter um clã não custa nada. Só a linhagem (KKG ou KKT) tem preço, pago com os
 | Clã com KKG Menor | 1 passo | O pacote do clã e 3 Pontos de Linhagem (PL) |
 | Clã com KKG Maior | 2 passos | O pacote do clã e 5 PL |
 | Clã com KKT | 3 passos | O pacote do clã e 8 PL: 3 pagam a natureza dos três elementos e 5 vão para Poderes ligados à fusão |
-| Dever pesado | −1 passo (uma vez, só para quem paga linhagem) | Devolve 1 passo; escolha um Dever da coluna "pesado". Se o Dever acabar (cumprido, quebrado ou perdido), o passo volta a ser cobrado: tire 1 passo de uma disciplina à escolha |
+| Dever pesado | −1 passo (uma vez, só para quem paga linhagem) | Devolve 1 passo; escolha um Dever da coluna "pesado". Se o Dever acabar (cumprido, quebrado ou perdido), o passo volta a ser cobrado: tire 2 passos de disciplina ou perícia à escolha (1 passo de atributo vale 2) |
 
 O pacote do clã vale uns 2 passos de atributo (o elemento dominado, uma perícia a mais e uma técnica). Por isso o independente recebe o mesmo valor em passos soltos. O custo do clã com linhagem é só o da linhagem: nenhuma escolha custa mais de 3 passos.
 
@@ -66,7 +66,7 @@ O KKG é feito de Poderes. O Menor dá 3 PL, o Maior 5. Cada Grau novo (níveis 
 
 ### Como se monta um Poder
 
-Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resistências e imunidades da mesma categoria não se somam: vale a maior, com teto de Resistência 4. Poder = Efeito (tabelas A a F) + Ativação (tabela G) + Alcance e alvos (tabela H). Some o preço de cada escolha. O preço mínimo de um Poder é 1 PL. O preço máximo de um Poder isolado depende do Grau: Grau 1 e 2, até 3 PL; Grau 3 e 4, até 4 PL; Grau 5 ou Forma superior, até 5 PL.
+Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resistências e imunidades da mesma categoria não se somam: vale a maior, com teto de Resistência 4. Reações, Movimento, vantagens e bônus de atributo da linhagem contam nos mesmos limites globais de bônus externos junto com equipamentos, modos, refeições, jutsus de apoio e o ambiente. Poder = Efeito (tabelas A a F) + Ativação (tabela G) + Alcance e alvos (tabela H). Some o preço de cada escolha. O preço mínimo de um Poder é 1 PL. **O requisito de Grau olha o preço bruto do efeito, antes dos descontos de ativação e das Limitações**: Grau 1 e 2, efeito de até 3 PL; Grau 3 e 4, até 4 PL; Grau 5, até 5 PL. A Forma superior libera mais orçamento, mas não pula requisito de Grau escrito na tabela (o que diz "a partir do Grau 5" continua dizendo).
 
 ### A. Sentidos
 
@@ -100,7 +100,7 @@ Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resist
 | Resistência 2 a todo dano (a partir do Grau 3) | 3 |
 | Imunidade a uma condição leve ou moderada (cego, lento, caído, veneno) | 2 |
 | Imunidade a uma condição forte (preso, atordoado, paralisado), só a partir do Grau 5 | 4 |
-| Cura 1d4 por rodada (custa 1 de chakra; só o próprio usuário) | 1 |
+| Cura 1d4 por rodada (só o próprio usuário; esse 1 de chakra já é a manutenção, sem custo extra; dura enquanto mantido, no máximo 3 rodadas por cena, e só volta a ser ativada na cena seguinte) | 1 |
 | Cura 1d6 por rodada, a partir do Grau 3 | 2 |
 | Cura 2d6 por rodada, a partir do Grau 5 | 3 |
 | Corpo de material (osso, pedra, cristal): golpes desarmados +1d4 de dano e Resistência 2 | 2 |
@@ -133,12 +133,14 @@ Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale
 
 ### G. Ativação
 
+Escolha uma forma de ativação e, à parte, pode somar uma frequência. Duração: o Poder dura o que a ativação diz (Mantido dura enquanto se paga; Ação dura o instante, ou 1 rodada se for efeito de rodada; Sempre ativo dura sempre). Custo de chakra e manutenção vêm da tabela E ou de 1 de chakra por PL.
+
 | Ativação | PL |
 |---|---|
 | Mantido: custa 1 de chakra por rodada (o ninja não recupera chakra enquanto mantém); só dois Poderes mantidos ao mesmo tempo | 0 |
 | Sempre ativo, sem custo (não conta no limite de dois). Só vale para Sentidos e bônus de números (A e B); nunca para cura, movimento, Reação extra, técnica embutida ou Poderes especiais | +1 |
 | Ação: o Poder só age no instante em que se gasta a Ação, e custa chakra (valor da tabela E); não dura | −1 |
-| Uma vez por cena | −1 |
+| Frequência: uma vez por cena (soma com uma das formas acima) | −1 |
 
 ### H. Alcance e alvos
 
@@ -151,6 +153,8 @@ Só vale para a técnica embutida (E) e os poderes especiais (F) de Ilusão, Mol
 | Vários alvos (até 3) ou uma área | +1 |
 
 ### Limitações (devolvem PL, no máximo 2)
+
+Cada Limitação é presa a **um Poder** e só desconta dele; uma Limitação que afeta a linhagem inteira (como o sinal visível) vale como Limitação de todos os Poderes e desconta uma vez. Nenhum Poder fica abaixo de 1 PL de custo.
 
 | Limitação | PL |
 |---|---|

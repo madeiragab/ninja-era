@@ -13122,8 +13122,9 @@
   "sair": "—",
   "duracao": "instantâneo",
   "regras": [
+   "Modo alternativo (também no cabeçalho): Ação bônus, só se o usuário não se mover no turno.",
    "O usuário junta chakra no estômago e cospe uma pequena bola de fogo.",
-   "Jutsu de iniciante: rápido o bastante para ser feito como Ação bônus se o usuário não se mover no turno."
+   "Jutsu de iniciante: rápido o bastante para ser feito como Ação bônus se o usuário não se mover no turno; como Ação bônus conta no limite de ações bônus do turno."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -18464,7 +18465,6 @@
   "regras": [
    "O usuário reveste o corpo de chakra de raio que acelera os nervos.",
    "Enquanto ativa: um Movimento extra por turno, golpes de Taijutsu com um dado a mais de dano e vantagem para Esquivar.",
-   "Quem acerta o usuário com golpe desarmado leva 1d4 de choque.",
    "Manter mais raio: pagando 5 por rodada em vez de 3, o usuário também ganha uma Ação bônus extra para golpes de Taijutsu.",
    "Base de vários golpes (Cotovelada, Guilhotina, Bomba Liger, Direto Relâmpago e outros)."
   ],
@@ -20754,9 +20754,9 @@
   "regras": [
    "Mão sobre o ferimento: chakra acelera a cura natural do corpo.",
    "Cura 2d6 de vida a cada rodada mantida.",
-   "Fora de combate, uma cena inteira fecha ferimentos graves que o descanso não cura.",
+   "Fora de combate, uma cena inteira fecha ferimentos graves que o descanso não cura (exceção avançada, registrada no Manual).",
    "Enquanto mantém, o usuário só pode usar Movimento se levar o paciente junto.",
-   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada luta."
+   "Enquanto cura, o médico gasta a Ação e não faz outra coisa. No máximo 3 rodadas de cura por alvo em cada luta, somando todos os médicos."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27402,7 +27402,7 @@
    "Frágeis: qualquer acerto desfaz o clone; ele pode Esquivar, não Aparar.",
    "Ao se desfazer (por acerto ou por chakra a zero): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (o Forçar do clone já foi contado e comprometido na hora; só voltam as consequências ainda não aplicadas).",
    "Multidão: em vez de clones que agem sozinhos, o usuário pode criar uma massa de clones que ocupa uma faixa inteira; ela dá cobertura, bloqueia passagem e dá vantagem aos jutsus de clone do usuário, mas não ataca por conta própria. Como formação, age numa resolução só: um ataque conjunto com +1d6 a cada 3 clones (máximo +2d6), sem multiplicar ataques.",
-   "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o dobro do bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
+   "Treino: treinar com clones dá 1 tentativa extra por interlúdio no total (regras globais, seção 11); no fim, o usuário perde 1d4 de vida.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
    "Custa o dobro de chakra do Kage Bunshin porque cria o dobro de corpos e a formação coletiva; os clones que agem sozinhos continuam dentro do limite global de ataques completos."
@@ -27686,8 +27686,8 @@
    "Chakra dividido: depois de pagar o custo, o chakra que sobra é dividido igualmente entre o usuário e os clones.",
    "Independentes: cada clone age no turno do usuário, com ação, movimento e reação próprios, e usa os jutsus e disciplinas do usuário pagando com o próprio chakra.",
    "Frágeis: qualquer acerto desfaz o clone; ele pode Esquivar, não Aparar.",
-   "Ao se desfazer (por acerto, por chakra a zero ou quando o usuário quiser, sem gastar ação): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (o Forçar do clone já foi contado e comprometido na hora; só voltam as consequências ainda não aplicadas).",
-   "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
+   "Ao se desfazer (por acerto, por chakra a zero ou quando o usuário quiser, sem gastar ação, desde que enxergue ou sinta o clone; se o usuário cai inconsciente, os clones se desfazem): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (o Forçar do clone já foi contado e comprometido na hora; só voltam as consequências ainda não aplicadas).",
+   "Treino: treinar com clones dá 1 tentativa extra por interlúdio no total (regras globais, seção 11); no fim, o usuário perde 1d4 de vida.",
    "Base de todos os jutsus de clone das sombras.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
@@ -32829,7 +32829,7 @@
   "regras": [
    "Uma transformação numa figura atraente feita para distrair.",
    "Só funciona em quem se sinta atraído pela figura; o mestre decide.",
-   "Quem já viu o jutsu na cena tem vantagem para resistir."
+   "Quem já viu o jutsu na cena: o usuário tem desvantagem ao tentar de novo nele."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -37497,7 +37497,7 @@
   "duracao": "instantâneo",
   "regras": [
    "Com as mãos em concha e os braços estendidos, o usuário dispara gotas duras como pedra.",
-   "Pode ser usado várias vezes seguidas: cada uso extra no mesmo turno custa uma ação bônus e 2 de chakra (1d6)."
+   "Um uso extra por turno: custa uma Ação bônus e 2 de chakra (1d6), e entra no limite de ações extras do turno."
   ],
   "controle": "Árvore",
   "cooperacao": 1,
