@@ -30,7 +30,7 @@ O **teste de resistência do equipamento** é um d10: passa com o resultado indi
 | Compatibilidade com chakra (ganha Condutora) | 1 |
 | Suporte integrado (a arma ganha um suporte próprio, mas **precisa de um local do corpo livre e compatível**) | 1 |
 | Propriedade defensiva (ganha Defensiva) | 2 |
-| Configuração alternativa (ganha Articulada, com a segunda forma da ficha) | 2 |
+| Configuração alternativa (ganha Articulada, com a segunda forma da ficha; só dispensa o preço de 3 PF da propriedade, e as características da segunda forma continuam contando no orçamento de PF da arma) | 2 |
 | Selo de retorno (ganha Retornável) | 2 |
 | Canalização elemental especializada (vantagem no teste do jutsu de fluxo, uma vez por cena) | 2 |
 | Aumento de um passo de dano (**até o dado máximo do tamanho**, nunca além) | 3 |
@@ -121,10 +121,10 @@ Não se rola durabilidade a cada golpe. Cada peça tem um **estado**:
 |---|---|
 | Intacto | normal |
 | Desgastado | sem penalidade |
-| Danificado | perde a propriedade que mais custou em PF (empate: o mestre escolhe); se não tem propriedade, desvantagem em **cada** uso enquanto estiver Danificada |
-| Comprometido | arma: dano um passo menor; armadura: redução −1 (mínimo 0); bolsa ou mochila: −1 espaço de capacidade; ferramenta: perde o bônus de passo e mantém só a vantagem |
+| Danificado | perde a propriedade que mais custou em PF (empate: o mestre escolhe); se não tem propriedade, desvantagem em **cada** uso enquanto estiver Danificada. **Relíquia:** perde a habilidade de menor custo de chakra da ficha |
+| Comprometido | arma: dano um passo menor; armadura: redução −1 (mínimo 0); bolsa ou mochila: −1 espaço de capacidade; ferramenta: perde o bônus de passo; se só dava vantagem, ela vale uma vez por cena |
 | Quebrado | não pode ser usado normalmente |
 
-**Quando se rola:** o equipamento faz o teste de resistência quando (a) Apara um ataque de rank B ou maior, (b) a armadura leva um acerto em cheio, (c) sofre fogo, ácido ou raio de forma sustentada, (d) é usado em fluxo de chakra sem Condutora. Falhou, desce um estado. Consumíveis (pílulas, etiquetas, munição) **não** fazem teste de conservação.
+**Os estados são cumulativos:** Comprometido mantém tudo o que Danificado tirou, e Quebrado também. Uma propriedade perdida só volta com o reparo. **Compartimento:** se a capacidade cai (Comprometido ou melhoria removida) e o conteúdo não cabe mais, o excedente não some: passa a outro compartimento válido ou vira carga solta. **Quando se rola:** o equipamento faz o teste de resistência quando (a) Apara um ataque de rank B ou maior, (b) a armadura leva um acerto em cheio, (c) sofre fogo, ácido ou raio de forma sustentada, (d) é usado em fluxo de chakra sem Condutora. Falhou, desce um estado. Consumíveis (pílulas, etiquetas, munição) **não** fazem teste de conservação.
 
 **Reparo:** um artesão sobe um estado por interlúdio, por 10% do preço por estado. Quem repara a própria peça só paga os materiais (5% por estado), com Conhecimento Ninja + Intelecto contra a DT do projeto. Quebrado só volta com oficina. Peça lendária se restaura pela ficha. **Resistência padrão de relíquia:** passa com 4 ou mais no d10, salvo se a ficha disser outra. Marionete: o estado e a vida estrutural são separados (capítulo 5).

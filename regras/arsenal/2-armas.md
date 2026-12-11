@@ -71,7 +71,7 @@ A disciplina define o bônus de **dano**. **Aparar** com qualquer arma usa o mai
 | Condutora | 1 | aceita fluxo de chakra (capítulo 5) |
 | Articulada | 3 | tem duas formas do **mesmo tamanho**; os PF extras da segunda forma contam no total da arma, e propriedades iguais nas duas contam uma vez. Trocar de forma é uma Ação bônus |
 | Retornável | 1 | uma Ação bônus faz a arma arremessada, a até perto, voltar à mão |
-| Selável | 1 | já tem marca de selo: uma vez por turno, sacá-la de um pergaminho de armazenamento faz parte da ação que a usa, em vez de custar Ação bônus |
+| Selável | 1 | já tem marca de selo: uma vez por turno, sacá-la de um pergaminho de armazenamento faz parte da ação que a usa, em vez de custar Ação bônus; o pergaminho precisa estar na mão ou em compartimento de acesso rápido (guardado na mochila, tirar o pergaminho custa o acesso normal), e vale o saque gratuito de uma vez por turno |
 | Contundente | 1 | ignora 1 ponto de redução de armadura |
 | Envenenável | 1 | aceita veneno aplicado antes; o efeito é o do veneno |
 | Munição | devolve 1 | gasta uma munição por ataque; sem munição, não ataca |

@@ -87,7 +87,7 @@ Só se conserta cortando seres vivos, nunca por reparo comum.
 ### Kusanagi (a Lâmina Serpente)
 | Habilidade | Ativação | Custo | Alcance e alvo | Teste | Dano ou efeito | Limite |
 |---|---|---|---|---|---|---|
-| Estica-se | Ação bônus | 0 | a arma | nenhum | alcance perto; o primeiro ataque do turno ignora 1 de redução de armadura; **fica estendida até recolher** (Ação livre, sem custo) ou até o fim da cena | uma vez por turno; estendida não Apara, e recolhida volta a Aparar na hora |
+| Estica-se | Ação bônus | 0 | a arma | nenhum | alcance perto; o primeiro ataque do turno ignora 1 de redução de armadura; **fica estendida até recolher** (Ação bônus, só no turno do portador) ou até o fim da cena | uma vez por turno; estendida não Apara, e só volta a Aparar depois de recolhida |
 | Estocada serpente | Ação | 3 | perto, 1 alvo | ataque | dano da arma +1d6 | só estendida |
 
 ### Gunbai (o Gunbai Ancestral)
@@ -123,7 +123,7 @@ Kōkinjō, Benihisago, Shichiseiken e Kohaku no Jōhei formam um **conjunto**. C
 | Habilidade | Ativação | Custo | Alcance e alvo | Teste | Dano ou efeito | Limite |
 |---|---|---|---|---|---|---|
 | Marca estelar | Ação bônus | 0 | o portador | nenhum | acende uma marca: vantagem no próximo ataque com ela; a marca fica acesa até ser usada e podem acumular até 3 | sete marcas por missão, uma por turno |
-| Estocada das sete | Ação | 4 | corpo a corpo, 1 alvo | ataque | dano da arma +1d6 por marca acesa (no máximo +3d6); gasta todas as acesas | quando as sete se apagam, só volta a brilhar numa fogueira de uma noite |
+| Estocada das sete | Ação | 4 | corpo a corpo, 1 alvo | ataque | dano da arma +1d6 por marca acesa (no máximo +3d6); gasta todas as acesas | sete marcas por missão; apagadas, só voltam na próxima missão |
 
 ### Kohaku no Jōhei (o Frasco de Âmbar)
 | Habilidade | Ativação | Custo | Alcance e alvo | Teste | Dano ou efeito | Limite |
@@ -136,7 +136,7 @@ Kōkinjō, Benihisago, Shichiseiken e Kohaku no Jōhei formam um **conjunto**. C
 
 O mestre pode criar relíquias novas, sempre fichas próprias:
 
-1. **Uma capacidade principal**, do efeito de um jutsu do Livro II de **rank até B**, que o ninja pague com o chakra dele (rank é do jutsu; para o alvo, use o **Grau**).
+1. **Uma capacidade principal**, do efeito de um jutsu do Livro II de **rank até B**, que o ninja pague com o chakra dele (rank é do jutsu; para o alvo, use o **Grau**). A habilidade **conserva** a ação, o custo, as resistências, o alcance e as limitações do efeito escolhido: virar equipamento não tira nada disso.
 2. **Um custo ou limite** (uma vez por cena, uma vez por missão, risco, dono único).
 3. **Um requisito de obtenção** (missão, herança, rito, descoberta).
 4. **Os dados da tabela de fichas:** tamanho, disciplina e dado, alcance, mãos, espaços e requisito.

@@ -29,7 +29,7 @@ Gaste até **4 PF líquidos**. **PF pagos** são os que a armadura compra; **dev
 | Desvantagem em Furtividade | devolve 1 |
 | Desvantagem em Esquivar | devolve 1 |
 
-**Silenciosa** e **desvantagem em Furtividade** são incompatíveis na mesma armadura. Exigência só narrativa ou econômica (patente, obtenção) não devolve PF. **Roupa comum** é vestimenta, não armadura construída: fica fora da fórmula de preço. Requisitos da mesma categoria **não se somam**: vale só o maior. **Preço** = 20 + 30 por PF **pago** (as devoluções não baixam o preço). Se uma melhoria depois elimina uma limitação que devolveu PF, o orçamento é **recalculado** sem essa devolução.
+**Silenciosa** e **desvantagem em Furtividade** são incompatíveis na mesma armadura. Exigência só narrativa ou econômica (patente, obtenção) não devolve PF. **Roupa comum** é vestimenta, não armadura construída: fica fora da fórmula de preço. **Consequência dos requisitos de armadura:** Força abaixo do pedido, a armadura vale a metade (para baixo) e dá desvantagem em Atletismo; Grau abaixo do pedido, não se veste. Só se devolve PF por uma limitação que tem esse efeito. Requisitos da mesma categoria **não se somam**: vale só o maior. **Preço** = 20 + 30 por PF **pago** (as devoluções não baixam o preço). Se uma melhoria depois elimina uma limitação que devolveu PF, o orçamento é **recalculado** sem essa devolução.
 
 ## 3. Catálogo
 
