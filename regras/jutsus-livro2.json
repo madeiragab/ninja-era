@@ -738,7 +738,7 @@
  },
  {
   "id": "Ball of Light Technique",
-  "nome": "Kōkyū no Jutsu",
+  "nome": "Kōkyū no Jutsu (Bola de Luz)",
   "traducao": "Bola de Luz",
   "kanji": "",
   "tipo": "Ninjutsu",
@@ -2753,7 +2753,7 @@
  },
  {
   "id": "Quaking Leg",
-  "nome": "Shinkyaku",
+  "nome": "Shinkyaku (Pisão Sísmico)",
   "traducao": "Pisão Sísmico",
   "kanji": "震脚",
   "tipo": "Taijutsu",
@@ -4370,7 +4370,7 @@
  },
  {
   "id": "Lightning Speed (Kakashi)",
-  "nome": "Denkō Sekka",
+  "nome": "Denkō Sekka (Velocidade do Relâmpago)",
   "traducao": "Velocidade do Relâmpago",
   "kanji": "電光石火",
   "tipo": "Ninjutsu",
@@ -8364,7 +8364,7 @@
  },
  {
   "id": "Earth Release: Earth Pillar Explosion",
-  "nome": "Doton: Dochūbaku",
+  "nome": "Doton: Dochūbaku (Explosão de Terra)",
   "traducao": "Explosão de Terra",
   "kanji": "土遁・土柱爆",
   "tipo": "Ninjutsu",
@@ -8541,7 +8541,7 @@
  },
  {
   "id": "Earth Release: Earth and Stone Dragon",
-  "nome": "Doton: Dosekiryū",
+  "nome": "Doton: Dosekiryū (Dragão de Terra)",
   "traducao": "Dragão de Terra",
   "kanji": "土遁・土石龍",
   "tipo": "Ninjutsu",
@@ -9689,7 +9689,7 @@
  },
  {
   "id": "Earth Release: Mudslide",
-  "nome": "Doton: Dosekiryū",
+  "nome": "Doton: Dosekiryū (Deslizamento de Terra)",
   "traducao": "Deslizamento de Terra",
   "kanji": "土遁・土石流",
   "tipo": "Ninjutsu",
@@ -10536,7 +10536,7 @@
  },
  {
   "id": "Earth Release: Underground Split",
-  "nome": "Doton: Dochūbaku",
+  "nome": "Doton: Dochūbaku (Deslizamento Veloz)",
   "traducao": "Deslizamento Veloz",
   "kanji": "土遁・土中爆",
   "tipo": "Ninjutsu",
@@ -13889,7 +13889,8 @@
    "Ativo, ele se teleporta para qualquer marca sua, sem limite de distância, como Ação bônus ou como Reação a um ataque (o ataque erra).",
    "Leva junto quem ou o que estiver tocando, até o tamanho de uma casa.",
    "Depois de ativo, cada teleporte não custa mais nada além da manutenção.",
-   "Como Reação, o teleporte defensivo segue a regra de defesas automáticas: a primeira vez na luta é de graça, as seguintes pedem teste."
+   "Como Reação, o teleporte defensivo segue a regra de defesas automáticas: a primeira vez na luta é de graça, as seguintes pedem teste.",
+   "Só leva junto quem consente e está tocando o usuário. Fora de combate o teleporte funciona sem teste, e só a manutenção e a distância das marcas limitam."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -13985,7 +13986,7 @@
  },
  {
   "id": "Lightning Speed (Minato)",
-  "nome": "Denkō Sekka",
+  "nome": "Denkō Sekka (Relâmpago)",
   "traducao": "Relâmpago",
   "kanji": "電光石火",
   "tipo": "Espaço-tempo",
@@ -16610,7 +16611,8 @@
    "Cada clone age no turno do usuário com uma ação e um movimento; luta com Taijutsu, Kenjutsu e Bukijutsu do usuário, mas não usa jutsus.",
    "Qualquer acerto ou um banho de água desfaz o clone numa poça de tinta.",
    "O clone não divide chakra nem devolve lembranças; ao se desfazer, só a tinta fica.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
+   "Os ataques dos clones contam no limite de ataques completos por rodada. Não forçam, não usam equipamento especial e têm só a reação de esquivar."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21635,7 +21637,7 @@
  },
  {
   "id": "Orbs of Light",
-  "nome": "Kōkyū no Jutsu",
+  "nome": "Kōkyū no Jutsu (Esferas de Luz)",
   "traducao": "Esferas de Luz",
   "kanji": "光球の術",
   "tipo": "Ninjutsu",
@@ -23726,7 +23728,7 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "até o próximo turno do usuário (ou enquanto mantiver, 2 de chakra por rodada)",
+  "duracao": "até o próximo turno do usuário (ou enquanto mantiver, 3 de chakra por rodada)",
   "regras": [
    "Exige um escudo, usado como base da barreira.",
    "Ergue uma grande parede de chakra que bloqueia um ataque contra o usuário ou aliados perto.",
@@ -25075,7 +25077,7 @@
   "sair": "—",
   "duracao": "instantâneo",
   "regras": [
-   "Exige o Domínio da Veia do Dragão ativo, ou paga o dobro do custo.",
+   "Exige o Domínio da Veia do Dragão ativo: sem a fonte exclusiva de chakra, o jutsu não existe.",
    "Recupera 6d6 de vida e encerra envenenado e em chamas; refaz membros perdidos."
   ],
   "controle": "Água",
@@ -25292,7 +25294,7 @@
  },
  {
   "id": "Sand Blade Double Attack",
-  "nome": "Sajin Sōgeki",
+  "nome": "Sajin Sōgeki (Lâmina Dupla de Areia)",
   "traducao": "Lâmina Dupla de Areia",
   "kanji": "砂刃双撃",
   "tipo": "Ninjutsu",
@@ -25918,7 +25920,7 @@
  },
  {
   "id": "Sand Swift Spear Attack",
-  "nome": "Sajin Sōgeki",
+  "nome": "Sajin Sōgeki (Lança Veloz de Areia)",
   "traducao": "Lança Veloz de Areia",
   "kanji": "砂迅槍撃",
   "tipo": "Ninjutsu",
@@ -27398,11 +27400,12 @@
    "Chakra dividido: depois de pagar o custo, o chakra que sobra é dividido igualmente entre o usuário e os clones.",
    "Independentes: cada clone age no turno do usuário, com ação, movimento e reação próprios, e usa os jutsus e disciplinas do usuário pagando com o próprio chakra.",
    "Frágeis: qualquer acerto desfaz o clone; ele pode Esquivar, não Aparar.",
-   "Ao se desfazer (por acerto ou por chakra a zero): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (vida paga ao Forçar e vezes que forçou somam no usuário).",
-   "Multidão: em vez de clones que agem sozinhos, o usuário pode criar uma massa de clones que ocupa uma faixa inteira; ela dá cobertura, bloqueia passagem e dá vantagem aos jutsus de clone do usuário, mas não ataca por conta própria.",
+   "Ao se desfazer (por acerto ou por chakra a zero): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (o Forçar do clone já foi contado e comprometido na hora; só voltam as consequências ainda não aplicadas).",
+   "Multidão: em vez de clones que agem sozinhos, o usuário pode criar uma massa de clones que ocupa uma faixa inteira; ela dá cobertura, bloqueia passagem e dá vantagem aos jutsus de clone do usuário, mas não ataca por conta própria. Como formação, age numa resolução só: um ataque conjunto com +1d6 a cada 3 clones (máximo +2d6), sem multiplicar ataques.",
    "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o dobro do bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
+   "Custa o dobro de chakra do Kage Bunshin porque cria o dobro de corpos e a formação coletiva; os clones que agem sozinhos continuam dentro do limite global de ataques completos."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27411,7 +27414,7 @@
  },
  {
   "id": "Naruto Uzumaki's Shinobi Handbook (Ultimate Ninja 3)",
-  "nome": "Uzumaki Naruto Ninpōchō",
+  "nome": "Uzumaki Naruto Ninpōchō (Chuva de Shuriken dos Clones)",
   "traducao": "Chuva de Shuriken dos Clones",
   "kanji": "うずまきナルト忍法帖",
   "tipo": "Bukijutsu",
@@ -27443,7 +27446,7 @@
  },
  {
   "id": "Naruto Uzumaki's Shinobi Handbook (Ultimate Ninja Storm)",
-  "nome": "Uzumaki Naruto Ninpōchō",
+  "nome": "Uzumaki Naruto Ninpōchō (Chicote de Clones)",
   "traducao": "Chicote de Clones",
   "kanji": "うずまきナルト忍法帖",
   "tipo": "Taijutsu",
@@ -27683,7 +27686,7 @@
    "Chakra dividido: depois de pagar o custo, o chakra que sobra é dividido igualmente entre o usuário e os clones.",
    "Independentes: cada clone age no turno do usuário, com ação, movimento e reação próprios, e usa os jutsus e disciplinas do usuário pagando com o próprio chakra.",
    "Frágeis: qualquer acerto desfaz o clone; ele pode Esquivar, não Aparar.",
-   "Ao se desfazer (por acerto, por chakra a zero ou quando o usuário quiser, sem gastar ação): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (vida paga ao Forçar e vezes que forçou somam no usuário).",
+   "Ao se desfazer (por acerto, por chakra a zero ou quando o usuário quiser, sem gastar ação): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (o Forçar do clone já foi contado e comprometido na hora; só voltam as consequências ainda não aplicadas).",
    "Treino: no interlúdio, cada clone dá uma tentativa extra de treino (até o bônus de Ninjutsu); no fim, o usuário perde 1d4 de vida por clone.",
    "Base de todos os jutsus de clone das sombras.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
@@ -29605,7 +29608,7 @@
  },
  {
   "id": "Spirit Foot",
-  "nome": "Shinkyaku",
+  "nome": "Shinkyaku (Chute Giratório)",
   "traducao": "Chute Giratório",
   "kanji": "心脚",
   "tipo": "Taijutsu",
@@ -34385,7 +34388,8 @@
   "regras": [
    "Exige uma etiqueta especial preparada; um selo de mão a faz soltar fumaça verde.",
    "A fumaça cobre a faixa por 2 rodadas: ataques para dentro ou para fora têm desvantagem.",
-   "Aliados avisados antes fecham os olhos e não precisam testar."
+   "Aliados avisados antes fecham os olhos e não precisam testar.",
+   "A fumaça é cobertura (desvantagem de ataque), não a condição Cego. Aliados avisados fecham os olhos e atacam sem a desvantagem."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -37146,7 +37150,7 @@
  },
  {
   "id": "Water Release: Water Colliding Wave",
-  "nome": "Suiton: Suishōha",
+  "nome": "Suiton: Suishōha (Redemoinho Protetor)",
   "traducao": "Redemoinho Protetor",
   "kanji": "水遁・水衝波",
   "tipo": "Ninjutsu",
@@ -37560,7 +37564,7 @@
  },
  {
   "id": "Water Release: Water Palm Wave",
-  "nome": "Suiton: Suishōha",
+  "nome": "Suiton: Suishōha (Bastão da Maré)",
   "traducao": "Bastão da Maré",
   "kanji": "水遁・水掌波",
   "tipo": "Bukijutsu",
@@ -37942,7 +37946,7 @@
  },
  {
   "id": "Water Release: Water Trumpet",
-  "nome": "Suiton: Mizurappa",
+  "nome": "Suiton: Mizurappa (Trombeta de Água)",
   "traducao": "Trombeta de Água",
   "kanji": "水遁・水喇叭",
   "tipo": "Ninjutsu",
@@ -38120,7 +38124,7 @@
  },
  {
   "id": "Water Release: Wild Water Wave",
-  "nome": "Suiton: Mizurappa",
+  "nome": "Suiton: Mizurappa (Rajada de Água)",
   "traducao": "Rajada de Água",
   "kanji": "水遁・水乱波",
   "tipo": "Ninjutsu",

@@ -232,3 +232,11 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 ## Simulação de vida por nível (regras/simulacao.py)
 - Duelos espelhados de ninja, bruto e veloz por Grau. Duração média em rodadas nos níveis 1, 5, 9, 13, 17 e 20: fórmula antiga 5,0 / 5,7 / 5,7 / 8,5 / 10,7 / 12,0; metade do bônus de Vigor 5,0 / 4,2 / 4,3 / 5,2 / 6,0 / 7,0. Adotada: vida = 10 + máximo do Vigor + (nível − 1) × metade do bônus de Vigor, arredondada para cima. Modelo simples, sem Forçar, condições nem clones.
 - Jutsu acima do rank: dificuldade máxima 12 no Grau 1, 15 no Grau 2, 18 do Grau 3 em diante; mestre ou pergaminho reduz 2. Kage Bunshin pede treino da água.
+
+## Auditoria 8,8/10 (nova rodada)
+- Manual: recuperação de chakra (1 rolagem por intervalo, 1 hora de repouso devolve tudo, descanso longo 1 por 24 h), exaustão também em Controle de Chakra e carga, Forçar até 0 usa a queda normal, reação volta no início do turno, exemplo de progressão (2 × d12 + d8), requisição e consumíveis.
+- Globais: dano mínimo só em ataque reduzido, Forçar de clone contado na hora, formação coletiva, 1 tentativa extra de treino com clones, controles fortes sem alternância, domínio (0–2), treino por interlúdio, jutsus iniciais.
+- Clãs: teto d8/d10/d12, KKT com 8 PL (3 da natureza), independente com técnica de assinatura, poderes pessoais x alcance, Sharingan em rank D, Dever pesado cobrado de novo se acabar.
+- Criação: dificuldade por Grau, Suporte em 3 preços, Em chamas de graça só 1 rodada, Atordoado com um preço, seletividade e limitações independentes.
+- regras/validador.py checa as 1.376 fichas (ids, nomes duplicados, rank, manutenção, condições, markdown literal). Nomes repetidos ganharam a tradução entre parênteses.
+- Capa do Livro II: arte de tinta em preto e branco, sem rosto, cobrindo a página; nove figuras de miolo.

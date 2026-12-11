@@ -10,6 +10,20 @@ head='\n'.join(M[:M.index('<div class="livro">')+1])
 script='\n'.join(M[next(i for i,l in enumerate(M) if l.startswith('</div>') and i>700):])
 e=html.escape
 RK='EDCBAS'; CAT=['Ataque','Prender','Defesa','Ilusão','Clone','Movimento','Suporte','Cura','Selamento','Invocação','Sensor','Utilidade']
+import os as _os
+FIG={'fogo':('ninjutsu','Um ninja no centro de um círculo em que fogo, água, vento, raio e pedra giram em volta do corpo','Cinco elementos, um ninja.'),
+'taijutsu':('taijutsu','Um ninja num chute giratório, com poeira e uma onda de choque','O corpo como arma.'),
+'genjutsu':('genjutsu','O reflexo de um ninja num lago mostra outra paisagem, torcida em espirais','O que se vê nem sempre está lá.'),
+'fuinjutsu':('fuinjutsu','Um pergaminho se desenrola no ar, com correntes de tinta em volta de um jarro de ferro','Selar é escrever.'),
+'invocacao':('invocacao','Um ninja ajoelhado com a mão no chão, uma serpente gigante sobe da fumaça atrás','Um contrato, um sangue, uma criatura.'),
+'medico':('medico','Um ninja ajoelhado ao lado de um ferido, a palma brilhando sobre a ferida','Curar também é combate.'),
+'manobras':('manobras','Quatro cópias do mesmo ninja atacam por lados diferentes, cada uma mais apagada que a anterior','Combinar o que já se sabe.'),
+'cla':('cla','O portão de pedra de um clã sob uma árvore antiga, antepassados em sombra olham uma criança de olhos brilhantes','Sangue e herança.'),
+'criar':('criar','Um ninja à mesa baixa desenha um jutsu entre diagramas de chama, água e raio','Inventar um jutsu.')}
+def figura(sid):
+    f=FIG.get(sid)
+    if not f or not _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','imagens','livro2',f[0]+'.webp')): return ''
+    return f'  <figure class="fig"><img src="imagens/livro2/{f[0]}.webp" width="900" height="600" alt="{f[1]}"><figcaption>{f[2]}</figcaption></figure>'
 CAPS=[('fogo','火','Estilo Fogo','Katon',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Fogo'),
 ('agua','水','Estilo Água','Suiton',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Água'),
 ('vento','風','Estilo Vento','Fūton',lambda r:r['tipo']=='Ninjutsu' and r['elemento']=='Vento'),
@@ -48,21 +62,35 @@ for i,(sid,k,tit,sub,f) in enumerate(CAPS):
     for r in xs: g[r['categoria']].append(r)
     for c in sorted(g,key=lambda c:CAT.index(c) if c in CAT else 99):
         s.append(f'  <h3>{ic(CATICO.get(c,"c-utilidade"))}{c}</h3>\n  <ul class="jutsus">')
-        s+=['    '+cartao2(r,e) for r in sorted(g[c],key=lambda r:(RK.index(r['rank']),r['nome']))]
+        cs=['    '+cartao2(r,e) for r in sorted(g[c],key=lambda r:(RK.index(r['rank']),r['nome']))]
+        if figura(sid) and len(cs)>3 and not getattr(sys.modules[__name__],'_fz_'+sid,False):
+            cs=cs[:3]+['  </ul>',figura(sid),'  <ul class="jutsus">']+cs[3:]; setattr(sys.modules[__name__],'_fz_'+sid,True)
+        s+=cs
         s.append('  </ul>')
     s.append('</section>'); secs.append('\n'.join(s))
 assert len(usados)==len(J),(len(usados),len(J))
-css=CSS
+CAPACSS = """<style>.fig img{max-height:200px}
+.capa.arte{background:#0b0b0c;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.arte::before{background:linear-gradient(90deg,#000a,#0000 70%);border-right:1px solid #fff2;z-index:3}
+.capa.arte img.fundo{position:absolute;inset:0;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.capa.arte .titulo{z-index:4}.capa.arte .titulo small{color:#d8d4cc}.capa.arte .titulo h1{color:#f4f1ea;text-shadow:0 2px 14px #000}
+.capa.arte .etiqueta{z-index:4;background:#0b0b0cdd;color:#f4f1ea;border-color:#f4f1ea;outline-color:#f4f1ea}
+.capa.arte .costura{z-index:4}.capa.arte .costura i{background:#cfc9bd;box-shadow:inset 0 1px 2px #000}
+.capa.arte .costura::before,.capa.arte .costura::after,.capa.arte .costura b{background:#cfc9bd88}
+.capa.arte .rodape-capa{z-index:4;color:#d8d4cc}.capa.arte .hanko{color:#f4f1ea;border-color:#f4f1ea}
+</style>"""
+css=CSS+CAPACSS
 head=head.replace('</head>',css+'\n</head>').replace('<div class="livro">',SPRITE+'\n<div class="livro">').replace('<title>Manual do Ninja · Ninja Era</title>','<title>Jutsus · Ninja Era</title>')
+CAPA='imagens/livro2/capa.webp' if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','imagens','livro2','capa.webp')) else 'imagens/capa.webp'
 capa=f'''
-<header class="capa" aria-label="Capa: Jutsus, Livro II de Ninja Era">
+<header class="capa{" arte" if "livro2/capa" in CAPA else ""}" aria-label="Capa: Jutsus, Livro II de Ninja Era">
   <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="titulo">
     <small>Ninja Era · Livro II</small>
     <h1>Jutsus</h1>
   </div>
   <div class="etiqueta" lang="ja" aria-hidden="true">術の巻</div>
-  <img src="imagens/capa.webp" width="640" height="951" alt="Um ninja faz um selo com as mãos">
+  <img class="fundo" src="{CAPA}" width="640" height="951" alt="Um ninja cospe uma torrente de fogo em pleno salto">
   <div class="rodape-capa"><span>{len(J)} jutsus</span><span class="hanko" lang="ja" aria-hidden="true">術</span></div>
 </header>
 
@@ -96,7 +124,7 @@ import os,re
 HERE=os.path.dirname(os.path.abspath(__file__))
 def md2html(md,sid,kanji,sub):
     L=md.split(chr(10));out=[];i=0;title=''
-    def inl(s): return html.escape(s)
+    def inl(s): return re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',html.escape(s))
     while i<len(L):
         l=L[i]
         if l.startswith('# '):
@@ -118,6 +146,7 @@ def md2html(md,sid,kanji,sub):
             out.append('  <ul class="lista">'+''.join(f'<li>{inl(x)}</li>' for x in its)+'</ul>')
         elif l.strip(): out.append(f'  <p>{inl(l.strip())}</p>')
         i+=1
+    if figura(sid): out.insert(1,figura(sid))
     return f'<section class="pagina" id="{sid}">'+chr(10)+chr(10).join(out)+chr(10)+'</section>'
 def lemd(n): return open(os.path.join(HERE,n),encoding='utf-8').read()
 cri=lemd('criacao-de-jutsus.md').split('## 10.')[0]

@@ -31,11 +31,13 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Prender | 2 | Alvo preso enquanto mantiver (1 de chakra por rodada; 2 se tiver 4+ PP) | Ninjutsu contra Reflexos; escapar: Atletismo + Força contra a Resistência |
 | Defesa (Reação) | 1 | Reduz 1d6 de dano por PP restante, de um ataque | automática |
 | Barreira ou cobertura | 0 | Aguenta 5 de dano por PP gasto; dá cobertura | automática |
-| Clone sólido | 3 | Um clone que age sozinho (usa as regras do Clone das Sombras se depender dele) | dura até desfazer |
+| Clone sólido | 3 | Um clone que age sozinho; segue direto as regras globais de clones (chakra dividido, experiência, limite de ataques, Forçar compartilhado) | dura até desfazer |
 | Clone frágil (água, terra, vento…) | 2 | Cai com qualquer dano; engana, flanqueia | dura enquanto mantiver |
 | Terreno | 2 | Muda uma faixa: lama, buraco, muro, névoa, brasas (terreno difícil ou cobertura) | automática |
 | Movimento | 2 | Uma faixa extra ou um Movimento especial (pisar na lava, mergulhar na terra) | Atletismo ou automática |
-| Suporte | 2 | +1 passo de dado numa ação, ou uma condição boa, em você ou aliado | enquanto mantiver |
+| Suporte, uso único | 1 | +1 passo de dado numa ação, em você ou aliado | uma ação |
+| Suporte, por rodada | 2 | +1 passo de dado em uma ação por rodada, por até 3 rodadas | 3 rodadas |
+| Suporte sustentado | 3 | +1 passo de dado numa ação por rodada, ou uma condição boa, em você ou aliado | enquanto mantiver |
 | Sentido | 2 | Percebe o que toca o elemento (vibração na terra, corrente na água, raio no ar) | Percepção contra Furtividade |
 | Utilidade | 1 | Um efeito pequeno e útil: acender, secar, iluminar, cortar corda, aquecer | automática |
 
@@ -47,7 +49,7 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 
 | Elemento | Traço grátis | Observação |
 |---|---|---|
-| Fogo | Em chamas: 1d4 no começo do turno do alvo, até gastar uma Ação para apagar | Vence Vento |
+| Fogo | Em chamas, como definido nas regras globais (1d4 por 1 rodada de graça; 3 rodadas custam +1 PP) | Vence Vento |
 | Água | Molhado: ataques de Raio contra o alvo têm vantagem; empurra uma faixa quando é onda | A água vem do ambiente ou do usuário (se vier só do usuário, +1 PP) |
 | Vento | Empurra uma faixa; derrubar (caído) custa 1 PP | Vence Raio |
 | Raio | Perfurante: ignora a redução de dano de armadura e escudo comuns | Vence Terra |
@@ -67,20 +69,24 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Área: o campo todo | +3 |
 | Vários alvos (até 3) | +1 |
 | Vários alvos (até 5) | +2 |
+| Área ou alvos que só pegam inimigos (poupa aliados) | +1 |
 | Condição leve que não é do elemento (lento, caído) | +1 |
 | Cego até o fim do próximo turno | +2 |
 | Atordoado até o fim do próximo turno | +2 |
-| Paralisado, perde a Ação ou atordoado por mais de uma rodada | +3 |
+| Paralisado, ou atordoado por mais de uma rodada (perder a Ação é Atordoado: um preço só) | +3 |
 | Condição até o fim da cena | +1 além da condição |
 | Persegue: ataca de novo no turno seguinte | +1 |
 | Ação bônus ou Reação em vez de Ação | +1 (Defesa já é Reação) |
 | Não dá para Esquivar (só Aparar) | +1 |
+| Não dá para Esquivar nem Aparar (o alvo só tem a resistência da ficha) | +3 |
 | Dano contínuo 1d6 por rodada enquanto mantiver | +1 |
 | Duração: a cena inteira | +1 |
 | Terreno afetado por faixa a mais | +1 |
 | Alcance | 0 em corpo a corpo e perto; longe +1 |
 
 ## 5. Limitações (devolvem PP, no máximo 2)
+
+Só devolve PP uma desvantagem independente e relevante. Uma condição que o próprio jutsu já exige para funcionar (um Núcleo de água que pede água, por exemplo) não conta.
 
 | Limitação | PP devolvidos |
 |---|---|
@@ -98,13 +104,14 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 - O novo jutsu ganha +2 de chakra no custo e a Complexidade cai 1 (mínimo 1).
 - Ele herda as regras do jutsu base. Com o Clone das Sombras: chakra dividido, experiência compartilhada, e cansaço e chakra voltam ao usuário quando o clone se desfaz.
 - Dá para depender de um só jutsu por vez.
+- O novo jutsu precisa usar de fato o funcionamento do jutsu base. O Mestre recusa dependência só para ganhar o desconto.
 
 ## 7. Complexidade e etapas
 
 Complexidade = valor do rank (tabela 1)
 +1 se tiver elemento · +1 por elemento a mais (Fusão) · −1 se depender de outro jutsu.
 
-Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 16, calculado antes dos descontos. Depois disso, cada colega que sabe um dos elementos, cada jutsu parecido estudado no interlúdio ou cada fonte de pesquisa na campanha reduz a dificuldade em 3, até o mínimo de 5.
+Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 12 no Grau 1, 15 no Grau 2 e 16 do Grau 3 em diante, calculado antes dos descontos. Tentativa acima desse teto exige pesquisa ou mentor antes. Depois disso, cada colega que sabe um dos elementos, cada jutsu parecido estudado no interlúdio ou cada fonte de pesquisa na campanha reduz a dificuldade em 3, até o mínimo de 5.
 
 | Etapa | Quando | Teste |
 |---|---|---|
@@ -115,7 +122,7 @@ Cada etapa é um teste contra a dificuldade 2 + 3 × Complexidade, no máximo 16
 | 5. Prova | sempre | a disciplina do jutsu, gastando o chakra do jutsu, num alvo de treino |
 
 - Ritmo: duas etapas por interlúdio. Grau 3 ou mais: três. O Mestre pode juntar etapas numa cena.
-- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre). Cada jutsu aceita no máximo 1 Faísca, e o custo de chakra nunca cai abaixo de 1.
+- Passou: segue. Passou por 5 ou mais: Faísca (-1 de chakra no jutsu, ou +1 PP livre). Cada jutsu aceita no máximo 1 Faísca, e o custo de chakra nunca cai abaixo de 1. Somando Faísca, domínio e linhagem, o jutsu nunca custa menos de 50% do custo original (arredondado para cima).
 - Falhou: perde o interlúdio e sofre o preço da etapa (Natureza: dano do elemento, 1d4 por rank; Forma: chakra gasto sem resultado; Prova: chakra gasto).
 - Falhou duas vezes seguidas na mesma etapa: a etapa não passa. O jogador recomeça no interlúdio seguinte e precisa mudar algo (uma Limitação que devolve PP, menos Complexidade ou ajuda de outro ninja). Falhar nunca conclui a etapa.
 - Tirou 1: culatra. O preço dobra e a etapa tem de ser refeita.

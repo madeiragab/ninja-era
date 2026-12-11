@@ -413,7 +413,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   </ul>
   <p>Ninguém morre de repente por forçar. A morte só chega se a vida acabar de tanto pagar, e isso a mesa vê vindo.</p>
   <h3>Consequências</h3>
-  <p><b>Exaustão:</b> sempre que força, o personagem fica exausto, com desvantagem nos testes de corpo por um dia para cada vez que forçou naquele dia (veja o capítulo dez).</p>
+  <p><b>Exaustão:</b> sempre que força, o personagem fica exausto, com desvantagem nos testes de corpo, no Controle de Chakra e ao carregar chakra, por um dia para cada vez que forçou naquele dia (veja o capítulo dez).</p>
   <p><b>Lesão no sistema de chakra:</b> acontece quando o personagem tira 1 no Vigor, ou quando força um excesso maior que o máximo do seu dado de Vigor. A gravidade é a vez em que ele forçou no dia, +1 se o excesso passou do máximo do Vigor.</p>
   <div class="tabela"><table>
     <tr><th>Gravidade</th><th>Lesão</th><th>Efeito</th><th>Duração e cura</th></tr>
@@ -438,7 +438,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <div><i lang="ja">行</i><b>1 ação</b><small>Atacar, usar um jutsu, carregar chakra, ajudar, usar um item</small></div>
     <div><i lang="ja">速</i><b>1 ação bônus</b><small>Só para o que diz “ação bônus”, como o Impulso</small></div>
     <div><i lang="ja">移</i><b>1 movimento</b><small>Mudar de distância</small></div>
-    <div><i lang="ja">応</i><b>1 reação</b><small>Por rodada: esquivar ou aparar, no turno de qualquer um</small></div>
+    <div><i lang="ja">応</i><b>1 reação</b><small>Volta no início do seu turno: esquivar ou aparar, no turno de qualquer um</small></div>
   </div>
   <h3>Distância</h3>
   <p>Três faixas. Um movimento muda uma faixa.</p>
@@ -465,7 +465,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <h3>Vida, queda e morte</h3>
   <p><b>Vida</b> no nível 1: 10 + o máximo do dado de Vigor. A cada nível depois: + metade do bônus de Vigor, arredondada para cima.</p>
   <ul>
-    <li><b>0 de vida:</b> o personagem cai inconsciente.</li>
+    <li><b>0 de vida:</b> o personagem cai inconsciente. Vale também para quem chegou a 0 forçando: o jutsu sai (menos no 1 do Vigor, que o impede) e a queda segue as regras abaixo. Dano que sobra além da vida é perdido, mas dano em quem já está caído conta como golpe em quem está caído.</li>
     <li><b>Sem socorro:</b> no fim de cada rodada, role o dado de Vigor. Tirou 1, marca um <b>Ferimento Grave</b>.</li>
     <li><b>Golpe em quem está caído:</b> 1 Ferimento Grave automático.</li>
     <li><b>3 Ferimentos Graves:</b> morte.</li>
@@ -526,7 +526,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <tr><td><b>4</b></td><td>13–16</td><td>+4</td><td>d12</td><td>Só o do jutsu</td><td>A</td></tr>
     <tr><td><b>5</b></td><td>17–20</td><td>+5</td><td>d12</td><td>Só o do jutsu</td><td>S</td></tr>
   </table></div>
-  <div class="nota"><b>Na carreira inteira</b> são 10 passos de atributo e 27 de disciplina e perícia. Dá para levar dois atributos ao d12 e um terceiro ao d10, e umas seis disciplinas e perícias ao d12, nunca tudo: no nível 20 o ninja ainda tem pontos fracos.</div>
+  <div class="nota"><b>Na carreira inteira</b> são 10 passos de atributo e 27 de disciplina e perícia. Dá para levar dois atributos ao d12 e um terceiro ao d8 (4 + 4 + 2 passos), e umas seis disciplinas e perícias ao d12, nunca tudo: no nível 20 o ninja ainda tem pontos fracos.</div>
   <h3>Jutsus acima do seu rank</h3>
   <p>O <b>rank de jutsu</b> da tabela é o natural do Grau. Dá para aprender acima dele: qualquer um tenta até o <b>rank A</b>; o <b>rank S</b>, só a partir do Grau 4. Cada rank acima do natural é <b>1 de distância</b>, e tudo pesa por distância.</p>
   <ul>
@@ -544,11 +544,12 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <div class="cab"><span class="hanko" lang="ja">十章</span><div><h2>O dia a dia do Genin</h2><p>Descanso, cura, armas e os jutsus da Academia</p></div></div>
   <h3>Descanso</h3>
   <ul>
-    <li><b>Entre lutas</b>, sem dormir: o chakra segue a regra do capítulo cinco. A vida não volta.</li>
-    <li><b>Descanso longo</b> (uma noite de sono, cerca de 8 horas): o chakra volta ao máximo do dado, a contagem de forçar zera e o personagem recupera <b>metade da vida máxima</b>.</li>
+    <li><b>Entre lutas</b>, com menos de uma hora de pausa: o chakra segue a regra do capítulo cinco, com <b>uma rolagem só por intervalo</b>. A vida não volta. Provocar uma luta de mentira para rolar de novo não vale.</li>
+    <li><b>Uma hora de repouso</b> de verdade (sentado, sem lutar nem correr): o chakra volta ao máximo do dado. Não devolve vida nem zera a contagem de forçar.</li>
+    <li><b>Descanso longo</b> (uma noite de sono, cerca de 8 horas): o chakra volta ao máximo do dado, a contagem de forçar zera e o personagem recupera <b>metade da vida máxima</b>. Só vale <b>um descanso longo por período de 24 horas</b>, contado a partir do último.</li>
   </ul>
   <h3>Exaustão</h3>
-  <p>Quem forçou fica exausto por <b>um dia para cada vez que forçou</b> naquele dia. Forçou três vezes, são três dias com desvantagem nos testes de corpo. Cada descanso longo conta um dia.</p>
+  <p>Quem forçou fica exausto por <b>um dia para cada vez que forçou</b> naquele dia. Forçou três vezes, são três dias com desvantagem nos testes de corpo, <b>nos testes de Controle de Chakra e ao carregar chakra</b>. Usar um jutsu que não pede teste não sofre a penalidade. Cada descanso longo conta um dia.</p>
   <h3>Ferimentos Graves</h3>
   <p>Cada Ferimento Grave some depois de <b>uma semana</b> de repouso, ou de um dia com os cuidados de um ninja médico. Enquanto houver algum, o personagem não recupera vida acima da metade.</p>
   <h3>Armas básicas</h3>
@@ -610,6 +611,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
 <section class="pagina" id="cap12">
   <div class="cab"><span class="hanko" lang="ja">十二</span><div><h2>Itens de recuperação e apoio</h2><p>Remédios, pílulas, selos e ferramentas</p></div></div>
   <p>Armas estão no livro <i>Arsenal e Equipamento</i>, e invocações no livro extra. Aqui estão os itens que curam, repõem chakra, tratam venenos e lesões e ajudam o time.</p>
+  <div class="nota"><b>Requisição e consumíveis.</b> Os itens são da vila: o que não foi usado volta ao fim da missão, e item da vila não se vende nem se empresta fora do time. Efeitos de pílulas diferentes não se acumulam: vale a de maior efeito (só uma pílula de chakra ativa por vez, e a segunda no mesmo dia dá 1 dia de exaustão).</div>
   <div class="nota"><b>Passar do teto.</b> Os itens que dizem "passa do teto" podem deixar o chakra acima do máximo do dado. O que passou some no fim da luta.</div>
   <figure class="fig"><img src="imagens/manual/itens.webp" width="900" height="600" alt="Frascos de pílulas, ataduras, um talismã de papel e ervas sobre uma mesa baixa"><figcaption>O estoque da vila: requisitado antes de cada missão.</figcaption></figure>
   <h3>Venenos</h3>
@@ -745,8 +747,8 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <tr><th>Chakra</th><td>média de Vigor e Espírito, para baixo</td></tr>
     <tr><th>Na luta</th><td>começa no máximo do dado; +Grau por turno; carregar = 2 dados; teto = máximo do dado</td></tr>
     <tr><th>Forçar</th><td>excesso sai da vida × vez no dia; −1 passo a partir da 2ª</td></tr>
-    <tr><th>Vida</th><td>10 + máximo do Vigor; + bônus de Vigor por nível</td></tr>
-    <tr><th>Turno</th><td>1 ação · 1 ação bônus · 1 movimento · 1 reação por rodada</td></tr>
+    <tr><th>Vida</th><td>10 + máximo do Vigor; + metade do bônus de Vigor por nível (arredondada para cima)</td></tr>
+    <tr><th>Turno</th><td>1 ação · 1 ação bônus · 1 movimento · 1 reação, que volta no início do seu turno</td></tr>
     <tr><th>Em cheio</th><td>passar a defesa por 5+ = +1 dado de dano</td></tr>
     <tr><th>Caído</th><td>Vigor 1 = Ferimento Grave; 3 = morte; Medicina 8 estabiliza</td></tr>
     <tr><th>Requisição</th><td>Genin 3 · Chunin 4 · Jounin 5 · ANBU 6 · Kage 8 itens por missão</td></tr>

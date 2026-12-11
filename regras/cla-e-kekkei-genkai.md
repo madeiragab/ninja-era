@@ -4,16 +4,16 @@ O jogador monta o clã, o kekkei genkai (KKG) e o kekkei tōta (KKT) combinando 
 
 ## 1. Ter um clã, ter uma linhagem ou ser independente
 
-Ter um clã não custa nada. Só a linhagem (KKG ou KKT) tem preço, pago com os passos de atributo da criação (1 passo de atributo vale 2 de disciplina ou perícia). Nenhum atributo passa de d8 na criação, e nenhum bônus de clã passa do teto de dado do Grau (d8 no Grau 1, d10 no Grau 3, d12 no Grau 5).
+Ter um clã não custa nada. Só a linhagem (KKG ou KKT) tem preço, pago com os passos de atributo da criação (1 passo de atributo vale 2 de disciplina ou perícia). Nenhum atributo passa de d8 na criação, e nenhum bônus de clã passa do teto de dado do Grau (d8 no Grau 1, d10 no Grau 2, d12 do Grau 3 em diante, como no Manual).
 
 | Escolha | Custo | O que o personagem recebe |
 |---|---|---|
-| Independente (sem clã) | 0 | +1 passo de atributo e +2 de disciplina ou perícia, além dos passos normais da criação, e nenhum Dever. Nos Graus 3 e 5 ganha +2 passos de disciplina ou perícia (no lugar das Técnicas de clã). Começa mais forte, sem nome de família |
+| Independente (sem clã) | 0 | +1 passo de atributo e +2 de disciplina ou perícia, além dos passos normais da criação, e nenhum Dever. Nos Graus 3 e 5 ganha uma Técnica de assinatura (um jutsu criado pelas regras, já aprendido, do rank natural do Grau, sem exigir clã nem Poder) e +1 passo de disciplina ou perícia, no lugar das Técnicas de clã. Começa mais forte, sem nome de família |
 | Clã sem linhagem | 0 | Especialidade, Tradição, Técnica de clã e Dever |
 | Clã com KKG Menor | 1 passo | O pacote do clã e 3 Pontos de Linhagem (PL) |
 | Clã com KKG Maior | 2 passos | O pacote do clã e 5 PL |
-| Clã com KKT | 3 passos | O pacote do clã, 6 PL e a natureza dos três elementos |
-| Dever pesado | −1 passo (uma vez, só para quem paga linhagem) | Devolve 1 passo; escolha um Dever da coluna "pesado" |
+| Clã com KKT | 3 passos | O pacote do clã e 8 PL: 3 pagam a natureza dos três elementos e 5 vão para Poderes ligados à fusão |
+| Dever pesado | −1 passo (uma vez, só para quem paga linhagem) | Devolve 1 passo; escolha um Dever da coluna "pesado". Se o Dever acabar (cumprido, quebrado ou perdido), o passo volta a ser cobrado: tire 1 passo de uma disciplina à escolha |
 
 O pacote do clã vale uns 2 passos de atributo (o elemento dominado, uma perícia a mais e uma técnica). Por isso o independente recebe o mesmo valor em passos soltos. O custo do clã com linhagem é só o da linhagem: nenhuma escolha custa mais de 3 passos.
 
@@ -28,8 +28,8 @@ Escolha uma linha de cada tabela.
 | Opção | O que dá |
 |---|---|
 | Elemento | Um dos 5 elementos ou Yin/Yang, já dominado, de graça |
-| Marcial | +1 passo em uma disciplina de combate (Taijutsu, Kenjutsu, Bukijutsu ou Ninjutsu), até o teto do Grau |
-| Mental | +1 passo em uma disciplina de mente (Genjutsu, Fūinjutsu, Ninjutsu médico, Marionete), até o teto do Grau |
+| Marcial | +1 passo em uma das cinco disciplinas de combate (Ninjutsu, Genjutsu, Taijutsu, Kenjutsu ou Bukijutsu), até o teto do Grau |
+| Mental | +1 passo em Genjutsu ou em uma especialização de Ninjutsu (Fūinjutsu, Ninjutsu médico ou Marionete), que exige Ninjutsu no mesmo passo ou acima, até o teto do Grau |
 
 **Tradição**
 
@@ -37,7 +37,7 @@ Escolha uma linha de cada tabela.
 |---|---|
 | Ofício | +1 passo em uma perícia, até o teto do Grau |
 | Aliados | Um aliado do clã por cena, que ajuda numa tarefa (vantagem no teste) |
-| Contatos | Vantagem em testes de Presença com ninjas e civis da vila do clã |
+| Contatos | Vantagem em testes de Influência com ninjas e civis da vila do clã |
 | Recursos | Uma ferramenta ou arma do clã de rank D, sem custo de patente |
 
 **Dever**
@@ -86,8 +86,8 @@ Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resist
 |---|---|
 | Vantagem em um tipo de teste fora de combate (Percepção, Rastrear, escalar, falar…) | 1 |
 | +1 passo em uma perícia ou disciplina (até o teto do Grau) | 1 |
-| +2 em uma Defesa (valor fixo) | 2 |
-| +1 passo no dado de Chakra | 2 |
+| +2 em uma Defesa (valor fixo; cada Defesa recebe esse bônus uma vez; bônus permanentes de Poderes somam no máximo +3 em qualquer Defesa) | 2 |
+| +1 passo no dado de Chakra (respeita o teto do Grau; no teto, o Poder não pode ser comprado) | 2 |
 | +1 Reação por rodada (uma vez só; não vale para reagir duas vezes ao mesmo ataque) | 2 |
 | Esquiva com vantagem uma vez por rodada | 2 |
 | +1 passo em um atributo (até o teto do Grau) | 3 |
@@ -100,7 +100,7 @@ Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resist
 | Resistência 2 a todo dano (a partir do Grau 3) | 3 |
 | Imunidade a uma condição leve ou moderada (cego, lento, caído, veneno) | 2 |
 | Imunidade a uma condição forte (preso, atordoado, paralisado), só a partir do Grau 5 | 4 |
-| Cura 1d4 por rodada (custa 1 de chakra) | 1 |
+| Cura 1d4 por rodada (custa 1 de chakra; só o próprio usuário) | 1 |
 | Cura 1d6 por rodada, a partir do Grau 3 | 2 |
 | Cura 2d6 por rodada, a partir do Grau 5 | 3 |
 | Corpo de material (osso, pedra, cristal): golpes desarmados +1d4 de dano e Resistência 2 | 2 |
@@ -118,13 +118,13 @@ Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resist
 
 ### E. Técnica embutida (o Poder faz o que um jutsu faria)
 
-Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. O efeito se usa como Ação (ver G). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6.
+Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. O efeito se usa como Ação (ver G). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6, 5 PP custa 8. Um Poder de outras tabelas usado como Ação custa 1 de chakra por PL do Poder (mínimo 1).
 
 ### F. Poderes especiais
 
 | Efeito | PL |
 |---|---|
-| Cópia (não dá os requisitos do jutsu: o copista ainda precisa do elemento dominado, do Controle e do equipamento): depois de ver um jutsu, teste de Intelecto contra 8 + 3 por rank acima de D e guarda o jutsu (até o bônus de Intelecto guardados). Preço por rank máximo copiável (C = 2, B = 3), limitado ao rank natural do Grau | 2 a 3 |
+| Cópia (não dá os requisitos do jutsu: o copista ainda precisa do elemento dominado, do Controle e do equipamento): depois de ver um jutsu, teste de Intelecto + a disciplina do jutsu contra 8 + 3 por rank acima de D (vantagem se viu o jutsu duas vezes na mesma luta) e guarda o jutsu (até o bônus de Intelecto guardados). Preço por rank máximo copiável (D = 1, C = 2, B = 3), limitado ao rank natural do Grau | 1 a 3 |
 | Ilusão ocular: genjutsu pelo olhar, como Ação, sem selos; o alvo precisa olhá-lo | 2 |
 | Natureza combinada: domina os dois elementos que formam a natureza e os usa separados ou fundidos em jutsus criados | 3 |
 | Moldar matéria (terra, água, osso, cristal…): em uma faixa 1, em duas faixas 2, uma construção 3 | 1 a 3 |
@@ -142,6 +142,8 @@ Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale
 
 ### H. Alcance e alvos
 
+Só vale para a técnica embutida (E) e os poderes especiais (F) de Ilusão, Moldar, Clone e Absorver. Sentidos, bônus de números, Corpo, Movimento e Cópia são **só do usuário** e não aceitam Alcance nem mais alvos. Dar cura, atributos, resistência ou poderes a aliados só é possível por técnica embutida (E).
+
 | Opção | PL |
 |---|---|
 | Só o usuário, toque ou perto | 0 |
@@ -154,9 +156,9 @@ Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale
 |---|---|
 | Só em certas condições (de dia, de noite, perto de água, perto de uma fonte, contra um tipo de alvo) | 1 |
 | O Poder deixa um sinal (brilho, cheiro, marca) que qualquer um nota | 1 |
-| Cada rodada ativo custa 1 de vida | 2 |
+| Cada rodada ativo custa 1 de vida (não vale em Poder de cura) | 2 |
 | Depois de usar, o usuário fica sem Reação até o próximo turno | 1 |
-| Cada cena com mais de 2 rodadas de uso, perde 1 passo em Percepção até descansar | 2 |
+| Cada cena com mais de 2 rodadas de uso, Percepção cai 1 (valor fixo, uma vez por cena, não acumula) até uma hora de repouso | 2 |
 
 *Não valem como Limitação:* precisar ver para usar um Poder visual, ouvir para um auditivo, ter chakra para gastar chakra, ou o sinal de algo que já é visível. Limitações da mesma natureza não se somam.
 
@@ -166,12 +168,12 @@ O KKG evolui uma vez, só por um evento da campanha (perda, trauma, treino extre
 
 ## 4. Por último: o kekkei tōta (custo: +3 passos)
 
-O KKT é a fusão de três elementos numa natureza só (como Poeira: Fogo, Vento e Terra). Custa 3 passos (além do clã, que é gratuito) e dá 6 PL e a natureza dos três elementos, que já conta como o Poder "Natureza combinada" (3 PL).
+O KKT é a fusão de três elementos numa natureza só (como Poeira: Fogo, Vento e Terra). Custa 3 passos (além do clã, que é gratuito) e dá 8 PL: 3 pagam a natureza dos três elementos (o Poder "Natureza combinada") e os outros 5 só valem para Poderes ligados à fusão (jutsus e efeitos que usam os três elementos).
 
-- Os 6 PL e as Limitações funcionam como no KKG, com as mesmas tabelas A a H.
+- Os PL e as Limitações funcionam como no KKG, com as mesmas tabelas A a H.
 - O elemento da especialidade do clã é um dos três.
 - Só dois jutsus de KKT podem ser criados por Grau.
-- É raro: um personagem de jogador só escolhe KKT com o aval do Mestre. Os 6 PL são além da Natureza combinada, que vem de graça.
+- É raro: um personagem de jogador só escolhe KKT com o aval do Mestre.
 
 ## 5. Jutsus que exigem um Poder
 
@@ -181,7 +183,7 @@ Qualquer jutsu criado que exija um Poder do usuário tem a Complexidade reduzida
 
 | Linhagem | Poderes (PL) | Limitação | Total |
 |---|---|---|---|
-| Sharingan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Esquiva com vantagem uma vez por rodada (B, 2) + Cópia até rank C (F, 2) = 5 | nenhuma | 5 de 5; Cópia de rank B quando subir de Grau |
+| Sharingan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Esquiva com vantagem uma vez por rodada (B, 2) + Cópia até rank D (F, 1) = 4 | nenhuma | 4 de 5; sobra 1 para a Cópia de rank C no Grau 2, e rank B depois |
 | Byakugan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Enxergar em volta (A, 1) + Ver através de matéria fina (A, 2) = 4 | nenhuma | 4 de 5; sobra 1 para o próximo Grau |
 | Gelo (KKG Menor, 3 PL) | Natureza combinada de Água e Terra (F, 3) | Só com água por perto (devolve 1) | 3 de 3 + 1; sobra 1 |
 | Inventado: Olhos de Cinzas (KKG Maior, 5 PL) | Ilusão ocular (F, 2) + Sentir mentiras (A, 2) + Vantagem em Percepção (B, 1) = 5 | Cada rodada ativo custa 1 de vida (devolve 2) | 5 de 5 + 2 |
