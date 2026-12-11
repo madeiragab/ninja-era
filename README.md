@@ -11,7 +11,7 @@ RPG de mesa de fã no mundo ninja, com dados em passos (d4 a d12), chakra que so
 | I | Manual do Ninja: regras básicas, chakra, combate, elementos, patentes, itens e comida | v0.1 |
 | II | Jutsus e Kekkei Genkai: 1.375 jutsus, manobras, regras globais, clãs e criação de jutsus | v0.1 |
 | III | Arsenal e Equipamento: inventário, armas e armaduras por tabelas, melhorias, criação, selos, marionetes, ryō e relíquias lendárias | v0.1 |
-| IV | Inimigos | planejado |
+| IV | Inimigos, Aliados e Desafios: NPCs, encontros, hordas, chefes multifásicos, aliados para campanhas solo, perigos e construtor de minigames | v0.1 |
 | V | Mestre | planejado |
 | Extra | Bijuus, invocações e modo sábio | planejado |
 

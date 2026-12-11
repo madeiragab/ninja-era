@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="Livro IV v0.1, publicado junto com os Livros I e II do mesmo commit (base 21e91ac)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inimigos, Aliados e Desafios · Ninja Era</title>
+<meta name="description" content="Ninja Era, Livro IV: Inimigos, Aliados e Desafios. Criação de NPCs, encontros e hordas, chefes multifásicos, aliados permanentes para campanhas solo, perigos e um construtor de minigames.">
+<style>
+:root{
+  --tinta:#1b1714; --tinta2:#4a4038; --papel:#efe2c4; --papel2:#e4d2ab;
+  --selo:#a8231c; --borda:#8a7350; --fio:#2b2420;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mincho:"Yu Mincho","Hiragino Mincho ProN","MS Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#2a231d;color:var(--tinta);font:17px/1.65 var(--serif)}
+a{color:var(--selo)}
+.livro{width:210mm;margin:0 auto;padding:24px 0 80px}
+
+/* ---------- capa: livro costurado ---------- */
+.capa{position:relative;width:210mm;height:297mm;margin:0 auto 26px;
+  background:#d9c49a url(imagens/papel.webp) center/cover;
+  box-shadow:0 18px 40px #0009, inset 0 0 70px #6b4f2a66;border-radius:3px 8px 8px 3px;overflow:hidden}
+.capa::before{content:"";position:absolute;inset:0 auto 0 0;width:9%;
+  background:linear-gradient(90deg,#0000002e,#0000 70%);border-right:1px solid #6b4f2a55}
+.costura{position:absolute;left:4.2%;top:0;bottom:0;width:2px}
+.costura i{position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:#3a2d22;box-shadow:inset 0 1px 2px #000}
+.costura i:nth-child(1){top:7%}.costura i:nth-child(2){top:33%}.costura i:nth-child(3){top:64%}.costura i:nth-child(4){top:90%}
+.costura::before,.costura::after{content:"";position:absolute;left:0;width:2px;background:var(--fio)}
+.costura::before{top:7%;height:26%}.costura::after{top:64%;height:26%}
+.costura b{position:absolute;left:0;top:33%;height:31%;width:2px;background:var(--fio)}
+.etiqueta{position:absolute;top:5%;right:7%;writing-mode:vertical-rl;background:#f7efdc;
+  border:2px solid var(--tinta);outline:1px solid var(--tinta);outline-offset:3px;
+  padding:16px 9px;font:700 34px/1 var(--mincho);letter-spacing:.2em}
+.capa img{position:absolute;left:18%;bottom:8%;width:58%;height:auto}
+.titulo{position:absolute;left:14%;top:6%;right:24%}
+.titulo small{display:block;font:600 13px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--tinta2)}
+.titulo h1{margin:.25em 0 0;font:700 58px/1 var(--serif);letter-spacing:.02em}
+.rodape-capa{position:absolute;left:14%;right:7%;bottom:4%;display:flex;justify-content:space-between;align-items:end;
+  font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+.hanko{display:inline-grid;place-items:center;width:46px;height:46px;border:3px solid var(--selo);border-radius:4px;
+  color:var(--selo);font:700 22px/1 var(--mincho);transform:rotate(-4deg)}
+
+/* ---------- páginas ---------- */
+.pagina{position:relative;background:var(--papel) url(imagens/papel.webp) center/100% auto repeat-y;
+  width:210mm;height:297mm;padding:18mm 16mm 10mm 22mm;margin:0 auto 26px;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 10px 30px #0008, inset 0 0 50px #7a5a2c40;border-radius:2px}
+.pagina::before{content:"";position:absolute;top:0;bottom:0;left:11mm;border-left:2px solid var(--selo);opacity:.55}
+.cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.cab .hanko{flex:none;width:58px;height:58px;font-size:20px;writing-mode:vertical-rl;letter-spacing:-.05em}
+h2{margin:0;font:700 34px/1.15 var(--serif)}
+.corpo{flex:1;min-height:0;overflow:hidden}
+.pagina.estoura{height:auto;min-height:297mm;overflow:visible}.pagina.estoura .corpo{overflow:visible}
+.corpo>:first-child{margin-top:0}
+.folio{flex:none;padding-top:4mm;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--tinta2)}
+.cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
+h3{margin:1.5em 0 .45em;font:700 21px/1.25 var(--serif);padding-bottom:.2em;
+  background:linear-gradient(90deg,var(--selo),#a8231c55 40%,#0000 85%) left bottom/100% 2px no-repeat}
+h3::before{content:"◆ ";color:var(--selo);font-size:.7em;vertical-align:.12em}
+p{margin:.55em 0}
+ul,ol{padding-left:1.3em;margin:.5em 0}
+li{margin:.25em 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:.9em 0;font-size:15px;background:#fbf4e3aa;
+  border:1.5px solid var(--tinta);border-radius:6px;overflow:hidden;box-shadow:3px 3px 0 #8a735055}
+th,td{padding:6px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #8a735055}
+td+td,th+th,th+td{border-left:1px solid #8a735040}
+tr:last-child>*{border-bottom:0}
+th{background:#2b231d;color:#f2e6cb;font-weight:600;border-bottom:2px solid var(--selo)}
+tr:nth-child(even)>td{background:#e9d6ad55}
+td[rowspan]{background:#e4d2ab99!important;font-weight:600}
+.tabela{overflow:visible}
+.nota{position:relative;margin:1.1em 0;padding:12px 16px 12px 54px;border:1.5px solid var(--tinta);border-radius:6px;
+  background:#fbf4e3cc;box-shadow:3px 3px 0 #a8231c44}
+.nota::before{content:"注";position:absolute;left:10px;top:10px;width:32px;height:32px;display:grid;place-items:center;
+  background:var(--selo);color:#fff;border-radius:50%;font:700 17px/1 var(--mincho)}
+.nota b:first-child{color:var(--selo)}
+.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.9em auto;padding:10px 18px;width:fit-content;max-width:100%;
+  background:var(--tinta);color:#f2e6cb;border-radius:4px;box-shadow:inset 0 0 0 2px var(--tinta),inset 0 0 0 3px #c9a55a}
+/* ---------- abertura de capítulo ---------- */
+.cab{position:relative}
+.corpo>.cab:not(:first-child){margin-top:30px;padding-top:24px;border-top:3px double var(--borda)}
+.cab+p::first-letter{float:left;font:700 3.1em/.8 var(--serif);color:var(--selo);margin:.08em .1em 0 0}
+/* ---------- figuras e diagramas ---------- */
+.fig,.diag{margin:1em 0}
+.fig img{display:block;width:100%;height:auto;max-height:290px;object-fit:contain;mix-blend-mode:multiply}
+.diag svg{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;color:var(--tinta2)}
+.regua{display:flex;gap:4px;margin:.9em 0;align-items:flex-end}
+.regua span{flex:1;text-align:center;font-size:13px;color:var(--tinta2);padding-top:6px;border-radius:4px 4px 0 0;
+  background:linear-gradient(#a8231c,#a8231c) bottom/100% calc(var(--n)*9px) no-repeat;padding-bottom:calc(var(--n)*9px + 6px)}
+.regua b{display:block;font-size:24px;color:var(--tinta)}
+.escudos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1em 0}
+.escudos div,.trio div{text-align:center;padding:12px 8px 30px;background:#fbf4e3cc;border:1.5px solid var(--tinta);
+  clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);line-height:1.3}
+.escudos i,.trio i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--selo);
+  color:#fff;font:700 21px/1 var(--mincho);font-style:normal}
+.escudos b,.trio b{display:block;font-size:17px}
+.escudos span{display:block;font-size:13px;color:var(--selo);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:2px 0 4px}
+.escudos small,.trio small{display:block;font-size:13px;color:var(--tinta2)}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin:1em 0}
+.trio div{clip-path:none;border-radius:8px;padding:12px 10px;box-shadow:3px 3px 0 #8a735055}
+.faixas{display:flex;margin:.8em 0;font-weight:700;text-align:center;font-size:15px}
+.faixas span{flex:1;padding:9px 4px;color:#fff;background:var(--selo);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.faixas span:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.faixas span:nth-child(2){opacity:.75}.faixas span:nth-child(3){opacity:.5;color:var(--tinta)}
+.ciclo{position:relative;width:300px;aspect-ratio:1;margin:.6em auto}
+.ciclo svg{position:absolute;inset:0;width:100%;height:100%}
+.el{position:absolute;width:26%;aspect-ratio:1;margin:-13% 0 0 -13%;border-radius:50%;display:grid;place-items:center;text-align:center;
+  color:#fff;font-size:13px;font-weight:700;box-shadow:0 3px 0 #0004,inset 0 0 0 3px #fff3}
+.el i{display:block;font:700 26px/1 var(--mincho);font-style:normal;margin-bottom:2px}
+.chances{margin:1em 0}
+.chances div{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;font-size:15px}
+.chances span{display:block;height:24px;line-height:24px;padding-left:8px;color:#fff;font-weight:700;font-size:13px;border-radius:3px;
+  background:linear-gradient(var(--c),var(--c)) left/var(--p) 100% no-repeat,#8a735033}
+.chances small{color:var(--tinta2);font-size:13px}
+/* ---------- vinheta de fim de capítulo ---------- */
+.fim{display:grid;place-items:center;align-content:center;min-height:0;overflow:hidden}
+.fim svg{width:min(62%,var(--t));height:auto;max-height:100%}
+.sumario ol{list-style:none;padding:0;columns:2;column-gap:28px}
+.sumario li{break-inside:avoid;margin:.35em 0}
+.sumario a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--borda)}
+.sumario span{color:var(--selo);font-family:var(--mincho);margin-right:.4em}
+.aviso{font-size:14px;color:var(--tinta2)}
+.topo{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:var(--selo);color:#fff;text-decoration:none;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+.imprimir{position:fixed;right:14px;bottom:68px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--tinta);color:#f2e6cb;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}.livro{zoom:1!important;width:auto;padding:0}.topo,.imprimir{display:none}
+  .capa,.pagina{box-shadow:none;border-radius:0;break-after:page;margin:0}
+  .pagina:last-child{break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+<style>
+.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa.carmim{background:#6e1d1a;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
+.capa.carmim::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
+.capa.carmim::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
+.capa.carmim .costura{z-index:4}.capa.carmim .costura i{background:#cfc9bd;box-shadow:inset 0 1px 2px #000}
+.capa.carmim .costura::before,.capa.carmim .costura::after,.capa.carmim .costura b{background:#cfc9bd88}
+.capa.carmim .titulo small{color:#d8d4cc}.capa.carmim .titulo h1{color:#efe2c4;text-shadow:0 2px 10px #000a}
+.capa.carmim .rodape-capa{color:#d8d4cc}.capa.carmim .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.capa.carmim .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
+.capa.carmim .etiqueta{background:#efe2c4;color:#1b1714}
+.capa.contra4{background:#3a1614;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contra4 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra4 .hanko{color:#efe2c4;border-color:#c9a55a}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-acao" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.8l6.2 6.2L8 14.2 1.8 8z"/></symbol><symbol id="i-bonus" viewBox="0 0 16 16"><path fill="currentColor" d="M9.4 1L3 9.2h4.2L6.4 15l6.6-8.4H8.8z"/></symbol><symbol id="i-reacao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h6.8a3.2 3.2 0 0 1 0 6.4H6"/><path d="M6 3L3.5 5.5 6 8"/></g></symbol><symbol id="i-chakra" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2C8 1.2 3 6.8 3 10a5 5 0 0 0 10 0C13 6.8 8 1.2 8 1.2z"/><path fill="#fff" opacity=".45" d="M6 10.2a2 2 0 0 0 2 2" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/></symbol><symbol id="i-r1" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect x="6.3" y="6" width="3.4" height="8" rx=".8" fill="currentColor" opacity=".22"/><rect x="11.1" y="2.5" width="3.4" height="11.5" rx=".8" fill="currentColor" opacity=".22"/></symbol><symbol id="i-r2" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect fill="currentColor" x="6.3" y="6" width="3.4" height="8" rx=".8"/><rect x="11.1" y="2.5" width="3.4" height="11.5" rx=".8" fill="currentColor" opacity=".22"/></symbol><symbol id="i-r3" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect fill="currentColor" x="6.3" y="6" width="3.4" height="8" rx=".8"/><rect fill="currentColor" x="11.1" y="2.5" width="3.4" height="11.5" rx=".8"/></symbol><symbol id="i-pessoal" viewBox="0 0 16 16"><circle fill="currentColor" cx="8" cy="4.6" r="2.7"/><path fill="currentColor" d="M2.6 14.6c0-3.2 2.4-5.4 5.4-5.4s5.4 2.2 5.4 5.4z"/></symbol><symbol id="i-area" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.2" stroke-dasharray="2.2 1.8"/></g><circle fill="currentColor" cx="8" cy="8" r="2.6"/></symbol><symbol id="i-reflexos" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13.5C6 13.5 11 10 13.5 2.5"/><path d="M2 9.5c3 0 6-2 8-6"/><path d="M2 5.5c1.6 0 3.2-.8 4.4-2.6"/></g></symbol><symbol id="i-fortitude" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2l5.8 2.1v4.3c0 3.6-2.5 6.2-5.8 7.2-3.3-1-5.8-3.6-5.8-7.2V3.3z"/></symbol><symbol id="i-vontade" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.2a1.3 1.3 0 1 1 1.3-1.3 2.6 2.6 0 0 1-2.6 2.6A3.9 3.9 0 0 1 2.8 5.6 5.2 5.2 0 0 1 8 .9"/><path d="M9.3 6.9a3.9 3.9 0 0 1 3.9 3.9A5.2 5.2 0 0 1 8 15.1"/></g></symbol><symbol id="i-percepcao" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M1.2 8S3.8 3.2 8 3.2 14.8 8 14.8 8 12.2 12.8 8 12.8 1.2 8 1.2 8z"/><circle fill="currentColor" cx="8" cy="8" r="2.4"/></symbol><symbol id="i-dano" viewBox="0 0 16 16"><rect fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" x="2" y="2" width="12" height="12" rx="2.6"/><g fill="currentColor"><circle cx="5.3" cy="5.3" r="1.1"/><circle cx="8" cy="8" r="1.1"/><circle cx="10.7" cy="10.7" r="1.1"/></g></symbol><symbol id="i-coop" viewBox="0 0 16 16"><g fill="currentColor"><circle cx="5.2" cy="4.8" r="2.2"/><circle cx="11" cy="4.8" r="2.2"/><path d="M1 13.6c0-2.6 1.8-4.4 4.2-4.4s4.2 1.8 4.2 4.4z"/><path d="M10.2 9.3c2.6-.4 4.8 1.4 4.8 4.3h-4.1c0-1.6-.3-3-.7-4.3z"/></g></symbol><symbol id="i-c-ataque" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13.5l8-8"/><path d="M10.5 5.5l1-3 2 2-3 1"/><path d="M13.5 13.5l-8-8"/><path d="M5.5 5.5l-1-3-2 2 3 1"/></g></symbol><symbol id="i-c-prender" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="5.5" width="7" height="5" rx="2.5"/><rect x="7.5" y="5.5" width="7" height="5" rx="2.5"/></g></symbol><symbol id="i-c-defesa" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8 1.5l5.5 2v4c0 3.4-2.4 5.8-5.5 6.8-3.1-1-5.5-3.4-5.5-6.8v-4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5.5 8l1.8 1.8L10.8 6"/></symbol><symbol id="i-c-ilusao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.2a1.3 1.3 0 1 1 1.3-1.3 2.6 2.6 0 0 1-2.6 2.6A3.9 3.9 0 0 1 2.8 5.6 5.2 5.2 0 0 1 8 .9"/><path d="M9.3 6.9a3.9 3.9 0 0 1 3.9 3.9A5.2 5.2 0 0 1 8 15.1"/></g></symbol><symbol id="i-c-clone" viewBox="0 0 16 16"><circle fill="currentColor" cx="5.5" cy="5" r="2.3"/><path fill="currentColor" d="M1.4 14c0-2.8 1.8-4.8 4.1-4.8s4.1 2 4.1 4.8z"/><circle cx="11" cy="5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8.6 9.6c.6-.3 1.5-.4 2.4-.4 2.3 0 4 2 4 4.8h-4"/></symbol><symbol id="i-c-movimento" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h7"/><path d="M2 8h11"/><path d="M5 12.5h8"/><path d="M11 5.5L13.5 8 11 10.5"/></g></symbol><symbol id="i-c-suporte" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V3"/><path d="M4 7l4-4 4 4"/><path d="M3 14h10"/></g></symbol><symbol id="i-c-cura" viewBox="0 0 16 16"><path fill="currentColor" d="M6.2 1.5h3.6v4.7h4.7v3.6H9.8v4.7H6.2V9.8H1.5V6.2h4.7z"/></symbol><symbol id="i-c-selamento" viewBox="0 0 16 16"><rect fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" x="2" y="2" width="12" height="12" rx="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6M8 5v6M5 11h6"/></g></symbol><symbol id="i-c-invocacao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5a3 3 0 0 1 1.2-5.8 4 4 0 0 1 7.6 0 3 3 0 0 1 1.2 5.8z"/><path d="M5 14.5h6"/></g></symbol><symbol id="i-c-sensor" viewBox="0 0 16 16"><circle fill="currentColor" cx="8" cy="8" r="1.6"/><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a4.5 4.5 0 0 0 0 6.4M11.2 4.8a4.5 4.5 0 0 1 0 6.4"/><path d="M2.6 2.6a7.6 7.6 0 0 0 0 10.8M13.4 2.6a7.6 7.6 0 0 1 0 10.8"/></g></symbol><symbol id="i-c-utilidade" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2.2a3.4 3.4 0 0 0-4 4.4L2 11.1 4.9 14l4.5-4.5a3.4 3.4 0 0 0 4.4-4L11.6 7.7 8.3 4.4z"/></g></symbol><symbol id="i-alvo" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.6"/><path d="M8 .8v3.4M8 11.8v3.4M.8 8h3.4M11.8 8h3.4"/></g><circle fill="currentColor" cx="8" cy="8" r="1.6"/></symbol><symbol id="i-duracao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.8h8M4 14.2h8"/><path d="M4.8 1.8c0 3.4 3.2 4.2 3.2 6.2s-3.2 2.8-3.2 6.2M11.2 1.8c0 3.4-3.2 4.2-3.2 6.2s3.2 2.8 3.2 6.2"/></g><path fill="currentColor" d="M6.2 13.4c.4-1.6 1.8-2.2 1.8-2.2s1.4.6 1.8 2.2z"/></symbol></svg>
+<div class="livro">
+<header class="capa carmim" aria-label="Capa: Inimigos, Aliados e Desafios, Livro IV de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo"><small>Ninja Era · Livro IV</small><h1>Inimigos, Aliados<br>e Desafios</h1></div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">敵と友の書</div>
+  <div class="grande" aria-hidden="true">敵</div>
+  <div class="rodape-capa"><span>NPCs · chefes · aliados · minigames</span><span class="hanko" lang="ja" aria-hidden="true">敵</span></div>
+</header>
+
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Criar adversários, aliados e desafios</p></div></div>
+  <ol>
+    <li><a href="#npcs"><span>敵</span>Criação universal de NPCs</a></li>
+    <li><a href="#tracos"><span>質</span>Traços, tamanho e linhagens</a></li>
+    <li><a href="#encontros"><span>戦</span>Encontros, hordas e unidades</a></li>
+    <li><a href="#chefes"><span>將</span>Chefes multifásicos e múltiplos chefes</a></li>
+    <li><a href="#aliados"><span>友</span>Aliados permanentes</a></li>
+    <li><a href="#equipe"><span>絆</span>Equipe, relações e rivais</a></li>
+    <li><a href="#perigos"><span>罠</span>Perigos ambientais e armadilhas</a></li>
+    <li><a href="#minigames"><span>遊</span>Construtor de minigames</a></li>
+    <li><a href="#bestiario"><span>録</span>Recompensas, fichas e bestiário</a></li>
+  </ol>
+</section>
+<section class="pagina" id="npcs">
+  <div class="cab"><span class="hanko" lang="ja">敵</span><div><h2>Criação universal de NPCs</h2><p>Tipos, categorias, atributos e vida</p></div></div>
+  <p>O Livro IV é a ferramenta de criação do mestre: inimigos, aliados, encontros, chefes e desafios, sem precisar inventar regra do zero. Aliados e inimigos usam a <b>mesma estrutura</b>: um inimigo pode virar aliado, um aliado pode virar rival e um figurante pode ganhar importância. Todos os números novos deste livro são <b>parâmetros de projeto</b> e não substituem nada dos Livros I, II e III.</p>
+  <h3>As seis classificações</h3>
+  <div class="tabela"><table><tr><th>Classificação</th><th>Determina</th></tr><tr><td>Tipo</td><td>A natureza do personagem ou criatura</td></tr><tr><td>Nível</td><td>O desenvolvimento individual (1 a 20)</td></tr><tr><td>Grau</td><td>O patamar de poder (os 5 Graus do Manual)</td></tr><tr><td>Categoria</td><td>Complexidade e importância mecânica</td></tr><tr><td>Função</td><td>A especialidade durante os encontros</td></tr><tr><td>Tamanho</td><td>A interação física com o ambiente</td></tr></table></div>
+  <p>Tamanho, espécie e patente <b>não</b> dão poder: uma criatura gigantesca pode ser de Grau 2, e um humano de aparência frágil pode ter capacidades de Grau 5.</p>
+  <h3>Tipos</h3>
+  <div class="tabela"><table><tr><th>Tipo</th><th>O que costuma ter</th></tr><tr><td>Civil</td><td>Perícias profissionais, conhecimento e influência</td></tr><tr><td>Shinobi</td><td>Jutsus, chakra, equipamento e linhagens</td></tr><tr><td>Samurai</td><td>Kenjutsu, estilos marciais e equipamento</td></tr><tr><td>Animal comum</td><td>Instintos, sentidos e capacidades naturais</td></tr><tr><td>Animal ninja</td><td>Inteligência, treino e possível uso de chakra</td></tr><tr><td>Besta</td><td>Características corporais extraordinárias</td></tr><tr><td>Invocação</td><td>Capacidades próprias e vínculo contratual</td></tr><tr><td>Marionete</td><td>Estrutura artificial e módulos (Livro III)</td></tr><tr><td>Construto</td><td>Corpo artificial e regras próprias</td></tr><tr><td>Reanimado</td><td>Características da técnica de reanimação</td></tr><tr><td>Entidade espiritual</td><td>Capacidades sobrenaturais e resistências próprias</td></tr><tr><td>Entidade de chakra</td><td>Corpo formado em grande parte por chakra</td></tr><tr><td>Mutante</td><td>Alterações corporais e experimentos</td></tr><tr><td>Jinchūriki</td><td>Capacidades ligadas à besta que carrega</td></tr><tr><td>Híbrido</td><td>Mistura de características de vários tipos</td></tr><tr><td>Entidade lendária</td><td>Capacidades extraordinárias e únicas</td></tr></table></div>
+  <p>O tipo <b>não</b> concede imunidade nem bônus sozinho: cada característica aparece escrita na ficha. Um construto pode ser imune a veneno e não a Genjutsu, selamento ou manipulação de chakra.</p>
+  <h3>Categorias e Pontos de Ameaça</h3>
+  <p><b>PA (Pontos de Ameaça)</b> medem a dificuldade de um encontro. A tabela dá o valor inicial de cada categoria; o título de Chefe não vale por si: as capacidades precisam justificá-lo.</p>
+  <div class="tabela"><table><tr><th>Categoria</th><th>PA iniciais</th><th>Complexidade</th><th>Vida</th><th>PT iniciais</th></tr><tr><td>Figurante</td><td>0,25</td><td>muito baixa</td><td>25% da normal</td><td>0</td></tr><tr><td>Soldado</td><td>0,5</td><td>baixa</td><td>50%</td><td>1</td></tr><tr><td>Comum</td><td>1</td><td>normal</td><td>100%</td><td>2</td></tr><tr><td>Veterano</td><td>1,5</td><td>normal</td><td>125%</td><td>3</td></tr><tr><td>Elite</td><td>2</td><td>elevada</td><td>150%</td><td>4</td></tr><tr><td>Minichefe</td><td>3</td><td>elevada</td><td>175%</td><td>5</td></tr><tr><td>Chefe</td><td>4</td><td>especial</td><td>200%</td><td>6</td></tr><tr><td>Chefe de arco</td><td>6</td><td>especial</td><td>multifásica (capítulo 3)</td><td>6 a 10</td></tr><tr><td>Lendário</td><td>8 ou mais</td><td>personalizada</td><td>orçamento especial</td><td>especial</td></tr></table></div>
+  <p>Os multiplicadores de vida valem para fichas simplificadas e excepcionais. <b>NPC permanente montado como personagem usa a vida normal.</b></p>
+  <h3>Funções</h3>
+  <p>Cada NPC tem uma função principal e uma secundária. A função orienta atributos e técnicas e <b>não dá benefício gratuito</b>.</p>
+  <div class="tabela"><table><tr><th>Função</th><th>Especialidade</th></tr><tr><td>Agressor</td><td>Dano ofensivo</td></tr><tr><td>Defensor</td><td>Sobrevivência e proteção</td></tr><tr><td>Duelista</td><td>Confrontos individuais</td></tr><tr><td>Velocista</td><td>Mobilidade</td></tr><tr><td>Controlador</td><td>Condições e restrições</td></tr><tr><td>Desgastador</td><td>Consumo de recursos</td></tr><tr><td>Sensor</td><td>Detecção</td></tr><tr><td>Ilusionista</td><td>Genjutsu</td></tr><tr><td>Médico</td><td>Cura e estabilização</td></tr><tr><td>Suporte</td><td>Fortalecer os companheiros</td></tr><tr><td>Invocador</td><td>Criaturas auxiliares</td></tr><tr><td>Marionetista</td><td>Controle de marionetes</td></tr><tr><td>Especialista em selamento</td><td>Barreiras e Fūinjutsu</td></tr><tr><td>Estrategista</td><td>Coordenação e conhecimento</td></tr><tr><td>Guardião</td><td>Proteger pessoas ou objetivos</td></tr><tr><td>Especialista em área</td><td>Efeitos que atingem vários</td></tr><tr><td>Infiltrador</td><td>Furtividade e disfarces</td></tr><tr><td>Generalista</td><td>Equilíbrio entre funções</td></tr></table></div>
+  <h3>Três métodos de criação</h3>
+  <ul class="lista"><li><b>Simplificada:</b> inimigos comuns, animais, figurantes e encontros improvisados. O mestre escolhe tipo, Grau, categoria e função, e as tabelas dão os valores.</li><li><b>Completa:</b> as regras normais dos Livros I, II e III. Para aliados permanentes, rivais, recorrentes, membros de organizações, ninjas com linhagem e NPCs que podem virar personagens jogáveis. Eles evoluem exatamente como os jogadores.</li><li><b>Excepcional:</b> bestas gigantes, chefes multifásicos, entidades lendárias e criaturas artificiais. Usa os mesmos dados e testes, mas permite traços especiais pelo orçamento de ameaça. Não serve para dar vantagem arbitrária a um inimigo humano.</li></ul>
+  <h3>Referências por Grau</h3>
+  <div class="tabela"><table><tr><th>Grau</th><th>Níveis</th><th>Dado principal</th><th>Secundário</th><th>Inferior</th><th>Rank natural</th></tr><tr><td>1</td><td>1 a 4</td><td>d8</td><td>d6</td><td>d4</td><td>D</td></tr><tr><td>2</td><td>5 a 8</td><td>d10</td><td>d8</td><td>d4</td><td>C</td></tr><tr><td>3</td><td>9 a 12</td><td>d12</td><td>d10</td><td>d6</td><td>B</td></tr><tr><td>4</td><td>13 a 16</td><td>d12</td><td>d10</td><td>d6</td><td>A</td></tr><tr><td>5</td><td>17 a 20</td><td>d12</td><td>d12</td><td>d8</td><td>S</td></tr></table></div>
+  <p>A tabela mostra dados <b>disponíveis</b>, não autoriza pôr tudo no máximo. O teto é o do Manual (d8, d10, d12).</p>
+  <h3>Orçamento de evolução</h3>
+  <p>Para NPC equivalente a personagem jogável, os passos básicos (sem clã, linhagem, independente, domínio elemental nem Especialização Marcial, que se contam à parte) são os da carreira do Livro I:</p>
+  <div class="tabela"><table><tr><th>Nível</th><th>Passos de atributo</th><th>Passos de treino (disciplina e perícia)</th></tr><tr><td>1</td><td>5</td><td>8</td></tr><tr><td>4</td><td>6</td><td>11</td></tr><tr><td>5</td><td>6</td><td>12</td></tr><tr><td>8</td><td>7</td><td>15</td></tr><tr><td>9</td><td>7</td><td>16</td></tr><tr><td>12</td><td>8</td><td>19</td></tr><tr><td>13</td><td>8</td><td>20</td></tr><tr><td>16</td><td>9</td><td>23</td></tr><tr><td>17</td><td>9</td><td>24</td></tr><tr><td>20</td><td>10</td><td>27</td></tr></table></div>
+  <p>Assim um inimigo simplificado nunca fica mais treinado do que um jogador do mesmo nível.</p>
+  <h3>Distribuição por arquétipo</h3>
+  <div class="tabela"><table><tr><th>Arquétipo</th><th>Prioridade</th><th>Secundária</th><th>Menor</th></tr><tr><td>Lutador de força</td><td>Força</td><td>Vigor</td><td>Intelecto</td></tr><tr><td>Lutador veloz</td><td>Agilidade</td><td>Força</td><td>Intelecto</td></tr><tr><td>Especialista resistente</td><td>Vigor</td><td>Espírito</td><td>Agilidade</td></tr><tr><td>Espadachim</td><td>Força ou Agilidade</td><td>Vigor</td><td>Intelecto</td></tr><tr><td>Usuário de Ninjutsu</td><td>Espírito</td><td>Vigor</td><td>Força</td></tr><tr><td>Usuário de Genjutsu</td><td>Espírito</td><td>Intelecto</td><td>Força</td></tr><tr><td>Ninja médico</td><td>Intelecto e Espírito</td><td>Vigor</td><td>Força</td></tr><tr><td>Sensor</td><td>Intelecto</td><td>Espírito</td><td>Força</td></tr><tr><td>Estrategista</td><td>Intelecto</td><td>Espírito</td><td>Vigor</td></tr><tr><td>Animal veloz</td><td>Agilidade</td><td>Vigor</td><td>Intelecto</td></tr><tr><td>Besta resistente</td><td>Vigor</td><td>Força</td><td>Intelecto</td></tr><tr><td>Construto</td><td>conforme o projeto</td><td>conforme o projeto</td><td>conforme o projeto</td></tr></table></div>
+  <p><b>Como preencher a ficha por arquétipo:</b> coloque a prioridade no dado principal da tabela de Grau, a secundária no secundário, a menor no inferior, e as outras duas no dado intermediário permitido; confira que a soma de passos bate com o orçamento do capítulo 7.</p>
+  <h3>Vida, chakra e defesas</h3>
+  <p><b>Vida</b> usa a fórmula do Livro I, sem segunda progressão: 10 + máximo do Vigor + (nível − 1) × metade do bônus de Vigor, arredondada para cima. Traço significa que o dado passa do teto do Grau naquele nível.</p>
+  <div class="tabela"><table><tr><th>Nível</th><th>Vigor d4</th><th>Vigor d6</th><th>Vigor d8</th><th>Vigor d10</th><th>Vigor d12</th></tr><tr><td>1</td><td>14</td><td>16</td><td>18</td><td>-</td><td>-</td></tr><tr><td>4</td><td>17</td><td>22</td><td>24</td><td>-</td><td>-</td></tr><tr><td>5</td><td>18</td><td>24</td><td>26</td><td>32</td><td>-</td></tr><tr><td>8</td><td>21</td><td>30</td><td>32</td><td>41</td><td>-</td></tr><tr><td>9</td><td>22</td><td>32</td><td>34</td><td>44</td><td>46</td></tr><tr><td>12</td><td>25</td><td>38</td><td>40</td><td>53</td><td>55</td></tr><tr><td>13</td><td>26</td><td>40</td><td>42</td><td>56</td><td>58</td></tr><tr><td>16</td><td>29</td><td>46</td><td>48</td><td>65</td><td>67</td></tr><tr><td>17</td><td>30</td><td>48</td><td>50</td><td>68</td><td>70</td></tr><tr><td>20</td><td>33</td><td>54</td><td>56</td><td>77</td><td>79</td></tr></table></div>
+  <p><b>Chakra:</b> ninjas seguem Vigor e Espírito do Livro I. Animal comum pode não ter chakra utilizável. Criatura especial define reserva máxima, recuperação, técnicas e se pode Forçar. <b>Nenhuma criatura tem chakra infinito.</b></p>
+  <p><b>Defesas</b> (4 + bônus do atributo): d4 = 6, d6 = 7, d8 = 8, d10 = 9, d12 = 10, com as mesmas associações do Manual. Um chefe não ganha aumento simultâneo em todas as defesas, na vida, no dano e nas ações sem que isso mude a dificuldade.</p>
+</section>
+<section class="pagina" id="tracos">
+  <div class="cab"><span class="hanko" lang="ja">質</span><div><h2>Traços, tamanho e linhagens</h2><p>Traços, tamanho e linhagens</p></div></div>
+  <h3>Pontos de Traço (PT)</h3>
+  <p><b>PT</b> é o orçamento das características próprias de criaturas e NPCs excepcionais. Não substitui os PP dos jutsus, os PL das linhagens nem os PF e PM do equipamento. Os PT iniciais por categoria estão na tabela de categorias do capítulo anterior.</p>
+  <div class="tabela"><table><tr><th>Traço</th><th>PT</th></tr><tr><td>Sentido natural especializado</td><td>1</td></tr><tr><td>Adaptação ambiental</td><td>1</td></tr><tr><td>Comunicação incomum</td><td>1</td></tr><tr><td>Capacidade natural alternativa</td><td>1</td></tr><tr><td>Escalada natural</td><td>1</td></tr><tr><td>Deslocamento aquático</td><td>1</td></tr><tr><td>Voo</td><td>2</td></tr><tr><td>Proteção corporal natural</td><td>2</td></tr><tr><td>Resistência elemental específica</td><td>2</td></tr><tr><td>Movimento extraordinário</td><td>2</td></tr><tr><td>Regeneração limitada</td><td>2 a 4</td></tr><tr><td>Imunidade situacional</td><td>2 a 4</td></tr><tr><td>Transformação corporal</td><td>3</td></tr><tr><td>Capacidade especial de chakra</td><td>2 a 4</td></tr><tr><td>Reação adicional limitada</td><td>3</td></tr><tr><td>Habilidade exclusiva</td><td>orçamento equivalente</td></tr></table></div>
+  <p>Os traços com intervalo variam de <b>intensidade</b> (menor custo, efeito menor) e respeitam o Grau. Uma capacidade equivalente a um jutsu é construída com <b>PP do Livro II</b>: o PT só dá acesso, não permite ignorar o balanceamento do jutsu. Uma proteção corporal natural dá redução física como a armadura do Livro III (1 por 2 PT, no máximo 2 fora de chefes).</p>
+  <p><b>Fraquezas</b></p>
+  <p>Dependência ambiental, vulnerabilidade elemental, sensibilidade sensorial, necessidade de uma fonte de chakra, dificuldade de movimento, dependência de um vínculo sobrenatural, instabilidade ao se transformar, limitação de percepção, necessidade de repouso. <b>Só fraqueza relevante reduz o custo</b> de um traço, e na criação comum <b>no máximo 2 PT</b> vêm de fraquezas.</p>
+  <h3>Tamanho</h3>
+  <div class="tabela"><table><tr><th>Tamanho</th><th>Exemplo</th><th>Efeito mecânico</th></tr><tr><td>Minúsculo</td><td>inseto</td><td>acessa espaços muito pequenos</td></tr><tr><td>Pequeno</td><td>gato</td><td>move-se bem em espaços estreitos</td></tr><tr><td>Médio</td><td>humano</td><td>referência</td></tr><tr><td>Grande</td><td>urso</td><td>ocupa mais espaço</td></tr><tr><td>Enorme</td><td>invocação grande</td><td>interage de outro jeito com obstáculos</td></tr><tr><td>Colossal</td><td>besta gigante</td><td>pode ocupar várias faixas</td></tr><tr><td>Titânico</td><td>entidade lendária</td><td>pode ser parte do cenário</td></tr></table></div>
+  <p><b>Criatura gigante</b> pode ter <b>partes do corpo</b> com ficha própria (vida, defesa, objetivo) e regiões afetáveis em separado. Isso <b>não</b> dá um turno por parte: o chefe com seis partes continua com a economia de ações do encontro.</p>
+  <h3>Linhagens de NPCs</h3>
+  <p>O mestre cria tanto uma linhagem original quanto um NPC com uma linhagem existente, <b>sem ficha pronta de personagem canônico</b>. Usa o sistema de PL do Livro II:</p>
+  <div class="tabela"><table><tr><th>Origem</th><th>Orçamento</th></tr><tr><td>Independente</td><td>benefícios normais do Livro II</td></tr><tr><td>Clã sem linhagem</td><td>especialidade, tradição, técnicas e dever</td></tr><tr><td>Kekkei Genkai menor</td><td>3 PL</td></tr><tr><td>Kekkei Genkai maior</td><td>5 PL</td></tr><tr><td>Kekkei Tōta</td><td>8 PL, distribuídos como no Livro II</td></tr></table></div>
+  <p>Custos de aquisição e requisitos são os dos jogadores. <b>Não há uma segunda tabela</b> de Sharingan, Byakugan, naturezas combinadas ou poderes corporais.</p>
+  <p><b>Modelos rápidos (NPC simplificado)</b></p>
+  <div class="tabela"><table><tr><th>Modelo</th><th>Possibilidades</th></tr><tr><td>Dōjutsu sensorial</td><td>percepção de chakra e sentidos aprimorados</td></tr><tr><td>Dōjutsu ofensivo</td><td>modifica ataques e técnicas oculares</td></tr><tr><td>Dōjutsu ilusório</td><td>Genjutsu e percepção sensorial</td></tr><tr><td>Natureza combinada</td><td>fusão elemental</td></tr><tr><td>Linhagem corporal</td><td>alterações do próprio corpo</td></tr><tr><td>Linhagem regenerativa</td><td>recuperação limitada</td></tr><tr><td>Linhagem adaptativa</td><td>resistências específicas</td></tr><tr><td>Linhagem de suporte</td><td>capacidades auxiliares</td></tr><tr><td>Linhagem de selamento</td><td>interage com contenção</td></tr><tr><td>Linhagem híbrida</td><td>combina dentro do orçamento</td></tr></table></div>
+  <p>Os modelos <b>não dão poder grátis</b>: só aceleram a escolha das características que já existem no Livro II.</p>
+  <p><b>Evolução da linhagem</b></p>
+  <p>Aliados e inimigos recorrentes desenvolvem a linhagem na campanha. O mestre registra a forma atual, as formas futuras, o Grau mínimo, os investimentos, as limitações, as condições de despertar e as técnicas dependentes. Um aliado não passa 20 níveis só com a versão inicial. O despertar <b>não</b> precisa de trauma.</p>
+  <p><b>Linhagens exclusivas de chefe</b></p>
+  <p>Uma versão excepcional de poder hereditário num chefe é <b>característica de encontro</b>: entra no orçamento de ameaça e fica separada do que o jogador pode adquirir. Se o jogador adquirir algo parecido depois, vale a progressão normal.</p>
+</section>
+<section class="pagina" id="encontros">
+  <div class="cab"><span class="hanko" lang="ja">戦</span><div><h2>Encontros, hordas e unidades</h2><p>Ameaça, ondas e hordas</p></div></div>
+  <h3>Orçamento de ameaça</h3>
+  <p>Para adversários do mesmo Grau do grupo, a dificuldade dá <b>PA por combatente do grupo</b>:</p>
+  <div class="tabela"><table><tr><th>Dificuldade</th><th>PA por combatente</th></tr><tr><td>Muito fácil</td><td>0,5</td></tr><tr><td>Fácil</td><td>0,75</td></tr><tr><td>Normal</td><td>1</td></tr><tr><td>Difícil</td><td>1,5</td></tr><tr><td>Extrema</td><td>2</td></tr><tr><td>Potencialmente mortal</td><td>acima de 2</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Combatentes do grupo</th><th>Fácil</th><th>Normal</th><th>Difícil</th><th>Extrema</th></tr><tr><td>1</td><td>0,75</td><td>1</td><td>1,5</td><td>2</td></tr><tr><td>2</td><td>1,5</td><td>2</td><td>3</td><td>4</td></tr><tr><td>3</td><td>2,25</td><td>3</td><td>4,5</td><td>6</td></tr><tr><td>4</td><td>3</td><td>4</td><td>6</td><td>8</td></tr><tr><td>5</td><td>3,75</td><td>5</td><td>7,5</td><td>10</td></tr><tr><td>6</td><td>4,5</td><td>6</td><td>9</td><td>12</td></tr></table></div>
+  <p><b>Aliados completos</b> de Grau equivalente contam como combatentes inteiros. Aliados simplificados ou sem combate contam menos (metade, no máximo).</p>
+  <h3>Diferença de Grau</h3>
+  <div class="tabela"><table><tr><th>Grau em relação ao grupo</th><th>Multiplicador de PA</th></tr><tr><td>Quatro abaixo</td><td>× 0,0625</td></tr><tr><td>Três abaixo</td><td>× 0,125</td></tr><tr><td>Dois abaixo</td><td>× 0,25</td></tr><tr><td>Um abaixo</td><td>× 0,5</td></tr><tr><td>Igual</td><td>× 1</td></tr><tr><td>Um acima</td><td>× 2</td></tr><tr><td>Dois acima</td><td>× 4</td></tr><tr><td>Três acima</td><td>× 8</td></tr><tr><td>Quatro acima</td><td>× 16</td></tr></table></div>
+  <p>Em campanha solo, a referência é o Grau do protagonista; em grupo, uma referência única. Vale para inimigos e aliados de Graus diferentes. É <b>estimativa</b>: diferenças grandes pedem atenção à chance de acerto e ao dano possível.</p>
+  <h3>Superioridade numérica</h3>
+  <p>Seis fracos podem ser mais perigosos que um resistente, por causa das ações, reações e condições. Aplique <b>uma vez</b> ao total do encontro:</p>
+  <div class="tabela"><table><tr><th>Ações principais independentes dos inimigos, em relação ao grupo</th><th>Ajuste</th></tr><tr><td>Até a mesma quantidade</td><td>× 1</td></tr><tr><td>Até 1,5 vez</td><td>× 1,15</td></tr><tr><td>Até 2 vezes</td><td>× 1,30</td></tr><tr><td>Mais de 2 vezes</td><td>× 1,50</td></tr></table></div>
+  <p>Unidade coletiva conta pelas ações que <b>de fato</b> tem, não pela quantidade narrativa de criaturas.</p>
+  <h3>Composições</h3>
+  <div class="tabela"><table><tr><th>Composição</th><th>Estrutura</th></tr><tr><td>Duelo</td><td>um contra um</td></tr><tr><td>Dupla</td><td>dois adversários que se completam</td></tr><tr><td>Esquadrão</td><td>grupo com funções diferentes</td></tr><tr><td>Rivalidade</td><td>NPCs recorrentes de poder parecido</td></tr><tr><td>Horda</td><td>muitos simplificados</td></tr><tr><td>Chefe acompanhado</td><td>chefe e auxiliares</td></tr><tr><td>Chefes simultâneos</td><td>dois ou mais importantes</td></tr><tr><td>Ondas</td><td>grupos em momentos diferentes</td></tr><tr><td>Confronto de facções</td><td>grupos com objetivos próprios</td></tr><tr><td>Encontro com objetivo</td><td>combate somado a outro desafio</td></tr><tr><td>Sobrevivência</td><td>permanecer ativo até uma condição</td></tr><tr><td>Perseguição</td><td>deslocamento e objetivos</td></tr></table></div>
+  <p>As composições se combinam.</p>
+  <h3>Ondas</h3>
+  <p>Cada onda tem orçamento próprio e <b>não</b> se soma como se todos estivessem presentes. Conte: máximo de inimigos ativos ao mesmo tempo, recursos gastos antes da próxima onda, se há descanso, condições que persistem, reforços e se um objetivo impede novas ondas. <b>Os contadores do confronto (esforço, Ímpeto, usos por luta) não reiniciam</b> quando chega nova onda da mesma batalha.</p>
+  <h3>Hordas e unidades coletivas</h3>
+  <p>Dezenas de adversários sem dezenas de fichas.</p>
+  <div class="tabela"><table><tr><th>Unidade</th><th>Quantidade narrativa</th></tr><tr><td>Pequeno grupo</td><td>2 a 3</td></tr><tr><td>Esquadrão</td><td>4 a 6</td></tr><tr><td>Horda</td><td>7 a 15</td></tr><tr><td>Multidão</td><td>16 a 30</td></tr><tr><td>Enxame</td><td>variável</td></tr><tr><td>Exército</td><td>várias unidades</td></tr></table></div>
+  <p>A unidade tem <b>uma ficha</b>: vida, defesas, dano, traços, condições e economia de ações.</p>
+  <ul class="lista"><li><b>Segmentos:</b> divida a vida em partes (esquadrão de 4 com 40 de vida = 4 segmentos de 10). Cada segmento perdido tira capacidade narrativa e, se a ficha previr, benefício mecânico. Não dá dano extra a cada criatura representada.</li><li><b>Condições:</b> efeito em um indivíduo afeta um segmento ou dá penalidade limitada; técnica de área atinge a unidade pelo que a ficha diz. Defina também como cura, Genjutsu, moral e ambiente agem na unidade.</li><li><b>Unidades heterogêneas:</b> integrantes com funções diferentes; a unidade perde a característica quando o responsável por ela sai do combate.</li><li>Uma unidade <b>não</b> recebe uma ação por integrante narrativo.</li></ul>
+</section>
+<section class="pagina" id="chefes">
+  <div class="cab"><span class="hanko" lang="ja">將</span><div><h2>Chefes multifásicos e múltiplos chefes</h2><p>Fases, Pontos de Chefe e vínculos</p></div></div>
+  <p>O mestre cria chefes com duas, três, quatro ou mais fases: formas alternativas, transformações, perda de capacidades, mudança de personalidade e alteração do cenário.</p>
+  <h3>Tipos de fase</h3>
+  <div class="tabela"><table><tr><th>Tipo</th><th>Funcionamento</th></tr><tr><td>Transformação</td><td>assume uma nova forma</td></tr><tr><td>Despertar</td><td>libera uma capacidade adormecida</td></tr><tr><td>Instabilidade</td><td>ganha poder e perde estabilidade</td></tr><tr><td>Desgaste</td><td>perde capacidades aos poucos</td></tr><tr><td>Mudança de estilo</td><td>troca parte das técnicas</td></tr><tr><td>Alteração ambiental</td><td>o cenário passa a funcionar de outro jeito</td></tr><tr><td>Manifestação</td><td>uma entidade ou poder aparece</td></tr><tr><td>Fusão</td><td>assume uma forma combinada</td></tr><tr><td>Divisão</td><td>uma entidade vira várias unidades</td></tr><tr><td>Objetivo</td><td>a luta passa a exigir outra resolução</td></tr><tr><td>Fase final</td><td>última etapa antes do fim</td></tr></table></div>
+  <h3>Gatilhos de transição</h3>
+  <div class="tabela"><table><tr><th>Gatilho</th><th>Quando muda</th></tr><tr><td>Vida zero</td><td>depois de derrotar a forma atual</td></tr><tr><td>Limite de vida</td><td>ao chegar a um valor</td></tr><tr><td>Rodadas</td><td>depois de certo tempo</td></tr><tr><td>Recurso</td><td>ao atingir ou gastar uma reserva</td></tr><tr><td>Condição</td><td>quando um estado ocorre</td></tr><tr><td>Objetivo</td><td>quando um desafio termina</td></tr><tr><td>Escolha</td><td>o chefe decide mudar</td></tr><tr><td>Evento narrativo</td><td>acontece algo previsto</td></tr></table></div>
+  <p>As fases são definidas <b>antes</b> do confronto (pode haver caminhos alternativos). O mestre <b>não</b> acrescenta fase só porque os jogadores venceram mais rápido que o esperado.</p>
+  <h3>Distribuição da vida</h3>
+  <div class="tabela"><table><tr><th>Fases</th><th>Distribuição inicial</th></tr><tr><td>2</td><td>45% / 55%</td></tr><tr><td>3</td><td>25% / 35% / 40%</td></tr><tr><td>4</td><td>20% / 25% / 25% / 30%</td></tr><tr><td>5</td><td>15% / 20% / 20% / 20% / 25%</td></tr></table></div>
+  <p>Calcule a <b>vida total do encontro</b> antes de dividir. Não aplique o multiplicador completo de chefe em cada fase. A distribuição pode mudar conforme a identidade do chefe.</p>
+  <h3>Poder por fase</h3>
+  <p>Cada fase tem orçamento próprio para atributos modificados, disciplinas, técnicas, traços, modos, resistências, fraquezas, recursos recuperados, ações especiais e minigames. Uma transformação <b>não</b> precisa subir tudo: pode tornar o chefe resistente e impreciso, veloz e instável, ou forte com reserva de chakra curta.</p>
+  <h3>Exemplo: Marca da Maldição</h3>
+  <p>Chefe de Grau 3, três fases, vida total 90 (23 + 31 + 36).</p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Forma normal</th><th>Estágio 1</th><th>Estágio 2</th></tr><tr><td>Vida da fase</td><td>23</td><td>31</td><td>36</td></tr><tr><td>Chakra ao entrar</td><td>8</td><td>reserva restante +2</td><td>reserva restante +3</td></tr><tr><td>Chakra máximo</td><td>8</td><td>10</td><td>12</td></tr><tr><td>Disciplina principal</td><td>d10</td><td>d12</td><td>d12</td></tr><tr><td>Reflexos</td><td>8</td><td>9</td><td>9</td></tr><tr><td>Fortitude</td><td>8</td><td>9</td><td>10</td></tr><tr><td>Vontade</td><td>8</td><td>7</td><td>7</td></tr><tr><td>Ações principais</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Reações</td><td>1</td><td>1</td><td>1</td></tr></table></div>
+  <p><b>Forma normal:</b> técnicas convencionais. <b>Estágio 1:</b> ao perder a primeira reserva de vida, mostra a Marca da Maldição e passa a outra lista de capacidades. <b>Estágio 2:</b> ao ser derrotado de novo, transformação completa. <b>Derrota final:</b> segue as regras normais de queda, inconsciência ou fim do encontro. É um exemplo de construção, não uma ficha oficial.</p>
+  <h3>Regras de transição (padrão)</h3>
+  <ul class="lista"><li>A iniciativa permanece, e a transformação <b>não</b> dá turno grátis.</li><li>O dano que sobra passa para a próxima fase.</li><li>O chakra que resta se mantém, salvo recuperação prevista.</li><li>Os contadores de uso <b>não</b> reiniciam.</li><li>As condições continuam, quando compatíveis com a nova forma.</li><li>Os limites de cura são os do mesmo confronto.</li></ul>
+  <p>Se a transformação tira condição, recupera recurso ou impede a passagem de dano, isso é característica da fase e entra no orçamento.</p>
+  <h3>Fases alternativas e secretas</h3>
+  <p>Uma forma final pode aparecer <b>só</b> se condições forem cumpridas, e a transformação pode ser impedida por um desafio do mestre. O desempenho dos jogadores muda o rumo do encontro.</p>
+  <h3>Pontos de Chefe</h3>
+  <p>Um chefe sozinho precisa enfrentar vários sem perder só por falta de ações. Em vez de turnos completos extras, ele tem <b>Pontos de Chefe</b>, usados só para capacidades especiais de encontro.</p>
+  <div class="tabela"><table><tr><th>Categoria</th><th>Reserva por rodada</th></tr><tr><td>Minichefe</td><td>1</td></tr><tr><td>Chefe</td><td>2</td></tr><tr><td>Chefe de arco</td><td>3</td></tr><tr><td>Lendário</td><td>até 4</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Capacidade</th><th>Custo</th></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Interação com o cenário</td><td>1</td></tr><tr><td>Ativar uma característica</td><td>1</td></tr><tr><td>Mudar de comportamento</td><td>1</td></tr><tr><td>Defesa especial limitada</td><td>2</td></tr><tr><td>Habilidade especial anunciada</td><td>2 a 3</td></tr><tr><td>Técnica adicional</td><td>3</td></tr></table></div>
+  <p>A reserva <b>não acumula</b> entre rodadas e não vira chakra nem Ímpeto. Ações especiais <b>não</b> geram turnos, recuperações ou reações automáticas e entram na ameaça do chefe. Em campanha solo, ajuste a reserva ao número de aliados ativos.</p>
+  <p><b>Habilidades anunciadas</b></p>
+  <p>Têm preparação perceptível antes de se resolver. Defina: sinal narrativo, momento, tempo de preparação, efeito, testes, se pode ser interrompida, consequência de sucesso parcial, frequência e custo. São ótimas para encaixar minigames.</p>
+  <h3>Múltiplos chefes</h3>
+  <p>Cada chefe tem <b>ficha, vida, recursos, fases e iniciativa</b> próprias, ou compartilha alguma coisa:</p>
+  <div class="tabela"><table><tr><th>Vínculo</th><th>Funcionamento</th></tr><tr><td>Reserva compartilhada</td><td>têm um recurso comum</td></tr><tr><td>Fase compartilhada</td><td>mudam de fase juntos</td></tr><tr><td>Fases independentes</td><td>cada um se transforma sozinho</td></tr><tr><td>Dependência</td><td>uma capacidade depende do outro</td></tr><tr><td>Formação coletiva</td><td>resolvem juntos</td></tr><tr><td>Transformação conjunta</td><td>assumem uma forma vinculada</td></tr><tr><td>Substituição</td><td>um ocupa o lugar do outro</td></tr><tr><td>Rivalidade</td><td>podem brigar entre si</td></tr></table></div>
+  <p>Cada vínculo diz como age sobre vida, cura, ações, condições e derrota. Dois chefes com reserva comum <b>não</b> usam cada um o recurso inteiro sem descontar.</p>
+  <p><b>Derrota parcial</b></p>
+  <p>A ficha do encontro define o que acontece quando só um cai: o outro continua, muda de fase, perde capacidades, muda de comportamento ou se retira.</p>
+</section>
+<section class="pagina" id="aliados">
+  <div class="cab"><span class="hanko" lang="ja">友</span><div><h2>Aliados permanentes</h2><p>Companheiros para campanha solo</p></div></div>
+  <p>Em campanha solo o aliado não é invocação descartável, bônus passivo nem NPC que acompanha sem evoluir. O jogador forma uma equipe com companheiros que têm capacidades, histórias, objetivos e desenvolvimento próprios. <b>Um aliado permanente é mecanicamente tão completo quanto um personagem jogador do mesmo nível.</b></p>
+  <h3>Categorias</h3>
+  <div class="tabela"><table><tr><th>Categoria</th><th>Funcionamento</th></tr><tr><td>Companheiro permanente</td><td>ficha completa, evolução regular</td></tr><tr><td>Membro temporário da equipe</td><td>ficha compatível com o encontro</td></tr><tr><td>Rival aliado</td><td>independente, coopera às vezes</td></tr><tr><td>Mentor</td><td>experiente, participação circunstancial</td></tr><tr><td>Especialista contratado</td><td>ajuda em atividades</td></tr><tr><td>Animal companheiro</td><td>evolução e características naturais</td></tr><tr><td>Invocação vinculada</td><td>segue as regras de invocação</td></tr><tr><td>Marionete companheira</td><td>evolui por equipamento e melhorias</td></tr><tr><td>Criatura consciente</td><td>ficha própria da espécie</td></tr><tr><td>Apoio sem combate</td><td>ajuda fora de luta</td></tr></table></div>
+  <p>O limite de clones, invocações e construtos do protagonista <b>não</b> vale para membros independentes da equipe.</p>
+  <h3>Ficha do companheiro</h3>
+  <p>Nome, idade, aparência e personalidade; vila e patente; nível e Grau; atributos; disciplinas e perícias; vida, chakra e defesas; clã e linhagem; aptidão e domínio elemental; jutsus; Domínio de técnicas; Especialização Marcial; <b>Ímpeto próprio</b>; equipamento, inventário e ryō; objetivos; relação com o protagonista; preferências de combate; histórico de treino. <b>Nada de atributo ou nível grátis</b> só porque é um NPC importante.</p>
+  <h3>Progressão</h3>
+  <p>O Manual não usa experiência: a evolução é por marcos do mestre. O aliado segue a mesma estrutura:</p>
+  <div class="tabela"><table><tr><th>Marco</th><th>Benefício</th></tr><tr><td>Todo nível</td><td>+1 passo em disciplina ou perícia</td></tr><tr><td>Níveis 4, 8, 12, 16 e 20</td><td>+1 passo de atributo</td></tr><tr><td>Novo Grau</td><td>atualização de limites e requisitos</td></tr><tr><td>Graus 3 e 5</td><td>benefícios de clã ou independente</td></tr><tr><td>Interlúdios</td><td>aprendizado e treino</td></tr></table></div>
+  <p>Vida, chakra e defesas se recalculam como no Manual.</p>
+  <p><b>Progressão acompanhada (padrão em campanha solo):</b> quando o protagonista sobe de nível, os companheiros da equipe ativa sobem também, se participaram do arco ou fizeram algo equivalente. Quem começa junto chega junto ao nível 20, sem ficar inútil.</p>
+  <p><b>Progressão independente (opcional):</b> cada aliado tem marcos próprios, com a recuperação de níveis abaixo.</p>
+  <div class="tabela"><table><tr><th>Diferença para o protagonista</th><th>Procedimento</th></tr><tr><td>Mesmo nível</td><td>progressão normal</td></tr><tr><td>1 nível abaixo</td><td>recupera em um marco pessoal</td></tr><tr><td>2 níveis abaixo</td><td>um nível extra em marco importante</td></tr><tr><td>3 ou mais abaixo</td><td>atualização de retorno à campanha</td></tr><tr><td>Acima do protagonista</td><td>evolução própria, pela função narrativa</td></tr></table></div>
+  <p>A <b>atualização de retorno</b> representa o desenvolvimento durante a ausência: os passos se distribuem normalmente, sem técnica avançada que não cumpra requisito. Mentores e NPCs naturalmente mais fortes <b>não</b> são enfraquecidos.</p>
+  <h3>Plano de Desenvolvimento</h3>
+  <p>Subir de nível não basta: um aliado com atributo alto que usa os mesmos três jutsus a campanha toda fica obsoleto. Cada permanente tem um <b>Plano de Desenvolvimento</b> com <b>uma prioridade principal e uma secundária</b>.</p>
+  <div class="tabela"><table><tr><th>Especialização</th><th>Prioridades</th></tr><tr><td>Taijutsu</td><td>disciplina, atributos físicos, estilos e Domínio</td></tr><tr><td>Kenjutsu</td><td>disciplina, arma pessoal, técnicas marciais</td></tr><tr><td>Bukijutsu</td><td>disciplina, equipamento, manobras</td></tr><tr><td>Ninjutsu</td><td>elementos, Controle de Chakra, jutsus</td></tr><tr><td>Genjutsu</td><td>Espírito, disciplina, técnicas ilusórias</td></tr><tr><td>Médico</td><td>Medicina, especialização médica, suporte</td></tr><tr><td>Sensor</td><td>Investigação, sentidos, técnicas sensoriais</td></tr><tr><td>Fūinjutsu</td><td>especialização, barreiras, selamento</td></tr><tr><td>Marionetista</td><td>especialização, equipamento, módulos</td></tr><tr><td>Usuário de linhagem</td><td>desenvolvimento da linhagem e técnicas</td></tr><tr><td>Generalista</td><td>diversificar</td></tr></table></div>
+  <p>O mestre usa o plano para distribuir os passos e escolher o que o NPC tenta aprender.</p>
+  <p><b>Treino nos interlúdios</b></p>
+  <p>O aliado tem o mesmo orçamento de treino do jogador: <b>2 tentativas por interlúdio nos Graus 1 e 2, 3 do Grau 3 em diante.</b> Pode aprender jutsus, dominar técnicas, desenvolver estilos, dominar elementos, criar técnicas próprias, aperfeiçoar a linhagem, treinar Controle de Chakra e desenvolver especializações. O protagonista não precisa estar presente.</p>
+  <p><b>Treino simplificado:</b> o mestre declara a prioridade antes e resolve as tentativas juntas no fim do interlúdio. Requisitos, testes e limites continuam: simplificar reduz a burocracia, <b>não</b> dá sucesso automático.</p>
+  <p><b>Técnicas e linhagem próprias</b></p>
+  <p>Aliados criam jutsus e estilos pelo Livro II inteiro (inclusive criação marcial) e podem aplicar a linhagem de jeito novo, sem pedir licença ao jogador, desde que tenham tempo, recursos e treino. Para cada aliado com linhagem, mantenha a <b>ficha de desenvolvimento</b>:</p>
+  <div class="tabela"><table><tr><th>Campo</th><th>Informação</th></tr><tr><td>Linhagem inicial</td><td>capacidades atuais</td></tr><tr><td>Potencial</td><td>formas e poderes futuros</td></tr><tr><td>Requisitos</td><td>Grau, treino e investimento</td></tr><tr><td>Próximo objetivo</td><td>desenvolvimento pretendido</td></tr><tr><td>Técnicas dependentes</td><td>jutsus ligados à linhagem</td></tr><tr><td>Limitações</td><td>custos e fraquezas</td></tr><tr><td>Despertar</td><td>condições narrativas</td></tr><tr><td>Estado atual</td><td>evolução alcançada</td></tr></table></div>
+  <h3>Equipamento e economia</h3>
+  <p>Aliados têm inventário, ryō e equipamento pelas regras do Livro III.</p>
+  <ul class="lista"><li><b>Pagamento:</b> o Arsenal paga a missão <b>por ninja</b>, não por equipe. Cada companheiro elegível recebe o valor inteiro da missão, <b>sem dividir de novo</b>. Não aumente a remuneração só porque há NPCs, e não dê tudo ao protagonista.</li><li><b>Compras:</b> cada um usa o próprio dinheiro para comprar e melhorar armas e armaduras, repor consumíveis, reparar, desenvolver ferramentas e encomendar projetos. O mestre resume compras rotineiras, mantendo o patrimônio registrado.</li><li><b>Evolução do equipamento:</b> o espadachim aliado não usa arma básica a campanha toda se tem dinheiro e interesse. O plano inclui prioridade de equipamento:</li></ul>
+  <div class="tabela"><table><tr><th>Especialização</th><th>Prioridade</th></tr><tr><td>Taijutsu</td><td>proteções e acessórios compatíveis</td></tr><tr><td>Kenjutsu</td><td>arma pessoal e melhorias</td></tr><tr><td>Bukijutsu</td><td>ferramentas e armazenamento</td></tr><tr><td>Médico</td><td>equipamento médico e suprimentos</td></tr><tr><td>Sensor</td><td>ferramentas de exploração</td></tr><tr><td>Ninjutsu</td><td>equipamento condutor e consumíveis</td></tr><tr><td>Marionetista</td><td>marionetes, módulos e reparos</td></tr><tr><td>Fūinjutsu</td><td>pergaminhos e armazenamento</td></tr></table></div>
+</section>
+<section class="pagina" id="equipe">
+  <div class="cab"><span class="hanko" lang="ja">絆</span><div><h2>Equipe, relações e rivais</h2><p>Relações, equipe e rivais</p></div></div>
+  <h3>Autonomia dos aliados</h3>
+  <p>Evite o jogador controlando quatro personagens. Três modalidades:</p>
+  <div class="tabela"><table><tr><th>Modalidade</th><th>Controle</th></tr><tr><td>Narrativa</td><td>o mestre controla os aliados por inteiro (<b>padrão recomendado</b>)</td></tr><tr><td>Compartilhada</td><td>o jogador sugere, o mestre decide pela personalidade</td></tr><tr><td>Tática</td><td>o jogador controla as decisões mecânicas autorizadas no combate</td></tr></table></div>
+  <p>O protagonista é o personagem do jogador; os aliados têm autonomia.</p>
+  <p><b>Perfil de decisão</b></p>
+  <div class="tabela"><table><tr><th>Perfil</th><th>Comportamento</th></tr><tr><td>Protetor</td><td>prioriza a segurança dos companheiros</td></tr><tr><td>Competitivo</td><td>quer mostrar capacidade</td></tr><tr><td>Disciplinado</td><td>valoriza o plano combinado</td></tr><tr><td>Independente</td><td>decide por conta própria</td></tr><tr><td>Impulsivo</td><td>age rápido diante de acontecimentos</td></tr><tr><td>Cauteloso</td><td>evita risco desnecessário</td></tr><tr><td>Estratégico</td><td>pensa em objetivos e recursos</td></tr><tr><td>Medicinal</td><td>prioriza feridos e sobrevivência</td></tr><tr><td>Orgulhoso</td><td>resiste a ordem que não combina com ele</td></tr><tr><td>Solidário</td><td>valoriza a cooperação</td></tr></table></div>
+  <p>O perfil <b>orienta</b> o mestre quando há várias escolhas coerentes; não decide tudo.</p>
+  <p><b>Tabela de decisão</b></p>
+  <p>O mestre monta uma tabela por NPC. Exemplo:</p>
+  <div class="tabela"><table><tr><th>d6</th><th>Categoria</th></tr><tr><td>1</td><td>preservar recursos</td></tr><tr><td>2</td><td>ação básica</td></tr><tr><td>3</td><td>cooperar</td></tr><tr><td>4</td><td>usar capacidade conhecida</td></tr><tr><td>5</td><td>interagir com o objetivo</td></tr><tr><td>6</td><td>habilidade característica</td></tr></table></div>
+  <p>Resultado impossível troca por uma alternativa <b>escrita na ficha</b>, sem rolar de novo em laço. Se a decisão é óbvia, não role.</p>
+  <h3>Relações</h3>
+  <div class="tabela"><table><tr><th>Eixo</th><th>Representa</th></tr><tr><td>Afinidade</td><td>quanto gosta do outro</td></tr><tr><td>Confiança</td><td>quanto acredita nele</td></tr><tr><td>Respeito</td><td>quanto reconhece sua capacidade</td></tr><tr><td>Sincronia</td><td>quanto está acostumado a cooperar</td></tr></table></div>
+  <p>Cada eixo vai de −3 a +3: −3 ruptura ou oposição, −2 relação negativa, −1 desconfiança, 0 neutro, +1 positiva, +2 vínculo forte, +3 vínculo excepcional. Só muda com acontecimento relevante. Dá para respeitar muito alguém e não confiar nele.</p>
+  <p><b>Sincronia</b></p>
+  <p>É treino conjunto, não amizade.</p>
+  <div class="tabela"><table><tr><th>Sincronia</th><th>Benefício</th></tr><tr><td>0 ou menos</td><td>cooperação normal</td></tr><tr><td>+1</td><td>acesso a manobras conjuntas conhecidas</td></tr><tr><td>+2</td><td>uma vantagem em teste de combinação por confronto</td></tr><tr><td>+3</td><td>benefício limitado numa manobra de equipe por confronto</td></tr></table></div>
+  <p>Não acumula com vantagem equivalente e <b>não dá ação grátis</b>. O limite é da <b>dupla ou formação</b>, não de cada relação.</p>
+  <p><b>Manobras de equipe</b></p>
+  <p>Desenvolvidas em interlúdio, pelas regras de <b>manobras do Livro II</b>. Cada uma define participantes, técnicas, requisitos, custo individual, teste de combinação, ações, benefício e consequência de falha. Uma equipe permanente cria um estilo coletivo e o desenvolve a campanha toda.</p>
+  <h3>Sem roubar o protagonismo</h3>
+  <p>O aliado pode ser competente sem tomar as decisões do jogador:</p>
+  <ul class="lista"><li>Aliados derrotam inimigos e usam técnicas fortes; o mestre <b>não</b> os faz falhar de propósito.</li><li>Aliados só sabem o que descobriram, têm objetivos e opiniões próprios.</li><li>As decisões pessoais do protagonista são só do jogador.</li><li>Ajuda em minigame consome recurso ou oportunidade real.</li><li>Mentores não resolvem todo conflito sozinhos.</li><li>A dificuldade considera a equipe inteira.</li><li>Aliados podem ser feridos, derrotados ou morrer pelas mesmas regras.</li><li><b>Nada de proteção invisível ao protagonista</b> nem de aliado enfraquecido para ele ser o herói da vitória.</li></ul>
+  <h3>Exemplo de equipe de solo</h3>
+  <p>Quatro Genins, todos no nível 1: o protagonista, o aliado A (Ninjutsu e sensor), o aliado B (Taijutsu e Especialização Marcial) e o aliado C (Ninjutsu médico).</p>
+  <div class="tabela"><table><tr><th>Nível</th><th>Aliado A</th><th>Aliado B</th><th>Aliado C</th></tr><tr><td>1</td><td>aptidão elemental</td><td>estilo marcial inicial</td><td>treino médico</td></tr><tr><td>5</td><td>novas técnicas elementais</td><td>técnicas C e Domínio</td><td>técnicas de cura avançadas</td></tr><tr><td>9</td><td>linhagem desenvolvida, se tiver</td><td>técnicas B e posturas</td><td>especialização médica avançada</td></tr><tr><td>13</td><td>técnicas A</td><td>estilo próprio consolidado</td><td>suporte de alto nível</td></tr><tr><td>17</td><td>técnicas S compatíveis</td><td>técnicas marciais S</td><td>capacidades médicas superiores</td></tr><tr><td>20</td><td>especialista completo</td><td>mestre marcial</td><td>mestre médico</td></tr></table></div>
+  <p>A tabela é objetivo de desenvolvimento, não jutsu automático por nível. Além dela, monte equipes com usuário de linhagem, samurai, animal companheiro e especialista só marcial.</p>
+  <h3>Rivais e inimigos recorrentes</h3>
+  <p>Um rival do nível 1 volta no nível 5 com jutsus novos, equipamento melhor e linhagem mais desenvolvida.</p>
+  <div class="tabela"><table><tr><th>Evolução</th><th>Funcionamento</th></tr><tr><td>Paralela</td><td>evolui junto com os protagonistas</td></tr><tr><td>Independente</td><td>evolui pelas próprias atividades</td></tr><tr><td>Condicionada</td><td>evolui ao cumprir um objetivo</td></tr><tr><td>Transformação</td><td>libera novas formas</td></tr><tr><td>Técnica</td><td>desenvolve jutsus novos</td></tr><tr><td>Econômica</td><td>compra equipamento melhor</td></tr><tr><td>Organização</td><td>ganha recursos e aliados</td></tr><tr><td>Linhagem</td><td>aperfeiçoa a linhagem</td></tr></table></div>
+  <p>Registre a evolução. <b>Nunca aumente os atributos do inimigo em segredo durante a luta</b> para compensar o desempenho do jogador.</p>
+  <p><b>Registro do rival:</b> ficha atual, histórico de confrontos, objetivos, recursos, técnicas conhecidas, o que sabe dos protagonistas, o desenvolvimento desde o último encontro e a próxima evolução. Assim o mundo continua vivo fora de cena.</p>
+</section>
+<section class="pagina" id="perigos">
+  <div class="cab"><span class="hanko" lang="ja">罠</span><div><h2>Perigos ambientais e armadilhas</h2><p>Ambiente e armadilhas</p></div></div>
+  <p>Perigos têm ficha própria. Existem sem inimigos ou fazem parte de encontros e minigames.</p>
+  <h3>Tipos</h3>
+  <div class="tabela"><table><tr><th>Categoria</th><th>Exemplos</th></tr><tr><td>Físico</td><td>quedas, impactos, desabamentos</td></tr><tr><td>Elemental</td><td>incêndios, frio, tempestades</td></tr><tr><td>Biológico</td><td>doenças, venenos, criaturas</td></tr><tr><td>Ambiental</td><td>afogamento, sede, altitude</td></tr><tr><td>Estrutural</td><td>construção instável, ponte danificada</td></tr><tr><td>Armadilha ninja</td><td>dispositivos do Arsenal</td></tr><tr><td>Chakra</td><td>áreas instáveis, fenômenos sobrenaturais</td></tr><tr><td>Sensorial</td><td>escuridão, fumaça, ruído</td></tr><tr><td>Mental</td><td>ilusões, confusão</td></tr><tr><td>Selamento</td><td>barreiras, maldições, restrições</td></tr><tr><td>Temporal</td><td>perigo que evolui com as rodadas</td></tr><tr><td>Narrativo</td><td>consequências ligadas à missão</td></tr></table></div>
+  <h3>Intensidade</h3>
+  <div class="tabela"><table><tr><th>Intensidade</th><th>Rank</th><th>Dano base</th><th>DT</th></tr><tr><td>Insignificante</td><td>E</td><td>nenhum ou efeito leve</td><td>5</td></tr><tr><td>Baixa</td><td>D</td><td>1d6</td><td>8</td></tr><tr><td>Moderada</td><td>C</td><td>2d6</td><td>11</td></tr><tr><td>Alta</td><td>B</td><td>3d6</td><td>14</td></tr><tr><td>Severa</td><td>A</td><td>4d6</td><td>17</td></tr><tr><td>Extrema</td><td>S</td><td>6d6</td><td>17 ou desafio especial</td></tr></table></div>
+  <p>As DT seguem a escala de dificuldade do Manual (5, 8, 11, 14, 17), não as Resistências de jutsu. São <b>referências</b>: o mestre confere os dados dos personagens e a chance real de sucesso. O perigo pode trocar dano por condição, duração, área ou outra consequência.</p>
+  <h3>Ficha de perigo</h3>
+  <p>Nome, tipo, intensidade, efeito, área, sinal perceptível, como detectar, como resistir, como evitar ou neutralizar, frequência, duração, consequência de falha, consequência de sucesso parcial, interação com equipamento e jutsus, e se usa minigame.</p>
+  <h3>Queda</h3>
+  <div class="tabela"><table><tr><th>Gravidade</th><th>Dano</th></tr><tr><td>Pequena</td><td>1d6</td></tr><tr><td>Moderada</td><td>2d6</td></tr><tr><td>Grave</td><td>3d6</td></tr><tr><td>Extrema</td><td>4d6</td></tr><tr><td>Excepcional</td><td>6d6</td></tr></table></div>
+  <p>Mobilidade, jutsus e resistências apropriadas modificam o resultado (o protetor de perna do Livro III reduz 1d4).</p>
+  <h3>Perigo contínuo</h3>
+  <p>Incêndio, frio, veneno e chakra instável usam um <b>contador de exposição</b>:</p>
+  <div class="tabela"><table><tr><th>Exposição</th><th>Consequência</th></tr><tr><td>1</td><td>sinal de desgaste</td></tr><tr><td>2</td><td>penalidade leve</td></tr><tr><td>3</td><td>dano ou condição moderada</td></tr><tr><td>4</td><td>condição grave</td></tr><tr><td>5</td><td>estado crítico</td></tr></table></div>
+  <p>Cada perigo diz quando o contador sobe e desce. Não crie condição nova que repita as do Livro II.</p>
+  <h3>Vários papéis-bomba</h3>
+  <p>O Arsenal fixa a etiqueta explosiva em 2d6 sem bônus de disciplina. Quando vários fazem parte do <b>mesmo acontecimento</b>, resolva como <b>um efeito</b>, sem multiplicar pelo número de papéis:</p>
+  <div class="tabela"><table><tr><th>Intensidade do acontecimento</th><th>Dano total</th></tr><tr><td>Individual</td><td>2d6 (Arsenal)</td></tr><tr><td>Moderada</td><td>3d6</td></tr><tr><td>Severa</td><td>4d6</td></tr><tr><td>Extrema</td><td>6d6</td></tr><tr><td>Excepcional</td><td>ficha especial de perigo</td></tr></table></div>
+  <p>A ficha define resistência, área abstrata, consequências e proteções. Uma resolução vale uma reação, não várias. Grande evento sobrenatural pode virar minigame de proteção ou contenção.</p>
+  <h3>Perigos combinados</h3>
+  <p>Vários perigos no mesmo encontro compartilham a <b>dificuldade total</b> dele. Evite muitos perigos pequenos gerando testes, condições e perda de ação sem fim na mesma rodada.</p>
+</section>
+<section class="pagina" id="minigames">
+  <div class="cab"><span class="hanko" lang="ja">遊</span><div><h2>Construtor de minigames</h2><p>O construtor de desafios</p></div></div>
+  <p>Este capítulo <b>não</b> traz uma lista de minigames obrigatórios: traz um <b>construtor</b>, para o mestre inventar qualquer desafio. Um minigame é uma situação com escolhas, regras temporárias, progresso e consequências próprias, resolvida com as capacidades que os personagens já têm. Serve para combate, treino, investigação, exploração e relações sociais, e funciona só com papel, ficha e dados.</p>
+  <h3>Componentes</h3>
+  <div class="tabela"><table><tr><th>Componente</th><th>Função</th></tr><tr><td>Objetivo</td><td>o que precisa ser alcançado</td></tr><tr><td>Participantes</td><td>quem pode contribuir</td></tr><tr><td>Etapas</td><td>como o desafio se divide</td></tr><tr><td>Ações</td><td>o que os participantes podem fazer</td></tr><tr><td>Testes</td><td>como saem as consequências</td></tr><tr><td>Progresso</td><td>quanto falta para concluir</td></tr><tr><td>Risco</td><td>quanto falta para uma consequência ruim</td></tr><tr><td>Tempo</td><td>quantas oportunidades existem</td></tr><tr><td>Recursos</td><td>o que pode ser gasto</td></tr><tr><td>Eventos</td><td>o que pode mudar no meio</td></tr><tr><td>Recompensas</td><td>o que se ganha concluindo</td></tr><tr><td>Consequências</td><td>o que acontece se falhar</td></tr></table></div>
+  <p>O mestre escolhe o que usar. Um minigame simples tem só objetivo, ações e progresso; o de um chefe pode usar tudo.</p>
+  <h3>Estruturas</h3>
+  <p><b>Barra de progresso</b></p>
+  <div class="tabela"><table><tr><th>Complexidade</th><th>Progresso necessário</th></tr><tr><td>Muito simples</td><td>2</td></tr><tr><td>Simples</td><td>3</td></tr><tr><td>Moderada</td><td>5</td></tr><tr><td>Complexa</td><td>8</td></tr><tr><td>Muito complexa</td><td>12</td></tr><tr><td>Excepcional</td><td>15 ou mais</td></tr></table></div>
+  <p>O mestre diz que ações dão progresso. Serve para pesquisa, treino, tratamento, investigação e objetivos sobrenaturais.</p>
+  <p><b>Barra de risco</b></p>
+  <p>Falhas e acontecimentos sobem um contador negativo.</p>
+  <div class="tabela"><table><tr><th>Tolerância</th><th>Limite</th></tr><tr><td>Muito baixa</td><td>2</td></tr><tr><td>Baixa</td><td>3</td></tr><tr><td>Normal</td><td>4</td></tr><tr><td>Alta</td><td>6</td></tr><tr><td>Muito alta</td><td>8</td></tr></table></div>
+  <p>Ao chegar no limite ocorre uma consequência definida antes, que <b>não precisa encerrar</b> o minigame: pode mudar as condições dele.</p>
+  <p><b>Progresso contra risco</b></p>
+  <p>As duas barras juntas: o desafio termina ou muda quando o objetivo é alcançado ou o risco chega ao limite. O jogador escolhe entre avançar rápido e reduzir risco.</p>
+  <p><b>Limite de rodadas</b></p>
+  <div class="tabela"><table><tr><th>Duração</th><th>Rodadas</th></tr><tr><td>Muito curta</td><td>2</td></tr><tr><td>Curta</td><td>3</td></tr><tr><td>Normal</td><td>5</td></tr><tr><td>Longa</td><td>8</td></tr><tr><td>Extensa</td><td>12</td></tr></table></div>
+  <p>A rodada de minigame <b>não</b> é a de combate: o mestre define se é minuto, hora, dia ou período de treino. Se acontece junto de um combate, vale a economia de ações do confronto.</p>
+  <p><b>Outras estruturas</b></p>
+  <ul class="lista"><li><b>Etapas em sequência:</b> cada etapa tem testes, ações, riscos e objetivos próprios; pode haver caminhos alternativos, etapas opcionais e atalhos com custo.</li><li><b>Objetivos simultâneos:</b> várias barras independentes, e a equipe decide onde gastar as ações (valoriza especializações diferentes e aliados permanentes).</li><li><b>Escolhas simultâneas:</b> os participantes escolhem antes de saber o resultado; o mestre define como se cruzam (disputa, competição, negociação).</li><li><b>Recursos limitados:</b> reserva própria (tempo, concentração, material, informação). <b>Não</b> converte de graça em chakra, vida ou dinheiro.</li><li><b>Eventos aleatórios:</b> tabela de acontecimentos, cada um com consequência definida de antemão.</li><li><b>Informação oculta:</b> o que precisa ser descoberto, por perícia, ferramenta, técnica ou observação. O desafio <b>não</b> depende de adivinhar sem meios de descobrir.</li></ul>
+  <h3>Ações</h3>
+  <div class="tabela"><table><tr><th>Categoria</th><th>Função</th></tr><tr><td>Avançar</td><td>aumenta o progresso</td></tr><tr><td>Observar</td><td>revela informação</td></tr><tr><td>Preparar</td><td>melhora uma tentativa futura</td></tr><tr><td>Proteger</td><td>reduz consequências</td></tr><tr><td>Recuperar</td><td>restaura um recurso autorizado</td></tr><tr><td>Ajudar</td><td>auxilia outro participante</td></tr><tr><td>Especializar</td><td>usa uma capacidade específica</td></tr><tr><td>Arriscar</td><td>benefício maior, consequência maior</td></tr><tr><td>Recuar</td><td>reduz exposição ou abandona</td></tr><tr><td>Interagir</td><td>altera um componente do minigame</td></tr></table></div>
+  <p><b>Modelo de ação:</b> nome; requisitos; custo (ação, ação bônus, oportunidade, chakra ou outro recurso autorizado); teste (dado, atributo, DT); sucesso; falha; sucesso excepcional, se houver; limite de usos; efeitos nos outros componentes. Crie quantas ações precisar: <b>não limite o minigame a cinco ou seis botões fixos</b>.</p>
+  <h3>Resultados dos testes</h3>
+  <div class="tabela"><table><tr><th>Resultado</th><th>Consequência sugerida</th></tr><tr><td>Falha por 5 ou mais</td><td>consequência agravada</td></tr><tr><td>Falha</td><td>sem progresso e consequência prevista</td></tr><tr><td>Sucesso</td><td>progresso normal</td></tr><tr><td>Sucesso por 5 ou mais</td><td>progresso adicional ou benefício secundário</td></tr></table></div>
+  <p>Configuração inicial:</p>
+  <div class="tabela"><table><tr><th>Resultado</th><th>Progresso</th><th>Risco</th></tr><tr><td>Falha grave</td><td>0</td><td>+2</td></tr><tr><td>Falha</td><td>0</td><td>+1</td></tr><tr><td>Sucesso</td><td>+1</td><td>0</td></tr><tr><td>Sucesso excepcional</td><td>+2</td><td>0</td></tr></table></div>
+  <p>O mestre pode mudar a relação. O sucesso excepcional <b>não</b> deve ser obrigatório num desafio comum.</p>
+  <h3>Dificuldade</h3>
+  <p>Não basta a DT: conte também quantos testes há e quantas oportunidades. Cinco sucessos em cinco tentativas é muito mais difícil que três em cinco.</p>
+  <p><b>Chance de um teste</b> (bônus de atributo +4, dado da perícia contra a DT; o personagem rola o dado e soma o bônus):</p>
+  <div class="tabela"><table><tr><th>Dado</th><th>DT 8</th><th>DT 11</th><th>DT 14</th></tr><tr><td>d4</td><td>25%</td><td>0%</td><td>0%</td></tr><tr><td>d6</td><td>50%</td><td>0%</td><td>0%</td></tr><tr><td>d8</td><td>62,5%</td><td>25%</td><td>0%</td></tr><tr><td>d10</td><td>70%</td><td>40%</td><td>10%</td></tr><tr><td>d12</td><td>75%</td><td>50%</td><td>25%</td></tr></table></div>
+  <p><b>Chance de concluir</b> com 75% por tentativa e 5 tentativas independentes:</p>
+  <div class="tabela"><table><tr><th>Sucessos necessários</th><th>Chance</th></tr><tr><td>Pelo menos 1</td><td>99,9%</td></tr><tr><td>Pelo menos 2</td><td>98,4%</td></tr><tr><td>Pelo menos 3</td><td>89,6%</td></tr><tr><td>Pelo menos 4</td><td>63,3%</td></tr><tr><td>Os 5</td><td>23,7%</td></tr></table></div>
+  <p>Combine sempre: chance de sucesso, número de tentativas, progresso necessário, limite de risco, recursos, ajuda dos aliados e consequência de falha.</p>
+  <h3>Atributos, perícias e capacidades</h3>
+  <p>Todos os personagens precisam ter como participar. As aplicações abaixo são sugestões: a mesma situação admite abordagens diferentes, se fizerem sentido.</p>
+  <div class="tabela"><table><tr><th>Capacidade</th><th>Aplicações</th></tr><tr><td>Força, Agilidade, Vigor</td><td>esforço físico, precisão e movimento, resistência e desgaste</td></tr><tr><td>Intelecto, Espírito</td><td>análise, conhecimento e plano; determinação e controle interno</td></tr><tr><td>Taijutsu, Kenjutsu, Bukijutsu</td><td>desafios corporais, de lâmina fictícia e de ferramentas</td></tr><tr><td>Ninjutsu, Genjutsu</td><td>resolução por técnicas conhecidas; interação com ilusões</td></tr><tr><td>Atletismo, Furtividade</td><td>movimento e esforço; ocultação</td></tr><tr><td>Controle de Chakra</td><td>manipulação precisa de chakra</td></tr><tr><td>Investigação, Conhecimento Ninja</td><td>obter informação; interpretar fenômenos</td></tr><tr><td>Medicina</td><td>tratamento e análise</td></tr><tr><td>Enganação, Influência</td><td>disfarce e blefe; negociação</td></tr></table></div>
+  <p><b>Jutsus, equipamento e linhagem</b></p>
+  <p>O minigame reconhece o que o personagem realmente tem. <b>Não</b> dê vantagem só porque o jutsu é de rank alto: o benefício vem do funcionamento da técnica. E <b>não cobre duas vezes</b> uma vantagem que já está na ficha do equipamento ou poder.</p>
+  <div class="tabela"><table><tr><th>Uso</th><th>Benefício</th></tr><tr><td>Capacidade diretamente relevante</td><td>permite uma ação especial</td></tr><tr><td>Ferramenta apropriada</td><td>modificador previsto no Arsenal</td></tr><tr><td>Jutsu de suporte</td><td>benefício da ficha</td></tr><tr><td>Linhagem sensorial</td><td>revela informação compatível</td></tr><tr><td>Técnica de mobilidade</td><td>muda oportunidades de deslocamento</td></tr><tr><td>Capacidade de proteção</td><td>reduz uma consequência</td></tr><tr><td>Técnica de cura</td><td>aplica a recuperação normal</td></tr><tr><td>Manobra conjunta</td><td>cooperação especializada</td></tr></table></div>
+  <h3>Aliados dentro do minigame</h3>
+  <div class="tabela"><table><tr><th>Modalidade</th><th>Funcionamento</th></tr><tr><td>Individual</td><td>só o envolvido age</td></tr><tr><td>Cooperativa</td><td>todos contribuem para o mesmo objetivo</td></tr><tr><td>Paralela</td><td>cada um tem uma tarefa</td></tr><tr><td>Auxílio</td><td>aliados melhoram as chances do principal</td></tr><tr><td>Competitiva</td><td>objetivos independentes</td></tr><tr><td>Alternada</td><td>cada um age em ordem</td></tr></table></div>
+  <p><b>Economia:</b> fora de combate, uma oportunidade por participante por rodada de minigame, salvo regra específica. Em combate, as ações normais: o aliado que gasta a ação no objetivo não faz um ataque completo na mesma ação. Os aliados escolhem tarefas e gastam os próprios recursos pela personalidade; o protagonista coordena sem controlar tudo.</p>
+  <p><b>Ajuste de tamanho:</b> desafio feito para quatro <b>não</b> vale direto para um personagem sozinho. Ajuste progresso necessário, oportunidades e objetivos simultâneos. E uma equipe grande não transforma qualquer desafio em sucesso garantido.</p>
+  <h3>Minigames em chefes</h3>
+  <div class="tabela"><table><tr><th>Estrutura</th><th>Aplicação</th></tr><tr><td>Progresso</td><td>concluir um objetivo especial</td></tr><tr><td>Contenção</td><td>impedir uma transformação sobrenatural</td></tr><tr><td>Resistência</td><td>permanecer ativo por um período</td></tr><tr><td>Investigação</td><td>entender uma capacidade desconhecida</td></tr><tr><td>Coordenação</td><td>objetivos simultâneos</td></tr><tr><td>Proteção</td><td>preservar pessoas ou objetos</td></tr><tr><td>Interrupção</td><td>impedir uma habilidade anunciada</td></tr><tr><td>Recuperação</td><td>restaurar parte do cenário</td></tr><tr><td>Selamento</td><td>concluir um processo de contenção</td></tr><tr><td>Disputa mental</td><td>resistir a uma influência sobrenatural</td></tr><tr><td>Transformação</td><td>mudar o desenvolvimento das fases</td></tr><tr><td>Escolha</td><td>definir caminhos do encontro</td></tr></table></div>
+  <p>Pode acontecer <b>antes</b> do combate, <b>junto</b> com ele, <b>entre fases</b>, <b>durante</b> uma transformação, <b>depois</b> da derrota física ou como <b>condição alternativa de vitória</b>.</p>
+  <div class="tabela"><table><tr><th>Resultado</th><th>Consequência possível</th></tr><tr><td>Sucesso completo</td><td>impede uma habilidade ou fase</td></tr><tr><td>Sucesso parcial</td><td>reduz a potência de um efeito</td></tr><tr><td>Falha</td><td>o evento previsto acontece</td></tr><tr><td>Falha grave</td><td>consequência adicional definida</td></tr><tr><td>Objetivo alternativo</td><td>muda a condição de vitória</td></tr><tr><td>Descoberta</td><td>revela característica ou fraqueza</td></tr></table></div>
+  <p>Nenhuma consequência é improvisada só para os jogadores não vencerem. Junto do combate, o chefe informa: quais ações dele continuam, quais ações os jogadores podem dedicar ao desafio, se ele interfere no progresso, como os aliados participam, quando se resolve, se a derrota física encerra o minigame e se concluir o minigame encerra o combate.</p>
+  <h3>Outras atividades</h3>
+  <p>Não há versão oficial de cada atividade: combine as estruturas.</p>
+  <div class="tabela"><table><tr><th>Atividade</th><th>Componentes recomendados</th></tr><tr><td>Treinamento</td><td>progresso, tentativas e desgaste</td></tr><tr><td>Aprender jutsu</td><td>etapas, testes e recursos</td></tr><tr><td>Domínio de técnica</td><td>progresso e precisão</td></tr><tr><td>Desenvolver linhagem</td><td>etapas e requisitos</td></tr><tr><td>Prova de promoção</td><td>objetivos e eventos</td></tr><tr><td>Competição marcial</td><td>escolhas e pontuação</td></tr><tr><td>Investigação</td><td>informação oculta e descobertas</td></tr><tr><td>Exploração</td><td>tempo, recursos e eventos</td></tr><tr><td>Perseguição</td><td>progresso e risco</td></tr><tr><td>Negociação</td><td>objetivos e disposição dos NPCs</td></tr><tr><td>Interrogatório fictício</td><td>informação e resistência social</td></tr><tr><td>Tratamento médico</td><td>etapas e estabilidade</td></tr><tr><td>Fabricação</td><td>materiais, progresso e qualidade</td></tr><tr><td>Selamento</td><td>etapas e controle de chakra</td></tr><tr><td>Sobrevivência</td><td>exposição e recursos</td></tr><tr><td>Escolta</td><td>objetivos simultâneos</td></tr><tr><td>Resgate</td><td>progresso, tempo e consequências</td></tr><tr><td>Busca de pessoas</td><td>informação e exploração</td></tr><tr><td>Infiltração</td><td>progresso e alerta abstratos</td></tr><tr><td>Corrida e competição entre equipes</td><td>pontuação, oportunidades e objetivos paralelos</td></tr><tr><td>Genjutsu</td><td>informação, resistência e escolhas</td></tr><tr><td>Relações</td><td>decisões narrativas e confiança</td></tr></table></div>
+  <h3>Ficha universal de minigame</h3>
+  <ul class="lista"><li><b>Identificação:</b> nome, contexto, finalidade e participantes.</li><li><b>Estrutura:</b> componentes usados, etapas, objetivos principais e secundários.</li><li><b>Progresso:</b> valor inicial, máximo, condições de avanço e retrocesso.</li><li><b>Risco:</b> valor inicial, máximo e consequências.</li><li><b>Tempo:</b> duração da rodada, limite de oportunidades e acontecimentos programados.</li><li><b>Ações:</b> nome, requisito, custo, teste, sucesso, falha e limite de cada uma.</li><li><b>Recursos:</b> chakra, materiais, equipamento e capacidades relevantes.</li><li><b>Eventos:</b> o que altera o desafio.</li><li><b>Aliados:</b> quantidade, modalidades e limites.</li><li><b>Encerramento:</b> vitória, sucesso parcial, derrota, abandono e caminhos alternativos.</li><li><b>Consequências:</b> recompensas, mudanças narrativas, ferimentos e efeitos em outros encontros.</li><li><b>Balanceamento:</b> chance de sucesso, número esperado de testes e contribuição de cada participante.</li></ul>
+  <p>Um site interativo futuro pode configurar participantes, objetivos, barras, rodadas, ações, testes, eventos, condições, recursos, resultados e fases; é opcional, o livro funciona só com papel, ficha e dados.</p>
+</section>
+<section class="pagina" id="bestiario">
+  <div class="cab"><span class="hanko" lang="ja">録</span><div><h2>Recompensas, fichas e bestiário</h2><p>Recompensas, fichas e bestiário</p></div></div>
+  <h3>Recompensas</h3>
+  <p>O Livro IV <b>não</b> cria experiência por inimigo derrotado: o Manual usa marcos. As recompensas dos encontros:</p>
+  <div class="tabela"><table><tr><th>Recompensa</th><th>Aplicação</th></tr><tr><td>Progressão</td><td>marco de missão ou arco</td></tr><tr><td>Ryō</td><td>pagamento ou recompensa (por ninja, como no Arsenal)</td></tr><tr><td>Equipamento</td><td>objeto encontrado ou concedido</td></tr><tr><td>Conhecimento</td><td>informação relevante</td></tr><tr><td>Pergaminho</td><td>chance de aprender uma técnica</td></tr><tr><td>Treinamento</td><td>acesso a mestre ou oportunidade</td></tr><tr><td>Relação</td><td>vínculo desenvolvido</td></tr><tr><td>Reputação</td><td>reconhecimento narrativo</td></tr><tr><td>Contrato</td><td>novas possibilidades</td></tr><tr><td>Material</td><td>desenvolvimento de equipamento</td></tr><tr><td>Autorização</td><td>acesso a conteúdo restrito</td></tr></table></div>
+  <p>Aliados permanentes podem ter recompensas individuais. Nem todo inimigo é fonte automática de equipamento ou dinheiro.</p>
+  <h3>Fichas reutilizáveis</h3>
+  <p>O livro pede estas fichas, preenchidas e em branco: NPC simplificado; NPC completo; criatura; entidade excepcional; unidade coletiva; chefe; fase de chefe; múltiplos chefes; aliado permanente; plano de desenvolvimento; linhagem; comportamento; relações; perigo; encontro; minigame; ação de minigame; evento de minigame; manobra conjunta; rival recorrente. Os campos de cada uma estão nos capítulos acima.</p>
+  <p><b>Ficha de NPC simplificado (campos mínimos):</b> nome; tipo; Grau e nível; categoria; função principal e secundária; tamanho; cinco atributos (dados); vida; chakra; defesas; ataque (disciplina, dado, dano); jutsus e traços (PT); fraquezas; comportamento; PA.</p>
+  <h3>Bestiário de referência</h3>
+  <p>São <b>exemplos de construção</b>, não a lista completa: as tabelas dos capítulos 1 a 3 criam milhares de combinações válidas. Vida = vida da tabela do capítulo 1 × o multiplicador da categoria (arredondado para cima). Defesas = 4 + bônus do dado do atributo. Dano = dado da arma + bônus do dado da disciplina.</p>
+  <div class="tabela"><table><tr><th>Nome</th><th>Tipo, nível, categoria</th><th>Atributos (Fo, Ag, Vi, Es, In)</th><th>Vida</th><th>Refl, Fort, Vont, Perc</th><th>Ataque</th><th>Notas</th></tr><tr><td>Bandido</td><td>Civil, nível 1 (Grau 1), Figurante</td><td>d6, d6, d6, d4, d4</td><td>4</td><td>7, 7, 6, 6</td><td>Taijutsu d6, porrete d4 + 3</td><td>sem jutsus</td></tr><tr><td>Esquadrão de bandidos (unidade de 4)</td><td>Civil, nível 1 (Grau 1), Soldado</td><td>d6, d6, d6, d4, d4</td><td>32</td><td>7, 7, 6, 6</td><td>Taijutsu d6, porretes d4 + 3</td><td>unidade de 4 segmentos de 8 de vida (32 no total); age como uma só resolução por rodada</td></tr><tr><td>Mercenário veterano</td><td>Samurai, nível 4 (Grau 1), Veterano</td><td>d8, d6, d8, d4, d6</td><td>30</td><td>7, 8, 6, 7</td><td>Kenjutsu d8, espada d6 + 4</td><td>—</td></tr><tr><td>Genin rival</td><td>Shinobi, nível 3 (Grau 1), Comum</td><td>d6, d8, d6, d8, d6</td><td>20</td><td>8, 7, 8, 7</td><td>Ninjutsu d6, kunai d4 + 3</td><td>2 jutsus rank D do Livro II</td></tr><tr><td>Chunin de elite</td><td>Shinobi, nível 7 (Grau 2), Veterano</td><td>d8, d10, d8, d8, d8</td><td>38</td><td>9, 8, 8, 8</td><td>Ninjutsu d8, kunai d6 + 4</td><td>3 jutsus rank C</td></tr><tr><td>Jounin de guerra</td><td>Shinobi, nível 12 (Grau 3), Elite</td><td>d10, d10, d10, d10, d10</td><td>80</td><td>9, 9, 9, 9</td><td>Ninjutsu d10, espada d8 + 5</td><td>4 jutsus rank B, 1 linhagem do Livro II</td></tr><tr><td>Samurai mestre</td><td>Samurai, nível 8 (Grau 2), Veterano</td><td>d10, d8, d10, d6, d8</td><td>52</td><td>8, 9, 7, 8</td><td>Kenjutsu d10, katana d8 + 5</td><td>estilo próprio (criação marcial)</td></tr><tr><td>Lobo</td><td>Animal comum, nível 2 (Grau 1), Comum</td><td>d6, d8, d6, d4, d6</td><td>18</td><td>8, 7, 6, 7</td><td>Taijutsu d8, mordida d6 + 4</td><td>faro (1 PT)</td></tr><tr><td>Urso</td><td>Besta, nível 5 (Grau 2), Elite</td><td>d10, d6, d10, d4, d4</td><td>48</td><td>7, 9, 6, 6</td><td>Taijutsu d10, garras d8 + 5</td><td>Grande; proteção corporal natural 1 (2 PT)</td></tr><tr><td>Cobra gigante</td><td>Besta, nível 9 (Grau 3), Elite</td><td>d8, d10, d8, d4, d6</td><td>51</td><td>9, 8, 6, 7</td><td>Taijutsu d10, mordida d6 + 5</td><td>escalada natural (1 PT), veneno: Fortitude contra 11</td></tr><tr><td>Marionete de combate</td><td>Marionete, nível 6 (Grau 2), Comum</td><td>d8, d8, d8, d4, d4</td><td>28</td><td>8, 8, 6, 6</td><td>Bukijutsu d8, lâminas d6 + 4</td><td>vida estrutural 28; imune a veneno; módulos do Livro III</td></tr></table></div>
+  <h3>Limites obrigatórios</h3>
+  <ul class="lista"><li>NPC equivalente a jogador usa os mesmos orçamentos de evolução.</li><li>Inimigos e aliados usam as mesmas regras de linhagem.</li><li>Poderes excepcionais de chefe são marcados à parte.</li><li>A vida total do chefe considera todas as fases.</li><li>Transformação não reinicia recursos de graça.</li><li>Ações especiais não criam ciclos de ações extras.</li><li>Horda não recebe uma ação por integrante narrativo.</li><li>Aliado independente não é tratado como clone.</li><li>Aliado permanente evolui sem acompanhar toda atividade do protagonista.</li><li>Minigames respeitam as capacidades reais dos personagens e, em combate, a economia de ações existente.</li><li>Nenhuma dificuldade é matematicamente impossível quando há expectativa legítima de sucesso.</li><li>Perigos têm consequências definidas antes.</li><li>Desafios não anulam jutsus nem linhagens por decreto.</li><li>O mestre <b>não</b> altera estatísticas em segredo para controlar o resultado.</li><li>Recompensas não geram progressão infinita.</li><li>O protagonista fica sob controle exclusivo do jogador.</li></ul>
+  <p>Os orçamentos de PA, PT e Pontos de Chefe são <b>parâmetros de projeto</b>: conferidos nas contas deste livro (vida, defesas, probabilidades), mas ainda sem teste de mesa.</p>
+</section>
+<footer class="capa contra4" aria-label="Contracapa">
+  <div class="rodape-capa"><span>Ninja Era · Livro IV</span><span class="hanko" lang="ja" aria-hidden="true">敵</span></div>
+</footer>
+</div>
+<button class="imprimir" type="button" onclick="print()" aria-label="Imprimir o manual" title="Imprimir" lang="ja">印</button>
+<a class="topo" href="#sumario" aria-label="Voltar ao sumário" lang="ja">巻</a>
+<script>
+// Quebra cada seção em folhas A4 de tamanho fixo: o que não cabe passa para a folha seguinte.
+(function(){
+  const livro=document.querySelector('.livro');
+  const cheio=c=>c.scrollHeight>c.clientHeight+1;
+  let num=1;
+  function folha(orig,ref){
+    const s=document.createElement('section');
+    s.className=orig.className;
+    const c=document.createElement('div');c.className='corpo';
+    const f=document.createElement('footer');f.className='folio';f.textContent=++num;
+    s.append(c,f);livro.insertBefore(s,ref);
+    return c;
+  }
+  // Tira linhas/itens do fim até caber; devolve o resto num bloco novo, ou null se nada couber.
+  function dividir(no,corpo){
+    const wrap=no.classList.contains('tabela')?no:null;
+    const el=wrap?wrap.querySelector('table'):no;
+    if(!el||!/^(TABLE|UL|OL)$/.test(el.tagName))return null;
+    const tabela=el.tagName==='TABLE';
+    const itens=tabela?[...el.rows]:[...el.children];
+    const cab=tabela&&[...itens[0].cells].every(x=>x.tagName==='TH')?1:0;
+    // em tabelas com rowspan só dá para cortar onde nenhuma célula atravessa
+    const cobre=[];let ate=-1;
+    itens.forEach((r,i)=>{cobre[i]=ate>=i;if(tabela)for(const x of r.cells)ate=Math.max(ate,i+x.rowSpan-1)});
+    const pai=itens[itens.length-1].parentNode;
+    let k=itens.length;const fora=[];
+    // nunca deixa uma linha sozinha de nenhum lado do corte
+    while(k>cab+2&&(cheio(corpo)||cobre[k]||fora.length<2)){k--;fora.unshift(itens[k]);itens[k].remove()}
+    if(cheio(corpo)||cobre[k]||fora.length<2){pai.append(...fora);return null}
+    const novo=el.cloneNode(false);
+    if(tabela){const tb=document.createElement('tbody');if(cab)tb.append(itens[0].cloneNode(true));tb.append(...fora);novo.append(tb)}
+    else{novo.append(...fora);if(el.tagName==='OL')novo.start=(el.start||1)+k}
+    if(!wrap)return novo;
+    const w=wrap.cloneNode(false);w.append(novo);return w;
+  }
+  const livre=c=>c.getBoundingClientRect().bottom-c.lastElementChild.getBoundingClientRect().bottom;
+  function paginar(){
+    let corpo=null,kAnt='';
+    for(const orig of [...livro.querySelectorAll(':scope>section.pagina')]){
+      const k=orig.querySelector('.hanko').textContent;
+      const cab=orig.querySelector('.cab');
+      if(cab&&orig.id)cab.id=orig.id;
+      // o capítulo começa na mesma folha se ela ainda tiver 40% livres (o sumário fica sozinho)
+      if(!corpo||orig.classList.contains('sumario')||corpo.closest('.sumario')||livre(corpo)<corpo.clientHeight*.4){
+        if(corpo)vinheta(corpo,kAnt);
+        corpo=folha(orig,orig);
+      }
+      kAnt=k;
+      for(let no of [...orig.children]){
+        while(no){
+          corpo.append(no);
+          if(!cheio(corpo)){no=null;break}
+          const resto=dividir(no,corpo);
+          if(resto){corpo=folha(orig,orig);no=resto;continue}
+          if(corpo.children.length===1){corpo.closest('.pagina').classList.add('estoura');no=null;break} // bloco maior que a folha: a folha cresce, nada é cortado
+          no.remove();
+          // títulos do fim da folha (de capítulo ou de seção) vão junto com o que vem depois deles
+          const leva=[];
+          while(corpo.children.length>leva.length+1){const t=corpo.children[corpo.children.length-1-leva.length];
+            if(t.tagName==='H3'||t.classList.contains('cab'))leva.unshift(t);else break}
+          corpo=folha(orig,orig);
+          corpo.append(...leva);
+        }
+      }
+      orig.remove();
+    }
+    vinheta(corpo,kAnt);
+  }
+  // Espaço sobrando no fim do capítulo vira um ensō com o kanji do capítulo.
+  function vinheta(corpo,k){
+    const l=livre(corpo)-30;
+    if(l<170)return;
+    const d=document.createElement('div');d.className='fim';d.setAttribute('aria-hidden','true');
+    d.style.height=l+'px';d.style.setProperty('--t',Math.min(l,360)+'px');
+    d.innerHTML='<svg viewBox="0 0 200 200"><path d="M148 42A72 72 0 1 0 170 92" fill="none" stroke="#1b1714" stroke-width="13" stroke-linecap="round" opacity=".78"/><path d="M60 40A72 72 0 0 0 40 150" fill="none" stroke="#1b1714" stroke-width="4" stroke-linecap="round" opacity=".35"/><text x="100" y="'+(k.length>1?122:118)+'" text-anchor="middle" font-family="Yu Mincho,MS Mincho,serif" font-weight="700" font-size="'+(k.length>1?46:58)+'" fill="#a8231c">'+k+'</text></svg>';
+    corpo.append(d);
+  }
+  function encaixar(){livro.style.zoom=Math.min(1,(document.documentElement.clientWidth-8)/livro.querySelector('.capa').offsetWidth)}
+  addEventListener('load',()=>{(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{paginar();encaixar();
+    if(location.hash){const a=document.getElementById(location.hash.slice(1));if(a)a.scrollIntoView()}})});
+  addEventListener('resize',encaixar);
+})();
+</script>
+</body>
+</html>
