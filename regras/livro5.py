@@ -54,6 +54,7 @@ assert max(0,12-3)==9 and 20-10-10==0 and max(0,4-5)==0
 assert all(x in src['6-perigos'] for x in ('| d12 | 6 |','Fraco | 1 | 8','Letal | 4 | 14'))
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
 .capa.jade{background:#1f4a43;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
 .capa.jade::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
 .capa.jade::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}

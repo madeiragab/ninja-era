@@ -71,6 +71,7 @@ for l in e2.split('\n'):
 assert 23+31+36==90
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
 .capa.carmim{background:#6e1d1a;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
 .capa.carmim::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
 .capa.carmim::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}

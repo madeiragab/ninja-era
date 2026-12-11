@@ -74,6 +74,7 @@ for i,(sid,k,tit,sub,f) in enumerate(CAPS):
 assert len(usados)==len(J),(len(usados),len(J))
 CAPACSS = """<style>.fig img{max-height:200px}
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
 .capa .painel{position:absolute;inset:0;overflow:hidden}
 .capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .capa.azul{background:#3055a4;box-shadow:0 18px 40px #0009,inset 0 0 70px #0a1228aa}

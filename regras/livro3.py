@@ -88,6 +88,7 @@ for l in arm.split('\n'):
 inv=src['1-inventario'];assert '3/3 espaços' in inv
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
 .capa.ferro{background:#6b6f73;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
 .capa.ferro::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
 .capa.ferro::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
