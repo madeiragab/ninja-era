@@ -75,6 +75,9 @@ CAPACSS = """<style>.fig img{max-height:200px}
 .capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .capa.azul{background:#3055a4;box-shadow:0 18px 40px #0009,inset 0 0 70px #0a1228aa}
 .capa.azul::before{background:linear-gradient(90deg,#0008,#0000 70%);border-right:1px solid #d9c49a33}
+.capa.azul::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
+.capa.azul::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
+.capa.azul .costura{z-index:4}
 .capa.azul .titulo{text-shadow:0 2px 10px #000a}.capa.azul .titulo small{color:#d9c49a}.capa.azul .titulo h1{color:#efe2c4}
 .capa.azul .costura i{background:#d9c49a;box-shadow:inset 0 1px 2px #000}.capa.azul .costura::before,.capa.azul .costura::after,.capa.azul .costura b{background:#d9c49a99}
 .capa.azul .rodape-capa{color:#d9c49a}.capa.azul .hanko{color:#efe2c4;border-color:#c9a55a}
