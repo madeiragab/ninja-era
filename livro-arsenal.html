@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="Livro III v0.3, publicado junto com os Livros I e II do mesmo commit (base ae66138)">
+<meta name="build" content="Livro III v0.3, publicado junto com os Livros I e II do mesmo commit (base b33a76b)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arsenal e Equipamento · Ninja Era</title>
 <meta name="description" content="Ninja Era, Livro III: Arsenal e Equipamento. Inventário, armas, armaduras, melhorias, criação de equipamento, selos, marionetes, ryō e relíquias lendárias.">
@@ -134,6 +134,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   .pagina:last-child{break-after:auto}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+.capa.contra1 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contra1 .rodape-capa{z-index:2}
 </style>
 <style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
@@ -148,7 +149,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
 .capa.ferro .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
 .capa.ferro .etiqueta{background:#efe2c4;color:#1b1714}
 .capa.contra3{background:#2e3033;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
-.capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa.contra3 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
 </style>
 </head>
 <body>
@@ -187,6 +188,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <div class="cab"><span class="hanko" lang="ja">荷</span><div><h2>Inventário e transporte</h2><p>O que o ninja carrega</p></div></div>
   <p>Não existe peso em quilos. <b>Itens de 0 espaço</b> (documentos, identificação, papel de afinidade, selos de identificação): até 5 no total são desprezíveis; cada grupo de 5 a mais ocupa 1 espaço. A munição da aljava sai como o saque de um suporte individual (parte da ação do ataque, uma vez por turno). <b>Equipamento inicial do Genin:</b> os suportes básicos são de graça (um porta-kunai, um porta-shuriken, uma bolsa ninja de cintura e uma bainha); mochilas e outros compartimentos se compram. Existem <b>locais</b> (onde o objeto está) e <b>espaços</b> (quanto cabe). O que importa em combate é o que o ninja consegue alcançar.</p>
   <h3>Onde o equipamento fica</h3>
+    <figure class="fig"><img src="imagens/livro3/inventario.webp" width="900" height="600" alt="Um ninja ajoelhado, de costas, ao lado da mochila aberta com pergaminhos, bolsas, corda e ataduras" loading="lazy"><figcaption>Cada coisa no seu lugar.</figcaption></figure>
   <div class="tabela"><table><tr><th>Local</th><th>Cabe</th></tr><tr><td>Cabeça, Rosto, Pescoço, Torso, Antebraços, Mãos, Pernas, Pés</td><td>1 peça cada (torso: 1 armadura ou colete; o protetor de pescoço usa o local Pescoço)</td></tr><tr><td>Costas</td><td>mochila, ou 1 arma grande em suporte</td></tr><tr><td>Cintura</td><td>até 2 compartimentos</td></tr><tr><td>Coxa direita, Coxa esquerda</td><td>1 suporte cada</td></tr><tr><td>Mão direita, Mão esquerda</td><td>1 arma ou objeto cada</td></tr></table></div>
   <p>Roupa comum não ocupa os locais de proteção.</p>
   <h3>Compartimentos</h3>
@@ -217,6 +219,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <ul class="lista"><li><b>Pequenas:</b> kunai, tantō, facas, lâminas de punho, garras.</li><li><b>Espadas:</b> katana, wakizashi, ninjatō e as espadas pesadas.</li><li><b>Hastes:</b> bastão, lança, naginata.</li><li><b>Flexíveis:</b> correntes, chicotes, fios, kusarigama.</li><li><b>Arremesso:</b> kunai, shuriken, senbon, Fūma shuriken.</li><li><b>Distância:</b> arco, besta, zarabatana, lançador de pulso.</li><li><b>Pesadas:</b> espadas colossais, machados, martelos, grandes foices, leque de guerra.</li><li><b>Especiais, Lendárias:</b> capítulos 4 (qualidade) e 7.</li></ul>
   <p>Duas armas com nome ou aparência diferente mas as mesmas regras são a mesma ficha: a diferença é de estética (capítulo 6).</p>
   <h3>Construtor de armas</h3>
+    <figure class="diag"><svg viewBox="0 0 600 210" role="img" aria-label="Tamanhos de arma: pontos de forja, dado e espaços"><g font-family="Georgia,serif"><text x="150" y="40" text-anchor="end" font-size="13.5" fill="#1b1714">Pequena (P)</text><rect x="162" y="24" width="126" height="22" rx="3" fill="#2d6390" opacity="0.62"/><text x="296" y="40" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">PF 4 · d4 a d6 · 1 espaço</text><text x="150" y="74" text-anchor="end" font-size="13.5" fill="#1b1714">Média (M)</text><rect x="162" y="58" width="158" height="22" rx="3" fill="#2d6390" opacity="0.66"/><text x="328" y="74" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">PF 5 · d6 a d8 · 2 espaços</text><text x="150" y="108" text-anchor="end" font-size="13.5" fill="#1b1714">Grande (G)</text><rect x="162" y="92" width="190" height="22" rx="3" fill="#2d6390" opacity="0.70"/><text x="360" y="108" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">PF 6 · d8 · 3 espaços</text><text x="150" y="142" text-anchor="end" font-size="13.5" fill="#1b1714">Pesada (Pes)</text><rect x="162" y="126" width="221" height="22" rx="3" fill="#2d6390" opacity="0.74"/><text x="391" y="142" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">PF 7 · d10 · 3 espaços</text><text x="150" y="176" text-anchor="end" font-size="13.5" fill="#1b1714">Colossal (Col)</text><rect x="162" y="160" width="253" height="22" rx="3" fill="#2d6390" opacity="0.78"/><text x="423" y="176" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">PF 8 · d12 · 5 espaços</text><path d="M162 14V202" stroke="#1b1714" stroke-width="1.5"/></g></svg><figcaption>Quanto maior a arma, mais PF e mais espaço.</figcaption></figure>
   <p>Toda arma, do catálogo ou inventada, se monta com as tabelas abaixo. Escolha o <b>tamanho</b>, gaste os <b>PF</b> (Pontos de Forma) em dado, alcance e propriedades, e pronto: o preço e os requisitos saem das tabelas.</p>
   <p><b>Passo 1: o tamanho</b></p>
   <div class="tabela"><table><tr><th>Tam.</th><th>Espaços</th><th>Dado base</th><th>Dado máximo</th><th>Mãos normais</th><th>PF</th><th>Requisito</th><th>Preço base</th></tr><tr><td>Pequena (P)</td><td>1</td><td>d4</td><td>d6</td><td>1</td><td>4</td><td>nenhum</td><td>5</td></tr><tr><td>Média (M)</td><td>2</td><td>d6</td><td>d8</td><td>1</td><td>5</td><td>nenhum</td><td>30</td></tr><tr><td>Grande (G)</td><td>3</td><td>d8</td><td>d8</td><td>2</td><td>6</td><td>nenhum</td><td>50</td></tr><tr><td>Pesada (Pes)</td><td>3</td><td>d10</td><td>d10</td><td>2</td><td>7</td><td>Força d8 (penalidade) e Grau 2 (obrigatório)</td><td>150</td></tr><tr><td>Colossal (Col)</td><td>5</td><td>d12</td><td>d12</td><td>2</td><td>8</td><td>Força d10 (penalidade) e Grau 3 (obrigatório)</td><td>400</td></tr></table></div>
@@ -269,6 +272,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <div class="cab"><span class="hanko" lang="ja">造</span><div><h2>Qualidade, melhorias e criação</h2><p>Qualidade, melhorias e criação</p></div></div>
   <p>Uma peça boa não é uma peça mágica. <b>Qualidade</b> diz como a peça foi feita e quantas melhorias ela comporta. <b>Raridade</b> diz onde se acha e não muda o preço. Qualidade não aumenta dado de dano sozinha.</p>
   <h3>Qualidade</h3>
+    <figure class="diag"><svg viewBox="0 0 600 210" role="img" aria-label="Qualidade: pontos de melhoria e multiplicador de preço"><g font-family="Georgia,serif"><text x="150" y="40" text-anchor="end" font-size="13.5" fill="#1b1714">Improvisada</text><rect x="162" y="24" width="16" height="22" rx="3" fill="#2d6390" opacity="0.47"/><text x="186" y="40" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">0 PM · × 0,5</text><text x="150" y="74" text-anchor="end" font-size="13.5" fill="#1b1714">Comum</text><rect x="162" y="58" width="54" height="22" rx="3" fill="#2d6390" opacity="0.52"/><text x="224" y="74" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">1 PM · × 1</text><text x="150" y="108" text-anchor="end" font-size="13.5" fill="#1b1714">Superior</text><rect x="162" y="92" width="108" height="22" rx="3" fill="#2d6390" opacity="0.59"/><text x="278" y="108" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">2 PM · × 3</text><text x="150" y="142" text-anchor="end" font-size="13.5" fill="#1b1714">Especializada</text><rect x="162" y="126" width="162" height="22" rx="3" fill="#2d6390" opacity="0.66"/><text x="332" y="142" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">3 PM · × 6</text><text x="150" y="176" text-anchor="end" font-size="13.5" fill="#1b1714">Obra-prima</text><rect x="162" y="160" width="217" height="22" rx="3" fill="#2d6390" opacity="0.74"/><text x="387" y="176" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">4 PM · × 12</text><path d="M162 14V202" stroke="#1b1714" stroke-width="1.5"/></g></svg><figcaption>Melhorias (PM) e multiplicador de preço por qualidade.</figcaption></figure>
   <p>O <b>teste de resistência do equipamento</b> é um d10: passa com o resultado indicado ou mais. A melhoria &quot;durabilidade aprimorada&quot; soma +1 ao resultado.</p>
   <div class="tabela"><table><tr><th>Qualidade</th><th>Melhorias (PM)</th><th>Resistência (d10)</th><th>Multiplicador de preço</th><th>Raridade</th></tr><tr><td>Improvisada</td><td>0</td><td>nunca passa</td><td>× 0,5</td><td>Comum</td></tr><tr><td>Comum</td><td>1</td><td>8 ou mais</td><td>× 1</td><td>Comum</td></tr><tr><td>Superior</td><td>2</td><td>7 ou mais</td><td>× 3</td><td>Incomum</td></tr><tr><td>Especializada</td><td>3</td><td>6 ou mais</td><td>× 6</td><td>Incomum</td></tr><tr><td>Obra-prima</td><td>4</td><td>5 ou mais</td><td>× 12</td><td>Raro</td></tr><tr><td>Lendária</td><td>ficha própria</td><td>ficha própria</td><td>ficha própria</td><td>Único</td></tr></table></div>
   <p><b>PM</b> (Pontos de Melhoria) é a capacidade de personalização da peça. As melhorias iniciais já estão no preço da qualidade. A peça do catálogo é <b>Comum</b>, salvo se a linha disser outra.</p>
@@ -399,6 +403,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <p>Uma capacidade acima do rank B só como <b>recompensa de campanha</b>, uma vez, anunciada como tal.</p>
 </section>
 <footer class="capa contra3" aria-label="Contracapa">
+  
   <div class="rodape-capa"><span>Ninja Era · Livro III</span><span class="hanko" lang="ja" aria-hidden="true">具</span></div>
 </footer>
 </div>

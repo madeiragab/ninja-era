@@ -35,12 +35,13 @@ def md2html(md,sid,kanji,sub):
         elif l.strip(): out.append(f'  <p>{inl(l.strip())}</p>')
         i+=1
     return f'<section class="pagina" id="{sid}">\n'+'\n'.join(out)+'\n</section>'
+import figuras as _F
 src={}
 secs=[]
 for f,sid,k,sub in CAP:
     t=open(os.path.join(HERE,'inimigos',f+'.md'),encoding='utf-8').read()
     src[f]=t
-    secs.append(md2html(t,sid,k,sub))
+    secs.append(_F.finish(md2html(_F.inject(t,f,_F.L4),sid,k,sub),f,_F.L4))
 # verificações
 import math
 B={'d4':2,'d6':3,'d8':4,'d10':5,'d12':6};M={'d4':4,'d6':6,'d8':8,'d10':10,'d12':12}
@@ -81,7 +82,7 @@ CSSL='''<style>
 .capa.carmim .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
 .capa.carmim .etiqueta{background:#efe2c4;color:#1b1714}
 .capa.contra4{background:#3a1614;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
-.capa.contra4 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra4 .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa.contra4 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.capa.contra4 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra4 .hanko{color:#efe2c4;border-color:#c9a55a}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
 head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro IV v0.1, publicado junto com os Livros I e II do mesmo commit (base '+_sha+')">',1)
@@ -108,8 +109,11 @@ sum_=f'''
 '''
 contra='''
 <footer class="capa contra4" aria-label="Contracapa">
+  {_IMG}
   <div class="rodape-capa"><span>Ninja Era · Livro IV</span><span class="hanko" lang="ja" aria-hidden="true">敵</span></div>
 </footer>
 '''
+_IMG=('<img class="fundo" src="imagens/livro4/contracapa.webp" width="1024" height="1536" alt="Contracapa em tinta preta" loading="lazy">' if os.path.exists(os.path.join(HERE,'..','imagens','livro4','contracapa.webp')) else '')
+contra=contra.replace('{_IMG}',_IMG)
 open(dest,'w',encoding='utf-8').write(head+capa+sum_+'\n'.join(secs)+contra+script)
 print('ok',len(secs))

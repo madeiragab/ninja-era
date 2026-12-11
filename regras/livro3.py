@@ -64,13 +64,14 @@ def cat(t):
         elif l.startswith('|---'): l=l+'---|---|'
         out.append(l)
     return t[:a]+'\n'.join(out)+t[b:]
+import figuras as _F
 src={}
 secs=[]
 for f,sid,k,sub in CAP:
     t=open(os.path.join(HERE,'arsenal',f+'.md'),encoding='utf-8').read()
     if f=='2-armas': t=cat(t)
     src[f]=t
-    secs.append(md2html(t,sid,k,sub))
+    secs.append(_F.finish(md2html(_F.inject(t,f,_F.L3),sid,k,sub),f,_F.L3))
 # verificações
 arm=src['2-armas']
 for nome,dano in (('Kunai (M)','d4'),('Shuriken (M)','d4'),('Fūma shuriken (M)','d8'),('Tantō (M)','d6'),('Katana (M)','d8')):
@@ -98,7 +99,7 @@ CSSL='''<style>
 .capa.ferro .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
 .capa.ferro .etiqueta{background:#efe2c4;color:#1b1714}
 .capa.contra3{background:#2e3033;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
-.capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa.contra3 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
 head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro III v0.3, publicado junto com os Livros I e II do mesmo commit (base '+_sha+')">',1)
@@ -125,8 +126,11 @@ sum_=f'''
 '''
 contra='''
 <footer class="capa contra3" aria-label="Contracapa">
+  {_IMG}
   <div class="rodape-capa"><span>Ninja Era · Livro III</span><span class="hanko" lang="ja" aria-hidden="true">具</span></div>
 </footer>
 '''
+_IMG=('<img class="fundo" src="imagens/livro3/contracapa.webp" width="1024" height="1536" alt="Contracapa em tinta preta" loading="lazy">' if os.path.exists(os.path.join(HERE,'..','imagens','livro3','contracapa.webp')) else '')
+contra=contra.replace('{_IMG}',_IMG)
 open(dest,'w',encoding='utf-8').write(head+capa+sum_+'\n'.join(secs)+contra+script)
 print('ok',len(secs))
