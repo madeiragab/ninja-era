@@ -134,6 +134,7 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - A resistência específica da condição tem prioridade sobre o padrão: a regra de Controle de Chakra + Espírito vale só para efeito que o chakra sustenta, e nunca substitui Atletismo contra prender.
 - Depois que um controle forte termina, o alvo tem pelo menos uma oportunidade efetiva de agir: durante a proteção, um novo controle só causa dano, Lento ou Cego, nunca tira a Ação principal. Aprisionamento prolongado excepcional precisa de resistência a cada rodada e deixa os aliados intervir.
 - Ordem do dano, uma só: 1) dados base, 2) dados extras sujeitos a amplificação, 3) amplificações, 4) dado de acerto em cheio, sem amplificar, 5) bônus fixos, 6) reduções fixas, 7) reduções percentuais e multiplicadores, 8) arredondamento para baixo, com mínimo 1 se o ataque acertou e foi só reduzido.
+- **Armadura** (Livro III) reduz o dano físico na etapa 6, depois do Aparar e antes de multiplicadores; o dado de acerto em cheio a ignora; não reduz jutsus de chakra. Equipamento que dá redução, vantagem ou desconto segue os tetos globais do Livro II.
 - Rank E nunca causa dano por nenhum efeito; as exceções canônicas vêm marcadas na ficha.
 - Manutenção de um poder que reproduz um jutsu segue a manutenção mínima do rank equivalente (seção 3).
 - Os mesmos clones não somam duas vezes na mesma execução, nem no ataque coletivo e na manobra.

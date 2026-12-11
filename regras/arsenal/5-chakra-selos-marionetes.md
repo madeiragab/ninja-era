@@ -4,31 +4,34 @@ O equipamento conversa com o chakra, mas não o substitui: a arma carrega o juts
 
 ## 1. Fluxo de chakra nas armas
 
-Uma arma **Condutora** (ou feita de metal condutor) aceita os jutsus do Livro II que dizem "exige uma espada" ou "exige uma arma" (como Chakra Nagashi: Shōgekizan), além de revestimentos de elemento.
+Uma arma **Condutora** (ou de metal condutor) é feita para fluxo: ela **elimina as penalidades** do fluxo convencional. Ela não é obrigatória para toda técnica: jutsus que dizem "exige uma espada" ou "exige uma arma" (como Chakra Nagashi: Shōgekizan) seguem o que a própria ficha diz.
 
 - **Quem paga:** o ninja, com o custo de chakra do jutsu. A arma não gera chakra.
-- **Requisitos:** o ninja precisa ter o jutsu, o elemento dominado e o Controle exigidos, como em qualquer jutsu. Arma nenhuma dá elemento.
-- **Revestimentos possíveis:** Fogo, Água, Vento, Raio, Terra, chakra sem elemento e chakra de linhagem (só para quem tem a linhagem).
-- **Sem Condutora:** o fluxo é possível, mas a arma faz o teste de resistência do equipamento (capítulo 4) cada vez, e o ninja tem desvantagem no ataque do jutsu.
-- **Um benefício, uma fonte:** o mesmo efeito não conta ao mesmo tempo como propriedade da arma, melhoria e jutsu. Vale o jutsu.
+- **Requisitos:** o ninja precisa ter o jutsu, o elemento dominado e o Controle exigidos. Arma nenhuma dá elemento.
+- **Revestimentos possíveis:** Fogo, Água, Vento, Raio, Terra, chakra sem elemento e chakra de linhagem (só quem tem a linhagem).
+- **Sem Condutora:** o fluxo é possível, mas a arma faz o teste de resistência do equipamento a cada uso, e o ninja ataca com desvantagem com o jutsu.
+- **Um benefício, uma fonte:** o mesmo efeito não conta ao mesmo tempo como propriedade, melhoria e jutsu. Vale o jutsu.
+- **Descontos de custo de chakra:** os de equipamento (melhorias, relíquias) somam com os de domínio, Faísca e linhagem do Livro II e **juntos** nunca baixam o custo abaixo de 50% do original (arredondado para cima), nem abaixo de 1.
 
 ## 2. Selos e armazenamento
 
-Pergaminhos guardam equipamento além do que o ninja carrega. Selar e tirar seguem os jutsus de Fūinjutsu do Livro II (**Fūnyū no Jutsu**, rank C: tirar o item é uma Ação bônus). Este capítulo só define o tamanho dos pergaminhos.
+Pergaminhos guardam equipamento além do que o ninja carrega. Selar e tirar seguem o jutsu **Fūnyū no Jutsu** do Livro II (rank C, Ação para guardar, Ação bônus para tirar o item). Este capítulo só define tamanhos e estados.
 
-| Pergaminho | Capacidade (espaços) | Preço |
-|---|---|---|
-| Pequeno | 3 | 15 |
-| Médio | 6 | 45 |
-| Grande | 12 | 120 |
-| Especializado | 24 | 400 |
-| Lendário | ficha própria | ficha própria |
+| Pergaminho | Capacidade (espaços) | Espaços que ocupa | Preço |
+|---|---|---|---|
+| Pequeno | 3 | 1/3 (3 por espaço) | 15 |
+| Médio | 6 | 1 | 45 |
+| Grande | 12 | 2 | 120 |
+| Especializado | 24 | 3 | 400 |
+| Lendário | ficha própria | ficha própria | ficha própria |
 
+- **Cada uso do Fūnyū** guarda ou tira **um objeto ou um conjunto de até 1 espaço**. Guardar vários exige vários usos.
 - Cada pergaminho tem inventário próprio; o que está selado não conta como transportado.
-- **Nunca** se guarda um pergaminho dentro de outro pergaminho, nem dentro de um selo de armazenamento.
-- Tipos: de armas, de suprimentos, de marionetes, de equipamento médico, de registro, protegido (só abre para o dono ou com condição), vinculado (só abre para um usuário) e de transporte especial (carga grande, uma vez por missão).
-- Quem tem o jutsu pode selar **objetos, armas, comida e marionetes**. Seres vivos seguem a ficha do jutsu.
-- Um pergaminho pode ser requisitado, comprado ou feito (capítulo 4, com DT de Comum e o selo do jutsu).
+- **Nunca** se guarda um pergaminho dentro de outro, nem dentro de um selo de armazenamento.
+- **Estados:** *vazio* (sem selo), *preparado* (com selo, sem conteúdo) e *carregado* (com conteúdo). Guardar exige conhecer o Fūnyū. **Tirar** o conteúdo de um pergaminho carregado não exige o jutsu: quem o tem em mãos o abre com uma Ação bônus, a menos que seja **protegido** (só abre com a condição do dono) ou **vinculado** (só abre para um usuário).
+- **Seres vivos voluntários** (ficha do Fūnyū) ocupam **6 espaços** do pergaminho, no máximo **1 dia**, e saem na hora se o pergaminho for aberto. Nenhum ser vivo entra em pergaminho menor que médio.
+- **Abertura automática** (condição do Livro II): só abre o pergaminho. Não dá ataque, ação ou jutsu de graça ao que sai de dentro.
+- Tipos: de armas, de suprimentos, de marionetes, de equipamento médico, de registro, protegido, vinculado e de transporte especial (carga grande, uma vez por missão).
 
 ## 3. Marionetes
 
@@ -41,9 +44,15 @@ Uma marionete é uma peça de equipamento controlada pela **Técnica da Marionet
 | Grande | 30 | 4 | longe, só perto sem ver | 5 espaços | 900 |
 | Colossal | 45 | 5 | longe | 8 espaços (transporte especial ou selo) | 2000 |
 
-- **Vida estrutural:** é a vida da marionete. Em zero ela vira Quebrada (capítulo 4) e sai do jogo até ser reparada.
-- **Módulos:** cada espaço comporta um módulo, que é uma **melhoria** com PM de 1 ou 2:
-  - 1 PM: compartimento (2 espaços de carga), reforço (+5 de vida estrutural), arma embutida (uma arma pequena do catálogo, ataca por Bukijutsu), disfarce.
-  - 2 PM: mecanismo de arremesso (lança kunai ou etiqueta explosiva), mobilidade especial (escalar, deslizar), proteção (redução física 1 na marionete).
-- A marionete **não age sozinha**: é uma extensão do ninja e usa as ações dele. O limite de entidades independentes das regras globais do Livro II vale para marionetes autônomas e construtos, e o limite de marionetes ligadas ao mesmo tempo é o da ficha da Técnica da Marionete.
-- Marionete pode ser selada (cabe em pergaminho de marionetes, pelo número de espaços "para carregar").
+- **Qualidade e PM:** a marionete tem qualidade (capítulo 4) e o PM da qualidade é o orçamento total de módulos. O **número de espaços** é o segundo limite: cada módulo ocupa 1 espaço **e** gasta seus PM.
+- **Preço dos módulos:** 20 ryō por PM instalado (sem multiplicador de qualidade).
+- **Módulos de 1 PM:** compartimento (2 espaços de carga), reforço (+5 de vida estrutural, **uma vez só**), arma embutida (uma arma Pequena do catálogo), disfarce.
+- **Módulos de 2 PM:** mecanismo de arremesso (lança kunai ou etiqueta explosiva), mobilidade especial (escalar, deslizar), proteção (redução física 1 na marionete).
+- **Defesas:** a marionete usa **Reflexos e Percepção do controlador**, Fortitude fixa 10 e é imune a veneno, gás e condições de corpo vivo. Vida estrutural em zero a deixa Quebrada.
+- **Ataques:** o ataque da marionete usa o **Bukijutsu do controlador** (a especialização Marionete só dá a ligação por fios). Uma arma embutida ataca com a disciplina dela e o bônus do controlador.
+- **Alcance de controle:** vale o **menor** entre o alcance do tamanho e o da ficha do Kugutsu.
+- **Interrupção:** se o controlador cai inconsciente, perde o alcance ou os fios são cortados, a marionete fica **inerte no lugar** e só volta quando ele a religa (uma Ação).
+- **Módulos não ensinam jutsus:** instalar um módulo não dá o jutsu correspondente; só o que o ninja já sabe.
+- **Reparo:** repor o **estado** (capítulo 4) não recupera a vida estrutural. A vida se recupera por inteiro com um interlúdio de reparo.
+- A marionete **não age sozinha**: usa as ações do ninja. O limite de entidades independentes das regras globais do Livro II vale para marionetes autônomas e construtos, e o limite de marionetes ligadas é o da ficha da Técnica da Marionete.
+- Marionete pode ser selada (cabe em pergaminho de marionetes, pelos espaços "para carregar").

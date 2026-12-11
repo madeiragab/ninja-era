@@ -4,6 +4,9 @@ Este livro diz o que o ninja carrega, onde guarda, quanto tempo leva para sacar 
 
 ## 1. As regras de ouro
 
+- Propriedades e melhorias não anulam as regras de **esforço físico** das técnicas.
+- Descontos de chakra de equipamento somam com os do Livro II e respeitam o mesmo teto.
+- Condições têm sempre a definição do Livro II.
 - Equipamento não gera ações extras além das que o texto diz, nem Reações extras.
 - Equipamento não cria nem duplica chakra. Só as pílulas e jutsus do Livro II passam do teto.
 - Equipamento não dispensa requisitos de jutsus (elemento dominado, Controle de Chakra, selos).
@@ -11,7 +14,7 @@ Este livro diz o que o ninja carrega, onde guarda, quanto tempo leva para sacar 
 - Duas armas não dão dois ataques completos: ver capítulo 2.
 - Armaduras dão **uma** redução fixa (a do torso). Proteções pequenas dão benefícios situacionais, nunca redução somada.
 - Materiais raros mudam propriedades específicas, não os atributos do portador.
-- Clones não duplicam equipamento: um clone usa o que o original lhe passa, e o que ele tiver some ou volta quando ele se desfaz.
+- Clones não duplicam equipamento permanente: o que o clone leva é uma **cópia temporária** que some com ele (regra global de clones do Livro II); o consumível real que um clone usa sai do estoque do original.
 - Pergaminhos não guardam pergaminhos; não há armazenamento recursivo.
 - Arma comum não reproduz capacidade lendária escolhendo propriedades.
 - Taijutsu, Kenjutsu e Bukijutsu continuam sendo disciplinas; equipamento melhora a ferramenta, não substitui o treino.

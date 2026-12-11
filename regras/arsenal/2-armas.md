@@ -25,11 +25,13 @@ Toda arma, do catálogo ou inventada, se monta com as tabelas abaixo. Escolha o 
 |---|---|---|---|---|---|---|---|
 | Pequena (P) | 1 | d4 | d6 | 1 | 4 | nenhum | 5 |
 | Média (M) | 2 | d6 | d8 | 1 | 5 | nenhum | 30 |
-| Grande (G) | 3 | d8 | d10 | 2 | 6 | nenhum | 50 |
-| Pesada (Pes) | 3 | d10 | d10 | 2 | 7 | Força d8 e Grau 2 | 150 |
-| Colossal (Col) | 5 | d12 | d12 | 2 | 8 | Força d10 e Grau 3 | 400 |
+| Grande (G) | 3 | d8 | d8 | 2 | 6 | nenhum | 50 |
+| Pesada (Pes) | 3 | d10 | d10 | 2 | 7 | Força d8 (penalidade) e Grau 2 (obrigatório) | 150 |
+| Colossal (Col) | 5 | d12 | d12 | 2 | 8 | Força d10 (penalidade) e Grau 3 (obrigatório) | 400 |
 
-Pequena e Média cabem no suporte individual; as outras exigem bainha grande ou suporte nas costas. Munição pequena (kunai, shuriken, senbon) conta 1 espaço por 5 ou por 10 unidades.
+Pequena e Média cabem no suporte individual; as outras exigem bainha ou suporte nas costas. O **dado máximo** do tamanho vale também para melhorias e materiais: nada passa dele (só as lendárias, que têm ficha). A categoria **Pesada** é a única que chega a d10 sem ser Colossal: Grande para em d8.
+
+**Requisitos:** o de **Força** é uma penalidade (sem o dado de Força pedido, ataca com desvantagem). O de **Grau** é um impedimento: sem o Grau, o ninja pode carregar a arma, mas **não a usa** para atacar nem para Aparar. Armas encontradas ou herdadas esperam o Grau. Munição pequena (kunai, shuriken, senbon) conta 1 espaço por 5 ou por 10 unidades.
 
 ### Passo 2: a disciplina
 
@@ -39,7 +41,7 @@ Pequena e Média cabem no suporte individual; as outras exigem bainha grande ou 
 | Bukijutsu | kunai, hastes, correntes, fios, armas de arremesso e de distância, martelos |
 | Taijutsu | garras e proteções de mão que estendem o soco |
 
-A disciplina define o bônus de dano e de Aparar.
+A disciplina define o bônus de **dano**. **Aparar** com qualquer arma usa o maior entre o bônus de Kenjutsu e o de Taijutsu, como no Manual; a disciplina da arma não muda isso.
 
 ### Passo 3: dado, alcance e mãos
 
@@ -52,24 +54,24 @@ A disciplina define o bônus de dano e de Aparar.
 | Alcance: corpo a corpo ou perto | 1 |
 | Alcance: perto ou longe | 2 |
 | Alcance: longe (arco, besta e semelhantes) | 2 |
-| Mãos: uma mão a menos que o normal do tamanho | 1 |
+| Mãos: uma mão a menos que o normal do tamanho (só Pequena, Média e Grande; Pesada e Colossal são sempre de duas mãos) | 1 |
 | Mãos: uma mão a mais que o normal do tamanho | devolve 1 |
 
 ### Passo 4: propriedades
 
 | Propriedade | PF | O que faz |
 |---|---|---|
-| Leve | 1 | pode ser a arma de segunda mão do combate duplo (seção 5) |
+| Leve | 1 | pode entrar no combate duplo (seção 5); as duas armas precisam ser Leves |
 | Pesada / Colossal | 0 | vêm do tamanho: exigem os requisitos da tabela; sem eles, ataca com desvantagem |
 | Duas mãos | 0 | a mão a mais já está na linha de mãos |
-| Arremessável | 1 | pode ser arremessada até perto com Bukijutsu e cai ao lado do alvo |
+| Arremessável | 1 | pode ser arremessada com Bukijutsu até o alcance da linha "Alcance" da arma (perto, se a arma só alcança o corpo a corpo) e cai ao lado do alvo |
 | Defensiva | 1 | ao Aparar com a arma, o dano reduzido sobe em 1 |
 | Flexível | 1 | permite as manobras Prender e Derrubar até perto, sem mudar teste ou custo |
 | Discreta | 1 | vantagem em Furtividade para escondê-la; fora isso, nada |
 | Condutora | 1 | aceita fluxo de chakra (capítulo 5) |
-| Articulada | 2 | a ficha lista as duas formas; trocar de forma é uma Ação bônus |
+| Articulada | 3 | tem duas formas do **mesmo tamanho**; os PF extras da segunda forma contam no total da arma, e propriedades iguais nas duas contam uma vez. Trocar de forma é uma Ação bônus |
 | Retornável | 1 | uma Ação bônus faz a arma arremessada, a até perto, voltar à mão |
-| Selável | 1 | já tem marca de selo; entra e sai de pergaminho sem teste |
+| Selável | 1 | já tem marca de selo: uma vez por turno, sacá-la de um pergaminho de armazenamento faz parte da ação que a usa, em vez de custar Ação bônus |
 | Contundente | 1 | ignora 1 ponto de redução de armadura |
 | Envenenável | 1 | aceita veneno aplicado antes; o efeito é o do veneno |
 | Munição | devolve 1 | gasta uma munição por ataque; sem munição, não ataca |
@@ -81,8 +83,9 @@ Nenhuma propriedade dá condição, ação, dano ou chakra de graça. Efeitos of
 
 ### Passo 5: conta final
 
-- **PF usados** = dado + alcance + mãos + propriedades. Não pode passar dos PF do tamanho.
-- **Preço** (ryō) = preço base do tamanho + 10 por PF usado. Qualidade e material mudam o preço pelas tabelas do capítulo 4.
+- **PF usados** = dado + alcance + mãos + propriedades, **no mínimo 0**, e não passam dos PF do tamanho. Cada propriedade se escolhe **uma vez**.
+- **Devoluções:** só valem para limitações que reduzam de verdade o uso da arma (Munição numa arma que não é de distância não devolve nada). O mestre veta o resto. No total, uma arma recebe no máximo **3 PF** de devolução.
+- **Preço** (ryō) = preço base do tamanho + 10 por PF usado, nunca menos que o preço base. Qualidade e material mudam o preço pela fórmula única do capítulo 4. Preço de kunai, shuriken, senbon e munição vale por **conjunto de 1 espaço**.
 - **Requisito de Grau e de Força** são os do tamanho. Propriedades não criam requisito novo.
 
 ## 3. Catálogo
@@ -114,13 +117,27 @@ Gerado pelas tabelas acima. As cinco armas do Manual (**M**) mantêm os valores 
 | Lança | G | Bukijutsu | d8 | corpo a corpo ou perto | 2 | Arremessável |
 | Naginata | G | Bukijutsu | d8 | corpo a corpo | 2 | Defensiva |
 | Arco | G | Bukijutsu | d8 | longe | 2 | Munição |
-| Besta | G | Bukijutsu | d10 | longe | 2 | Munição, Recarga |
+| Besta | G | Bukijutsu | d8 | longe | 2 | Munição, Recarga, Contundente |
 | Leque de guerra | G | Bukijutsu | d6 | corpo a corpo | 2 | Defensiva, Condutora |
 | Espada pesada | Pes | Kenjutsu | d10 | corpo a corpo | 2 | nenhuma |
 | Machado de guerra | Pes | Kenjutsu | d10 | corpo a corpo | 2 | nenhuma |
 | Martelo de guerra | Pes | Bukijutsu | d10 | corpo a corpo | 2 | Contundente |
 | Grande foice | Pes | Kenjutsu | d10 | corpo a corpo | 2 | Flexível |
 | Espada colossal | Col | Kenjutsu | d12 | corpo a corpo | 2 | nenhuma |
+
+### Munição
+
+| Munição | Quantidade por conjunto | Espaços | Preço do conjunto |
+|---|---|---|---|
+| Kunai | 5 | 1 | 35 |
+| Shuriken | 10 | 1 | 25 |
+| Senbon | 5 | 1 | 20 |
+| Flechas (aljava) | 20 | 1 | 10 |
+| Virotes de besta | 10 | 1 | 12 |
+| Dardos de zarabatana | 10 | 1 | 5 |
+| Dardos de lançador de pulso | 3 | 1 | 9 |
+
+Cada ataque gasta uma unidade; munição boa que acerta pode ser recolhida no fim da cena (metade, arredondada para baixo).
 
 ## 4. Exemplos de arma inventada
 
@@ -131,11 +148,11 @@ Gerado pelas tabelas acima. As cinco armas do Manual (**M**) mantêm os valores 
 
 ## 5. Armas duplas
 
-Uma arma em cada mão não dá dois ataques completos. O **combate duplo** funciona assim: quem usa a Ação para atacar com a arma da mão principal pode, **uma vez por turno**, atacar também com a arma da outra mão como **Ação bônus**, desde que as duas sejam Leves. O segundo ataque rola normalmente, mas causa só o **dado da arma, sem o bônus da disciplina**. Esse segundo ataque conta no limite global de ações adicionais do Livro II e não soma com manobras ou jutsus que também dêem ataque adicional no mesmo turno.
+Uma arma em cada mão não dá dois ataques completos. O **combate duplo** funciona assim: quem usa a Ação para atacar com a arma da mão principal pode, **uma vez por turno**, atacar também com a arma da outra mão como **Ação bônus**, desde que as duas sejam Leves. O segundo ataque rola normalmente, mas causa só o **dado da arma, sem o bônus da disciplina**. O segundo ataque **não recebe o dado de acerto em cheio** (só o primeiro). Ele conta no limite global de ações adicionais do Livro II e não soma com manobras ou jutsus que também dêem ataque adicional no mesmo turno.
 
 Outras combinações:
 
-- **Espada e kunai** ou **arma e escudo:** a arma de uma mão e o item de outra; só o combate duplo permite o segundo ataque, e o escudo não ataca.
+- **Espada e kunai** ou **arma e escudo** (com a espada ou a kunai Leve): a arma de uma mão e o item de outra; só o combate duplo permite o segundo ataque, e o escudo não ataca.
 - **Arma principal e secundária sem Leve:** pode empunhar as duas, mas ataca só com uma por turno.
 
 ## 6. Atacar com arma: o essencial
@@ -143,4 +160,6 @@ Outras combinações:
 - **Atributo do ataque:** o que o Manual diz para a disciplina (Agilidade ou Força, no Kenjutsu).
 - **Aparar** com arma usa o bônus de Kenjutsu ou Taijutsu como no Manual.
 - **Arma em mão errada ou sem requisito:** desvantagem no ataque.
-- **Sacar:** o saque do suporte individual faz parte da ação do ataque (capítulo 1).
+- **Sacar:** o saque do suporte individual faz parte da ação do ataque, uma vez por turno (capítulo 1).
+- **Selos de mão:** um jutsu cuja ficha exige selos pede **as duas mãos livres**. Largar a arma é livre; guardá-la custa uma Ação bônus. Jutsus "sem selos" e as capacidades que dispensam selos deixam as mãos ocupadas.
+- **Dano da arma e dano do jutsu:** em um jutsu, vale o dano da ficha do jutsu; o dado da arma só entra se a ficha disser "mais o dado da arma". A arma pode ser só requisito (Condutora, "exige uma espada").

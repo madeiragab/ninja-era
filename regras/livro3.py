@@ -1,4 +1,4 @@
-import re,os,sys,html
+import re,os,sys,html,subprocess
 from icones import SPRITE,CSS
 sys.stdout.reconfigure(encoding='utf-8')
 HERE=os.path.dirname(os.path.abspath(__file__))
@@ -35,12 +35,12 @@ def md2html(md,sid,kanji,sub):
         elif l.strip(): out.append(f'  <p>{inl(l.strip())}</p>')
         i+=1
     return f'<section class="pagina" id="{sid}">\n'+'\n'.join(out)+'\n</section>'
-TAM={'P':(4,'d4','d6',1,4,5),'M':(5,'d6','d8',1,2,30),'G':(6,'d8','d10',2,3,50),'Pes':(7,'d10','d10',2,3,150),'Col':(8,'d12','d12',2,5,400)}
+TAM={'P':(4,'d4','d6',1,4,5),'M':(5,'d6','d8',1,2,30),'G':(6,'d8','d8',2,3,50),'Pes':(7,'d10','d10',2,3,150),'Col':(8,'d12','d12',2,5,400)}
 # (PF, dado base, dado máx, mãos normais, espaços, preço base); P = (PF 4, ..., espaços 1, base 5)
 TAM['P']=(4,'d4','d6',1,1,5)
 DD=['d4','d6','d8','d10','d12']
 ALC={'corpo a corpo':0,'perto':1,'corpo a corpo ou perto':1,'perto ou longe':2,'longe':2}
-PRO={'Leve':1,'Arremessável':1,'Defensiva':1,'Flexível':1,'Discreta':1,'Condutora':1,'Articulada':2,'Retornável':1,'Selável':1,'Contundente':1,'Envenenável':1,'Munição':-1,'Recarga':-1,'Frágil':-1,'Pesada':0,'Colossal':0,'Duas mãos':0,'nenhuma':0}
+PRO={'Leve':1,'Arremessável':1,'Defensiva':1,'Flexível':1,'Discreta':1,'Condutora':1,'Articulada':3,'Retornável':1,'Selável':1,'Contundente':1,'Envenenável':1,'Munição':-1,'Recarga':-1,'Frágil':-1,'Pesada':0,'Colossal':0,'Duas mãos':0,'nenhuma':0}
 def pf_arma(tam,dano,alc,maos,props):
     pf,base,mx,mn,esp,pb=TAM[tam]
     assert DD.index(dano)<=DD.index(mx),(tam,dano)
@@ -50,9 +50,10 @@ def pf_arma(tam,dano,alc,maos,props):
     for x in re.sub(r'\([^)]*\)','',props).split(','):
         c+=PRO[x.strip()]
     assert c<=pf,(tam,dano,alc,props,c,pf)
+    c=max(c,0)
     return c,pb+10*c
 def cat(t):
-    a=t.index('## 3. Catálogo');b=t.index('## 4.')
+    a=t.index('## 3. Catálogo');b=t.index('### Munição')
     out=[]
     for l in t[a:b].split('\n'):
         if l.startswith('| ') and not l.startswith(('| Arma','|---')):
@@ -75,6 +76,14 @@ arm=src['2-armas']
 for nome,dano in (('Kunai (M)','d4'),('Shuriken (M)','d4'),('Fūma shuriken (M)','d8'),('Tantō (M)','d6'),('Katana (M)','d8')):
     l=next(x for x in arm.split('\n') if x.startswith('| '+nome+' |'));assert f'| {dano} |' in l,nome
 assert not re.search(r'd(1[3-9]|[2-9]\d)\b',arm),'dado acima de d12'
+arm=src['3-armaduras']
+for l in arm.split('\n'):
+    if l.startswith('| ') and 'Pagos' not in l and not l.startswith('|---'):
+        c=[x.strip() for x in l.strip().strip('|').split('|')]
+        if len(c)==7 and c[2].isdigit():
+            pag,dev,liq,pr=int(c[2]),int(c[3]),int(c[4]),int(c[6])
+            assert liq==max(pag-dev,0)<=4,c[0]
+            assert pr==(5 if pag==0 else 20+30*pag),c[0]
 inv=src['1-inventario'];assert '3/3 espaços' in inv
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
@@ -91,7 +100,8 @@ CSSL='''<style>
 .capa.contra3{background:#2e3033;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
 .capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
 </style>'''
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro III">',1)
+_sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro III v0.2, compatível com os Livros I e II da base '+_sha+'">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro III: Arsenal e Equipamento. Inventário, armas, armaduras, melhorias, criação de equipamento, selos, marionetes, ryō e relíquias lendárias.">',head)
 head=head.replace('</head>',CSSL+'\n</head>').replace('<div class="livro">',SPRITE+'\n<div class="livro">').replace('<title>Manual do Ninja · Ninja Era</title>','<title>Arsenal e Equipamento · Ninja Era</title>')
 assert 'Livro I:' not in head.split('<body')[0] or True
