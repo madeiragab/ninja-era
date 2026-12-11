@@ -71,7 +71,13 @@ for i,(sid,k,tit,sub,f) in enumerate(CAPS):
 assert len(usados)==len(J),(len(usados),len(J))
 CAPACSS = """<style>.fig img{max-height:200px}
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
-.capa img.solta{left:auto;right:0;width:auto;height:90%;bottom:0;z-index:1;-webkit-mask-image:linear-gradient(#000 95%,transparent);mask-image:linear-gradient(#000 95%,transparent)}
+.capa .painel{position:absolute;left:12%;right:7%;top:17%;bottom:5%;overflow:hidden;background:#ead9b6 url(imagens/papel.webp) center/cover;border:2px solid #14100c;outline:1px solid #d9c49a;outline-offset:3px;box-shadow:0 6px 18px #0008}
+.capa .painel img.solta{position:absolute;left:auto;right:0;bottom:0;width:auto;height:100%}
+.capa.azul{background:#2c3a5e;box-shadow:0 18px 40px #0009,inset 0 0 70px #0a1228aa}
+.capa.azul::before{background:linear-gradient(90deg,#0008,#0000 70%);border-right:1px solid #d9c49a33}
+.capa.azul .titulo small{color:#d9c49a}.capa.azul .titulo h1{color:#efe2c4}
+.capa.azul .costura i{background:#d9c49a;box-shadow:inset 0 1px 2px #000}.capa.azul .costura::before,.capa.azul .costura::after,.capa.azul .costura b{background:#d9c49a99}
+.capa.azul .rodape-capa{color:#d9c49a}.capa.azul .hanko{color:#efe2c4;border-color:#c9a55a}
 .capa.arte{background:#0b0b0c;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
 .capa.arte::before{background:linear-gradient(90deg,#000a,#0000 70%);border-right:1px solid #fff2;z-index:3}
 .capa.arte img.fundo{position:absolute;inset:0;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:center}
@@ -91,14 +97,14 @@ contra=f'''
 </footer>
 '''
 capa=f'''
-<header class="capa" aria-label="Capa: Jutsus, Livro II de Ninja Era">
+<header class="capa azul" aria-label="Capa: Jutsus, Livro II de Ninja Era">
   <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="titulo">
     <small>Ninja Era · Livro II</small>
     <h1>Jutsus</h1>
   </div>
   <div class="etiqueta" lang="ja" aria-hidden="true">術の巻</div>
-  <img class="solta" src="{CAPA}" width="640" height="951" alt="Um ninja de mãos em selo solta uma torrente de fogo pela boca">
+  <div class="painel"><img class="solta" src="{CAPA}" width="800" height="1200" alt="Um ninja agachado estende a mão e solta um dragão de fogo"></div>
   <div class="rodape-capa"><span>{len(J)} jutsus</span><span class="hanko" lang="ja" aria-hidden="true">術</span></div>
 </header>
 
