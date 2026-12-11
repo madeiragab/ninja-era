@@ -93,7 +93,7 @@ capa='''
   <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="titulo"><small>Ninja Era · Livro IV</small><h1>Inimigos, Aliados<br>e Desafios</h1></div>
   <div class="etiqueta" lang="ja" aria-hidden="true">敵と友の書</div>
-  <div class="grande" aria-hidden="true">敵</div>
+  <div class="painel"><img class="solta" src="imagens/livro4/capa.webp" width="1024" height="1536" alt="Dois ninjas encapuzados lutando, em tinta preta"></div>
   <div class="rodape-capa"><span>NPCs · chefes · aliados · minigames</span><span class="hanko" lang="ja" aria-hidden="true">敵</span></div>
 </header>
 '''
