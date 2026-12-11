@@ -239,7 +239,7 @@ Ranks E e D fazem só as etapas 1 a 3. Ao fim das etapas a técnica fica **apren
 - **Dança do Vendaval** (rank B, 4 PP): Ataque 1 + 3d6. Taijutsu + Agilidade contra Reflexos; 3d6 + bônus de Taijutsu, descrito como uma sequência de golpes. Esforço 3.
 - **Colapso Celestial** (rank S, 7 PP): Ataque 1 + 6d6. Taijutsu + Força contra Reflexos; 6d6 + bônus de Taijutsu. Esforço 5, Grau 4 ou mais.
 - **Corte Cruzado** (rank C, 3 PP, Kenjutsu): Ataque 1 + 2d6, o primeiro dado é o da arma (a katana, d8) e o outro é d6. Kenjutsu + Agilidade contra Reflexos; exige a espada. Esforço 2.
-- **Chuva de Lâminas** (rank C, 3 PP, Bukijutsu): Ataque 1 + vários alvos até 3 (+1) + 1d6. Bukijutsu + Agilidade contra Reflexos em cada alvo; rola-se **1d6 em cada alvo** (um ataque por alvo), o bônus fixo é dividido entre os alvos (ataque dividido) e gasta-se **1 kunai ou shuriken por alvo**. Esforço 2.
+- **Chuva de Lâminas** (rank A, 5 PP, Bukijutsu): Ataque 1 + vários alvos até 3 (+1) + 3 dados de dano. O dado da kunai (d4) **substitui um** dos três d6, então o orçamento é d4 + d6 + d6. Bukijutsu + Agilidade contra Reflexos. **Num alvo só:** os três dados nele. **Dividida em 3 alvos:** **um dado em cada alvo** (o d4 no primeiro, d6 nos outros dois), o bônus fixo dividido por 3 e 1 kunai gasta por alvo. Esforço 4 a partir do segundo uso na luta.
 
 ## 11. Calibração com o Livro II
 
