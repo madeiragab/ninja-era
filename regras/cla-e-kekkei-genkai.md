@@ -1,0 +1,188 @@
+# Clãs e Kekkei Genkai
+
+O jogador monta o clã, o kekkei genkai (KKG) e o kekkei tōta (KKT) combinando peças das tabelas deste capítulo. Cada peça tem um preço fixo em Pontos de Linhagem (PL). Qualquer combinação é permitida e nenhuma depende de o Mestre decidir o tamanho. Sharingan, Byakugan e Gelo aparecem só como exemplos de soma.
+
+## 1. A ordem e o custo
+
+Monta-se em três passos, nesta ordem: o clã com a especialidade, depois o KKG, depois o KKT. O KKG e o KKT são alternativos: um clã tem no máximo uma linhagem.
+
+O clã se paga com os 5 passos de atributo da criação (1 passo de atributo vale 2 de disciplina ou perícia). Nenhum atributo passa de d8. O clã, com tudo, custa no máximo 4 passos.
+
+| Compra | Passos | Dá |
+|---|---|---|
+| Clã (base) | 1 | Especialidade, Tradição, Técnica de clã e Dever |
+| KKG Menor | +1 | 3 PL |
+| KKG Maior | +2 | 5 PL |
+| KKT | +3 | 6 PL e a natureza dos três elementos |
+| Dever pesado | −1 (uma vez) | Devolve 1 passo; escolha um Dever da coluna "pesado" |
+
+## 2. Primeiro: o clã e a especialidade (custo: 1 passo)
+
+Escolha uma linha de cada tabela.
+
+**Especialidade**
+
+| Opção | O que dá |
+|---|---|
+| Elemento | Um dos 5 elementos ou Yin/Yang, já dominado, de graça |
+| Marcial | +1 passo em uma disciplina de combate (Taijutsu, Kenjutsu, Bukijutsu ou Ninjutsu), máximo d10 |
+| Mental | +1 passo em uma disciplina de mente (Genjutsu, Fūinjutsu, Ninjutsu médico, Marionete), máximo d10 |
+
+**Tradição**
+
+| Opção | O que dá |
+|---|---|
+| Ofício | +1 passo em uma perícia, máximo d10 |
+| Aliados | Um aliado do clã por cena, que ajuda numa tarefa (vantagem no teste) |
+| Contatos | Vantagem em testes de Presença com ninjas e civis da vila do clã |
+| Recursos | Uma ferramenta ou arma do clã de rank D, sem custo de patente |
+
+**Dever**
+
+| d6 | Dever leve | Dever pesado |
+|---|---|---|
+| 1 | Guardar um segredo | Ser caçado por um rival poderoso |
+| 2 | Honrar uma dívida | Obedecer ao líder do clã em tudo |
+| 3 | Defender um território | Ser proibido de sair da vila |
+| 4 | Treinar um herdeiro | Perder o direito ao nome fora do clã |
+| 5 | Manter um tabu (um alimento, um lugar) | Carregar uma maldição de sangue |
+| 6 | Cumprir uma missão do clã por Grau | Ser o último do clã |
+
+Cada Dever vale um gancho de história por Grau. O Dever pesado devolve 1 passo, uma vez.
+
+**Técnica de clã**
+
+- Um jutsu exclusivo de rank D, criado pelas regras de criação de jutsus e já aprendido (sem etapas). Só membros do clã usam.
+- No Grau 3 e no Grau 5, ganha mais um, do rank natural do Grau.
+- Deve usar a especialidade do clã ou um Poder da linhagem.
+
+## 3. Segundo: o kekkei genkai (custo: Menor +1 passo, Maior +2)
+
+O KKG é feito de Poderes. O Menor dá 3 PL, o Maior 5. Cada Grau novo (níveis 5, 9, 13 e 17) dá +1 PL.
+
+### Como se monta um Poder
+
+Poder = Efeito (tabelas A a F) + Ativação (tabela G) + Alcance e alvos (tabela H). Some o preço de cada escolha. O preço mínimo de um Poder é 1 PL. O preço máximo de um Poder isolado depende do Grau: Grau 1 e 2, até 3 PL; Grau 3 e 4, até 4 PL; Grau 5 ou Forma superior, até 5 PL.
+
+### A. Sentidos
+
+| Efeito | PL |
+|---|---|
+| Ver o chakra: vantagem em Percepção contra ilusão, disfarce e clones; distingue clone de verdade | 1 |
+| Ver no escuro | 1 |
+| Enxergar em volta (360°): não é pego desprevenido | 1 |
+| Enxergar longe (três vezes o alcance normal) | 1 |
+| Ver através de matéria fina (portas, paredes de madeira, roupa) | 2 |
+| Rastrear por cheiro, som ou vibração | 1 |
+| Sentir emoções e mentiras | 2 |
+
+### B. Bônus de números
+
+| Efeito | PL |
+|---|---|
+| Vantagem em um tipo de teste (Esquiva, Percepção, Rastrear, escalar…) | 1 |
+| +1 passo em uma perícia ou disciplina (máximo d10) | 1 |
+| +1 passo em uma Defesa (máximo d10) | 2 |
+| +1 passo no dado de Chakra | 2 |
+| +1 Reação por rodada | 2 |
+| Esquiva com vantagem uma vez por rodada | 2 |
+| +1 passo em um atributo (máximo d10) | 3 |
+
+### C. Corpo
+
+| Efeito | PL |
+|---|---|
+| Resistência 2 a um tipo de dano (fogo, raio, corte, veneno…) | 1 |
+| Resistência 2 a todo dano | 3 |
+| Imunidade a uma condição (cego, preso, atordoado, veneno) | 2 |
+| Cura 1d4 por rodada (custa 1 de chakra) | 1 |
+| Cura 1d6 por rodada | 2 |
+| Cura 2d6 por rodada | 3 |
+| Corpo de material (osso, pedra, cristal): golpes desarmados +1d4 de dano e Resistência 2 | 2 |
+
+### D. Movimento
+
+| Efeito | PL |
+|---|---|
+| +1 faixa de Movimento | 1 |
+| Andar em parede, água ou teto | 1 |
+| Pairar ou saltar muito alto | 2 |
+| Voar ou atravessar matéria sólida | 3 |
+| Teleporte curto (uma faixa) | 3 |
+
+### E. Técnica embutida (o Poder faz o que um jutsu faria)
+
+Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. O efeito se usa como Ação (ver G). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6.
+
+### F. Poderes especiais
+
+| Efeito | PL |
+|---|---|
+| Cópia: depois de ver um jutsu, teste de Intelecto contra 8 + 3 por rank acima de D e guarda o jutsu (até o bônus de Intelecto guardados). Preço por rank máximo copiável (C = 2, B = 3), limitado ao rank natural do Grau | 2 a 3 |
+| Ilusão ocular: genjutsu pelo olhar, como Ação, sem selos; o alvo precisa olhá-lo | 2 |
+| Natureza combinada: domina os dois elementos que formam a natureza e usa a fusão em jutsus criados | 3 |
+| Moldar matéria (terra, água, osso, cristal…): em uma faixa 1, em duas faixas 2, uma construção 3 | 1 a 3 |
+| Clone simples (um clone que segue as regras do Clone das Sombras) | 2 |
+| Absorver chakra: ao tocar, rouba até o Grau de chakra do alvo por rodada | 3 |
+
+### G. Ativação
+
+| Ativação | PL |
+|---|---|
+| Mantido: custa 1 de chakra por rodada (o ninja não recupera chakra enquanto mantém); só dois Poderes mantidos ao mesmo tempo | 0 |
+| Sempre ativo, sem custo (não conta no limite de dois) | +1 |
+| Ação: custa chakra a cada uso (valor da tabela E) | −1 |
+| Uma vez por cena | −1 |
+
+### H. Alcance e alvos
+
+| Opção | PL |
+|---|---|
+| Só o usuário, toque ou perto | 0 |
+| Longe | +1 |
+| Vários alvos (até 3) ou uma área | +1 |
+
+### Limitações (devolvem PL, no máximo 2)
+
+| Limitação | PL |
+|---|---|
+| Só com os olhos abertos e livres | 1 |
+| Só em certas condições (de dia, de noite, perto de água, perto de uma fonte) | 1 |
+| O Poder deixa um sinal (brilho, cheiro, marca) que qualquer um nota | 1 |
+| Cada rodada ativo custa 1 de vida | 2 |
+| Depois de usar, o usuário fica sem Reação até o próximo turno | 1 |
+| Cada cena com mais de 2 rodadas de uso, perde 1 passo em Percepção até descansar | 2 |
+
+### Forma superior
+
+O KKG evolui uma vez, só por um evento da campanha (perda, trauma, treino extremo). Dá +3 PL e exige uma Limitação a mais, que fica fora do limite de 2. O Mestre define o evento.
+
+## 4. Por último: o kekkei tōta (custo: +3 passos)
+
+O KKT é a fusão de três elementos numa natureza só (como Poeira: Fogo, Vento e Terra). Custa 3 passos e dá 6 PL e a natureza dos três elementos, que já conta como o Poder "Natureza combinada" (3 PL).
+
+- Os 6 PL e as Limitações funcionam como no KKG, com as mesmas tabelas A a H.
+- O elemento da especialidade do clã é um dos três.
+- Só dois jutsus de KKT podem ser criados por Grau.
+- É raro: um personagem de jogador só escolhe KKT com o aval do Mestre.
+
+## 5. Jutsus que exigem um Poder
+
+Qualquer jutsu criado que exija um Poder do usuário tem a Complexidade reduzida em 1 (é uma dependência), e só quem tem o Poder aprende. Os jutsus de Sharingan, Byakugan, Gelo e Poeira saem das regras de criação, não de lista.
+
+## 6. Exemplos de soma
+
+| Linhagem | Poderes (PL) | Limitação | Total |
+|---|---|---|---|
+| Sharingan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Esquiva com vantagem uma vez por rodada (B, 2) + Cópia até rank B (F, 3) = 6 | Só com olhos livres (devolve 1) | 6 de 5 + 1 |
+| Byakugan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Enxergar em volta (A, 1) + Ver através de matéria fina (A, 2) = 4 | Só com olhos livres (devolve 1) | 4 de 5 + 1; sobram 2 para os Graus |
+| Gelo (KKG Menor, 3 PL) | Natureza combinada de Água e Terra (F, 3) | Só com água por perto (devolve 1) | 3 de 3 + 1; sobra 1 |
+| Inventado: Olhos de Cinzas (KKG Maior, 5 PL) | Ilusão ocular (F, 2) + Sentir mentiras (A, 2) + Vantagem em Percepção (B, 1) = 5 | Cada rodada ativo custa 1 de vida (devolve 2) | 5 de 5 + 2 |
+
+## 7. Montar o seu próprio
+
+1. Escolha uma linha de Especialidade, Tradição e Dever (1 passo). A Técnica de clã segue a regra do capítulo.
+2. Escolha a linhagem: nenhuma, KKG Menor, KKG Maior ou KKT.
+3. Para cada Poder, escolha um Efeito (A a F), uma Ativação (G) e o Alcance (H), e some o preço.
+4. Escolha as Limitações (até 2 PL devolvidos). A soma dos Poderes não passa de PL + o que as Limitações devolveram.
+5. Some os passos do clã. Se passar de 4, tire Poderes ou aceite um Dever pesado.
