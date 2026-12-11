@@ -70,6 +70,8 @@ for i,(sid,k,tit,sub,f) in enumerate(CAPS):
     s.append('</section>'); secs.append('\n'.join(s))
 assert len(usados)==len(J),(len(usados),len(J))
 CAPACSS = """<style>.fig img{max-height:200px}
+.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa img.solta{left:auto;right:0;width:auto;height:90%;bottom:0;z-index:1;-webkit-mask-image:linear-gradient(#000 95%,transparent);mask-image:linear-gradient(#000 95%,transparent)}
 .capa.arte{background:#0b0b0c;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
 .capa.arte::before{background:linear-gradient(90deg,#000a,#0000 70%);border-right:1px solid #fff2;z-index:3}
 .capa.arte img.fundo{position:absolute;inset:0;left:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:center}
@@ -82,15 +84,21 @@ CAPACSS = """<style>.fig img{max-height:200px}
 css=CSS+CAPACSS
 head=head.replace('</head>',css+'\n</head>').replace('<div class="livro">',SPRITE+'\n<div class="livro">').replace('<title>Manual do Ninja · Ninja Era</title>','<title>Jutsus · Ninja Era</title>')
 CAPA='imagens/livro2/capa.webp' if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','imagens','livro2','capa.webp')) else 'imagens/capa.webp'
+contra=f'''
+<footer class="capa arte contra" aria-label="Contracapa">
+  <img class="fundo" src="imagens/livro2/contracapa.webp" width="640" height="951" alt="Um ninja de costas, em salto, solta fogo sobre montanhas à noite">
+  <div class="rodape-capa"><span>Ninja Era · Livro II</span><span class="hanko" lang="ja" aria-hidden="true">術</span></div>
+</footer>
+'''
 capa=f'''
-<header class="capa{" arte" if "livro2/capa" in CAPA else ""}" aria-label="Capa: Jutsus, Livro II de Ninja Era">
+<header class="capa" aria-label="Capa: Jutsus, Livro II de Ninja Era">
   <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="titulo">
     <small>Ninja Era · Livro II</small>
     <h1>Jutsus</h1>
   </div>
   <div class="etiqueta" lang="ja" aria-hidden="true">術の巻</div>
-  <img class="fundo" src="{CAPA}" width="640" height="951" alt="Um ninja cospe uma torrente de fogo em pleno salto">
+  <img class="solta" src="{CAPA}" width="640" height="951" alt="Um ninja de mãos em selo solta uma torrente de fogo pela boca">
   <div class="rodape-capa"><span>{len(J)} jutsus</span><span class="hanko" lang="ja" aria-hidden="true">術</span></div>
 </header>
 
@@ -153,4 +161,4 @@ cri=lemd('criacao-de-jutsus.md').split('## 10.')[0]
 cri=re.sub(r'Escopo:.*?(?=Princípio)','Escopo: habilidades dos cinco elementos e de Yin/Yang. Invocação, kekkei genkai, dōjutsu e Modo Sábio ficam de fora.'+chr(10)+chr(10),cri,flags=re.S)
 cri=cri.replace('# Criação de jutsus elementais (aprovado)','# Criar o seu próprio jutsu')
 MAN=md2html(lemd('manobras.md'),'manobras','技','Combinar o que você já sabe')+chr(10)+chr(10)+md2html(lemd('regras-globais.md'),'globais','則','Valem para todas as fichas')+chr(10)+chr(10)+md2html(lemd('cla-e-kekkei-genkai.md'),'cla','血','Clãs e kekkei genkai')+chr(10)+chr(10)+md2html(cri,'criar','創','Elementos, etapas e usos incomuns')
-open(dest,'w',encoding='utf-8').write(head+capa+'\n'+MAN+'\n'+'\n\n'.join(secs)+'\n'+script)
+open(dest,'w',encoding='utf-8').write(head+capa+'\n'+MAN+'\n'+'\n\n'.join(secs)+'\n'+contra+script)
