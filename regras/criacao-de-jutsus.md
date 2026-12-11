@@ -1,6 +1,6 @@
 # Criação de jutsus elementais (aprovado)
 
-Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei), kekkei genkai, dōjutsu e Modo Sábio ficam de fora. A criação comum não inventa nem compra linhagem; quem já tem uma pode criar técnicas que dependam dela (capítulo de Clãs). O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
+Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei), kekkei genkai, dōjutsu e Modo Sábio ficam de fora. A criação comum não permite adquirir ou inventar uma Kekkei Genkai, um Dōjutsu, um contrato de invocação ou o Modo Sábio. Personagens que já possuem essas capacidades podem desenvolver técnicas dependentes delas, respeitando seus requisitos (capítulo de Clãs). O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
 
 Princípio: um jutsu criado vira uma ficha igual à do Livro II e obedece à mesma economia (custo, dano, Resistência por rank). Não dá para criar algo melhor do que um jutsu do livro do mesmo rank.
 
@@ -42,13 +42,13 @@ Escolha um. Os PP que sobram depois do Núcleo e dos extras vão para dano ou ef
 | Suporte sustentado | 3 | Um benefício da lista fechada, por rodada, em você ou aliado: +1 faixa de Movimento, vantagem num tipo de teste, +1 passo numa disciplina nas ações do jutsu, +2 numa Defesa ou um sentido (ver no escuro, ver chakra). Nunca ação extra, reação extra nem imunidade | enquanto mantiver |
 | Sentido | 2 | Percebe o que toca o elemento (vibração na terra, corrente na água, raio no ar) | Percepção contra Furtividade |
 | Utilidade | 1 | Um efeito pequeno e útil: acender, secar, iluminar, cortar corda, aquecer (não cura) | automática |
-| Cura | 2 | Exige Ninjutsu médico treinado (d6 ou mais); saber Yang não basta. Recupera 1d6 de vida de um alvo tocado, +1d6 por PP extra até o dano do rank; instantânea ou mantida até 3 rodadas (mantida gasta a Ação do usuário, como a cura do Manual; curar e atacar na mesma rodada paga +2 PP ou uma Limitação própria). Regeneração do próprio corpo, transferir vitalidade e tratar ferimentos são categorias separadas, cada uma com requisito próprio; não fecha Ferimento Grave; conta nas 3 rodadas de cura por alvo | automática |
+| Cura | 2 | Exige Ninjutsu médico treinado (d6 ou mais); saber Yang não basta. Recupera 1d6 de vida de um alvo tocado, +1d6 por PP extra até o dano do rank; instantânea ou mantida até 3 rodadas (mantida gasta a Ação do usuário, como a cura do Manual; curar e atacar na mesma rodada paga +2 PP, sem substituir por Limitação; as Limitações comuns descontam normalmente). Regeneração do próprio corpo, transferir vitalidade e tratar ferimentos são categorias separadas, cada uma com requisito próprio; não fecha Ferimento Grave; conta nas 3 rodadas de cura por alvo | automática |
 | Ilusão (Yin) | 2 | Uma única resolução: Genjutsu contra a Vontade passiva do alvo. O núcleo dá uma ilusão simples (desvantagem em ataque e Percepção por 1 rodada, até 3 se mantida); Cego, Atordoado, Paralisado e perder movimento se compram à parte pela tabela de condições, e "convencer" é só uma crença curta, nunca controle mental. Depois, o alvo tenta dissipar com Controle de Chakra + Espírito (resistência ativa das regras globais) ou acaba com dano | Genjutsu contra Vontade |
 
 ## 3. Elemento
 
 - Pode-se estudar e conceber a técnica com aptidão, mas concluir a execução e usá-la normalmente exige o elemento dominado (regras de Elementos). Sem aptidão, não existe etapa de Natureza para tentar.
-- Dois elementos: só quem domina os dois. A Fusão soma os dois traços, não cria um terceiro elemento. Madeira, Gelo, Lava, Tempestade e outros continuam sendo kekkei genkai e não saem daqui.
+- Dois elementos: só quem domina os dois. A Fusão é uma exceção expressa à regra de um benefício gratuito: soma os dois traços de graça, mas só vale com as etapas de aprendizado e execução dos dois elementos (e o teste de Fusão), e não cria um terceiro elemento. Madeira, Gelo, Lava, Tempestade e outros continuam sendo kekkei genkai e não saem daqui.
 - Cada elemento dá um traço de graça (não custa PP):
 
 | Elemento | Traço grátis | Observação |

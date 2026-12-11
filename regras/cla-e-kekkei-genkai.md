@@ -101,8 +101,8 @@ Aumento temporário de atributo (como Vigor) não recupera vida; quando acaba, a
 | Imunidade a uma condição leve ou moderada (cego, lento, caído, veneno) | 2 |
 | Imunidade a uma condição forte (preso, atordoado, paralisado), só a partir do Grau 5 | 4 |
 | Cura 1d4 por rodada (só o próprio usuário; esse 1 de chakra já é a manutenção, sem custo extra; dura enquanto mantido, no máximo 3 rodadas por cena, e só volta a ser ativada na cena seguinte) | 1 |
-| Cura 1d6 por rodada, a partir do Grau 3 | 2 |
-| Cura 2d6 por rodada, a partir do Grau 5 | 3 |
+| Cura 1d6 por rodada, a partir do Grau 3 (mesma manutenção, duração máxima e frequência da de 1d4, salvo o que a linha disser) | 2 |
+| Cura 2d6 por rodada, a partir do Grau 5 (herda as limitações da de 1d4) | 3 |
 | Corpo de material (osso, pedra, cristal): golpes desarmados +1d4 de dano e Resistência 2 | 2 |
 
 ### D. Movimento
@@ -118,15 +118,15 @@ Aumento temporário de atributo (como Vigor) não recupera vida; quando acaba, a
 
 ### E. Técnica embutida (o Poder faz o que um jutsu faria)
 
-Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. O efeito se usa como Ação (ver G). O custo de chakra por uso e o rank vêm do orçamento original do efeito: descontos de ativação e Limitações mexem só no preço de aquisição em PL, nunca no rank mecânico. Se o Poder é mantido e reproduz um jutsu, a manutenção segue o mínimo do rank equivalente (E e D 1, C 2, B 3, A 4, S 5). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6, 5 PP custa 8. Um Poder de outras tabelas usado como Ação custa 1 de chakra por PL do Poder (mínimo 1).
+Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. A técnica embutida vai até o rank A (5 PP); o rank S não pode ser comprado como Poder embutido. Ela é executada na modalidade comprada no orçamento original (Ação por padrão; Reação ou Ação bônus só se o orçamento incluiu essa modalidade). O custo de chakra por uso e o rank vêm do orçamento original do efeito: descontos de ativação e Limitações mexem só no preço de aquisição em PL, nunca no rank mecânico. Se o Poder é mantido e reproduz um jutsu, a manutenção segue o mínimo do rank equivalente (E e D 1, C 2, B 3, A 4, S 5). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6, 5 PP custa 8. Um Poder de outras tabelas usado como Ação custa 1 de chakra por PL do Poder (mínimo 1).
 
 ### F. Poderes especiais
 
 | Efeito | PL |
 |---|---|
 | Cópia (não dá os requisitos do jutsu: o copista ainda precisa do elemento dominado, do Controle e do equipamento): depois de ver um jutsu, teste de Intelecto + a disciplina do jutsu contra 8 + 3 por rank acima de D (vantagem se viu o jutsu duas vezes na mesma luta) e guarda o jutsu (até o bônus de Intelecto guardados). Preço por rank máximo copiável (D = 1, C = 2, B = 3), limitado ao rank natural do Grau | 1 a 3 |
-| Ilusão ocular: genjutsu pelo olhar, como Ação, sem selos; o alvo precisa olhá-lo | 2 |
-| Natureza combinada: domina os dois elementos que formam a natureza e os usa separados ou fundidos em jutsus criados | 3 |
+| Ilusão ocular: muda só a forma de aplicar os Genjutsu que o personagem já conhece (pelo olhar, sem selos; o alvo precisa olhá-lo), mantendo custo, rank, teste, efeito e requisitos de cada um; ilusão própria exige ficha e orçamento | 2 |
+| Natureza combinada: conhecimento permanente dos dois elementos que formam a natureza, usados separados ou fundidos em jutsus criados (sempre ativo, nunca se esquece; só a fusão em si segue as regras de Fusão e custa chakra no jutsu) | 3 |
 | Moldar matéria (terra, água, osso, cristal…): só manipula e dá forma (estética ou objeto simples); defesa, ataque e condições vêm de técnica embutida (E) comprada à parte. Em uma faixa 1, em duas faixas 2, uma construção 3 | 1 a 3 |
 | Clone simples (um clone que segue as regras do Clone das Sombras) | 2 |
 | Absorver chakra: gasta a Ação e um ataque de toque (Taijutsu contra Reflexos); o alvo perde até o Grau em chakra por rodada de contato, por até 3 rodadas, e o usuário nunca recebe mais do que foi tirado | 3 |
@@ -140,11 +140,11 @@ Escolha uma forma de ativação e, à parte, pode somar uma frequência. Duraç�
 | Mantido: custa 1 de chakra por rodada (o ninja não recupera chakra enquanto mantém); só dois Poderes mantidos ao mesmo tempo | 0 |
 | Sempre ativo, sem custo (não conta no limite de dois). Só vale para Sentidos e bônus de números (A e B); nunca para cura, movimento, Reação extra, técnica embutida ou Poderes especiais | +1 |
 | Ação: o Poder só age no instante em que se gasta a Ação, e custa chakra (valor da tabela E); não dura | −1 |
-| Frequência: uma vez por cena (soma com uma das formas acima) | −1 |
+| Frequência: uma vez por cena (soma com Ação ou com Mantido de duração limitada; nunca com Sempre ativo, nem com Mantido sem limite, porque aí não reduz o uso) | −1 |
 
 ### H. Alcance e alvos
 
-Só vale para a técnica embutida (E) e os poderes especiais (F) de Ilusão, Moldar, Clone e Absorver. Sentidos, bônus de números, Corpo, Movimento e Cópia são **só do usuário** e não aceitam Alcance nem mais alvos. Dar cura, atributos, resistência ou poderes a aliados só é possível por técnica embutida (E).
+Só vale para a técnica embutida (E) e os poderes especiais (F) de Ilusão, Moldar e Clone. Absorver chakra é só por toque e não aceita Alcance nem mais alvos; absorção à distância exige técnica embutida com orçamento próprio. Sentidos, bônus de números, Corpo, Movimento e Cópia são **só do usuário** e não aceitam Alcance nem mais alvos. Dar cura, atributos, resistência ou poderes a aliados só é possível por técnica embutida (E).
 
 | Opção | PL |
 |---|---|
@@ -211,7 +211,7 @@ Total 5 de 5.
 
 | Poder | Bruto | Ativação | Alcance | Limitação | Custo |
 |---|---|---|---|---|---|
-| Natureza combinada de Água e Terra (F) | 3 | Mantido (0) | só o usuário (0) | Só com água por perto (devolve 1, presa a este Poder) | 2 |
+| Natureza combinada de Água e Terra (F) | 3 | Permanente (0, conhecimento) | só o usuário (0) | Só com água por perto (devolve 1, presa a este Poder) | 2 |
 
 Total 2 de 3. Sobra 1 PL para o próximo Grau.
 
@@ -230,5 +230,5 @@ Total 3 de 5. Os 2 PL que sobram podem virar outro Poder de Grau 1 (o preço bru
 1. Decida: independente (sem clã) ou clã. Se for clã, escolha uma linha de Especialidade, Tradição e Dever (custo 0). A Técnica de clã segue a regra do capítulo.
 2. Se for clã, escolha a linhagem: nenhuma (0), KKG Menor (1 passo), KKG Maior (2) ou KKT (3).
 3. Para cada Poder, escolha um Efeito (A a F), uma Ativação (G) e o Alcance (H), e some o preço.
-4. Escolha as Limitações (até 2 PL devolvidos). A soma dos Poderes não passa de PL + o que as Limitações devolveram.
+4. Escolha as Limitações (até 2 PL de desconto). Fórmula única: custo final do Poder = máximo(1, custo bruto + modificadores − descontos da Limitação dele). A soma dos custos finais não passa do orçamento original de PL; os descontos nunca aumentam esse orçamento.
 5. Some o que pagou: só a linhagem tem custo. Se faltar passo, tire Poderes ou aceite um Dever pesado.

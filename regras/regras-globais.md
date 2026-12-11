@@ -94,9 +94,9 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Vantagem e desvantagem não se acumulam. Uma anula a outra.
 - Bônus temporários de passo de dado não passam do teto do Grau. Bônus permanentes também não.
 - Abaixo de d4, o personagem não pode usar aquele dado: a perícia ou disciplina fica sem treino. Acima de d12, o passo é perdido. **Exceção: Forçar tem piso no d4**, nunca impede o jutsu por si só.
-- Acerto em cheio (superar a defesa por 5 ou mais) vale só em ataques. Ordem: dados normais, depois as amplificações deles, e por último o dado de acerto em cheio (1 dado do tipo de dano do ataque, uma vez por ataque, sem amplificar).
+- Acerto em cheio (superar a defesa por 5 ou mais) vale só em ataques: 1 dado do tipo de dano do ataque, uma vez por ataque, sem amplificar (posição na ordem da seção 12).
 - Um ataque com vários impactos (leque de projéteis, golpe em sequência) é um ataque com uma defesa. Ataques mecanicamente independentes têm teste e defesa próprios.
-- Cálculo do dano: dados base, dados extras, passos de dado, bônus fixos, reduções e resistências. Um ataque que acerta e foi só reduzido causa no mínimo 1; esquiva, imunidade e barreira que absorve tudo podem zerar o dano.
+- Cálculo do dano: segue a ordem única de oito etapas da seção 12. Um ataque que acerta e foi só reduzido causa no mínimo 1; esquiva, imunidade e barreira que absorve tudo podem zerar o dano.
 - A reação volta no começo do turno de quem a tem (é assim também no Manual). Quem ganha um turno extra não ganha outra reação por ele.
 - Ações extras: no máximo 1 ação principal extra, 1 ação bônus extra e 1 reação extra, somando todas as fontes. Uma ação extra não dá outra ação extra.
 - Aparar só aparece em ficha que dê algum benefício ao aparar.
@@ -137,3 +137,6 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Rank E nunca causa dano por nenhum efeito; as exceções canônicas vêm marcadas na ficha.
 - Manutenção de um poder que reproduz um jutsu segue a manutenção mínima do rank equivalente (seção 3).
 - Os mesmos clones não somam duas vezes na mesma execução, nem no ataque coletivo e na manobra.
+- Ataque dividido entre alvos: os dados se dividem como a ficha diz e o bônus fixo da disciplina entra **pela metade** (arredonde para baixo) em cada alvo. Vale para todas as fichas com "em cada".
+- Formação coletiva e clones independentes são modalidades separadas: nos independentes o chakra que sobra se divide; na formação coletiva vale só o custo da técnica, sem reservas, turnos ou reações próprias, e o número de participantes abstratos é o dobro do bônus de Ninjutsu (só para calcular o bônus de +1d6 a cada 3).
+

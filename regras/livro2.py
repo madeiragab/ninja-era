@@ -2,6 +2,8 @@ import re
 import json,sys,html,collections
 from icones import *
 sys.stdout.reconfigure(encoding='utf-8')
+import os
+FIGS={"fogo":5,"genjutsu":4,"taijutsu":6,"invocacao":5,"medico":4}
 L,man,dest=sys.argv[1:4]
 J=[r for r in json.load(open(L,encoding='utf-8')) if not r.get('excluir')]
 for r in J:
@@ -64,8 +66,8 @@ for i,(sid,k,tit,sub,f) in enumerate(CAPS):
     for c in sorted(g,key=lambda c:CAT.index(c) if c in CAT else 99):
         s.append(f'  <h3>{ic(CATICO.get(c,"c-utilidade"))}{c}</h3>\n  <ul class="jutsus">')
         cs=['    '+cartao2(r,e) for r in sorted(g[c],key=lambda r:(RK.index(r['rank']),r['nome']))]
-        if figura(sid) and len(cs)>3 and not getattr(sys.modules[__name__],'_fz_'+sid,False):
-            cs=cs[:3]+['  </ul>',figura(sid),'  <ul class="jutsus">']+cs[3:]; setattr(sys.modules[__name__],'_fz_'+sid,True)
+        if figura(sid) and len(cs)>FIGS.get(sid,3) and not getattr(sys.modules[__name__],'_fz_'+sid,False):
+            cs=cs[:FIGS.get(sid,3)]+['  </ul>',figura(sid),'  <ul class="jutsus">']+cs[FIGS.get(sid,3):]; setattr(sys.modules[__name__],'_fz_'+sid,True)
         s+=cs
         s.append('  </ul>')
     s.append('</section>'); secs.append('\n'.join(s))
