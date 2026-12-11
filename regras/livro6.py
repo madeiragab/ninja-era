@@ -34,18 +34,24 @@ def md2html(md,sid,kanji,sub):
         elif l.strip(): out.append(f'  <p>{inl(l.strip())}</p>')
         i+=1
     return f'<section class="pagina" id="{sid}">\n'+'\n'.join(out)+'\n</section>'
-txt=open(os.path.join(HERE,'extra','senjutsu.md'),encoding='utf-8').read()
-parts=re.split(r'(?m)^(?=## \d+\. )',txt)[1:]
-S={int(re.match(r'## (\d+)\.',p).group(1)):p for p in parts}
-assert sorted(S)==list(range(1,16))
-CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração',[1]),
-('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu',[2,3]),
-('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios',[4,5,6]),
-('Marca da Maldição','marca','印','Aplicação, esgotamento, Refluxo e criação',[7,8,9,10,11,12]),
-('Interações e consulta','consulta','表','Limites gerais, tabelas e registro',[13,14,15])]
+def _sec(f):
+    parts=re.split(r'(?m)^(?=## \d+\. )',open(os.path.join(HERE,'extra',f),encoding='utf-8').read())[1:]
+    return {int(re.match(r'## (\d+)\.',x).group(1)):x for x in parts}
+SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md')}
+assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,25))
+CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração','s',[1]),
+('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu','s',[2,3]),
+('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios','s',[4,5,6]),
+('Marca da Maldição','marca','印','Aplicação, esgotamento, Refluxo e criação','s',[7,8,9,10,11,12]),
+('Interações e consulta (Senjutsu)','consulta','表','Limites gerais, tabelas e registro','s',[13,14,15]),
+('Bijū: regras e fichas','biju','尾','Estados, nove fichas, capacidades e elementos','b',[1,2,3,4,5]),
+('Derrota, selamento e extração','selamento','封','Minigames, qualidade do selo e renascimento','b',[6,7,8,9,10]),
+('Jinchūriki e vazamento','jinchuriki','人','Benefícios, gatilhos, patamares e chakra liberado','b',[11,12,13,14,15,16]),
+('Contenção e desfecho','contencao','抑','Minigame, descontrole, intervenção e libertação','b',[17,18,19,20,21,22]),
+('Consulta e registro (Bijū)','consulta2','録','Tabela rápida e registro do Jinchūriki','b',[23,24])]
 secs=[];src={}
-for titulo,sid,k,sub,ns in CAP:
-    md=f'# {titulo}\n\n'+'\n'.join(S[n].strip()+'\n' for n in ns)
+for titulo,sid,k,sub,w,ns in CAP:
+    md=f'# {titulo}\n\n'+'\n'.join(SS[w][n].strip()+'\n' for n in ns)
     src[sid]=md
     secs.append(md2html(md,sid,k,sub))
 # verificações dos números do capítulo
@@ -53,6 +59,8 @@ Vg={'d4':4,'d6':6,'d8':8,'d10':10,'d12':12}
 assert all(min(Vg[a],Vg[b])==v for a,b,v in (('d4','d12',4),('d8','d10',8),('d12','d12',12),('d6','d4',4)))
 assert 'Clones máximos' in src['sabio'] and '14 sucessos' in src['sabio'] and 3+3+3+5==14
 assert src['marca'].count('PMa')>10
+assert 2*1+12==14 and 2*12+12==36 and (14+36)//2==25 and [1+i for i in range(9)]==list(range(1,10)) and 4+4+4+4+8+8==32 and sum(range(1,10))==45
+assert 'Kurama' in src['biju'] and '2d12 + 12 meses' in src['selamento'] and 'Libertação completa' in src['jinchuriki']
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
 .capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
@@ -69,8 +77,8 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.1, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
-head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural e Senjutsu. Modo Sábio, Clones Sábios e Marca da Maldição.">',head)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.2, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
 head=head.replace('</head>',CSSL+'</head>')
 _E=lambda n:os.path.exists(os.path.join(HERE,'..','imagens','extra',n))
@@ -81,13 +89,13 @@ capa='''
   <div class="titulo"><small>Ninja Era · Extra</small><h1>Livro<br>Extra</h1></div>
   <div class="etiqueta" lang="ja" aria-hidden="true">秘伝</div>
   {_PAINEL}
-  <div class="rodape-capa"><span>energia natural · senjutsu · marca da maldição</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
+  <div class="rodape-capa"><span>senjutsu · marca da maldição · bijū</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
 </header>
 '''.replace('{_PAINEL}',_PAINEL)
-sumario='\n'.join(f'    <li><a href="#{sid}"><span>{k}</span>{html.escape(t)}</a></li>' for t,sid,k,sub,ns in CAP)
+sumario='\n'.join(f'    <li><a href="#{sid}"><span>{k}</span>{html.escape(t)}</a></li>' for t,sid,k,sub,w,ns in CAP)
 sum_=f'''
 <section class="pagina sumario" id="sumario">
-  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Energia Natural e Senjutsu</p></div></div>
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Senjutsu, Marca da Maldição e Bijū</p></div></div>
   <ol>
 {sumario}
   </ol>
