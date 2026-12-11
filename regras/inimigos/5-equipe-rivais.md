@@ -66,7 +66,7 @@ Cada eixo vai de −3 a +3: −3 ruptura ou oposição, −2 relação negativa,
 | +2 | **vantagem** em um teste de combinação por confronto |
 | +3 | em **uma** manobra de equipe por confronto, escolha: +1 passo de dado no teste de combinação, ou +1 dado de dano na manobra, ou pagar só metade do custo de chakra do coadjuvante (arredondado para cima) |
 
-**Limites:** os benefícios de Sincronia valem **por participante e por confronto** (cada um usa cada benefício uma vez, mesmo em várias duplas) e **não acumulam** com vantagem equivalente. **Não dá ação grátis.**
+**Limites:** o dado extra ou o desconto de chakra da Sincronia +3 **integram os tetos globais** de dano adicional e de custo mínimo do Livro II (regras globais; o custo de chakra nunca cai abaixo de 1) e **não** acumulam com outro bônus equivalente. Os benefícios de Sincronia valem **por participante e por confronto** (cada um usa cada benefício uma vez, mesmo em várias duplas) e **não acumulam** com vantagem equivalente. **Não dá ação grátis.**
 
 **Quando a Sincronia sobe:** +1 a cada interlúdio de **treino conjunto** da dupla ou formação, ou depois de uma cooperação decisiva num confronto importante (no máximo +1 por arco). Cai −1 por uma longa separação ou por desrespeito grave. Independe de Afinidade, Confiança e Respeito.
 

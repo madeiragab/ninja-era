@@ -73,7 +73,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Bukijutsu d8, Ninjutsu d6, Controle de Chakra d6, Atletismo d6 (5 de 10 passos); o resto em d4.
 - **Iniciativa:** d8. **Vida:** 20. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 7, 6.
 - **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
-- **Técnicas:** Básica: kunai. Característica: Doton: Shinjū Zanshu no Jutsu (D). Aprendidas: Nekoesa Bunshin (D) e Oboro Bunshin no Jutsu (D).
+- **Técnicas:** Básica: kunai. Característica: Doton: Shinjū Zanshu no Jutsu (D, custo 2). Aprendidas: Nekoesa Bunshin (D, custo 2) e Oboro Bunshin no Jutsu (D, custo 2). **Requisitos cumpridos:** aptidão e domínio do elemento **Terra** (exigido pelo Doton); nenhum dos três pede treino de Controle (marca "—" no Livro II).
 - **Equipamento:** 3 kunai, pergaminho de armazenamento, bandana. **Traços:** Sentido natural especializado (1), Adaptação ambiental (1): 2 PT.
 - **Comportamento:** compete com o grupo; recua se perder metade da vida. **PA:** 1.
 
@@ -84,7 +84,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Kenjutsu d8, Atletismo d6 (3 de 11 passos); o resto em d4.
 - **Iniciativa:** d6. **Vida:** 30. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 7, 8, 6, 6.
 - **Ataque:** Kenjutsu d8 + 4; Espada reta d8 + 4 de dano. **Reação:** aparar (Kenjutsu).
-- **Técnicas:** Básica: golpe de espada. Característica e aprendidas: três técnicas marciais de rank D criadas pelas regras de criação marcial do Livro II.
+- **Técnicas:** Só a básica: golpe de espada, mais **Aparar** (Kenjutsu), do Manual. É um combatente de ficha enxuta: não usa técnicas nem chakra. (A tabela de técnicas conhecidas dá o **máximo**; uma ficha pode usar menos.)
 - **Equipamento:** espada reta, armadura leve (redução física 1). **Traços:** Sentido natural especializado (1), Adaptação ambiental (1), Comunicação incomum (1): 3 PT.
 - **Comportamento:** luta por contrato; negocia se o grupo paga mais. **PA:** 1,5.
 
@@ -95,7 +95,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Ninjutsu d10, Controle de Chakra d8, Bukijutsu d8, Atletismo d6 (8 de 14 passos); o resto em d4.
 - **Iniciativa:** d8. **Vida:** 35. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 8, 6.
 - **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
-- **Técnicas:** Básica: kunai. Característica: Chikei Tansaku no Jutsu (C). Aprendidas: Zōwan no Jutsu (C), Chibari no Jutsu (C), Kōmori Seichū (C).
+- **Técnicas:** Básica: kunai. Característica: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore). Aprendidas: Zōwan no Jutsu (C, custo 4, marca Água), Chibari no Jutsu (C, custo 4, marca Árvore), Kōmori Seichū (C, custo 4, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água; nenhum pede elemento dominado.
 - **Equipamento:** 4 kunai, pergaminho de armazenamento, colete tático (redução física 1). **Traços:** Sentido natural especializado (1), Capacidade natural alternativa (1), Comunicação incomum (1): 3 PT.
 - **Comportamento:** usa o terreno; protege o objetivo antes de atacar. **PA:** 1,5.
 
@@ -106,7 +106,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Kenjutsu d10, Atletismo d8, Furtividade d6 (6 de 15 passos); o resto em d4.
 - **Iniciativa:** d8. **Vida:** 40. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 8, 6, 7.
 - **Ataque:** Kenjutsu d10 + 4; Katana d8 + 5 de dano. **Reação:** aparar (Kenjutsu).
-- **Técnicas:** Básica: golpe de katana. Característica: Corte Cruzado (rank C, exemplo de criação marcial do Livro II). Aprendidas: duas técnicas marciais de rank C.
+- **Técnicas:** Básica: golpe de katana. Característica: **Corte Cruzado** (rank C, 3 PP, Kenjutsu; Ataque 1 + 2d6, o primeiro dado é o da katana d8; Kenjutsu + Agilidade contra Reflexos; exige a espada; esforço 2 a partir do segundo uso na luta). **Aparar** (Kenjutsu) como reação. Sem chakra nem Ninjutsu.
 - **Equipamento:** katana, armadura leve (redução física 1). **Traços:** Adaptação ambiental (1), Sentido natural especializado (1), Escalada natural (1): 3 PT.
 - **Comportamento:** prefere duelo honrado; recua se o grupo ataca em bando. **PA:** 1,5.
 
@@ -117,9 +117,9 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Ninjutsu d12, Controle de Chakra d10, Kenjutsu d10, Atletismo d8 (12 de 19 passos); o resto em d4.
 - **Iniciativa:** d10. **Vida:** 60. **Chakra:** reserva 8. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 9, 8, 8, 6.
 - **Ataque:** Kenjutsu d10 + 5; Espada reta d8 + 5 de dano. **Reação:** esquivar ou aparar.
-- **Técnicas:** Básica: espada. Característica: Doton: Chikei Henka no Jutsu (B). Aprendidas: Yoroigui (B), Chakra no Yoroi (B), Jūha Shō (B), Tanso Sōsa (B). Acima do rank: Abusōbu Sufia (A).
-- **Equipamento:** espada reta, colete tático (redução física 1), 2 pergaminhos de armazenamento. **Traços:** Resistência elemental (2), Sentido natural especializado (1), Adaptação ambiental (1): 4 PT.
-- **Comportamento:** estratégico: manda os subordinados e fecha o terreno antes de atacar. **PA:** 2,25.
+- **Técnicas:** Básica: espada. Característica: Doton: Chikei Henka no Jutsu (B). Aprendidas: Yoroigui (B, custo 6, marca Água), Chakra no Yoroi (B, custo 6, marca Água), Tanso Sōsa (B, custo 6, marca Água), Chibari no Jutsu (C, custo 4, marca Árvore). Chikei Henka também pede Água e o elemento **Terra** dominado. **Requisitos cumpridos:** treino da árvore e da água e Terra dominada. Sem técnica acima do rank.
+- **Equipamento:** espada reta, colete tático (redução física 1), 2 pergaminhos de armazenamento. **Traços:** Resistência elemental: **Fogo** (redução 2 contra dano de fogo, vantagem contra Em chamas) (2), Sentido natural especializado: percepção de vibrações do chão (1), Adaptação ambiental: terrenos rochosos (1): 4 PT.
+- **Comportamento:** estratégico: manda os subordinados e fecha o terreno antes de atacar. **PA:** 2.
 
 ### Lobo
 
@@ -129,7 +129,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Iniciativa:** d8. **Vida:** 15. **Chakra:** sem chakra utilizável. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 6, 6, 6.
 - **Ataque:** Taijutsu d8 + 4; Mordida d6 + 4 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: mordida (ataque natural). Característica: derrubar com a mordida (condição Caído, teste de Atletismo + Força contra Reflexos do alvo).
-- **Equipamento:** nenhum. **Traços:** Sentido natural especializado: faro (1), Adaptação ambiental: frio (1): 2 PT.
+- **Equipamento:** nenhum. **Traços:** Sentido natural especializado: **faro** (vantagem em Percepção e Investigação para rastrear por cheiro) (1), Adaptação ambiental: **frio** (sem penalidade por frio ou neve) (1): 2 PT.
 - **Comportamento:** caça em matilha; foge se ferido. **PA:** 1.
 
 ### Urso
@@ -139,7 +139,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Taijutsu d10, Atletismo d8 (5 de 12 passos); o resto em d4.
 - **Iniciativa:** d6. **Vida:** 39. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 7, 8, 6, 6.
 - **Ataque:** Taijutsu d10 + 5; Garras d8 + 5 de dano. **Reação:** aparar (Taijutsu).
-- **Técnicas:** Básica: garras. Característica: abraço (agarrar, Atletismo + Força).
+- **Técnicas:** Básica: garras. Característica: **Abraço**: ataque de Taijutsu d10 + Força contra Reflexos; acertando, o alvo fica **Preso** (condição do Livro II) e sofre o dano das garras; para escapar ele gasta o Movimento e faz Atletismo + Força contra o Atletismo (d8) + Força do urso; o urso solta o alvo para atacar outro.
 - **Equipamento:** nenhum. **Traços:** Proteção corporal natural 1 (2), Sentido natural: faro (1), Escalada natural (1): 4 PT.
 - **Comportamento:** defende a toca; ataca quem se aproxima. **PA:** 2.
 
@@ -150,13 +150,14 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Treino:** Taijutsu d10, Furtividade d8 (5 de 16 passos); o resto em d4.
 - **Iniciativa:** d10. **Vida:** 51. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 9, 8, 6, 6.
 - **Ataque:** Taijutsu d10 + 5; Mordida d6 + 5 de dano. **Reação:** esquivar.
-- **Técnicas:** Básica: mordida. Característica: veneno (condição Envenenado forte; o alvo resiste com Fortitude ativa: Vigor + Vigor, DT 11).
+- **Técnicas:** Básica: mordida. Característica: **veneno**: se a mordida acerta, o alvo faz **resistência ativa de Fortitude** (dado de Vigor + bônus de Vigor) contra **11**; falhando, fica **Envenenado forte** (2 de dano no começo do turno dele) até antídoto ou o fim da cena.
 - **Equipamento:** nenhum. **Traços:** Escalada natural (1), Adaptação ambiental (1), Imunidade ambiental: veneno (2): 4 PT.
 - **Comportamento:** embosca de esconderijo; recua para esperar a presa. **PA:** 2.
 
 ### Marionete de combate (controlada)
 
-- **Classificação:** Marionete (equipamento do Arsenal, Livro III), tamanho Média, qualidade Especializada (3 PM), controlada por um Marionetista de nível 7 (por exemplo o Chunin de elite, trocando o treino por Ninjutsu d10 e Marionete d8).
+- **Classificação:** Marionete (equipamento do Arsenal, Livro III), tamanho Média, qualidade Especializada (3 PM).
+- **Controlador (ficha própria):** Marionetista, Shinobi, nível 7 (Grau 2), Veterano. Atributos d6, d8, d6, d8, d4 (6 passos de 6). Treino: **Ninjutsu d10, Marionete d8** (especialização de Ninjutsu, que exige Ninjutsu no mesmo passo ou acima), Controle de Chakra d8, Kenjutsu d6, Atletismo d6 (9 de 14 passos). Conhece a **Técnica da Marionete** (Kugutsu no Jutsu, Livro II), investimento já incluído na especialização. Vida 35, chakra 6, defesas 8 / 7 / 8 / 6.
 - **Estrutura:** tamanho Média: vida estrutural 20 + 5 do reforço = **25**, 3 espaços de módulo, alcance de controle perto (valores do Arsenal, capítulo de marionetes).
 - **Módulos (3 PM, 3 espaços):** arma embutida (1 PM, Tantō, Kenjutsu d6), reforço (1 PM, +5 de vida estrutural, uma vez só) e compartimento (1 PM, 2 espaços de carga).
 - **Defesas:** ligada, usa **Reflexos e Percepção do controlador**; inerte, Reflexos 5, Percepção 5, Fortitude 10, imune a veneno, gás e condições de corpo vivo.

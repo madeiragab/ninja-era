@@ -32,7 +32,8 @@ MOD={'Marcial (Taijutsu)':['Taijutsu','Taijutsu','Atletismo','Taijutsu','Atletis
 'Generalista':['Ninjutsu','Taijutsu','Bukijutsu','Atletismo','Controle de Chakra','Investigação','Furtividade','Ninjutsu']}
 def treino(o,b,cap):
     # a 1ª da lista vai até o teto; a 2ª até 1 passo abaixo; as demais até 2 passos abaixo
-    o=o+['Atletismo','Investigação','Conhecimento Ninja','Furtividade','Controle de Chakra','Medicina','Enganação','Influência']
+    fis=o[0] in ('Taijutsu','Kenjutsu','Bukijutsu','Furtividade')   # especialista físico não precisa de chakra
+    o=o+['Atletismo','Investigação','Conhecimento Ninja','Furtividade']+([] if fis else ['Controle de Chakra','Medicina'])+['Enganação','Influência']
     ordem=[];[ordem.append(k) for k in o if k not in ordem]
     lim={k:max(cap-(0 if i<2 else 1 if i<4 else 2),0) for i,k in enumerate(ordem)}
     v={};i=0

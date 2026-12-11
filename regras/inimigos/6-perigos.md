@@ -67,15 +67,17 @@ PA = valor da intensidade × fatores. O mestre soma o PA do perigo ao do encontr
 | Severa (A) | 1,5 |
 | Extrema (S) | 2 |
 
-| Fator | Multiplicador |
-|---|---|
-| Atinge só 1 alvo por rodada | × 1 |
-| Atinge até 3 alvos ou uma faixa | × 1,5 |
-| Atinge todos | × 2 |
-| Acontece uma vez | × 0,5 |
-| Dura vários turnos ou se repete | × 1,5 |
-| Dá para resistir com teste | × 0,75 |
-| Não dá para resistir | × 1,25 |
+**Cálculo:** PA = PA base × **um fator de cada grupo** (alvos, duração, resistência), na ordem em que aparecem. Fatores do mesmo grupo são mutuamente exclusivos.
+
+| Grupo | Fator | Multiplicador |
+|---|---|---|
+| Alvos | Atinge só 1 alvo por rodada | × 1 |
+| Alvos | Atinge até 3 alvos ou uma faixa | × 1,5 |
+| Alvos | Atinge todos | × 2 |
+| Duração | Acontece uma vez | × 0,5 |
+| Duração | Dura vários turnos ou se repete | × 1,5 |
+| Resistência | Dá para resistir com teste | × 0,75 |
+| Resistência | Não dá para resistir | × 1,25 |
 
 ## 4. Queda
 
@@ -99,7 +101,7 @@ Incêndio, frio, veneno e chakra instável usam um **contador de exposição**. 
 | 2 | desvantagem no teste que o perigo afeta, ou a condição "Lento" até o fim do turno |
 | 3 | dano da intensidade do perigo (uma vez), ou a condição moderada do perigo |
 | 4 | condição grave do perigo (por exemplo, Cego, Paralisado ou Atordoado, com resistência) |
-| 5 | estado crítico: a vida cai a metade, ou o personagem cai inconsciente pelas regras normais |
+| 5 | estado crítico, conforme a intensidade do perigo: **Baixa ou Moderada** (D, C): a condição grave continua e o contador não sobe mais; **Alta ou Severa** (B, A): perde **metade da vida atual**, **uma vez** cada vez que o contador *chega* a 5; **Extrema** (S): cai inconsciente pelas regras normais |
 
 Cada perigo diz quando o contador sobe e desce. O contador desce 1 por turno fora do perigo.
 

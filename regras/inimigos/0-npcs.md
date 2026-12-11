@@ -134,7 +134,7 @@ Assim um inimigo simplificado nunca fica mais treinado do que um jogador do mesm
 
 ## 8. Criação rápida: conjuntos prontos
 
-Os dados abaixo já respeitam o **orçamento de passos** (seção 7 deste capítulo, coluna "Passos") e o **teto do Grau**, contando cada passo a partir do d4 (d6 = 1, d8 = 2, d10 = 3, d12 = 4). O mestre pode trocar dados de lugar entre os atributos sem recalcular: a soma de passos não muda. Para um NPC de nível **intermediário**, use a faixa do seu nível.
+Os dados abaixo já respeitam o **orçamento de passos** (seção **Orçamento de evolução** deste capítulo, coluna "Passos") e o **teto do Grau**, contando cada passo a partir do d4 (d6 = 1, d8 = 2, d10 = 3, d12 = 4). O mestre pode trocar dados de lugar entre os atributos sem recalcular: a soma de passos não muda. Para um NPC de nível **intermediário**, use a faixa do seu nível.
 
 | Arquétipo | Níveis | Fo | Ag | Vi | Es | In | Passos |
 |---|---|---|---|---|---|---|---|
@@ -203,59 +203,59 @@ Os dados abaixo já respeitam o **orçamento de passos** (seção 7 deste capít
 
 ## 9. Criação rápida: treino
 
-O treino usa o orçamento de passos de treino da seção 7 deste capítulo. O modelo dá a ordem de prioridade: a primeira da lista vai até o teto do Grau, a segunda também, a terceira e a quarta ficam um passo abaixo, e as demais dois passos abaixo. Os passos que **sobram** vão para perícias à escolha. Um modelo marcial funciona sem nenhum passo em Ninjutsu.
+O treino usa o orçamento de passos de treino da seção **Orçamento de evolução** deste capítulo. O modelo dá a ordem de prioridade: a primeira da lista vai até o teto do Grau, a segunda também, a terceira e a quarta ficam um passo abaixo, e as demais dois passos abaixo. Os passos que **sobram** vão para perícias à escolha. **Redistribuição:** o mestre pode mover qualquer passo para outra perícia ou para a **Especialização Marcial** (2 passos na disciplina, regra do Manual). O especialista exclusivamente físico (Taijutsu, Kenjutsu, Bukijutsu e Infiltrador) **não precisa** investir em Controle de Chakra nem em Ninjutsu: os modelos marciais acima já não os incluem.
 
 | Modelo | Níveis 1 a 3 (8 passos) | Nível 5 (12 passos) |
 |---|---|---|
-| Marcial (Taijutsu) | Taijutsu d8, Atletismo d8, Furtividade d6, Investigação d6; sobram 2 | Taijutsu d10, Atletismo d10, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6 |
-| Espadachim (Kenjutsu) | Kenjutsu d8, Atletismo d8, Furtividade d6, Investigação d6; sobram 2 | Kenjutsu d10, Atletismo d10, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6 |
-| Ferramentas (Bukijutsu) | Bukijutsu d8, Furtividade d8, Atletismo d6, Investigação d6; sobram 2 | Bukijutsu d10, Furtividade d10, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6 |
+| Marcial (Taijutsu) | Taijutsu d8, Atletismo d8, Furtividade d6, Investigação d6; sobram 2 | Taijutsu d10, Atletismo d10, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Enganação d6, Influência d6 |
+| Espadachim (Kenjutsu) | Kenjutsu d8, Atletismo d8, Furtividade d6, Investigação d6; sobram 2 | Kenjutsu d10, Atletismo d10, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Enganação d6, Influência d6 |
+| Ferramentas (Bukijutsu) | Bukijutsu d8, Furtividade d8, Atletismo d6, Investigação d6; sobram 2 | Bukijutsu d10, Furtividade d10, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Enganação d6, Influência d6 |
 | Ninjutsu | Ninjutsu d8, Controle de Chakra d8, Atletismo d6, Investigação d6; sobram 2 | Ninjutsu d10, Controle de Chakra d10, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6 |
 | Genjutsu | Genjutsu d8, Controle de Chakra d8, Investigação d6, Atletismo d6; sobram 2 | Genjutsu d10, Controle de Chakra d10, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6 |
 | Médico | Medicina d8, Ninjutsu d8, Controle de Chakra d6, Investigação d6; sobram 2 | Medicina d10, Ninjutsu d8, Controle de Chakra d8, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6 |
 | Sensor | Investigação d8, Ninjutsu d8, Controle de Chakra d6, Atletismo d6; sobram 2 | Investigação d10, Ninjutsu d10, Controle de Chakra d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6 |
-| Infiltrador | Furtividade d8, Bukijutsu d8, Enganação d6, Atletismo d6; sobram 2 | Furtividade d10, Bukijutsu d8, Enganação d8, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6 |
+| Infiltrador | Furtividade d8, Bukijutsu d8, Enganação d6, Atletismo d6; sobram 2 | Furtividade d10, Bukijutsu d8, Enganação d8, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Influência d6 |
 | Generalista | Ninjutsu d8, Taijutsu d8, Bukijutsu d6, Atletismo d6; sobram 2 | Ninjutsu d8, Atletismo d8, Taijutsu d6, Bukijutsu d6, Controle de Chakra d6, Investigação d6, Furtividade d6, Conhecimento Ninja d6, Medicina d6, Enganação d6 |
 
 | Modelo | Nível 9 (16 passos) |
 |---|---|
-| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Enganação d6, Influência d6 |
-| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Enganação d6, Influência d6 |
-| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d10, Atletismo d10, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Enganação d6, Influência d6 |
+| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d8, Conhecimento Ninja d6, Enganação d6, Influência d6 |
+| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d8, Conhecimento Ninja d6, Enganação d6, Influência d6 |
+| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d8, Conhecimento Ninja d6, Enganação d6, Influência d6 |
 | Ninjutsu | Ninjutsu d12, Controle de Chakra d12, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6, Enganação d6, Influência d6 |
 | Genjutsu | Genjutsu d12, Controle de Chakra d12, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6, Enganação d6, Influência d6 |
 | Médico | Medicina d12, Controle de Chakra d10, Ninjutsu d8, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Enganação d6, Influência d6 |
 | Sensor | Investigação d12, Ninjutsu d10, Controle de Chakra d10, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6, Enganação d6, Influência d6 |
-| Infiltrador | Furtividade d12, Enganação d10, Bukijutsu d8, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Influência d6 |
+| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Influência d6 |
 | Generalista | Ninjutsu d8, Atletismo d8, Controle de Chakra d8, Investigação d8, Furtividade d8, Taijutsu d6, Bukijutsu d6, Conhecimento Ninja d6, Medicina d6, Enganação d6, Influência d6 |
 
 | Modelo | Nível 13 (20 passos) |
 |---|---|
-| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d6, Enganação d6, Influência d6 |
-| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d6, Enganação d6, Influência d6 |
-| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d6, Enganação d6, Influência d6 |
+| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Enganação d8, Influência d8 |
+| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Enganação d8, Influência d8 |
+| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d10, Conhecimento Ninja d8, Enganação d8, Influência d8 |
 | Ninjutsu | Ninjutsu d12, Controle de Chakra d12, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Furtividade d8, Medicina d6, Enganação d6, Influência d6 |
 | Genjutsu | Genjutsu d12, Controle de Chakra d12, Investigação d10, Atletismo d8, Conhecimento Ninja d8, Furtividade d8, Medicina d6, Enganação d6, Influência d6 |
 | Médico | Medicina d12, Ninjutsu d12, Controle de Chakra d10, Investigação d10, Atletismo d8, Conhecimento Ninja d6, Furtividade d6, Enganação d6, Influência d6 |
 | Sensor | Investigação d12, Ninjutsu d12, Controle de Chakra d10, Atletismo d8, Conhecimento Ninja d8, Furtividade d8, Medicina d6, Enganação d6, Influência d6 |
-| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d10, Investigação d8, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Influência d6 |
+| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Influência d8 |
 | Generalista | Ninjutsu d10, Atletismo d10, Taijutsu d8, Bukijutsu d8, Controle de Chakra d8, Investigação d8, Furtividade d8, Conhecimento Ninja d6, Medicina d6, Enganação d6, Influência d6 |
 
 | Modelo | Nível 17 (24 passos) |
 |---|---|
-| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Enganação d8, Influência d8 |
-| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Enganação d8, Influência d8 |
-| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d10, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Enganação d8, Influência d8 |
+| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Enganação d8, Influência d8; sobram 4 |
+| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Enganação d8, Influência d8; sobram 4 |
+| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d10, Conhecimento Ninja d8, Enganação d8, Influência d8; sobram 4 |
 | Ninjutsu | Ninjutsu d12, Controle de Chakra d12, Atletismo d10, Investigação d10, Conhecimento Ninja d8, Furtividade d8, Medicina d8, Enganação d8, Influência d8 |
 | Genjutsu | Genjutsu d12, Controle de Chakra d12, Investigação d10, Atletismo d10, Conhecimento Ninja d8, Furtividade d8, Medicina d8, Enganação d8, Influência d8 |
 | Médico | Medicina d12, Ninjutsu d12, Controle de Chakra d10, Investigação d10, Atletismo d8, Conhecimento Ninja d8, Furtividade d8, Enganação d8, Influência d8 |
 | Sensor | Investigação d12, Ninjutsu d12, Controle de Chakra d10, Atletismo d10, Conhecimento Ninja d8, Furtividade d8, Medicina d8, Enganação d8, Influência d8 |
-| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Influência d8 |
+| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Influência d8; sobram 4 |
 | Generalista | Ninjutsu d12, Atletismo d10, Taijutsu d8, Bukijutsu d8, Controle de Chakra d8, Investigação d8, Furtividade d8, Conhecimento Ninja d8, Medicina d8, Enganação d8, Influência d6 |
 
 ## 10. Técnicas conhecidas
 
-Um NPC simplificado conhece este número de técnicas. **Básica:** ataque ou defesa pronta, sem custo de aprendizado. **Característica:** a técnica que define o NPC. **Aprendida:** jutsu comum do Livro II até o rank natural do Grau. **Acima do rank:** uma só, com custo de chakra normal, e conta na ameaça.
+Um NPC simplificado conhece **até** este número de técnicas. **Básica:** ataque ou defesa pronta, sem custo de aprendizado. **Característica:** a técnica que define o NPC. **Aprendida:** jutsu comum do Livro II até o rank natural do Grau. **Acima do rank:** até o número da coluna, **com a regra de execução do Manual**: custo de **+2 de chakra por distância** de rank e teste de Controle de Chakra (DT 8 + 2 por distância, máximo 12, 15 ou 18 conforme o Grau); falhou, o chakra é gasto e a técnica não sai; tirou 1, sai pela culatra. Técnica **marcial** paga **+2 de vida de esforço por distância** e testa a disciplina. Conta na ameaça.
 
 | Categoria | Básicas | Características | Aprendidas | Acima do rank |
 |---|---|---|---|---|

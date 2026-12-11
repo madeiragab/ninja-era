@@ -247,7 +247,7 @@ Não há versão oficial de cada atividade: combine as estruturas.
 
 ### Fórmula de dimensionamento
 
-**Progresso esperado = oportunidades × chance de sucesso × progresso médio por sucesso.** O progresso médio por sucesso é 1 (resultado de sucesso), ou 1 + chance de sucesso excepcional (cada excepcional vale +1 extra). Compare com o progresso necessário: se o esperado passa de 1,5 vezes o necessário, o desafio é fácil; se fica abaixo do necessário, é difícil de verdade. Exemplo: 5 oportunidades, 75% de chance, 10% de excepcional: 5 × 0,75 × 1,1 = **4,1**; um desafio de progresso 5 é Difícil, de 3 é Fácil.
+**Progresso esperado = oportunidades × (pₛ + pₑ)**, onde pₛ é a probabilidade **total** de sucesso (já incluindo os excepcionais) e pₑ a probabilidade **absoluta** de sucesso excepcional (cada excepcional rende 1 ponto a mais). Compare com o progresso necessário: **E ≥ 1,5 × necessário** é Fácil; de 1 a 1,5, Normal; de 0,75 a 1, Difícil; abaixo de 0,75, Muito difícil. Exemplo: 5 oportunidades, pₛ = 75%, pₑ = 10% (absoluto): 5 × (0,75 + 0,10) = **4,25**. Para progresso necessário 3 (4,25 ÷ 3 = 1,42) é Normal; para 5 (0,85) é Difícil.
 
 ### Barras e limites
 
@@ -277,8 +277,8 @@ O mestre pode trocar a ordem quando a estrutura exigir, e avisa antes.
 ### Ajuda, clones e entidades
 
 - **Auxílio repetido:** vantagem de ajuda **não acumula**: no máximo uma vantagem de ajuda por teste e nunca DT abaixo de 5.
-- **Clones, invocações e construtos** só dão uma oportunidade adicional fora de combate se tiverem **capacidade independente de contribuir** (inteligência e mãos). Criar entidades temporárias **não multiplica** tentativas de treino ou de progresso.
-- **Custo de oportunidade nos chefes:** se os jogadores gastam ações no objetivo enquanto o chefe continua agindo, **some esse custo ao PA do encontro** (cada ação dedicada ao objetivo vale +0,25 por rodada do chefe).
+- **Companheiros independentes** (aliado com ficha própria, tomando as próprias decisões) são participantes e dão a oportunidade deles. **Clones, invocações e construtos sob o controle de alguém** seguem a **economia de ações do controlador**: não dão oportunidade extra fora de combate. Criar entidades temporárias **não multiplica** tentativas de treino ou de progresso.
+- **Custo de oportunidade nos chefes:** se os jogadores gastam ações no objetivo enquanto o chefe continua agindo, some **+0,25 PA por ação dedicada ao objetivo por rodada do chefe**, usando o plano **esperado** (média de ações por rodada, fixada **antes** do confronto), e não o que acontece na mesa.
 
 ### Competição
 

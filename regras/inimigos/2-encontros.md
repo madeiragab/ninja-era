@@ -22,7 +22,7 @@ Para adversários do mesmo Grau do grupo, a dificuldade dá **PA por combatente 
 | 5 | 3,75 | 5 | 7,5 | 10 |
 | 6 | 4,5 | 6 | 9 | 12 |
 
-**Aliados completos** de Grau equivalente contam como combatentes inteiros. Aliados simplificados ou sem combate contam menos (metade, no máximo).
+**Aliados** entram na conta pelo que de fato fazem (seção 1-c), não pelo formato da ficha.
 
 ## 1-b. Capacidade efetiva do grupo
 
@@ -35,9 +35,13 @@ Os valores de PA acima valem para um grupo **descansado**. Ao **planejar**, mult
 | Cansado | 30% a 59% | × 0,75 |
 | Exausto | menos de 30% | × 0,6 |
 
-## 1-c. Aliados e ficha reduzida
+## 1-c. Aliados
 
-**Aliado ou NPC que luta ao lado do grupo conta pelas capacidades efetivas, não pelo formato da ficha.** Um Elite simplificado que virou aliado vale como Elite (2 PA). Aliado de apoio sem combate conta 0,25 por rodada de ação útil. O mestre pode, em vez de somar, **abater** o PA dos aliados do orçamento do encontro (o orçamento é por combatente do grupo; aliado completo conta como combatente).
+**Aliado ou NPC que luta ao lado do grupo conta pelas capacidades efetivas, não pelo formato da ficha.** Um método só:
+
+**Combatentes do grupo = personagens jogadores + a soma do PA efetivo de cada aliado** (um aliado vale no máximo o PA da sua categoria: Comum 1, Veterano 1,5, Elite 2; Soldado 0,5; apoio sem combate 0,25). O PA do encontro é **PA da dificuldade × combatentes do grupo**. Um Elite aliado simplificado vale 2 combatentes; um aliado completo equivalente a personagem vale 1.
+
+Não use a alternativa de "abater" o PA dos aliados do orçamento: ela daria o mesmo resultado só por coincidência.
 
 ## 2. Diferença de Grau
 
@@ -57,7 +61,7 @@ Em campanha solo, a referência é o Grau do protagonista; em grupo, uma referê
 
 ### Diferença de nível dentro do mesmo Grau
 
-O Grau reúne quatro níveis. Depois do multiplicador de Grau, aplique este ajuste à diferença entre o nível do inimigo e o **nível médio do grupo**:
+O Grau reúne quatro níveis. **Este ajuste vale só quando o inimigo e o grupo são do mesmo Grau**; quando os Graus diferem, use apenas o multiplicador de Grau. Aplique-o à diferença entre o nível do inimigo e o **nível médio do grupo**:
 
 | Diferença de nível | Multiplicador de PA |
 |---|---|
@@ -71,20 +75,21 @@ O Grau reúne quatro níveis. Depois do multiplicador de Grau, aplique este ajus
 
 ### Fórmula de PA de uma ficha
 
-**PA final = PA da categoria + extras.** O PA e os PT da categoria já incluem o que a tabela de categoria promete (PT iniciais, Pontos de Chefe da categoria, reação e controle até o limite). Os extras valem **só o que passa disso**:
+**PA final = PA da categoria + extras.** Distinga duas coisas: o **custo em PT** (o que o NPC paga para ter o traço, tabela do capítulo de traços) e o **PA** (quanto o traço pesa no encontro). Os PT iniciais da categoria **já estão pagos** no PA da categoria, assim como as capacidades que esses PT compram, **sem extra de PA**. Cobra-se só o que passa disso:
 
-| Extra (não conte duas vezes) | PA |
+| Extra de ameaça (cobrado uma vez) | PA |
 |---|---|
-| Cada PT gasto acima dos PT iniciais da categoria | + 0,25 |
+| Cada PT gasto **acima** dos PT iniciais da categoria (qualquer traço, inclusive regeneração, reação adicional e transformação) | + 0,25 |
 | Jutsu acima do rank natural do Grau (cada rank acima) | + 0,25 |
 | Controle além do limite da categoria (por efeito) | + 0,25 |
-| Regeneração (por faixa: leve, moderada, intensa) | + 0,25, + 0,5, + 0,75 |
-| Reação adicional | + 0,25 |
-| Transformação (por forma extra, além da primeira) | + 0,5 |
+| Cada forma extra de Transformação além da primeira | + 0,5 |
 | Ação principal adicional (só Chefe ou acima) | + 1 |
+| Pontos de Chefe acima da reserva da categoria (por ponto por rodada) | + 0,25 |
 | Entidade auxiliar (invocação, marionete, clone) que age de forma independente | + o PA dela (× 0,5 se age só por comando) |
 
-Exemplo: um Elite de Grau 2 com 2 PT a mais, um jutsu um rank acima e uma reação adicional vale 2 + 0,5 + 0,25 + 0,25 = 3 PA.
+Regeneração, reação adicional e transformação são traços de PT: **não** têm linha própria de PA, só o +0,25 por PT acima do inicial.
+
+Exemplo: um Elite de Grau 2 tem 4 PT iniciais (incluídos na categoria); compra mais 2 PT (Reação adicional ocupa 3 PT dos 6) e um jutsu um rank acima. PA = 2 (categoria) + 0,5 (2 PT acima) + 0,25 (jutsu) = **2,75**. Os 4 PT iniciais e o que eles compraram não somam nada.
 
 ## 3. Superioridade numérica
 
@@ -127,7 +132,9 @@ Meça a dificuldade de uma sequência em **duas partes**:
 - **Ameaça simultânea:** o PA da maior onda (ou do maior grupo presente ao mesmo tempo).
 - **Desgaste acumulado:** + 0,25 do PA de **cada onda anterior** sem descanso entre elas. Um descanso curto (um interlúdio de minutos) corta o desgaste pela metade; um descanso longo zera.
 
-**Dificuldade equivalente = ameaça simultânea + desgaste acumulado.** Exemplo: um grupo de 4 enfrenta 10 ondas **normais** (4 PA cada) sem descansar: 4 + 0,25 × 4 × 9 = **13 PA**, muito acima do limite Extrema (8). Com um descanso curto no meio, o desgaste cai para 4 + 0,25 × 4 × 9 × 0,5 = 8,5, ainda no limite de Extrema.
+**Dificuldade equivalente numa onda = ameaça simultânea dela + desgaste acumulado até aquele momento.** Calcule **cronologicamente**, onda a onda, e use a maior. Um descanso curto reduz pela metade só o desgaste que **já acumulou até ali**; as ondas seguintes voltam a acumular desde esse valor.
+
+Exemplo: um grupo de 4 enfrenta 10 ondas **normais** (4 PA cada). Sem descanso, na 10ª onda o desgaste é 0,25 × 4 × 9 = 9 e a dificuldade é **13 PA**, muito acima de Extrema (8). Com **um descanso curto depois da 5ª onda**: o desgaste na 5ª era 0,25 × 4 × 4 = 4, e depois dela chega a 5; o descanso o reduz a 2,5; da 6ª à 10ª ele cresce 1 por onda e, na 10ª, chega a 2,5 + 4 = 6,5. A dificuldade da 10ª onda é 4 + 6,5 = **10,5 PA**, ainda acima de Extrema.
 
 ## 6. Hordas e unidades coletivas
 
@@ -155,6 +162,8 @@ A unidade tem **uma ficha**: vida, defesas, dano, traços, condições e economi
 
 ### Perda de segmentos
 
+Calcule a porcentagem de segmentos restantes **arredondando para cima** (3 de 4 = 75%, 2 de 4 = 50%, 1 de 4 = 25%).
+
 | Segmentos restantes | Efeito padrão (a ficha pode trocar) |
 |---|---|
 | 100% a 75% | normal |
@@ -170,11 +179,11 @@ Cura convencional restaura a vida dos segmentos **presentes**, sem trazer de vol
 
 | Efeito | Como atinge a unidade |
 |---|---|
-| Condição de alvo único | o segmento atingido perde a ação (ou sofre a condição) até o fim dela; a unidade só sofre a condição inteira se **metade ou mais** dos segmentos forem atingidos |
+| Condição de alvo único | segmentos **não têm ações próprias**: cada segmento atingido **conta como segmento perdido** na tabela de perda de segmentos até o fim da condição; a unidade só sofre a condição inteira se **metade ou mais** dos segmentos forem atingidos |
 | Condição de área | atinge a unidade inteira |
 | Efeito mental (Genjutsu, medo) | **um** teste de Vontade para a unidade inteira, com o dado do líder ou o melhor da ficha |
 | Controle grave (Atordoado, Paralisado) | só funciona com técnica de área ou contra todos os segmentos; senão afeta só o segmento atingido |
 
 ### Facções com objetivos diferentes
 
-Calcule o PA de **cada facção** separadamente. Facções hostis entre si **brigam entre si** enquanto puderem: só a maior age contra o grupo, com o PA inteiro; as outras valem × 0,5 enquanto estiverem em conflito. Se uma facção é aliada do grupo, abata o PA dela (seção 1-c).
+Calcule o PA de **cada facção** separadamente e multiplique pela **participação prevista** dela no encontro, isto é, a fração das rodadas em que age contra o grupo: **1** se luta contra o grupo o tempo todo, **0,5** se divide a atenção com outra facção, **0,25** se só intervém no fim. A participação é decidida **antes** do confronto e vale para qualquer facção, não só a maior. O PA do encontro é a soma dos PA ponderados. Se uma facção é aliada do grupo, conte-a pela seção 1-c.

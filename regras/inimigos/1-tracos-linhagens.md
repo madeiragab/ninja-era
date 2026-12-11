@@ -23,7 +23,7 @@
 | Proteção corporal natural | redução física **1** (2 PT) ou **2** (4 PT, só Elite ou acima). **Não soma** com armadura: vale a maior redução entre a natural e a do torso, e entra na etapa 6 da ordem de dano (regras globais, seção 12), como a armadura do Arsenal |
 | Resistência elemental | escolha um elemento: redução **2** contra o dano daquele elemento e vantagem na resistência contra as condições dele |
 | Movimento extraordinário | +1 faixa de movimento por turno |
-| Regeneração leve | recupera **2** de vida no início do turno, não funciona contra dano de um elemento escolhido nem em Ferimento Grave; Grau mínimo 1 |
+| Regeneração leve | recupera **2** de vida no início do turno, **no máximo 5 vezes por confronto**; não funciona contra dano de um elemento escolhido nem em Ferimento Grave; Grau mínimo 1 |
 | Imunidade ambiental ou biológica | imune a veneno, gás, frio, calor ou fome (**um** só) |
 
 ### Traços de 3 PT
@@ -32,16 +32,20 @@
 |---|---|
 | Transformação corporal | dá **acesso** a uma forma alternativa. Os benefícios da forma (atributos, ataques) têm orçamento próprio: troque passos entre atributos sem aumentar o total, ou pague o aumento em PT. Não concede de graça regeneração, ações ou imunidades |
 | Reação adicional | uma segunda reação por rodada, recuperada no início do turno, **limitada a esquivar ou aparar** (não a jutsus). Máximo 1 por criatura e só de Elite para cima |
-| Regeneração moderada | recupera **4** de vida no início do turno, com os mesmos limites; Grau mínimo 3 |
+| Regeneração moderada | recupera **4** de vida no início do turno, no máximo **4 vezes por confronto**, com os mesmos limites; Grau mínimo 3 |
 | Imunidade a condição | imune a **uma** condição rara de corpo ou mente (por exemplo Cego, Surdo), mas **não** a controle grave em geral |
 
 ### Traços de 4 PT
 
 | Traço | Efeito |
 |---|---|
-| Regeneração intensa | recupera **6** de vida no início do turno, com os limites acima; Grau mínimo 4; Chefe ou acima |
+| Regeneração intensa | recupera **6** de vida no início do turno, no máximo **3 vezes por confronto**, com os mesmos limites; Grau mínimo 4; Chefe ou acima |
 | Imunidade ampla | imune a um **grupo** de condições (todas de movimento, ou todas de mente). Chefe ou acima |
 | Capacidade especial de chakra | uma das opções: reserva de chakra **+1 passo** no dado (até o teto do Grau); ou recuperação de chakra por rodada **+1** além da do Grau; ou um jutsu de custo 0 por rodada do rank D. Escolha só **uma** |
+
+**Regeneração permanente** (sem limite por confronto) é característica **excepcional**: só Chefe de arco ou acima, custa 4 PT além do preço da regeneração e soma **+1 PA**. As vezes não usadas não acumulam entre confrontos.
+
+**Aumento de atributos numa transformação:** trocar passos entre atributos é grátis. **Aumentar o total** custa **1 PT por passo de atributo** acrescentado e **1 PT por 2 passos de disciplina ou perícia**, no máximo **+2 passos de atributo e +4 de disciplina por forma**, sempre respeitando o teto de dado do Grau.
 
 ### Habilidade exclusiva
 

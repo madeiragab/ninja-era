@@ -71,7 +71,13 @@ Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador,
 
 **Traços (6 PT, o mínimo de Chefe de arco).** Transformação corporal (3), Proteção corporal natural 1 (2, só no Estágio 2) e Sentido natural especializado (1). **PA final: 7** (Chefe de arco 6 + 2 formas extras × 0,5; os PT e os Pontos de Chefe da categoria já estão no 6).
 
-**Pontos de Chefe: 3 por rodada.** Habilidade anunciada "Maré da Maldição" (2 PdC): preparação de uma rodada, depois todos a perto fazem Fortitude contra 11 ou sofrem 2d6; interrompível por qualquer golpe que cause 10 de dano no chefe. Os outros pontos pagam movimento adicional ou interação com o cenário.
+**Habilidades da Marca (estrutura de técnica do Livro II).**
+
+- **Marca da Maldição** (Estágio 1; Controle): Ação, custo 3 de chakra, alcance perto, um alvo; o alvo faz **resistência ativa de Vontade** (Espírito + Controle de Chakra, dado + bônus) contra **11**; falhando, fica **Paralisado por 1 rodada**; sucesso, nada. Uma vez por rodada, só o chefe usa.
+- **Maré da Maldição** (habilidade anunciada, Estágio 2; 2 Pontos de Chefe): sinal: a marca escurece. Preparação de **uma rodada** inteira (o chefe só se move). Na rodada seguinte, no começo do turno do chefe, todos a **perto** fazem **resistência ativa de Fortitude** (dado de Vigor + bônus de Vigor) contra **11**; quem falha sofre **2d6** de dano de maldição. Instantânea. **Interrompível** por qualquer golpe que cause 10 ou mais de dano no chefe durante a preparação.
+- **Aura de medo** (Estágio 2; passiva): quem começa o turno a perto faz resistência de Vontade contra 8; falhando, tem desvantagem no ataque até o fim do turno.
+
+**Pontos de Chefe: 3 por rodada** (Chefe de arco): 2 pagam a Maré da Maldição; o ponto restante paga movimento adicional ou interação com o cenário.
 
 É um exemplo de construção, não uma ficha oficial: serve para mostrar como montar um chefe do começo ao fim.
 
@@ -127,7 +133,7 @@ Um chefe sozinho precisa enfrentar vários sem perder só por falta de ações. 
 | 2 | reserva da categoria − 1 (mínimo 1) |
 | 3 | reserva da categoria |
 | 4 | reserva da categoria |
-| 5 ou mais | reserva da categoria + 1 (máximo 4) |
+| 5 ou mais | reserva da categoria + 1 (máximo 4); **cada ponto acima da reserva soma 0,25 de PA por ponto por rodada** |
 
 ### Habilidades anunciadas
 
@@ -148,7 +154,7 @@ Cada chefe tem **ficha, vida, recursos, fases e iniciativa** próprias, ou compa
 | Substituição | um ocupa o lugar do outro |
 | Rivalidade | podem brigar entre si |
 
-Cada vínculo diz como age sobre vida, cura, ações, condições e derrota. Dois chefes com reserva comum **não** usam cada um o recurso inteiro sem descontar. **Pontos de Chefe:** conte o **total de oportunidades especiais por rodada** do encontro, somando os chefes. O total não passa de **5**; se passar, reduza a reserva de cada chefe até caber (e conte isso no PA do encontro).
+Cada vínculo diz como age sobre vida, cura, ações, condições e derrota. Dois chefes com reserva comum **não** usam cada um o recurso inteiro sem descontar. **Pontos de Chefe:** conte o **total de oportunidades especiais por rodada** do encontro, somando os chefes. O total é a **quantidade de Pontos de Chefe disponíveis por rodada, somando os chefes** (e não de habilidades executadas: uma habilidade de 3 pontos consome 3 do total). Não passa de **5**; se passar, reduza a reserva de cada chefe até caber (e conte isso no PA do encontro).
 
 ### Derrota parcial
 
