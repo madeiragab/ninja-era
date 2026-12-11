@@ -174,8 +174,8 @@ def md2html(md,sid,kanji,sub):
     if figura(sid): out.insert(1,figura(sid))
     return f'<section class="pagina" id="{sid}">'+chr(10)+chr(10).join(out)+chr(10)+'</section>'
 def lemd(n): return open(os.path.join(HERE,n),encoding='utf-8').read()
-cri=lemd('criacao-de-jutsus.md').split('## 10.')[0]
-cri=re.sub(r'Escopo:.*?(?=Princípio)','Escopo: habilidades dos cinco elementos e de Yin/Yang. Invocação, kekkei genkai, dōjutsu e Modo Sábio ficam de fora.'+chr(10)+chr(10),cri,flags=re.S)
+cri=lemd('criacao-de-jutsus.md').split('## 11.')[0]
+cri=re.sub(r'Escopo:.*?(?=Princípio)','Escopo: habilidades dos cinco elementos e de Yin/Yang (seções 1 a 9) e técnicas marciais de Taijutsu, Kenjutsu e Bukijutsu (seção 10). Invocação, kekkei genkai, dōjutsu e Modo Sábio ficam de fora.'+chr(10)+chr(10),cri,flags=re.S)
 cri=cri.replace('# Criação de jutsus elementais (aprovado)','# Criar o seu próprio jutsu')
 MAN=md2html(lemd('manobras.md'),'manobras','技','Combinar o que você já sabe')+chr(10)+chr(10)+md2html(lemd('regras-globais.md'),'globais','則','Valem para todas as fichas')+chr(10)+chr(10)+md2html(lemd('cla-e-kekkei-genkai.md'),'cla','血','Clãs e kekkei genkai')+chr(10)+chr(10)+md2html(cri,'criar','創','Elementos, etapas e usos incomuns')
 open(dest,'w',encoding='utf-8').write(head+capa+'\n'+MAN+'\n'+'\n\n'.join(secs)+'\n'+contra+script)

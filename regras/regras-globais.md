@@ -55,7 +55,7 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 
 ## 6. Técnicas físicas sem chakra
 
-- Técnicas de Taijutsu, Kenjutsu e Bukijutsu de rank C ou mais, sem custo de chakra, pedem esforço: o primeiro uso de qualquer uma delas na luta é de graça (uma gratuidade por luta, não por técnica), e cada uso seguinte custa vida (C 2, B 3, A 4, S 5).
+- Técnicas de Taijutsu, Kenjutsu e Bukijutsu de rank C ou mais, sem custo de chakra, pedem esforço: o primeiro uso de qualquer uma delas na luta é de graça (uma gratuidade por luta, não por técnica; quem tem a **Especialização Marcial** ganha mais uma gratuidade por luta, só nas técnicas da disciplina escolhida), e cada uso seguinte custa vida (C 2, B 3, A 4, S 5).
 - O ataque básico continua sem custo e sem limite.
 
 ## 7. Clones, invocações e marionetes: ações
@@ -64,6 +64,7 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Só quantos clones o Grau do usuário atacam por completo por rodada (Grau 1: 1, Grau 3: 3, Grau 5: 5). Os outros se movem, ajudam, seguram, distraem ou entram na manobra. Todos mantêm a reação.
 - O chakra individual é (chakra atual − custo) ÷ (clones + 1), arredondado para baixo. O original fica com o resto. Quem ficaria com menos de 1 não é criado.
 - Os clones dividem o contador de Forçar do original: o custo crescente conta pelo total de usos de todos eles. O uso conta **na hora, uma única vez** (não de novo quando o clone se desfaz), e a vida paga é comprometida na hora: nenhum clone força gastando vida que o original ou outro clone já comprometeu. Na dissipação voltam só as consequências ainda não aplicadas.
+- **Ímpeto.** Quem luta com Taijutsu, Kenjutsu ou Bukijutsu ganha **Ímpeto** durante a luta: **1** quando um ataque seu acerta e **1** quando um Aparar ou Esquiva seu dá certo, no máximo **2 por rodada**. O teto é o **Grau + 2** e ele zera quando a luta acaba. É do original: clones não geram nem gastam o dele. Gasta-se ao declarar um ataque ou técnica **sem chakra** das três disciplinas, no máximo **2 de Ímpeto por ataque**, sem repetir a mesma opção: 1 = **+1d6** de dano (o total nunca passa do teto de dano do rank natural do Grau); 1 = o alvo faz o teste de resistência do rank (ataque básico: 8) ou fica **Caído** ou **Lento** até o fim do próximo turno dele; 1 = **+1 faixa** de movimento antes ou depois do ataque; 1 = ignora **1** de redução de armadura; 2 = **vantagem** no teste de ataque; 2 = o **esforço** dessa técnica não custa vida. Técnica com amplificação por chakra não gera nem gasta Ímpeto. A **Especialização Marcial** dá **+1 de teto** e começa a luta com **1 de Ímpeto**.
 - A gratuidade e o custo em vida do esforço físico (seção 6) são do original e dos clones juntos, contados na hora.
 - Tajū Kage Bunshin: o custo de chakra é alto de propósito. Os clones individuais (cada um com 1 de chakra no mínimo) pedem uma reserva acima do normal; quem não tem faz só a formação coletiva, que é uma multidão abstrata sem chakra nem ações próprias.
 - A formação coletiva tem o +1d6 por 3 clones como bônus próprio e não conta no limite de bônus externos; os mesmos clones não somam também o bônus de clones da manobra.

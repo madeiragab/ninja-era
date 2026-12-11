@@ -1,4 +1,4 @@
-# Criação de jutsus elementais (aprovado)
+# Criação de jutsus (elementais e marciais)
 
 Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei) e a compra de kekkei genkai, dōjutsu e Modo Sábio ficam de fora: a criação não concede uma linhagem, mas permite desenvolver técnicas de uma linhagem que o personagem já possui. A criação comum não permite adquirir ou inventar uma Kekkei Genkai, um Dōjutsu, um contrato de invocação ou o Modo Sábio. Personagens que já possuem essas capacidades podem desenvolver técnicas dependentes delas, respeitando seus requisitos (capítulo de Clãs). O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
 
@@ -172,7 +172,74 @@ Gabriel quer um jato de fogo em arco, rank C, Fogo dominado.
 - Etapas: Conceito (Investigação + Intelecto), Natureza (Controle de Chakra + Espírito), Forma e Prova (Ninjutsu).
 - Ficha: Ninjutsu contra Reflexos; 1d6 + bônus; em chamas; todos numa faixa perto; quem esquiva leva metade e não pega a condição.
 
-## 10. Calibração com o Livro II
+## 10. Criação marcial: Taijutsu, Kenjutsu e Bukijutsu
+
+Quem luta só com o corpo, a espada ou as ferramentas cria técnicas com a **mesma profundidade** do Ninjutsu. O orçamento é o da tabela 1 (E 1 PP, D 2, C 3, B 4, A 5, S 7), os extras e as limitações são os das seções 4 e 5, e a técnica vira uma ficha como qualquer outra. Não há elemento, Fusão nem Natureza. Um personagem como um mestre de Taijutsu que nunca usa chakra deve poder criar dezenas de técnicas próprias do Grau 1 ao 20.
+
+| Disciplina | O que cria | Observação |
+|---|---|---|
+| Taijutsu | posturas, golpes, contra-ataques, projeções, combinações físicas | só o corpo |
+| Kenjutsu | estilos de espada e técnicas de lâmina | exige a arma (Livro III), com suas propriedades e requisitos |
+| Bukijutsu | técnicas com ferramentas e equipamento ninja | idem |
+| Ninjutsu, Genjutsu | seções 2 a 9 | com chakra |
+
+**Sem chakra.** A técnica marcial **não** pede domínio elemental, Controle de Chakra, selos de mão, Ninjutsu nem chakra: o custo de chakra dela é 0. Os testes e o dano usam a disciplina dela. **Com chakra** (amplificação do corpo ou da lâmina por chakra) ela passa a exigir Controle de Chakra e paga o custo de chakra do rank, e então **não** paga esforço.
+
+**Ímpeto.** O lutador marcial ganha Ímpeto acertando e se defendendo bem, e o gasta para turbinar as técnicas: é o recurso dele no lugar do chakra (regras globais, seção 6). O ritmo é começar mais fraco e crescer ao longo da luta. As técnicas podem, na ficha, listar quais gastos de Ímpeto combinam com o estilo, sem mudar os preços.
+
+**Esforço.** Rank C ou mais, sem custo de chakra: o primeiro uso na luta é de graça (uma gratuidade por luta, de todas as técnicas físicas juntas) e cada uso seguinte custa vida (C 2, B 3, A 4, S 5; regras globais, seção 6). Rank E e D não custam esforço.
+
+### Núcleos marciais
+
+| Núcleo | PP | O que dá |
+|---|---|---|
+| Ataque | 1 | Dano de 1d6 por PP restante, até o teto do rank; a disciplina contra Reflexos |
+| Defesa | 1 | Reação: reduz 1d6 de dano por PP restante, de um ataque, até o teto do rank (Aparar ou Esquivar) |
+| Contra-ataque | 2 | Reação: **se** o Aparar ou a Esquiva dessa técnica deu certo, um ataque imediato de 1d6 por PP restante, até o teto; consome a Reação |
+| Controle | 2 | Prende o alvo (a disciplina contra Reflexos; escapar: Atletismo + Força contra a Resistência do rank) enquanto o usuário gasta a Ação para manter. Condição forte (Atordoado, Paralisado) só pela tabela de extras |
+| Mobilidade | 2 | Uma faixa extra ou um Movimento especial (saltos, corridas na parede, acrobacias) |
+| Postura | 3 | Muda o estilo de luta por uma lista fechada, dura até o fim da luta ou até outra postura: +1 faixa de Movimento, vantagem num tipo de teste, +1 passo na disciplina da técnica **ou** +2 numa Defesa. Nunca ação nem reação extra. Só uma postura por vez (conta como o modo sustentado único) |
+| Resistência | 2 | Por 3 rodadas, +2 em Reflexos, Fortitude ou Vontade (uma, escolhida ao criar) |
+| Combinação | 0 | Não é núcleo à parte: é o Ataque descrito como uma sequência de golpes |
+
+**Combinação:** uma sequência vale **um só teste e um só ataque**. O bônus da disciplina entra uma vez; dividir em vários alvos usa a regra de ataque dividido (metade do bônus fixo em cada alvo).
+
+**Quem tem o quê.** Sem a Especialização Marcial, o personagem cria técnicas com os núcleos Ataque, Defesa e Mobilidade. Com ela, todos.
+
+### Limites
+
+- As técnicas físicas compartilham o contador de esforço, de todas as técnicas e dos clones, juntos.
+- Técnica de rank D não aplica condição forte (Cego, Atordoado, Paralisado, Preso).
+- Contra-ataque gasta a Reação do usuário; Defesa e Contra-ataque não somam na mesma rodada.
+- Técnica personalizada **não** concede nenhum dos Oito Portões nem capacidade parecida.
+- Técnica com arma: a arma entra como **o primeiro dado do orçamento de dano** (o dado da ficha dela); os demais dados vêm de PP. PP nunca sobe o dado da arma, e a técnica respeita requisitos e propriedades do Livro III.
+- Os clones seguem as regras globais de clones, e o Ímpeto é só do original.
+
+### Estilos de combate
+
+O jogador pode criar o **estilo próprio**, no nível 1, e desenvolvê-lo até o nível 20. O estilo é um nome, um tema e uma assinatura (uma Limitação característica de todas as técnicas dele). Temas de exemplo: **Punho de Ferro** (força), **Dança do Vento** (velocidade, sem exigir o elemento Vento), **Punho Fluido** (defesa e contra-ataque), **Corpo Inabalável** (resistência), **Dança das Sombras** (fintas e precisão), **Punho Selvagem** (pressão constante). O estilo reúne técnicas relacionadas, **aprendidas uma a uma** ao longo da campanha: ele não dá benefício automático. Quem tem **3 ou mais técnicas** do estilo recebe **vantagem** em uma etapa da criação de uma técnica nova do mesmo estilo, por interlúdio.
+
+### Etapas da criação marcial
+
+Complexidade = valor do rank (sem o +1 de elemento). Cada etapa é um teste contra 2 + 3 × Complexidade, com os mesmos tetos por Grau da seção 7. Ritmo: duas etapas por interlúdio (três no Grau 3 ou mais).
+
+| Etapa | Teste |
+|---|---|
+| 1. Concepção | Conhecimento Ninja + Intelecto |
+| 2. Desenvolvimento | disciplina da técnica + Força ou Agilidade |
+| 3. Condicionamento | Atletismo + Força |
+| 4. Aperfeiçoamento | disciplina da técnica + o atributo dela |
+| 5. Domínio | segue a regra de domínio de técnicas (regras globais, seção 11) |
+
+Ranks E e D fazem só as etapas 1 a 3. Falhar numa etapa de treino físico custa 1d4 de vida por rank (nunca chakra). Quem treina só o corpo **não precisa** de Controle de Chakra para criar técnicas.
+
+### Exemplos (todos originais)
+
+- **Punho Ascendente** (rank C, 3 PP): Ataque 1 + 1d6 + Caído +1. Taijutsu + Força contra Reflexos; 1d6 + bônus de Taijutsu; o alvo cai. Esforço: 2 de vida a partir do segundo uso na luta. (Foi rebaixado de D para C porque o Caído sozinho já custa 1 PP.)
+- **Dança do Vendaval** (rank B, 4 PP): Ataque 1 + 3d6. Taijutsu + Agilidade contra Reflexos; 3d6 + bônus de Taijutsu, descrito como uma sequência de golpes. Esforço 3.
+- **Colapso Celestial** (rank S, 7 PP): Ataque 1 + 6d6. Taijutsu + Força contra Reflexos; 6d6 + bônus de Taijutsu. Esforço 5, Grau 4 ou mais.
+
+## 11. Calibração com o Livro II
 
 | Jutsu do livro | Rank do livro | Pelo método | Resultado |
 |---|---|---|---|
