@@ -127,3 +127,13 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - **Treino por interlúdio.** Cada personagem tem 2 tentativas por interlúdio (3 do Grau 3 em diante), gastas entre aprender um jutsu, treinar Controle de Chakra, dominar um jutsu, dominar um elemento, uma etapa de criação e treinar com clones. É um orçamento só para tudo isso. Mudar o nome da atividade não devolve tentativa. O treino com clones soma só 1 tentativa extra (seção 7).
 - **Jutsus iniciais.** Quem sai da Academia sabe os 3 da Academia, mais 2 jutsus de rank D à escolha (do elemento que domina ou sem elemento) e a Técnica de clã, se tiver clã. O independente sabe os 3 e escolhe 3 jutsus de rank D em vez de 2.
 - **Aprender acima da capacidade.** Poder tentar não é conseguir: acima do rank, o teste pode ser impossível sem ajuda. Auxílio, pergaminho ou mestre reduzem a dificuldade em 2 cada, no máximo 4, e a dificuldade nunca passa do teto do Grau do Manual.
+
+## 12. Resistências ativas e ordem do dano
+
+- Reflexos, Fortitude, Vontade e Percepção são valores fixos: contra um ataque contra o alvo, valem como estão. Quando uma ficha pede **teste** do alvo (resistir a uma condição, dissipar, não parar de tocar), a rolagem é: Fortitude e veneno, dado de Vigor + Vigor; Vontade e mente, Espírito + Controle de Chakra; detectar ou perceber, Investigação + Intelecto; prisão física, Atletismo + Força; sustentado por chakra, Controle de Chakra + Espírito. A dificuldade é a Resistência do rank da técnica, ou a que a ficha disser.
+- A resistência específica da condição tem prioridade sobre o padrão: a regra de Controle de Chakra + Espírito vale só para efeito que o chakra sustenta, e nunca substitui Atletismo contra prender.
+- Depois que um controle forte termina, o alvo tem pelo menos uma oportunidade efetiva de agir: durante a proteção, um novo controle só causa dano, Lento ou Cego, nunca tira a Ação principal. Aprisionamento prolongado excepcional precisa de resistência a cada rodada e deixa os aliados intervir.
+- Ordem do dano, uma só: 1) dados base, 2) dados extras sujeitos a amplificação, 3) amplificações, 4) dado de acerto em cheio, sem amplificar, 5) bônus fixos, 6) reduções fixas, 7) reduções percentuais e multiplicadores, 8) arredondamento para baixo, com mínimo 1 se o ataque acertou e foi só reduzido.
+- Rank E nunca causa dano por nenhum efeito; as exceções canônicas vêm marcadas na ficha.
+- Manutenção de um poder que reproduz um jutsu segue a manutenção mínima do rank equivalente (seção 3).
+- Os mesmos clones não somam duas vezes na mesma execução, nem no ataque coletivo e na manobra.

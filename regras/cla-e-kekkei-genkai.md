@@ -66,7 +66,7 @@ O KKG é feito de Poderes. O Menor dá 3 PL, o Maior 5. Cada Grau novo (níveis 
 
 ### Como se monta um Poder
 
-Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resistências e imunidades da mesma categoria não se somam: vale a maior, com teto de Resistência 4. Reações, Movimento, vantagens e bônus de atributo da linhagem contam nos mesmos limites globais de bônus externos junto com equipamentos, modos, refeições, jutsus de apoio e o ambiente. Poder = Efeito (tabelas A a F) + Ativação (tabela G) + Alcance e alvos (tabela H). Some o preço de cada escolha. O preço mínimo de um Poder é 1 PL. **O requisito de Grau olha o preço bruto do efeito, antes dos descontos de ativação e das Limitações**: Grau 1 e 2, efeito de até 3 PL; Grau 3 e 4, até 4 PL; Grau 5, até 5 PL. A Forma superior libera mais orçamento, mas não pula requisito de Grau escrito na tabela (o que diz "a partir do Grau 5" continua dizendo).
+Aumento temporário de atributo (como Vigor) não recupera vida; quando acaba, a vida só é ajustada se passar do novo máximo, e ligar e desligar o Poder não vira cura. Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resistências e imunidades da mesma categoria não se somam: vale a maior, com teto de Resistência 4. Reações, Movimento, vantagens e bônus de atributo da linhagem contam nos mesmos limites globais de bônus externos junto com equipamentos, modos, refeições, jutsus de apoio e o ambiente. Poder = Efeito (tabelas A a F) + Ativação (tabela G) + Alcance e alvos (tabela H). Some o preço de cada escolha. O preço mínimo de um Poder é 1 PL. **O requisito de Grau olha o preço bruto do efeito, antes dos descontos de ativação e das Limitações**: Grau 1 e 2, efeito de até 3 PL; Grau 3 e 4, até 4 PL; Grau 5, até 5 PL. A Forma superior libera mais orçamento, mas não pula requisito de Grau escrito na tabela (o que diz "a partir do Grau 5" continua dizendo).
 
 ### A. Sentidos
 
@@ -118,7 +118,7 @@ Cura não remove Ferimento Grave e não anula o custo de vida de Forçar. Resist
 
 ### E. Técnica embutida (o Poder faz o que um jutsu faria)
 
-Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. O efeito se usa como Ação (ver G). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6, 5 PP custa 8. Um Poder de outras tabelas usado como Ação custa 1 de chakra por PL do Poder (mínimo 1).
+Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale 1 PL, até o preço máximo do Grau. O efeito se usa como Ação (ver G). O custo de chakra por uso e o rank vêm do orçamento original do efeito: descontos de ativação e Limitações mexem só no preço de aquisição em PL, nunca no rank mecânico. Se o Poder é mantido e reproduz um jutsu, a manutenção segue o mínimo do rank equivalente (E e D 1, C 2, B 3, A 4, S 5). O custo de chakra por uso é o do rank equivalente: 1 PP custa 1, 2 PP custa 2, 3 PP custa 4, 4 PP custa 6, 5 PP custa 8. Um Poder de outras tabelas usado como Ação custa 1 de chakra por PL do Poder (mínimo 1).
 
 ### F. Poderes especiais
 
@@ -127,9 +127,9 @@ Use a tabela de Núcleos e extras da criação de jutsus: cada PP do efeito vale
 | Cópia (não dá os requisitos do jutsu: o copista ainda precisa do elemento dominado, do Controle e do equipamento): depois de ver um jutsu, teste de Intelecto + a disciplina do jutsu contra 8 + 3 por rank acima de D (vantagem se viu o jutsu duas vezes na mesma luta) e guarda o jutsu (até o bônus de Intelecto guardados). Preço por rank máximo copiável (D = 1, C = 2, B = 3), limitado ao rank natural do Grau | 1 a 3 |
 | Ilusão ocular: genjutsu pelo olhar, como Ação, sem selos; o alvo precisa olhá-lo | 2 |
 | Natureza combinada: domina os dois elementos que formam a natureza e os usa separados ou fundidos em jutsus criados | 3 |
-| Moldar matéria (terra, água, osso, cristal…): em uma faixa 1, em duas faixas 2, uma construção 3 | 1 a 3 |
+| Moldar matéria (terra, água, osso, cristal…): só manipula e dá forma (estética ou objeto simples); defesa, ataque e condições vêm de técnica embutida (E) comprada à parte. Em uma faixa 1, em duas faixas 2, uma construção 3 | 1 a 3 |
 | Clone simples (um clone que segue as regras do Clone das Sombras) | 2 |
-| Absorver chakra: ao tocar, rouba até o Grau de chakra do alvo por rodada | 3 |
+| Absorver chakra: gasta a Ação e um ataque de toque (Taijutsu contra Reflexos); o alvo perde até o Grau em chakra por rodada de contato, por até 3 rodadas, e o usuário nunca recebe mais do que foi tirado | 3 |
 
 ### G. Ativação
 
@@ -183,14 +183,47 @@ O KKT é a fusão de três elementos numa natureza só (como Poeira: Fogo, Vento
 
 Qualquer jutsu criado que exija um Poder do usuário tem a Complexidade reduzida em 1 (é uma dependência), e só quem tem o Poder aprende. Os jutsus de Sharingan, Byakugan, Gelo e Poeira saem das regras de criação, não de lista.
 
-## 6. Exemplos de soma
+## 6. Exemplos de soma (fichas completas)
 
-| Linhagem | Poderes (PL) | Limitação | Total |
-|---|---|---|---|
-| Sharingan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Esquiva com vantagem uma vez por rodada (B, 2) + Cópia até rank D (F, 1) = 4 | nenhuma | 4 de 5; sobra 1 para a Cópia de rank C no Grau 2, e rank B depois |
-| Byakugan (KKG Maior, 5 PL) | Ver chakra (A, 1) + Enxergar em volta (A, 1) + Ver através de matéria fina (A, 2) = 4 | nenhuma | 4 de 5; sobra 1 para o próximo Grau |
-| Gelo (KKG Menor, 3 PL) | Natureza combinada de Água e Terra (F, 3) | Só com água por perto (devolve 1) | 3 de 3 + 1; sobra 1 |
-| Inventado: Olhos de Cinzas (KKG Maior, 5 PL) | Ilusão ocular (F, 2) + Sentir mentiras (A, 2) + Vantagem em Percepção (B, 1) = 5 | Cada rodada ativo custa 1 de vida (devolve 2) | 5 de 5 + 2 |
+Cada Poder mostra: preço bruto do efeito + ativação + alcance = custo de aquisição, e o Grau mínimo. Limitações vêm presas ao Poder que descontam.
+
+**Sharingan (KKG Maior, 5 PL).** Todos de Grau 1.
+
+| Poder | Bruto | Ativação | Alcance | Limitação | Custo |
+|---|---|---|---|---|---|
+| Ver chakra (A) | 1 | Mantido (0) | só o usuário (0) | nenhuma | 1 |
+| Esquiva com vantagem uma vez por rodada (B) | 2 | Mantido (0) | só o usuário (0) | nenhuma | 2 |
+| Cópia até rank D (F) | 1 | Ação (−1) | só o usuário (0) | nenhuma | 1 (mínimo) |
+
+Total 4 de 5. Sobra 1: no Grau 2 sobe a Cópia para rank C (+1), e rank B depois.
+
+**Byakugan (KKG Maior, 5 PL).**
+
+| Poder | Bruto | Ativação | Alcance | Limitação | Custo |
+|---|---|---|---|---|---|
+| Ver chakra (A) | 1 | Mantido (0) | só o usuário (0) | nenhuma | 1 |
+| Enxergar em volta (A) | 1 | Sempre ativo (+1) | só o usuário (0) | nenhuma | 2 |
+| Ver através de matéria fina (A) | 2 | Mantido (0) | só o usuário (0) | nenhuma | 2 |
+
+Total 5 de 5.
+
+**Gelo (KKG Menor, 3 PL).**
+
+| Poder | Bruto | Ativação | Alcance | Limitação | Custo |
+|---|---|---|---|---|---|
+| Natureza combinada de Água e Terra (F) | 3 | Mantido (0) | só o usuário (0) | Só com água por perto (devolve 1, presa a este Poder) | 2 |
+
+Total 2 de 3. Sobra 1 PL para o próximo Grau.
+
+**Olhos de Cinzas (inventado, KKG Maior, 5 PL).**
+
+| Poder | Bruto | Ativação | Alcance | Limitação | Custo |
+|---|---|---|---|---|---|
+| Ilusão ocular (F) | 2 | Ação (−1) | só o usuário (0) | nenhuma | 1 (mínimo) |
+| Sentir mentiras (A) | 2 | Mantido (0) | só o usuário (0) | Cada rodada ativo custa 1 de vida (devolve 2, presa a este Poder) | 1 (mínimo) |
+| Vantagem em Percepção (B) | 1 | Mantido (0) | só o usuário (0) | nenhuma | 1 |
+
+Total 3 de 5. Os 2 PL que sobram podem virar outro Poder de Grau 1 (o preço bruto de cada um é no máximo 3 PL).
 
 ## 7. Montar o seu próprio
 

@@ -1,3 +1,4 @@
+import re
 import json,sys,html,collections
 from icones import *
 sys.stdout.reconfigure(encoding='utf-8')
@@ -91,6 +92,11 @@ CAPACSS = """<style>.fig img{max-height:200px}
 .capa.arte .rodape-capa{z-index:4;color:#d8d4cc}.capa.arte .hanko{color:#f4f1ea;border-color:#f4f1ea}
 </style>"""
 css=CSS+CAPACSS
+import subprocess
+try: _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=__import__("os").path.dirname(__import__("os").path.abspath(__file__))).stdout.strip()
+except Exception: _sha=''
+head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro II: '+str(len(J))+' jutsus, manobras, regras globais, clãs e criação de jutsus. RPG de mesa de fã no mundo ninja.">',head)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="base '+_sha+'">',1)
 head=head.replace('</head>',css+'\n</head>').replace('<div class="livro">',SPRITE+'\n<div class="livro">').replace('<title>Manual do Ninja · Ninja Era</title>','<title>Jutsus · Ninja Era</title>')
 CAPA='imagens/livro2/capa.webp' if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','imagens','livro2','capa.webp')) else 'imagens/capa.webp'
 contra=f'''

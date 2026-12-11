@@ -4633,7 +4633,8 @@
    "Proibido. O usuário funde o corpo do alvo ao seu e herda as técnicas dele.",
    "A absorção leva uma rodada: se o usuário for atingido antes do fim do próximo turno, ela falha e o alvo escapa.",
    "Cada absorção deixa marcas: o usuário perde 1d6 de vida máxima por alvo absorvido, até o fim da história.",
-   "Só copia técnicas que qualquer um aprenderia; olhos, sangue de clã e bijū não passam."
+   "Só copia técnicas que qualquer um aprenderia; olhos, sangue de clã e bijū não passam.",
+   "Os requisitos de cada técnica continuam valendo (elemento dominado, Controle, equipamento). Alvos temporários, clones, invocações e marionetes não podem ser absorvidos."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -4932,8 +4933,7 @@
    "Cria até três imagens do usuário, sem corpo: não atacam, não seguram nada e não fazem sombra nem pegadas.",
    "Cada acerto numa ilusão a desfaz e gasta o ataque.",
    "Quem sente chakra ou vê com olhos especiais não é enganado.",
-   "Básico da Academia: todo ninja o conhece.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Básico da Academia: todo ninja o conhece."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -11085,7 +11085,8 @@
   "regras": [
    "Golpe baixo de verdade: o usuário solta gases na cara do alvo.",
    "Não dá para Esquivar nem Aparar, só aguentar.",
-   "Não funciona em quem não respira ou tem o rosto coberto por máscara de filtro."
+   "Não funciona em quem não respira ou tem o rosto coberto por máscara de filtro.",
+   "Só funciona uma vez por luta contra o mesmo alvo. Situacional e cômico, uma exceção canônica de rank E."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -12285,7 +12286,8 @@
   "regras": [
    "Exige um leque de guerra (gunbai).",
    "O usuário solta fogo e o atiça com o leque, formando um vórtice que joga o alvo para o alto.",
-   "O vento do leque aumenta o fogo: se o usuário já tiver um jutsu de Fogo ativo na cena, o dano sobe um passo."
+   "O vento do leque aumenta o fogo: se o usuário já tiver um jutsu de Fogo ativo na cena, o dano sobe um passo.",
+   "Exceção de ficha: o deslocamento e a queda ficam compensados por exigir o leque e por o dano maior só valer com Fogo já ativo na cena."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -16613,7 +16615,8 @@
    "Qualquer acerto ou um banho de água desfaz o clone numa poça de tinta.",
    "O clone não divide chakra nem devolve lembranças; ao se desfazer, só a tinta fica.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
-   "Os ataques dos clones contam no limite de ataques completos por rodada. Não forçam, não usam equipamento especial e têm só a reação de esquivar."
+   "Os ataques dos clones contam no limite de ataques completos por rodada. Não forçam, não usam equipamento especial e têm só a reação de esquivar.",
+   "Só faz ataques básicos e golpes sem custo; técnicas físicas avançadas ficam fora."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -17776,7 +17779,8 @@
   "regras": [
    "O usuário forma esferas de eletricidade nas mãos e as lança.",
    "Pode lançar as duas esferas contra alvos diferentes, rolando um ataque para cada.",
-   "Se acertar alguém molhado ou na água, o alvo também fica lento até o fim do próximo turno."
+   "Se acertar alguém molhado ou na água, o alvo também fica lento até o fim do próximo turno.",
+   "O dano total se divide entre as duas esferas (o dado que sobra vai para uma) e o bônus fixo de Ninjutsu entra uma vez só, na primeira."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -20487,10 +20491,10 @@
   "acerto": "o alvo vê figuras de preto surgindo e as ataca",
   "esquivou": "—",
   "sair": "Kai contra a Resistência (8)",
-  "duracao": "3 rodadas",
+  "duracao": "2 rodadas",
   "regras": [
    "Figuras de preto, como fantasmas, parecem sair das paredes e do chão.",
-   "Enquanto dura, o alvo gasta a Ação atacando as figuras, a não ser que passe em Vontade contra a Resistência no começo do turno.",
+   "Enquanto dura, no começo do turno o alvo faz Espírito + Controle de Chakra contra a Resistência; se falhar, gasta a Ação atacando as figuras (Atordoado). Vale uma vez por luta contra o mesmo alvo (proteção contra controle forte).",
    "Cada figura que o alvo acerta se desfaz e reaparece na rodada seguinte.",
    "Funciona bem com névoa ou fumaça no lugar (vantagem no ataque)."
   ],
@@ -21570,7 +21574,8 @@
   "regras": [
    "Só funciona por trás: o alvo não pode estar vendo o usuário (escondido, distraído ou flanqueado).",
    "Os dedos juntos no selo do Tigre e um golpe humilhante.",
-   "Com um clone ou um selo explosivo no lugar dos dedos, vira truque: o efeito é do que foi enfiado."
+   "Com um clone ou um selo explosivo no lugar dos dedos, vira truque: o efeito é do que foi enfiado.",
+   "Exceção canônica de rank E: causa dano direto, mas só por trás, contra quem não vê o usuário."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -21860,7 +21865,8 @@
   "regras": [
    "Exige uma flauta e as duas mãos; dura enquanto o usuário toca.",
    "Quem já está lento pela melodia e falha de novo na rodada seguinte fica preso.",
-   "Se o usuário levar dano, faz Vontade contra a Resistência (10) para não parar de tocar."
+   "Se o usuário levar dano, faz Vontade contra a Resistência (10) para não parar de tocar.",
+   "Cada rodada que o alvo falha na resistência (Controle de Chakra + Espírito contra a Resistência 10) exige o ataque do usuário de novo; a progressão de lento para preso vale uma vez por alvo e respeita a proteção contra controle forte."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -23972,7 +23978,8 @@
    "Até dominar (bônus de Ninjutsu +3 ou mais), exige as duas mãos ou um clone ajudando (o clone gasta a Ação bônus dele).",
    "Formar e acertar no mesmo turno usa a Ação; ou forma com a Ação e segura até o próximo turno (1 de chakra) para acertar com a Ação bônus.",
    "Aparar só reduz metade do normal.",
-   "Base de todos os Rasengan: as variações exigem saber este."
+   "Base de todos os Rasengan: as variações exigem saber este.",
+   "Exceção canônica registrada: o dano de rank A com deslocamento, queda e Aparar reduzido é o que define o jutsu; mantido por ser icônico."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -25078,7 +25085,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Exige o Domínio da Veia do Dragão ativo: sem a fonte exclusiva de chakra, o jutsu não existe.",
-   "Recupera 6d6 de vida e encerra envenenado e em chamas; refaz membros perdidos."
+   "Recupera 6d6 de vida e encerra envenenado e em chamas; refaz membros perdidos.",
+   "Técnica especial de linhagem: depende da Veia do Dragão e não faz parte do catálogo universal; só quem tem a fonte aprende."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -25529,8 +25537,7 @@
    "O usuário se envolve em areia e forma um gigante de si mesmo que repete cada gesto seu.",
    "Ataques contra o usuário acertam o gigante, que tem 40 de vida; se ele cair, o usuário sai caído na mesma faixa.",
    "Os golpes corpo a corpo do usuário alcançam até a faixa longe e somam +3d6.",
-   "O gigante não pode Esquivar.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "O gigante não pode Esquivar."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27396,7 +27403,7 @@
   "duracao": "até se desfazer",
   "regras": [
    "Usa as regras do Clone das Sombras; só muda a quantidade. Jutsu proibido pelo gasto de chakra.",
-   "Quantos: até o dobro do bônus de Ninjutsu em clones que agem sozinhos.",
+   "Corpos: até o dobro do bônus de Ninjutsu. Só até o bônus de Ninjutsu agem como entidades independentes; os corpos que passam disso valem como formação coletiva.",
    "Chakra dividido: depois de pagar o custo, o chakra que sobra é dividido igualmente entre o usuário e os clones.",
    "Independentes: cada clone age no turno do usuário, com ação, movimento e reação próprios, e usa os jutsus e disciplinas do usuário pagando com o próprio chakra.",
    "Frágeis: qualquer acerto desfaz o clone; ele pode Esquivar, não Aparar.",
@@ -27405,7 +27412,7 @@
    "Treino: treinar com clones dá 1 tentativa extra por interlúdio no total (regras globais, seção 11); no fim, o usuário perde 1d4 de vida.",
    "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
    "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
-   "Custa o dobro de chakra do Kage Bunshin porque cria o dobro de corpos e a formação coletiva; os clones que agem sozinhos continuam dentro do limite global de ataques completos."
+   "Custa mais que o Kage Bunshin (10 contra 6) porque cria a formação coletiva além dos clones; exige reserva extraordinária: com a reserva comum só sai um clone. os clones que agem sozinhos continuam dentro do limite global de ataques completos."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -32231,7 +32238,8 @@
   "regras": [
    "O usuário grava uma marca ritual no alvo e define o gatilho: uma hora, uma palavra, um lugar ou um acontecimento.",
    "Ao disparar, a marca libera o que guarda: uma mensagem, uma lembrança ou um jutsu de rank C ou menor que o usuário selou nela.",
-   "A marca não dispara antes da hora nem sob tortura, genjutsu ou leitura de mente; só um fūinjutsu de rank igual ou maior a remove."
+   "A marca não dispara antes da hora nem sob tortura, genjutsu ou leitura de mente; só um fūinjutsu de rank igual ou maior a remove.",
+   "O custo do jutsu selado é pago de novo na hora de selar, além do custo do selo. Cada usuário mantém no máximo uma marca preparada por Grau; ao disparar, resolve como o jutsu comum, com os testes de quem o selou."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -40259,7 +40267,7 @@
   "elemento": "—",
   "categoria": "Prender",
   "rank": "B",
-  "custo": 7,
+  "custo": 8,
   "custo_extra": "",
   "uso": "Ação",
   "alcance": "longe",
@@ -40269,11 +40277,12 @@
   "acerto": "o alvo passa a lutar através de um boneco de madeira, achando que enfrenta o inimigo",
   "esquivou": "—",
   "sair": "Vontade contra a Resistência (12) no fim de cada turno, ou perceber o engano (Percepção contra 12)",
-  "duracao": "até 3 rodadas, ou até um dos bonecos cair",
+  "duracao": "até 2 rodadas, ou até um dos bonecos cair",
   "regras": [
    "Exige dois bonecos de madeira de treino no campo.",
    "Os dois alvos são levados a lutar um contra o outro pelos bonecos; o dano que um boneco causa vai para o alvo que controla o outro.",
-   "Se só um alvo falhar, ele luta contra o boneco vazio e perde as ações sem efeito."
+   "Se só um alvo falhar, ele luta contra o boneco vazio e perde as ações sem efeito.",
+   "Dois alvos controlados: o custo 8 paga o segundo; cada alvo tem a proteção contra controle forte depois."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -40509,7 +40518,7 @@
   "acerto": "preso e sem poder usar chakra",
   "esquivou": "—",
   "sair": "Vontade contra a Resistência (14) no fim de cada turno",
-  "duracao": "enquanto mantiver (a Ação do usuário a cada turno)",
+  "duracao": "enquanto mantiver (4 de chakra por rodada, mais a Ação do usuário a cada turno)",
   "regras": [
    "Uma rede de selos cerca o alvo e trava o chakra dele.",
    "O usuário precisa gastar a Ação todo turno para manter; se sofrer dano maior que o bônus de Fūinjutsu, o selo cai.",

@@ -27,6 +27,8 @@ for r in J:
         if c not in GLOSS:A('condição fora do glossário: '+c,r)
     if len({c for c in ('atordoado','paralisado','preso') if c in txt})>1:A('2+ controles fortes na mesma ficha',r)
     if r['custo'] and r['custo']<BASE.get(r['rank'],0)//2 and r['rank'] in('A','S'):A('custo muito baixo p/ o rank',r)
+    if r['rank']=='E' and re.search(r'\dd\d|de dano|envenen',txt) and 'exceção canônica' not in txt:A('rank E com dano sem exceção marcada',r)
+    if re.search(r'(clone|bunshin)',r['nome'].lower()) and 'tinta' not in r['nome'].lower() and 'clone das sombras' not in txt and 'só o usuário sobe chakra' in txt and r['rank']=='E':A('clone E com regra de chakra inútil',r)
     if '**' in json.dumps(r,ensure_ascii=False):E('markdown literal (**)',r)
 for k,v in sorted(erro.items()):print('ERRO ',k,len(v),v[:6])
 for k,v in sorted(aviso.items()):print('aviso',k,len(v),v[:4])
