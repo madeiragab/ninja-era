@@ -227,3 +227,4 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 
 ## Clãs e kekkei genkai no Livro II (decidido)
 - Em vez de listar as ~1.340 técnicas excluídas, o Livro II ganha o capítulo Clãs e Kekkei Genkai (regras/cla-e-kekkei-genkai.md), tudo em tabelas, sem texto livre: clã custa 1 passo (Especialidade, Tradição, Técnica de clã, Dever em d6); KKG Menor +1 passo (3 PL), Maior +2 (5 PL), KKT +3 (6 PL); no máximo 4 passos. Poder = Efeito (tabelas A a F) + Ativação + Alcance, preço fixo em PL; Limitações devolvem até 2 PL; +1 PL por Grau; Forma superior por evento. Exemplos: Sharingan, Byakugan, Gelo. Oito Portões, Yin/Yang avançado, Modo Sábio e bijū continuam fora por enquanto.
+- Clã não custa nada. Só a linhagem custa: KKG Menor 1 passo, Maior 2, KKT 3 (máximo 3). Independente (sem clã) recebe +1 passo de atributo e +2 de disciplina ou perícia e nenhum Dever, equivalente ao pacote do clã.

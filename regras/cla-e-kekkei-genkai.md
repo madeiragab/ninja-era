@@ -2,21 +2,24 @@
 
 O jogador monta o clã, o kekkei genkai (KKG) e o kekkei tōta (KKT) combinando peças das tabelas deste capítulo. Cada peça tem um preço fixo em Pontos de Linhagem (PL). Qualquer combinação é permitida e nenhuma depende de o Mestre decidir o tamanho. Sharingan, Byakugan e Gelo aparecem só como exemplos de soma.
 
-## 1. A ordem e o custo
+## 1. Ter um clã, ter uma linhagem ou ser independente
 
-Monta-se em três passos, nesta ordem: o clã com a especialidade, depois o KKG, depois o KKT. O KKG e o KKT são alternativos: um clã tem no máximo uma linhagem.
+Ter um clã não custa nada. Só a linhagem (KKG ou KKT) tem preço, pago com os passos de atributo da criação (1 passo de atributo vale 2 de disciplina ou perícia). Nenhum atributo passa de d8.
 
-O clã se paga com os 5 passos de atributo da criação (1 passo de atributo vale 2 de disciplina ou perícia). Nenhum atributo passa de d8. O clã, com tudo, custa no máximo 4 passos.
-
-| Compra | Passos | Dá |
+| Escolha | Custo | O que o personagem recebe |
 |---|---|---|
-| Clã (base) | 1 | Especialidade, Tradição, Técnica de clã e Dever |
-| KKG Menor | +1 | 3 PL |
-| KKG Maior | +2 | 5 PL |
-| KKT | +3 | 6 PL e a natureza dos três elementos |
-| Dever pesado | −1 (uma vez) | Devolve 1 passo; escolha um Dever da coluna "pesado" |
+| Independente (sem clã) | 0 | +1 passo de atributo e +2 de disciplina ou perícia, além dos passos normais da criação, e nenhum Dever. Começa mais forte, sem nome de família |
+| Clã sem linhagem | 0 | Especialidade, Tradição, Técnica de clã e Dever |
+| Clã com KKG Menor | 1 passo | O pacote do clã e 3 Pontos de Linhagem (PL) |
+| Clã com KKG Maior | 2 passos | O pacote do clã e 5 PL |
+| Clã com KKT | 3 passos | O pacote do clã, 6 PL e a natureza dos três elementos |
+| Dever pesado | −1 passo (uma vez, só para quem paga linhagem) | Devolve 1 passo; escolha um Dever da coluna "pesado" |
 
-## 2. Primeiro: o clã e a especialidade (custo: 1 passo)
+O pacote do clã vale uns 2 passos de atributo (o elemento dominado, uma perícia a mais e uma técnica). Por isso o independente recebe o mesmo valor em passos soltos. O custo do clã com linhagem é só o da linhagem: nenhuma escolha custa mais de 3 passos.
+
+Monta-se nesta ordem: o clã e a especialidade, depois o KKG, depois o KKT. O KKG e o KKT são alternativos: um clã tem no máximo uma linhagem.
+
+## 2. Primeiro: o clã e a especialidade (custo: 0)
 
 Escolha uma linha de cada tabela.
 
@@ -159,7 +162,7 @@ O KKG evolui uma vez, só por um evento da campanha (perda, trauma, treino extre
 
 ## 4. Por último: o kekkei tōta (custo: +3 passos)
 
-O KKT é a fusão de três elementos numa natureza só (como Poeira: Fogo, Vento e Terra). Custa 3 passos e dá 6 PL e a natureza dos três elementos, que já conta como o Poder "Natureza combinada" (3 PL).
+O KKT é a fusão de três elementos numa natureza só (como Poeira: Fogo, Vento e Terra). Custa 3 passos (além do clã, que é gratuito) e dá 6 PL e a natureza dos três elementos, que já conta como o Poder "Natureza combinada" (3 PL).
 
 - Os 6 PL e as Limitações funcionam como no KKG, com as mesmas tabelas A a H.
 - O elemento da especialidade do clã é um dos três.
@@ -181,8 +184,8 @@ Qualquer jutsu criado que exija um Poder do usuário tem a Complexidade reduzida
 
 ## 7. Montar o seu próprio
 
-1. Escolha uma linha de Especialidade, Tradição e Dever (1 passo). A Técnica de clã segue a regra do capítulo.
-2. Escolha a linhagem: nenhuma, KKG Menor, KKG Maior ou KKT.
+1. Decida: independente (sem clã) ou clã. Se for clã, escolha uma linha de Especialidade, Tradição e Dever (custo 0). A Técnica de clã segue a regra do capítulo.
+2. Se for clã, escolha a linhagem: nenhuma (0), KKG Menor (1 passo), KKG Maior (2) ou KKT (3).
 3. Para cada Poder, escolha um Efeito (A a F), uma Ativação (G) e o Alcance (H), e some o preço.
 4. Escolha as Limitações (até 2 PL devolvidos). A soma dos Poderes não passa de PL + o que as Limitações devolveram.
-5. Some os passos do clã. Se passar de 4, tire Poderes ou aceite um Dever pesado.
+5. Some o que pagou: só a linhagem tem custo. Se faltar passo, tire Poderes ou aceite um Dever pesado.
