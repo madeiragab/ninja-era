@@ -125,7 +125,7 @@ CSS=CSS.replace('</style>','''.jt b{font-size:9.8pt}
 </style>''')
 import re as _re
 def cartao2(r,e):
-    usos={'Ação':('uso','acao','ação'),'Ação bônus':('bonus','bonus','bônus'),'Reação':('reacao','reacao','reação')}[r['uso']]
+    usos={'Ação':('uso','acao','ação'),'Ação bônus':('bonus','bonus','bônus'),'Reação':('reacao','reacao','reação'),'Passivo (treino)':('bonus','bonus','passivo')}[r['uso']]
     c=[chip(usos[0],usos[1],usos[2],r['uso'])]
     ce=(r.get('custo_extra') or '').strip()
     c.append(chip('chakra','chakra',str(r['custo'])+(' '+e(ce) if ce else ''),'chakra'))

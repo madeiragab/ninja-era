@@ -138,6 +138,7 @@ Escolha uma forma de ativação e, à parte, pode somar uma frequência. Duraç�
 | Ativação | PL |
 |---|---|
 | Mantido: custa 1 de chakra por rodada (o ninja não recupera chakra enquanto mantém); só dois Poderes mantidos ao mesmo tempo | 0 |
+| Permanente (conhecimento): vale só para Natureza combinada, que nunca se esquece e não custa ativação. | 0 |
 | Sempre ativo, sem custo (não conta no limite de dois). Só vale para Sentidos e bônus de números (A e B); nunca para cura, movimento, Reação extra, técnica embutida ou Poderes especiais | +1 |
 | Ação: o Poder só age no instante em que se gasta a Ação, e custa chakra (valor da tabela E); não dura | −1 |
 | Frequência: uma vez por cena (soma com Ação ou com Mantido de duração limitada; nunca com Sempre ativo, nem com Mantido sem limite, porque aí não reduz o uso) | −1 |

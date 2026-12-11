@@ -1,6 +1,6 @@
 # Criação de jutsus elementais (aprovado)
 
-Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei), kekkei genkai, dōjutsu e Modo Sábio ficam de fora. A criação comum não permite adquirir ou inventar uma Kekkei Genkai, um Dōjutsu, um contrato de invocação ou o Modo Sábio. Personagens que já possuem essas capacidades podem desenvolver técnicas dependentes delas, respeitando seus requisitos (capítulo de Clãs). O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
+Escopo: habilidades dos 5 elementos (Fogo, Água, Vento, Raio, Terra) e de Yin/Yang. Invocação (inclusive Edo Tensei) e a compra de kekkei genkai, dōjutsu e Modo Sábio ficam de fora: a criação não concede uma linhagem, mas permite desenvolver técnicas de uma linhagem que o personagem já possui. A criação comum não permite adquirir ou inventar uma Kekkei Genkai, um Dōjutsu, um contrato de invocação ou o Modo Sábio. Personagens que já possuem essas capacidades podem desenvolver técnicas dependentes delas, respeitando seus requisitos (capítulo de Clãs). O desenho de "Varinhas e Segredos" não foi encontrado em fonte pública: a regra de usos incomuns (seção 8) é adaptação própria.
 
 Princípio: um jutsu criado vira uma ficha igual à do Livro II e obedece à mesma economia (custo, dano, Resistência por rank). Não dá para criar algo melhor do que um jutsu do livro do mesmo rank.
 

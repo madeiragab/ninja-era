@@ -6389,7 +6389,7 @@
   "regras": [
    "Exige uma flauta: o usuário toca enquanto mantém, e só pode falar ou fazer selos se parar.",
    "A ilusão vai pelo som: atinge quem o usuário não vê e quem está escondido, desde que ouça.",
-   "Tampar os ouvidos antes (ação) dá vantagem na Vontade.",
+   "Tampar os ouvidos antes (ação) dá desvantagem ao ataque do usuário contra quem tampou.",
    "Se o usuário parar de tocar, todos se soltam."
   ],
   "controle": "Água",
@@ -6651,7 +6651,7 @@
   "duracao": "1 rodada",
   "regras": [
    "O alvo vê o seu maior medo, mesmo um que não saiba ter.",
-   "Quem tem um medo conhecido pelo usuário tem desvantagem na Vontade.",
+   "Quem tem um medo conhecido pelo usuário sofre o ataque com vantagem.",
    "Às vezes revela ao usuário qual é o medo do alvo (o mestre decide)."
   ],
   "controle": "—",
@@ -7737,13 +7737,14 @@
   "acerto": "o alvo fica preso na cúpula e perde 1d6 de chakra por rodada, que vai para o usuário",
   "esquivou": "não sofre nada",
   "sair": "quebrar a cúpula: um golpe de dano 16 ou mais; ela se refaz sozinha enquanto o usuário tiver as mãos nela",
-  "duracao": "enquanto o usuário mantiver as mãos na cúpula",
+  "duracao": "enquanto o usuário mantiver as mãos na cúpula (3 de chakra por rodada)",
   "regras": [
    "Uma cúpula de terra se fecha sobre o alvo; o usuário precisa ficar com as mãos nela.",
    "Absorve chakra: o preso perde 1d6 por rodada e o usuário recebe o mesmo.",
    "Rachaduras se fecham: dano menor que 16 é reparado no turno seguinte.",
    "Golpes em um único ponto somam: dois acertos seguidos no mesmo lugar contam juntos para os 16.",
-   "Precisa de chão de terra ou pedra; sobre água ou madeira, não funciona."
+   "Precisa de chão de terra ou pedra; sobre água ou madeira, não funciona.",
+   "Manutenção: 3 de chakra por rodada (manutenção do rank B), paga com o chakra absorvido: o usuário nunca recebe mais do que o preso perdeu e só ganha o que sobrar depois de pagar a manutenção."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -26245,7 +26246,7 @@
   "duracao": "3 rodadas",
   "regras": [
    "Só pode ser ativado no turno seguinte a ter usado um jutsu de rank S.",
-   "O usuário entra num estado de fúria concentrada: soma +1d6 ao dano dos ataques e tem vantagem em Vontade.",
+   "O usuário entra num estado de fúria concentrada: soma +1d6 ao dano dos ataques e ataques de Genjutsu contra o usuário têm desvantagem.",
    "Ao terminar, fica lento por 1 rodada."
   ],
   "controle": "Água",
@@ -27244,10 +27245,8 @@
   "regras": [
    "Exige conhecer o Clone das Sombras e a Transformação Sexy; o custo já inclui os clones.",
    "Usuário e vários clones viram belas moças ao mesmo tempo. Não é genjutsu: Kai não serve.",
-   "Só funciona em quem pode se distrair com isso; quem já viu o truque na cena tem vantagem na Vontade.",
-   "Os clones somem logo depois e não devolvem chakra, memória nem cansaço.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só funciona em quem pode se distrair com isso; o usuário tem desvantagem no ataque contra quem já viu o truque na cena.",
+   "Os clones seguem as regras globais do Clone das Sombras."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27392,7 +27391,7 @@
   "categoria": "Clone",
   "rank": "A",
   "custo": 10,
-  "custo_extra": "+ o que sobrar é dividido com os clones",
+  "custo_extra": "(só nos clones independentes: o que sobrar é dividido com eles; a formação coletiva não divide chakra)",
   "uso": "Ação",
   "alcance": "pessoal",
   "alvos": "clones independentes (até o bônus de Ninjutsu) ou formação coletiva (até o dobro do bônus, como participantes abstratos)",
@@ -27410,9 +27409,7 @@
    "Ao se desfazer (por acerto ou por chakra a zero): o chakra que sobrou volta ao usuário, junto com tudo o que o clone viu e aprendeu e também o cansaço dele (o Forçar do clone já foi contado e comprometido na hora; só voltam as consequências ainda não aplicadas).",
    "Multidão: em vez de clones que agem sozinhos, o usuário pode criar uma massa de clones que ocupa uma faixa inteira; ela dá cobertura, bloqueia passagem e dá vantagem aos jutsus de clone do usuário, mas não ataca por conta própria. Como formação, age numa resolução só: um ataque conjunto com +1d6 a cada 3 clones (máximo +2d6), sem multiplicar ataques.",
    "Treino: treinar com clones dá 1 tentativa extra por interlúdio no total (regras globais, seção 11); no fim, o usuário perde 1d4 de vida.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
-   "Custa mais que o Kage Bunshin (10 contra 6) porque cria a formação coletiva além dos clones; exige reserva extraordinária: com a reserva comum só sai um clone. os clones que agem sozinhos continuam dentro do limite global de ataques completos."
+   "Custa mais que o Kage Bunshin (10 contra 6) porque cria a formação coletiva além dos clones; exige reserva extraordinária: com a reserva comum só sai um clone.Os clones que agem sozinhos continuam dentro do limite global de ataques completos."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27598,7 +27595,7 @@
   "duracao": "instantâneo",
   "regras": [
    "Usa as regras do Harém; muda: usuário e clones viram rapazes bonitos.",
-   "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
+   "Só funciona em quem se distrairia com isso; o usuário tem desvantagem no ataque contra quem já viu o truque na cena.",
    "Não é genjutsu: Kai não serve.",
    "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
@@ -27628,10 +27625,8 @@
   "duracao": "instantâneo",
   "regras": [
    "Usa as regras do Harém; muda: só um clone, e usuário e clone viram dois rapazes em pose comprometedora. Por isso custa menos.",
-   "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
-   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só funciona em quem se distrairia com isso; o usuário tem desvantagem no ataque contra quem já viu o truque na cena.",
+   "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -27660,7 +27655,7 @@
   "regras": [
    "Usa as regras do Harém; muda: só um clone, e usuário e clone viram duas moças em pose comprometedora. Por isso custa menos.",
    "Clone e Transformação no mesmo instante: cada um vira uma pessoa diferente.",
-   "Só funciona em quem se distrairia com isso; quem já viu o truque na cena tem vantagem na Vontade.",
+   "Só funciona em quem se distrairia com isso; o usuário tem desvantagem no ataque contra quem já viu o truque na cena.",
    "Clones de passagem: somem logo depois do golpe. Como os clones comuns, o chakra que sobrou e o cansaço voltam ao usuário."
   ],
   "controle": "Água",
@@ -28210,8 +28205,7 @@
    "Usa as regras da Shuriken Multiplicada; muda: uma fūma shuriken vira quatro no ar, todas no mesmo alvo.",
    "Exige uma fūma shuriken.",
    "Quatro lâminas vindo de ângulos diferentes: o ataque tem vantagem e quem evita ainda leva uma delas.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Clones de objeto (regra global): sem experiência nem reserva de chakra, e não devolvem nada ao se desfazer."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28242,8 +28236,7 @@
    "As cópias são clones da arma: ferem de verdade e somem depois do golpe.",
    "Pode mirar um só alvo: vira ataque único, 3d6 + bônus de Bukijutsu, com vantagem, que se evita com Esquivar ou Aparar.",
    "Base da Fūma Multiplicada.",
-   "Os clones seguem o Clone das Sombras: dividem o chakra do usuário, e a experiência e o cansaço voltam a ele quando se desfazem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Clones de objeto (regra global): sem experiência nem reserva de chakra, e não devolvem nada ao se desfazer."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -28833,8 +28826,7 @@
    "Exige cobras à mão (invocadas ou não) como base do clone.",
    "Usa as regras do Clone das Sombras, com no máximo 2 clones; também pode copiar um objeto em vez de si.",
    "Ao se desfazer com um golpe corpo a corpo, o clone vira cobras: quem bateu faz Esquivar ou fica preso (no fim de cada turno, Atletismo + Força contra 12).",
-   "Como no Clone das Sombras, o chakra que sobrou, o que o clone viu e o cansaço dele voltam ao usuário.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Como no Clone das Sombras, o chakra que sobrou, o que o clone viu e o cansaço dele voltam ao usuário."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -31968,7 +31960,7 @@
   "duracao": "1d4 rodadas",
   "regras": [
    "Penas brancas caem do céu sobre todos na faixa, aliados também, e embalam ao sono.",
-   "Quem sabe do jutsu e se concentra antes (gastando a Ação bônus da rodada anterior) tem vantagem na Vontade.",
+   "Quem sabe do jutsu e se concentra antes (gastando a Ação bônus da rodada anterior) faz com que ataques de Genjutsu contra ele tenham desvantagem.",
    "Dormindo, o alvo não pode fazer Kai em si mesmo."
   ],
   "controle": "Água",
@@ -32977,7 +32969,7 @@
   "rank": "E",
   "custo": 0,
   "custo_extra": "",
-  "uso": "Ação bônus",
+  "uso": "Passivo (treino)",
   "alcance": "pessoal",
   "alvos": "em si",
   "ataque": "—",
