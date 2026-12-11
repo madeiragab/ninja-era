@@ -191,7 +191,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <li>Dados de 4, 6, 8, 10 e 12 lados (d4, d6, d8, d10, d12). Dois de cada ajudam.</li>
     <li>Uma ficha por jogador, lápis e borracha.</li>
   </ul>
-  <div class="nota"><b>Versão 0.1.</b> As regras estão fechadas, mas vários números (defesas, dificuldades, vida) ainda serão calibrados com simulação e teste de mesa.</div>
+  <div class="nota"><b>Versão 0.1.</b> As regras estão fechadas, mas a vida por nível foi calibrada com simulação de duelos (regras/simulacao.py). As defesas e as dificuldades ainda serão calibradas com teste de mesa.</div>
   <p class="aviso">Projeto de fã, sem fins lucrativos. <i>Naruto</i> e os elementos próprios dessa franquia pertencem a Masashi Kishimoto e aos seus titulares e licenciados, incluindo Shueisha e Studio Pierrot. Este projeto não é afiliado, aprovado ou patrocinado por eles.</p>
 </section>
 
@@ -381,9 +381,9 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <p>A árvore e a água ensinam a segurar o chakra com a vontade. Muitos jutsus pedem isso, e cada um traz uma marca de <b>Controle</b>. Sem o treino da marca, o jutsu não pode ser aprendido.</p>
   <div class="tabela"><table>
     <tr><th>Marca</th><th>Pede</th><th>Que jutsu</th><th>Exemplos</th></tr>
-    <tr><td>—</td><td>nada</td><td>O chakra só passa pelos selos e pela forma</td><td>Jutsus da Academia, Kage Bunshin</td></tr>
+    <tr><td>—</td><td>nada</td><td>O chakra só passa pelos selos e pela forma</td><td>Jutsus da Academia (Clone, Substituição, Transformação)</td></tr>
     <tr><td><b lang="ja">木</b> Árvore</td><td>treino da árvore</td><td>Molda o chakra direto, com a vontade</td><td>Shunshin, chakra na lâmina, bisturi de chakra, cura básica</td></tr>
-    <tr><td><b lang="ja">水</b> Água</td><td>treino da água</td><td>Mantém o chakra fluindo enquanto dura, ou custa 5 ou mais</td><td>Invocação, cura avançada, grandes jutsus de elemento</td></tr>
+    <tr><td><b lang="ja">水</b> Água</td><td>treino da água</td><td>Mantém o chakra fluindo enquanto dura, ou custa 5 ou mais</td><td>Kage Bunshin (Clone das Sombras), Invocação, cura avançada, grandes jutsus de elemento</td></tr>
   </table></div>
 </section>
 
@@ -463,7 +463,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <li>Quem é emboscado não tem reação na primeira rodada.</li>
   </ul>
   <h3>Vida, queda e morte</h3>
-  <p><b>Vida</b> no nível 1: 10 + o máximo do dado de Vigor. A cada nível depois: + bônus de Vigor.</p>
+  <p><b>Vida</b> no nível 1: 10 + o máximo do dado de Vigor. A cada nível depois: + metade do bônus de Vigor, arredondada para cima.</p>
   <ul>
     <li><b>0 de vida:</b> o personagem cai inconsciente.</li>
     <li><b>Sem socorro:</b> no fim de cada rodada, role o dado de Vigor. Tirou 1, marca um <b>Ferimento Grave</b>.</li>
@@ -514,7 +514,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <ul>
     <li><b>+1 passo</b> numa disciplina ou perícia, sempre.</li>
     <li><b>+1 passo de atributo</b> nos níveis 4, 8, 12, 16 e 20.</li>
-    <li><b>Vida</b> recalculada: 10 + máximo do Vigor + (nível − 1) × bônus de Vigor. Se o Vigor subir, a vida dos níveis anteriores sobe junto.</li>
+    <li><b>Vida</b> recalculada: 10 + máximo do Vigor + (nível − 1) × metade do bônus de Vigor, arredondada para cima. Se o Vigor subir, a vida dos níveis anteriores sobe junto, mas a vida máxima maior não recupera a vida já perdida.</li>
     <li>O <b>dado de Chakra</b> se recalcula sozinho quando Vigor ou Espírito mudam.</li>
   </ul>
   <p>Nenhum dado passa do <b>teto do Grau</b>.</p>
@@ -530,8 +530,8 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   <h3>Jutsus acima do seu rank</h3>
   <p>O <b>rank de jutsu</b> da tabela é o natural do Grau. Dá para aprender acima dele: qualquer um tenta até o <b>rank A</b>; o <b>rank S</b>, só a partir do Grau 4. Cada rank acima do natural é <b>1 de distância</b>, e tudo pesa por distância.</p>
   <ul>
-    <li><b>Aprender:</b> o treino normal pede 3 sucessos com dificuldade 8. Acima do rank, <b>+3 sucessos e +2 de dificuldade</b> por distância, uma tentativa por interlúdio. Cada falha custa <b>1d4 de vida por distância</b>: o chakra escapa do controle.</li>
-    <li><b>Usar:</b> custa <b>+2 de chakra</b> por distância e pede um teste de Controle de Chakra, dificuldade 8 + 2 por distância. Falhou, o chakra é gasto e o jutsu não sai. Tirou 1, sai pela culatra: o próprio ninja sofre o efeito ou o dano.</li>
+    <li><b>Aprender:</b> o treino normal pede 3 sucessos com dificuldade 8. Acima do rank, <b>+3 sucessos e +2 de dificuldade</b> por distância, uma tentativa por interlúdio. A dificuldade nunca passa do que o Grau alcança: <b>12 no Grau 1, 15 no Grau 2, 18 do Grau 3 em diante</b>. Aprender com um mestre ou por pergaminho reduz a dificuldade em 2. Cada falha custa <b>1d4 de vida por distância</b>: o chakra escapa do controle.</li>
+    <li><b>Usar:</b> custa <b>+2 de chakra</b> por distância e pede um teste de Controle de Chakra, dificuldade 8 + 2 por distância (no máximo 12, 15 ou 18, como no aprendizado). Falhou, o chakra é gasto e o jutsu não sai. Tirou 1, sai pela culatra: o próprio ninja sofre o efeito ou o dano.</li>
     <li><b>Quando passa:</b> ao chegar no Grau do rank, o jutsu vira normal, sem treinar de novo.</li>
   </ul>
   <div class="nota"><b>Exemplo:</b> um Genin de nível 2 aprendendo um jutsu rank C está a 1 de distância. Precisa de 6 sucessos com dificuldade 10, e cada uso custa +2 de chakra e um teste de dificuldade 10. As marcas de Controle valem mesmo assim: Invocação pede o treino da água, além da distância.</div>

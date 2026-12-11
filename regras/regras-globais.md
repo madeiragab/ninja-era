@@ -54,3 +54,51 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 
 - Técnicas de Taijutsu, Kenjutsu e Bukijutsu de rank C ou mais, sem custo de chakra, pedem esforço: o primeiro uso de qualquer uma delas na luta é de graça (uma gratuidade por luta, não por técnica), e cada uso seguinte custa vida (C 2, B 3, A 4, S 5).
 - O ataque básico continua sem custo e sem limite.
+
+## 7. Clones, invocações e marionetes: ações
+
+- O limite de entidades independentes vale também para marionetes autônomas, construtos e cópias materiais com ação própria.
+- Só quantos clones o Grau do usuário atacam por completo por rodada (Grau 1: 1, Grau 3: 3, Grau 5: 5). Os outros se movem, ajudam, seguram, distraem ou entram na manobra. Todos mantêm a reação.
+- O chakra individual é (chakra atual − custo) ÷ (clones + 1), arredondado para baixo. O original fica com o resto. Quem ficaria com menos de 1 não é criado.
+- Os clones dividem o contador de Forçar do original: o custo crescente conta pelo total de usos de todos eles.
+- Equipamento copiado desaparece com o clone. Pílula, pergaminho ou item consumível de um clone sai do estoque real do original.
+- O original dissipa um clone como Ação livre, mesmo preso ou sob genjutsu, se o enxergar ou sentir. Ao se dissipar, o chakra volta ao original sem passar do teto de chakra dele (o que passa se perde).
+- Invocações não criam outras invocações. Cada marionete além da primeira gasta 1 ação do controlador por rodada para agir.
+
+## 8. Chakra
+
+- Recuperação fora de luta: um descanso de pelo menos uma hora devolve o chakra todo. Uma luta começa no primeiro ataque ou teste de combate e acaba quando ninguém age contra ninguém por uma rodada inteira. Entrar e sair da luta não gera recuperação.
+- Ordem do início do turno: efeitos de início, manutenção dos sustentados, recuperação natural (só se não mantém nada), ações.
+- Chakra acima do teto (itens e pílulas) vale só até o fim da cena, não se guarda, não se transfere e não se divide com clones.
+- Transferir chakra: quem recebe nunca ganha mais do que quem deu perdeu.
+- Forçar: a vida paga é custo direto, não dano, e nenhuma resistência ou barreira a reduz. Só se força até o que a vida aguenta. O jutsu acontece antes de cair inconsciente.
+- Lesões no sistema de chakra: vale a de maior gravidade. Uma nova lesão só agrava a anterior em 1 nível.
+- Descansos longos só funcionam um por dia.
+
+## 9. Dados, testes e ações
+
+- Vantagem e desvantagem não se acumulam. Uma anula a outra.
+- Bônus temporários de passo de dado não passam do teto do Grau. Bônus permanentes também não.
+- Abaixo de d4, o personagem não pode usar aquele dado: a perícia ou disciplina fica sem treino. Acima de d12, o passo é perdido.
+- Acerto em cheio (superar a defesa por 5 ou mais) vale só em ataques e rola 1 dado do tipo de dano do ataque a mais, uma vez por ataque, sem amplificar.
+- Cálculo do dano: dados base, dados extras, passos de dado, bônus fixos, reduções e resistências, mínimo 1.
+- A reação volta no começo do turno de quem a tem.
+- Ações extras: no máximo 1 ação principal extra, 1 ação bônus extra e 1 reação extra, somando todas as fontes. Uma ação extra não dá outra ação extra.
+- Aparar só aparece em ficha que dê algum benefício ao aparar.
+
+## 10. Condições
+
+| Condição | Efeito | Acaba |
+|---|---|---|
+| Caído | Desvantagem em ataques; levantar custa o Movimento | Ao levantar |
+| Lento | Movimento pela metade | Fim do próximo turno |
+| Preso | Não se move; escapa com Atletismo + Força contra a Resistência | Ao escapar ou ao fim da técnica |
+| Cego | Desvantagem em ataque e Percepção | Fim do próximo turno |
+| Atordoado | Perde a Ação no turno | Fim do próximo turno do alvo |
+| Paralisado | Perde Ação, Movimento e Reação | 1 rodada |
+| Em chamas | 1d4 no começo do turno; acaba sozinho em 3 rodadas, ou com uma Ação | 3 rodadas |
+| Molhado | Ataques de Raio contra ele têm vantagem | Fim da cena ou secar |
+
+- Condições iguais não se somam; "derrubado" e "caído" são a mesma.
+- Depois que uma condição forte (atordoado, paralisado, preso) acaba, o alvo tem vantagem contra a mesma condição até o fim do turno seguinte.
+- Dano contínuo da mesma fonte não se acumula.

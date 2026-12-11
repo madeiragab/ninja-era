@@ -228,3 +228,7 @@ Sistema próprio, inspirado (não copiado) em Varinhas e Segredos, Ascensão dos
 ## Clãs e kekkei genkai no Livro II (decidido)
 - Em vez de listar as ~1.340 técnicas excluídas, o Livro II ganha o capítulo Clãs e Kekkei Genkai (regras/cla-e-kekkei-genkai.md), tudo em tabelas, sem texto livre: clã custa 1 passo (Especialidade, Tradição, Técnica de clã, Dever em d6); KKG Menor +1 passo (3 PL), Maior +2 (5 PL), KKT +3 (6 PL); no máximo 4 passos. Poder = Efeito (tabelas A a F) + Ativação + Alcance, preço fixo em PL; Limitações devolvem até 2 PL; +1 PL por Grau; Forma superior por evento. Exemplos: Sharingan, Byakugan, Gelo. Oito Portões, Yin/Yang avançado, Modo Sábio e bijū continuam fora por enquanto.
 - Clã não custa nada. Só a linhagem custa: KKG Menor 1 passo, Maior 2, KKT 3 (máximo 3). Independente (sem clã) recebe +1 passo de atributo e +2 de disciplina ou perícia e nenhum Dever, equivalente ao pacote do clã.
+
+## Simulação de vida por nível (regras/simulacao.py)
+- Duelos espelhados de ninja, bruto e veloz por Grau. Duração média em rodadas nos níveis 1, 5, 9, 13, 17 e 20: fórmula antiga 5,0 / 5,7 / 5,7 / 8,5 / 10,7 / 12,0; metade do bônus de Vigor 5,0 / 4,2 / 4,3 / 5,2 / 6,0 / 7,0. Adotada: vida = 10 + máximo do Vigor + (nível − 1) × metade do bônus de Vigor, arredondada para cima. Modelo simples, sem Forçar, condições nem clones.
+- Jutsu acima do rank: dificuldade máxima 12 no Grau 1, 15 no Grau 2, 18 do Grau 3 em diante; mestre ou pergaminho reduz 2. Kage Bunshin pede treino da água.
