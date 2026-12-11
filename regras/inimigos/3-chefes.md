@@ -69,7 +69,7 @@ Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador,
 
 **Técnicas e requisitos.** Forma normal: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore) como característica, Zōwan no Jutsu (C, custo 4, marca Água) e Yoroigui (B, custo 6, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água, Controle de Chakra d8; nenhum pede elemento dominado. Reserva máxima 8, então Yoroigui cabe com folga. Estágio 1: ataque natural de garras de Taijutsu e a Marca vira Controle grave (Paralisado, resistência de Vontade). Estágio 2: o corpo todo é arma (mesmo ataque natural) e uma aura impõe Vontade 8 contra medo a quem começa o turno ao alcance.
 
-**Traços (6 PT, o mínimo de Chefe de arco).** Transformação corporal (3), Proteção corporal natural 1 (2, só no Estágio 2) e Sentido natural especializado (1). **PA final: 7** (Chefe de arco 6 + 2 formas extras × 0,5; os PT e os Pontos de Chefe da categoria já estão no 6).
+**Traços (6 PT, o mínimo de Chefe de arco).** Transformação corporal (3), Proteção corporal natural 1 (2, só no Estágio 2) e Sentido natural especializado: **percepção da maldição**, isto é, vantagem em Percepção para notar quem está marcado por jutsu ou selo de maldição (1). **PA final: 7** (Chefe de arco 6 + 2 formas extras × 0,5; os PT e os Pontos de Chefe da categoria já estão no 6).
 
 **Habilidades da Marca (estrutura de técnica do Livro II).**
 
