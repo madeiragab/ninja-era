@@ -61,7 +61,7 @@ A raridade **não** altera o preço: ele sai das fórmulas do capítulo 4.
 **Equipamento inicial do Genin:** 5 kunai, 10 shuriken e **uma arma à escolha entre as básicas do Manual** (punhos, kunai, shuriken, Fūma shuriken, tantō ou katana), os suportes básicos de graça (capítulo 1) e **150 ryō** para gastar. Nada mais do catálogo vem de graça.
 Peça que exige requisito que o personagem não cumpre pode ser **possuída**, mas só se usa quando ele cumpre (Grau é obrigatório).
 
-**Revenda:** uma peça em bom estado se vende por 50% do preço; Danificada, 25%; Quebrada, 10%. Melhorias instaladas e materiais não aumentam o valor de revenda. Comprar, modificar e revender nunca dá lucro.
+**Revenda:** o valor-base é o preço do catálogo × o multiplicador da qualidade, sem melhorias nem materiais. Intacta ou Desgastada vende por 50%; Danificada, 25%; Comprometida, 15%; Quebrada, 10%. Melhorias e materiais pagos a mais nunca entram. Equipamento requisitado ou emprestado pela vila não se vende. Comprar, modificar e revender nunca dá lucro.
 
 ## 3. De onde vem o equipamento
 

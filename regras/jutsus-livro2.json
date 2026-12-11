@@ -10753,7 +10753,7 @@
   "custo_extra": "",
   "uso": "Ação",
   "alcance": "toque",
-  "alvos": "1 objeto, arma ou ser vivo que aceite",
+  "alvos": "1 objeto, arma, ser vivo que aceite, ou um conjunto de até 1 espaço",
   "ataque": "—",
   "evita": "—",
   "acerto": "—",
@@ -10764,7 +10764,8 @@
    "Exige um pergaminho preparado.",
    "Guarda dentro dele objetos, armas, comida ou até um ser vivo que aceite entrar.",
    "Tirar: uma Ação bônus para abrir o pergaminho e o item sai pronto para uso.",
-   "Pode deixar uma condição para abrir sozinho (ser aberto por outra pessoa, ser tocado com sangue etc.)."
+   "Pode deixar uma condição para abrir sozinho (ser aberto por outra pessoa, ser tocado com sangue etc.).",
+   "Um conjunto de objetos pequenos que ocupe até 1 espaço conta como um objeto (Livro III)."
   ],
   "controle": "—",
   "cooperacao": 1,

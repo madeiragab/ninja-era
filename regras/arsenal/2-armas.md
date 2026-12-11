@@ -29,7 +29,7 @@ Toda arma, do catálogo ou inventada, se monta com as tabelas abaixo. Escolha o 
 | Pesada (Pes) | 3 | d10 | d10 | 2 | 7 | Força d8 (penalidade) e Grau 2 (obrigatório) | 150 |
 | Colossal (Col) | 5 | d12 | d12 | 2 | 8 | Força d10 (penalidade) e Grau 3 (obrigatório) | 400 |
 
-Pequena e Média cabem no suporte individual; as outras exigem bainha ou suporte nas costas. O **dado máximo** do tamanho vale também para melhorias e materiais: nada passa dele (só as lendárias, que têm ficha). A categoria **Pesada** é a única que chega a d10 sem ser Colossal: Grande para em d8.
+Cada arma pede um suporte **compatível com o seu modelo**: kunai no porta-kunai, shuriken no porta-shuriken, qualquer arma Pequena na bainha pequena, Média, Grande e Pesada na bainha de espada, Grande, Pesada e Colossal no suporte nas costas. O tamanho sozinho não decide. O **dado máximo** do tamanho vale também para melhorias e materiais: nada passa dele (só as lendárias, que têm ficha). A categoria **Pesada** é a única que chega a d10 sem ser Colossal: Grande para em d8.
 
 **Requisitos:** o de **Força** é uma penalidade (sem o dado de Força pedido, ataca com desvantagem). O de **Grau** é um impedimento: sem o Grau, o ninja pode carregar a arma, mas **não a usa** para atacar nem para Aparar. Armas encontradas ou herdadas esperam o Grau. Munição pequena (kunai, shuriken, senbon) conta 1 espaço por 5 ou por 10 unidades.
 
@@ -54,17 +54,17 @@ A disciplina define o bônus de **dano**. **Aparar** com qualquer arma usa o mai
 | Alcance: corpo a corpo ou perto | 1 |
 | Alcance: perto ou longe | 2 |
 | Alcance: longe (arco, besta e semelhantes) | 2 |
-| Mãos: uma mão a menos que o normal do tamanho (só Pequena, Média e Grande; Pesada e Colossal são sempre de duas mãos) | 1 |
-| Mãos: uma mão a mais que o normal do tamanho | devolve 1 |
+| Mãos: uma mão a menos que o normal do tamanho (só a Grande, de 2 para 1; **nunca menos de 1 mão**) | 1 |
+| Mãos: uma mão a mais que o normal do tamanho (**no máximo 2 mãos**) | devolve 1 |
 
 ### Passo 4: propriedades
 
 | Propriedade | PF | O que faz |
 |---|---|---|
 | Leve | 1 | pode entrar no combate duplo (seção 5); as duas armas precisam ser Leves |
-| Pesada / Colossal | 0 | vêm do tamanho: exigem os requisitos da tabela; sem eles, ataca com desvantagem |
+| Pesada / Colossal | 0 | vêm do tamanho: Força abaixo do pedido dá desvantagem; Grau abaixo do pedido impede o uso (ver Requisitos) |
 | Duas mãos | 0 | a mão a mais já está na linha de mãos |
-| Arremessável | 1 | pode ser arremessada com Bukijutsu até o alcance da linha "Alcance" da arma (perto, se a arma só alcança o corpo a corpo) e cai ao lado do alvo |
+| Arremessável | 1 | exige que a arma tenha o alcance de arremesso (perto ou mais) já comprado na linha de alcance; a propriedade só libera o arremesso com Bukijutsu e a queda ao lado do alvo |
 | Defensiva | 1 | ao Aparar com a arma, o dano reduzido sobe em 1 |
 | Flexível | 1 | permite as manobras Prender e Derrubar até perto, sem mudar teste ou custo |
 | Discreta | 1 | vantagem em Furtividade para escondê-la; fora isso, nada |
@@ -131,13 +131,13 @@ Gerado pelas tabelas acima. As cinco armas do Manual (**M**) mantêm os valores 
 |---|---|---|---|
 | Kunai | 5 | 1 | 35 |
 | Shuriken | 10 | 1 | 25 |
-| Senbon | 5 | 1 | 20 |
+| Senbon | 5 | 1 | 35 |
 | Flechas (aljava) | 20 | 1 | 10 |
 | Virotes de besta | 10 | 1 | 12 |
 | Dardos de zarabatana | 10 | 1 | 5 |
 | Dardos de lançador de pulso | 3 | 1 | 9 |
 
-Cada ataque gasta uma unidade; munição boa que acerta pode ser recolhida no fim da cena (metade, arredondada para baixo).
+Cada ataque gasta uma unidade; munição de conjunto que acerta pode ser recolhida no fim da cena (metade, arredondada para baixo). Armas individuais reutilizáveis (Fūma shuriken, lança, kunai de argola, tantō arremessado) são recolhidas inteiras, a menos que o alvo as leve ou quebre.
 
 ## 4. Exemplos de arma inventada
 
@@ -159,7 +159,7 @@ Outras combinações:
 
 - **Atributo do ataque:** o que o Manual diz para a disciplina (Agilidade ou Força, no Kenjutsu).
 - **Aparar** com arma usa o bônus de Kenjutsu ou Taijutsu como no Manual.
-- **Arma em mão errada ou sem requisito:** desvantagem no ataque.
+- **Requisito não cumprido:** Força abaixo do pedido dá desvantagem no ataque; Grau abaixo do pedido impede usar a arma. Não existe mão dominante: a penalidade por mão errada foi removida.
 - **Sacar:** o saque do suporte individual faz parte da ação do ataque, uma vez por turno (capítulo 1).
 - **Selos de mão:** um jutsu cuja ficha exige selos pede **as duas mãos livres**. Largar a arma é livre; guardá-la custa uma Ação bônus. Jutsus "sem selos" e as capacidades que dispensam selos deixam as mãos ocupadas.
 - **Dano da arma e dano do jutsu:** em um jutsu, vale o dano da ficha do jutsu; o dado da arma só entra se a ficha disser "mais o dado da arma". A arma pode ser só requisito (Condutora, "exige uma espada").

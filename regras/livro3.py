@@ -101,7 +101,7 @@ CSSL='''<style>
 .capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro III v0.2, compatível com os Livros I e II da base '+_sha+'">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro III v0.3, publicado junto com os Livros I e II do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro III: Arsenal e Equipamento. Inventário, armas, armaduras, melhorias, criação de equipamento, selos, marionetes, ryō e relíquias lendárias.">',head)
 head=head.replace('</head>',CSSL+'\n</head>').replace('<div class="livro">',SPRITE+'\n<div class="livro">').replace('<title>Manual do Ninja · Ninja Era</title>','<title>Arsenal e Equipamento · Ninja Era</title>')
 assert 'Livro I:' not in head.split('<body')[0] or True

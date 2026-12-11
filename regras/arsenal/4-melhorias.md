@@ -59,12 +59,13 @@ Se uma melhoria elimina uma limitação que devolveu PF (por exemplo, "silencios
 
 ## 4. Melhorias de compartimento
 
-Cada bolsa ou mochila tem 1 PM de qualidade Comum. Exemplos, cada um de 1 PM: bolsa expandida (+1 espaço), compartimento oculto, fechamento silencioso, proteção contra água, compartimento protegido por selo (abre só com o chakra do dono), suporte de acesso rápido (um item pronto como em suporte individual), identificação por assinatura de chakra.
+Cada bolsa ou mochila Comum tem 1 PM e pode subir de qualidade pela tabela geral (Superior 2 PM, Especializada 3, Obra-prima 4). Exemplos, cada um de 1 PM: bolsa expandida (+1 espaço), compartimento oculto, fechamento silencioso, proteção contra água, compartimento protegido por selo (abre só com o chakra do dono), suporte de acesso rápido (um item pronto como em suporte individual; o compartimento precisa ser acessível por fora, nunca dentro de uma mochila fechada, e usa o mesmo saque gratuito de uma vez por turno), identificação por assinatura de chakra.
 
 ## 5. Regras comuns das melhorias
 
 - A mesma melhoria não se compra duas vezes; a soma de PM não passa da capacidade da qualidade.
 - **Instalar depois:** 20 ryō por PM e um dia de trabalho. **Remover ou trocar:** 10 ryō por PM, no interlúdio (uma troca por interlúdio por peça). A peça não perde estado por isso.
+- **Origem na ficha:** a propriedade comprada com PF é parte da arma; a que vem de melhoria ou material fica marcada como "de melhoria" e **some** ao remover a melhoria.
 - **Propriedade vinda de material ou melhoria** não soma com a mesma propriedade já comprada: a segunda fonte não dá nada e **não devolve PF**.
 - **Limite combinado de redução de requisito e de volume:** somando material e melhorias, no máximo **um passo** de dado de Força e **um espaço**.
 - Mudar a aparência não gasta PM (capítulo 6).
@@ -76,7 +77,7 @@ Um material dá **uma ou duas aplicações próprias**, nunca um bônus geral.
 | Material | Raridade | O que muda | Custo do material |
 |---|---|---|---|
 | Ferro comum | Comum | base | + 0 |
-| Aço ninja | Comum | +1 no teste de resistência | + 0 |
+| Aço ninja | Incomum | +1 no teste de resistência | + 25% |
 | Metal condutor de chakra | Incomum | conta como Condutora sem gastar PM | + 50% |
 | Madeira especial | Incomum | peça compatível com selos: ganha Selável | + 50% |
 | Metal leve | Incomum | −1 espaço (mínimo 1) ou o requisito de Força um passo menor (entra no limite combinado) | + 50% |
@@ -120,10 +121,10 @@ Não se rola durabilidade a cada golpe. Cada peça tem um **estado**:
 |---|---|
 | Intacto | normal |
 | Desgastado | sem penalidade |
-| Danificado | perde a propriedade que mais custou em PF (empate: o mestre escolhe); se não tem propriedade, desvantagem em um uso |
-| Comprometido | dano um passo menor, redução de armadura −1 |
+| Danificado | perde a propriedade que mais custou em PF (empate: o mestre escolhe); se não tem propriedade, desvantagem em **cada** uso enquanto estiver Danificada |
+| Comprometido | arma: dano um passo menor; armadura: redução −1 (mínimo 0); bolsa ou mochila: −1 espaço de capacidade; ferramenta: perde o bônus de passo e mantém só a vantagem |
 | Quebrado | não pode ser usado normalmente |
 
 **Quando se rola:** o equipamento faz o teste de resistência quando (a) Apara um ataque de rank B ou maior, (b) a armadura leva um acerto em cheio, (c) sofre fogo, ácido ou raio de forma sustentada, (d) é usado em fluxo de chakra sem Condutora. Falhou, desce um estado. Consumíveis (pílulas, etiquetas, munição) **não** fazem teste de conservação.
 
-**Reparo:** um artesão sobe um estado por interlúdio, por 10% do preço por estado. Quem repara a própria peça só paga os materiais (5% por estado), com Conhecimento Ninja + Intelecto contra a DT do projeto. Quebrado só volta com oficina. Peça lendária se restaura pela ficha. Marionete: o estado e a vida estrutural são separados (capítulo 5).
+**Reparo:** um artesão sobe um estado por interlúdio, por 10% do preço por estado. Quem repara a própria peça só paga os materiais (5% por estado), com Conhecimento Ninja + Intelecto contra a DT do projeto. Quebrado só volta com oficina. Peça lendária se restaura pela ficha. **Resistência padrão de relíquia:** passa com 4 ou mais no d10, salvo se a ficha disser outra. Marionete: o estado e a vida estrutural são separados (capítulo 5).

@@ -51,6 +51,7 @@ a{color:var(--selo)}
 .cab .hanko{flex:none;width:58px;height:58px;font-size:20px;writing-mode:vertical-rl;letter-spacing:-.05em}
 h2{margin:0;font:700 34px/1.15 var(--serif)}
 .corpo{flex:1;min-height:0;overflow:hidden}
+.pagina.estoura{height:auto;min-height:297mm;overflow:visible}.pagina.estoura .corpo{overflow:visible}
 .corpo>:first-child{margin-top:0}
 .folio{flex:none;padding-top:4mm;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--tinta2)}
 .cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
@@ -817,7 +818,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
           if(!cheio(corpo)){no=null;break}
           const resto=dividir(no,corpo);
           if(resto){corpo=folha(orig,orig);no=resto;continue}
-          if(corpo.children.length===1){no=null;break} // bloco maior que a folha: fica cortado
+          if(corpo.children.length===1){corpo.closest('.pagina').classList.add('estoura');no=null;break} // bloco maior que a folha: a folha cresce, nada é cortado
           no.remove();
           // títulos do fim da folha (de capítulo ou de seção) vão junto com o que vem depois deles
           const leva=[];

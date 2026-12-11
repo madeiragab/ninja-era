@@ -1,6 +1,6 @@
 # Inventário e transporte
 
-Não existe peso em quilos. **Equipamento inicial do Genin:** os suportes básicos são de graça (um porta-kunai, um porta-shuriken, uma bolsa ninja de cintura e uma bainha); mochilas e outros compartimentos se compram. Existem **locais** (onde o objeto está) e **espaços** (quanto cabe). O que importa em combate é o que o ninja consegue alcançar.
+Não existe peso em quilos. **Itens de 0 espaço** (documentos, identificação, papel de afinidade, selos de identificação): até 5 no total são desprezíveis; cada grupo de 5 a mais ocupa 1 espaço. A munição da aljava sai como o saque de um suporte individual (parte da ação do ataque, uma vez por turno). **Equipamento inicial do Genin:** os suportes básicos são de graça (um porta-kunai, um porta-shuriken, uma bolsa ninja de cintura e uma bainha); mochilas e outros compartimentos se compram. Existem **locais** (onde o objeto está) e **espaços** (quanto cabe). O que importa em combate é o que o ninja consegue alcançar.
 
 ## 1. Onde o equipamento fica
 
@@ -23,11 +23,12 @@ Roupa comum não ocupa os locais de proteção.
 | Bolsa ninja de cintura | cintura | 3 espaços | 30 |
 | Bolsa de coxa | coxa | 2 espaços | 20 |
 | Bainha pequena | cintura, coxa ou costas | 1 arma pequena | 10 |
-| Bainha de espada | cintura ou costas | 1 espada (Média ou Pesada) | 20 |
+| Bainha de espada | cintura ou costas | 1 espada (Média, Grande ou Pesada) | 20 |
 | Suporte de arma grande | costas | 1 arma Grande, Pesada ou Colossal | 25 |
 | Mochila pequena | costas | 6 espaços | 40 |
 | Mochila de viagem | costas | 12 espaços | 90 |
 | Porta-pergaminhos | cintura ou costas | 3 pergaminhos pequenos | 25 |
+| Aljava | costas ou cintura | 1 conjunto de munição de arco ou besta | 15 |
 
 O ninja pode ter muitas kunai, mas só a que está no **suporte individual** está pronta. O resto está na bolsa: tem custo de acesso. Um compartimento só vale se o local do corpo dele estiver livre (a cintura comporta 2 compartimentos, cada coxa 1, as costas 1). **Compartimento dentro de compartimento** conta todo o conteúdo mais 1 espaço pela bolsa: a capacidade de dentro nunca aumenta a de fora.
 
@@ -40,6 +41,8 @@ O ninja pode ter muitas kunai, mas só a que está no **suporte individual** est
 | Arma Média | 2 |
 | Arma Grande | 3 |
 | Arma Pesada | 3 |
+| Escudo leve | 2 |
+| Escudo de corpo | 3 |
 | Arma Colossal | 5 |
 | Munição: aljava de 20 flechas, 10 virotes, 10 dardos de zarabatana ou 3 dardos de lançador | 1 cada conjunto |
 | Até 3 pergaminhos pequenos | 1 |
