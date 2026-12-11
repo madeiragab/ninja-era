@@ -136,7 +136,7 @@ Não basta a DT: conte também quantos testes há e quantas oportunidades. Cinco
 | Pelo menos 4 | 63,3% |
 | Os 5 | 23,7% |
 
-Combine sempre: chance de sucesso, número de tentativas, progresso necessário, limite de risco, recursos, ajuda dos aliados e consequência de falha.
+**Estas probabilidades não contam sucessos excepcionais, barra de risco, eventos nem tentativas com dificuldades diferentes.** Combine sempre: chance de sucesso, número de tentativas, progresso necessário, limite de risco, recursos, ajuda dos aliados e consequência de falha.
 
 ## 6. Atributos, perícias e capacidades
 
@@ -242,6 +242,61 @@ Não há versão oficial de cada atividade: combine as estruturas.
 | Corrida e competição entre equipes | pontuação, oportunidades e objetivos paralelos |
 | Genjutsu | informação, resistência e escolhas |
 | Relações | decisões narrativas e confiança |
+
+## 9-b. Dimensionar e conduzir o minigame
+
+### Fórmula de dimensionamento
+
+**Progresso esperado = oportunidades × chance de sucesso × progresso médio por sucesso.** O progresso médio por sucesso é 1 (resultado de sucesso), ou 1 + chance de sucesso excepcional (cada excepcional vale +1 extra). Compare com o progresso necessário: se o esperado passa de 1,5 vezes o necessário, o desafio é fácil; se fica abaixo do necessário, é difícil de verdade. Exemplo: 5 oportunidades, 75% de chance, 10% de excepcional: 5 × 0,75 × 1,1 = **4,1**; um desafio de progresso 5 é Difícil, de 3 é Fácil.
+
+### Barras e limites
+
+- **Progresso e risco nunca ficam abaixo de zero** (mínimo 0), salvo regra específica do minigame.
+- **Progresso e risco ao mesmo tempo:** se uma ação completa o objetivo e o risco atinge o limite juntos, resolva **primeiro o progresso** e aplique a consequência do risco como **sucesso com custo**, a menos que o mestre tenha escrito outra ordem antes de começar.
+- **Patamares de sucesso parcial:** o mestre define marcos de progresso (por exemplo 50% e 100%), cada um com recompensa própria. Alcançar só o marco intermediário dá a recompensa dele, sem o resultado completo.
+
+### Ordem da rodada de minigame
+
+1. Resolver os acontecimentos programados.
+2. Escolher as ações.
+3. Pagar os custos.
+4. Realizar os testes.
+5. Atualizar barras e recursos.
+6. Verificar as condições de encerramento.
+7. Começar a próxima rodada, se preciso.
+
+O mestre pode trocar a ordem quando a estrutura exigir, e avisa antes.
+
+### Tempo, recursos e repetição
+
+- **Três relógios:** a **rodada de minigame** (minutos, horas ou dias), a **rodada de combate** (6 segundos de jogo) e o tempo narrativo. A rodada de minigame **não** restaura benefícios que voltam por rodada de combate. Chakra, cura, Ímpeto e manutenção continuam com as próprias regras.
+- **Repetição ilimitada:** tentativa sem custo, risco ou pressão leva ao sucesso por insistência. Quando o resultado importa, exija **consequência** por tentativa repetida (tempo, recurso, risco). Se nada pesa, **resolva direto**, sem minigame.
+- **Recursos personalizados:** cada um tem capacidade máxima, valor inicial, formas de obter, formas de gastar, recuperação e consequência de esgotamento. Não vira chakra, vida ou dinheiro.
+- **Treinar por minigame:** o minigame representa o treino que o **orçamento de interlúdio** já paga. Ele **não** dá tentativas extras de aprender jutsu, criar técnica ou dominar uma técnica.
+
+### Ajuda, clones e entidades
+
+- **Auxílio repetido:** vantagem de ajuda **não acumula**: no máximo uma vantagem de ajuda por teste e nunca DT abaixo de 5.
+- **Clones, invocações e construtos** só dão uma oportunidade adicional fora de combate se tiverem **capacidade independente de contribuir** (inteligência e mãos). Criar entidades temporárias **não multiplica** tentativas de treino ou de progresso.
+- **Custo de oportunidade nos chefes:** se os jogadores gastam ações no objetivo enquanto o chefe continua agindo, **some esse custo ao PA do encontro** (cada ação dedicada ao objetivo vale +0,25 por rodada do chefe).
+
+### Competição
+
+O construtor admite estes componentes, sem fixar uma competição:
+
+| Componente | Opções |
+|---|---|
+| Empate | repete, desempata por atributo, ou divide a recompensa |
+| Pontuação | individual ou por equipe; pontos por ação e por critério |
+| Eliminatória | quem tem menos pontos sai a cada rodada |
+| Objetivos conflitantes | cada lado tem o seu, e o progresso de um pode empurrar o risco do outro |
+| Mudança de participantes | entrada e saída entre etapas, sem reiniciar as barras |
+| Classificação | por pontos, por tempo ou por objetivo |
+
+### Minigames sociais e informação
+
+- **Influência não é controle:** sucesso social muda **disposição ou confiança**, e o NPC ou o personagem jogador **não age contra todas as suas convicções**. Separe influência, disposição, confiança e objetivos narrativos.
+- **O que o jogador sabe:** informe sempre as **ações disponíveis, os custos conhecidos e as consequências perceptíveis**. O mestre pode esconder acontecimentos futuros e fichas de inimigos, mas não regras de uso.
 
 ## 10. Ficha universal de minigame
 

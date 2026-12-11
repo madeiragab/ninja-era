@@ -2,6 +2,20 @@
 
 O Livro IV é a ferramenta de criação do mestre: inimigos, aliados, encontros, chefes e desafios, sem precisar inventar regra do zero. Aliados e inimigos usam a **mesma estrutura**: um inimigo pode virar aliado, um aliado pode virar rival e um figurante pode ganhar importância. Todos os números novos deste livro são **parâmetros de projeto** e não substituem nada dos Livros I, II e III.
 
+### Siglas deste livro e dos outros
+
+| Sigla | Significa | Onde |
+|---|---|---|
+| **PA** | Pontos de Ameaça: dificuldade de um inimigo ou encontro | Livro IV |
+| **PT** | Pontos de Traço: traços de criaturas e NPCs | Livro IV |
+| **PdC** | Pontos de Chefe: ações especiais de chefe por rodada | Livro IV |
+| **PP** | Pontos de Poder: tamanho de um jutsu | Livro II |
+| **PL** | Pontos de Linhagem: poderes de clã e kekkei genkai | Livro II |
+| **PF** | Pontos de Forja: armas e armaduras | Livro III |
+| **PM** | Pontos de Melhoria: qualidade e módulos | Livro III |
+
+**Onde procurar:** atributos, defesas, vida e chakra são do Livro I (capítulos 2 e 3); jutsus, manobras, condições e ordem do dano, do Livro II (regras globais); armas, armaduras, marionetes e ryō, do Livro III.
+
 ## 1. As seis classificações
 
 | Classificação | Determina |
@@ -118,26 +132,162 @@ Para NPC equivalente a personagem jogável, os passos básicos (sem clã, linhag
 
 Assim um inimigo simplificado nunca fica mais treinado do que um jogador do mesmo nível.
 
-## 8. Distribuição por arquétipo
+## 8. Criação rápida: conjuntos prontos
 
-| Arquétipo | Prioridade | Secundária | Menor |
-|---|---|---|---|
-| Lutador de força | Força | Vigor | Intelecto |
-| Lutador veloz | Agilidade | Força | Intelecto |
-| Especialista resistente | Vigor | Espírito | Agilidade |
-| Espadachim | Força ou Agilidade | Vigor | Intelecto |
-| Usuário de Ninjutsu | Espírito | Vigor | Força |
-| Usuário de Genjutsu | Espírito | Intelecto | Força |
-| Ninja médico | Intelecto e Espírito | Vigor | Força |
-| Sensor | Intelecto | Espírito | Força |
-| Estrategista | Intelecto | Espírito | Vigor |
-| Animal veloz | Agilidade | Vigor | Intelecto |
-| Besta resistente | Vigor | Força | Intelecto |
-| Construto | conforme o projeto | conforme o projeto | conforme o projeto |
+Os dados abaixo já respeitam o **orçamento de passos** (seção 7 deste capítulo, coluna "Passos") e o **teto do Grau**, contando cada passo a partir do d4 (d6 = 1, d8 = 2, d10 = 3, d12 = 4). O mestre pode trocar dados de lugar entre os atributos sem recalcular: a soma de passos não muda. Para um NPC de nível **intermediário**, use a faixa do seu nível.
 
-**Como preencher a ficha por arquétipo:** coloque a prioridade no dado principal da tabela de Grau, a secundária no secundário, a menor no inferior, e as outras duas no dado intermediário permitido; confira que a soma de passos bate com o orçamento do capítulo 7.
+| Arquétipo | Níveis | Fo | Ag | Vi | Es | In | Passos |
+|---|---|---|---|---|---|---|---|
+| Lutador de força | 1 a 3 | d8 | d6 | d8 | d4 | d4 | 5 |
+| Lutador de força | 4 | d8 | d8 | d8 | d4 | d4 | 6 |
+| Lutador de força | 5 a 7 | d8 | d8 | d8 | d4 | d4 | 6 |
+| Lutador de força | 8 | d8 | d8 | d8 | d6 | d4 | 7 |
+| Lutador de força | 9 a 11 | d8 | d8 | d8 | d6 | d4 | 7 |
+| Lutador de força | 12 | d10 | d8 | d8 | d6 | d4 | 8 |
+| Lutador de força | 13 a 15 | d10 | d8 | d8 | d6 | d4 | 8 |
+| Lutador de força | 16 | d10 | d8 | d10 | d6 | d4 | 9 |
+| Lutador de força | 17 a 19 | d10 | d8 | d10 | d6 | d4 | 9 |
+| Lutador de força | 20 | d10 | d10 | d10 | d6 | d4 | 10 |
+| Lutador veloz | 1 a 3 | d8 | d8 | d6 | d4 | d4 | 5 |
+| Lutador veloz | 4 | d8 | d8 | d8 | d4 | d4 | 6 |
+| Lutador veloz | 5 a 7 | d8 | d8 | d8 | d4 | d4 | 6 |
+| Lutador veloz | 8 | d8 | d8 | d8 | d6 | d4 | 7 |
+| Lutador veloz | 9 a 11 | d8 | d8 | d8 | d6 | d4 | 7 |
+| Lutador veloz | 12 | d8 | d10 | d8 | d6 | d4 | 8 |
+| Lutador veloz | 13 a 15 | d8 | d10 | d8 | d6 | d4 | 8 |
+| Lutador veloz | 16 | d10 | d10 | d8 | d6 | d4 | 9 |
+| Lutador veloz | 17 a 19 | d10 | d10 | d8 | d6 | d4 | 9 |
+| Lutador veloz | 20 | d10 | d10 | d10 | d6 | d4 | 10 |
+| Resistente | 1 a 3 | d8 | d4 | d8 | d6 | d4 | 5 |
+| Resistente | 4 | d8 | d4 | d8 | d8 | d4 | 6 |
+| Resistente | 5 a 7 | d8 | d4 | d8 | d8 | d4 | 6 |
+| Resistente | 8 | d8 | d6 | d8 | d8 | d4 | 7 |
+| Resistente | 9 a 11 | d8 | d6 | d8 | d8 | d4 | 7 |
+| Resistente | 12 | d8 | d6 | d10 | d8 | d4 | 8 |
+| Resistente | 13 a 15 | d8 | d6 | d10 | d8 | d4 | 8 |
+| Resistente | 16 | d10 | d6 | d10 | d8 | d4 | 9 |
+| Resistente | 17 a 19 | d10 | d6 | d10 | d8 | d4 | 9 |
+| Resistente | 20 | d10 | d6 | d10 | d10 | d4 | 10 |
+| Usuário de Ninjutsu | 1 a 3 | d4 | d6 | d8 | d8 | d4 | 5 |
+| Usuário de Ninjutsu | 4 | d4 | d8 | d8 | d8 | d4 | 6 |
+| Usuário de Ninjutsu | 5 a 7 | d4 | d8 | d8 | d8 | d4 | 6 |
+| Usuário de Ninjutsu | 8 | d6 | d8 | d8 | d8 | d4 | 7 |
+| Usuário de Ninjutsu | 9 a 11 | d6 | d8 | d8 | d8 | d4 | 7 |
+| Usuário de Ninjutsu | 12 | d6 | d8 | d8 | d10 | d4 | 8 |
+| Usuário de Ninjutsu | 13 a 15 | d6 | d8 | d8 | d10 | d4 | 8 |
+| Usuário de Ninjutsu | 16 | d6 | d8 | d10 | d10 | d4 | 9 |
+| Usuário de Ninjutsu | 17 a 19 | d6 | d8 | d10 | d10 | d4 | 9 |
+| Usuário de Ninjutsu | 20 | d6 | d10 | d10 | d10 | d4 | 10 |
+| Usuário de Genjutsu | 1 a 3 | d4 | d4 | d6 | d8 | d8 | 5 |
+| Usuário de Genjutsu | 4 | d4 | d4 | d8 | d8 | d8 | 6 |
+| Usuário de Genjutsu | 5 a 7 | d4 | d4 | d8 | d8 | d8 | 6 |
+| Usuário de Genjutsu | 8 | d4 | d6 | d8 | d8 | d8 | 7 |
+| Usuário de Genjutsu | 9 a 11 | d4 | d6 | d8 | d8 | d8 | 7 |
+| Usuário de Genjutsu | 12 | d4 | d6 | d8 | d10 | d8 | 8 |
+| Usuário de Genjutsu | 13 a 15 | d4 | d6 | d8 | d10 | d8 | 8 |
+| Usuário de Genjutsu | 16 | d4 | d6 | d8 | d10 | d10 | 9 |
+| Usuário de Genjutsu | 17 a 19 | d4 | d6 | d8 | d10 | d10 | 9 |
+| Usuário de Genjutsu | 20 | d4 | d6 | d10 | d10 | d10 | 10 |
+| Médico ou sensor | 1 a 3 | d4 | d4 | d6 | d8 | d8 | 5 |
+| Médico ou sensor | 4 | d4 | d4 | d8 | d8 | d8 | 6 |
+| Médico ou sensor | 5 a 7 | d4 | d4 | d8 | d8 | d8 | 6 |
+| Médico ou sensor | 8 | d4 | d6 | d8 | d8 | d8 | 7 |
+| Médico ou sensor | 9 a 11 | d4 | d6 | d8 | d8 | d8 | 7 |
+| Médico ou sensor | 12 | d4 | d6 | d8 | d8 | d10 | 8 |
+| Médico ou sensor | 13 a 15 | d4 | d6 | d8 | d8 | d10 | 8 |
+| Médico ou sensor | 16 | d4 | d6 | d8 | d10 | d10 | 9 |
+| Médico ou sensor | 17 a 19 | d4 | d6 | d8 | d10 | d10 | 9 |
+| Médico ou sensor | 20 | d4 | d6 | d10 | d10 | d10 | 10 |
 
-## 9. Vida, chakra e defesas
+**Para humanos e criaturas inferiores:** civis e animais comuns gastam **metade** dos passos (arredondada para cima). Para um NPC excepcional, some só os investimentos que a ficha **discrimina** e conte-os na ameaça (capítulo "Encontros", seção 2).
+
+## 9. Criação rápida: treino
+
+O treino usa o orçamento de passos de treino da seção 7 deste capítulo. O modelo dá a ordem de prioridade: a primeira da lista vai até o teto do Grau, a segunda também, a terceira e a quarta ficam um passo abaixo, e as demais dois passos abaixo. Os passos que **sobram** vão para perícias à escolha. Um modelo marcial funciona sem nenhum passo em Ninjutsu.
+
+| Modelo | Níveis 1 a 3 (8 passos) | Nível 5 (12 passos) |
+|---|---|---|
+| Marcial (Taijutsu) | Taijutsu d8, Atletismo d8, Furtividade d6, Investigação d6; sobram 2 | Taijutsu d10, Atletismo d10, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6 |
+| Espadachim (Kenjutsu) | Kenjutsu d8, Atletismo d8, Furtividade d6, Investigação d6; sobram 2 | Kenjutsu d10, Atletismo d10, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6 |
+| Ferramentas (Bukijutsu) | Bukijutsu d8, Furtividade d8, Atletismo d6, Investigação d6; sobram 2 | Bukijutsu d10, Furtividade d10, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6 |
+| Ninjutsu | Ninjutsu d8, Controle de Chakra d8, Atletismo d6, Investigação d6; sobram 2 | Ninjutsu d10, Controle de Chakra d10, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6 |
+| Genjutsu | Genjutsu d8, Controle de Chakra d8, Investigação d6, Atletismo d6; sobram 2 | Genjutsu d10, Controle de Chakra d10, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6 |
+| Médico | Medicina d8, Ninjutsu d8, Controle de Chakra d6, Investigação d6; sobram 2 | Medicina d10, Ninjutsu d8, Controle de Chakra d8, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6 |
+| Sensor | Investigação d8, Ninjutsu d8, Controle de Chakra d6, Atletismo d6; sobram 2 | Investigação d10, Ninjutsu d10, Controle de Chakra d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6 |
+| Infiltrador | Furtividade d8, Bukijutsu d8, Enganação d6, Atletismo d6; sobram 2 | Furtividade d10, Bukijutsu d8, Enganação d8, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6 |
+| Generalista | Ninjutsu d8, Taijutsu d8, Bukijutsu d6, Atletismo d6; sobram 2 | Ninjutsu d8, Atletismo d8, Taijutsu d6, Bukijutsu d6, Controle de Chakra d6, Investigação d6, Furtividade d6, Conhecimento Ninja d6, Medicina d6, Enganação d6 |
+
+| Modelo | Nível 9 (16 passos) |
+|---|---|
+| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Enganação d6, Influência d6 |
+| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Enganação d6, Influência d6 |
+| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d10, Atletismo d10, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Enganação d6, Influência d6 |
+| Ninjutsu | Ninjutsu d12, Controle de Chakra d12, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6, Enganação d6, Influência d6 |
+| Genjutsu | Genjutsu d12, Controle de Chakra d12, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6, Enganação d6, Influência d6 |
+| Médico | Medicina d12, Controle de Chakra d10, Ninjutsu d8, Investigação d8, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Enganação d6, Influência d6 |
+| Sensor | Investigação d12, Ninjutsu d10, Controle de Chakra d10, Atletismo d6, Conhecimento Ninja d6, Furtividade d6, Medicina d6, Enganação d6, Influência d6 |
+| Infiltrador | Furtividade d12, Enganação d10, Bukijutsu d8, Atletismo d8, Investigação d6, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Influência d6 |
+| Generalista | Ninjutsu d8, Atletismo d8, Controle de Chakra d8, Investigação d8, Furtividade d8, Taijutsu d6, Bukijutsu d6, Conhecimento Ninja d6, Medicina d6, Enganação d6, Influência d6 |
+
+| Modelo | Nível 13 (20 passos) |
+|---|---|
+| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d6, Enganação d6, Influência d6 |
+| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d6, Enganação d6, Influência d6 |
+| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d6, Enganação d6, Influência d6 |
+| Ninjutsu | Ninjutsu d12, Controle de Chakra d12, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Furtividade d8, Medicina d6, Enganação d6, Influência d6 |
+| Genjutsu | Genjutsu d12, Controle de Chakra d12, Investigação d10, Atletismo d8, Conhecimento Ninja d8, Furtividade d8, Medicina d6, Enganação d6, Influência d6 |
+| Médico | Medicina d12, Ninjutsu d12, Controle de Chakra d10, Investigação d10, Atletismo d8, Conhecimento Ninja d6, Furtividade d6, Enganação d6, Influência d6 |
+| Sensor | Investigação d12, Ninjutsu d12, Controle de Chakra d10, Atletismo d8, Conhecimento Ninja d8, Furtividade d8, Medicina d6, Enganação d6, Influência d6 |
+| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d10, Investigação d8, Conhecimento Ninja d6, Controle de Chakra d6, Medicina d6, Influência d6 |
+| Generalista | Ninjutsu d10, Atletismo d10, Taijutsu d8, Bukijutsu d8, Controle de Chakra d8, Investigação d8, Furtividade d8, Conhecimento Ninja d6, Medicina d6, Enganação d6, Influência d6 |
+
+| Modelo | Nível 17 (24 passos) |
+|---|---|
+| Marcial (Taijutsu) | Taijutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Enganação d8, Influência d8 |
+| Espadachim (Kenjutsu) | Kenjutsu d12, Atletismo d12, Furtividade d10, Investigação d10, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Enganação d8, Influência d8 |
+| Ferramentas (Bukijutsu) | Bukijutsu d12, Furtividade d12, Atletismo d10, Investigação d10, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Enganação d8, Influência d8 |
+| Ninjutsu | Ninjutsu d12, Controle de Chakra d12, Atletismo d10, Investigação d10, Conhecimento Ninja d8, Furtividade d8, Medicina d8, Enganação d8, Influência d8 |
+| Genjutsu | Genjutsu d12, Controle de Chakra d12, Investigação d10, Atletismo d10, Conhecimento Ninja d8, Furtividade d8, Medicina d8, Enganação d8, Influência d8 |
+| Médico | Medicina d12, Ninjutsu d12, Controle de Chakra d10, Investigação d10, Atletismo d8, Conhecimento Ninja d8, Furtividade d8, Enganação d8, Influência d8 |
+| Sensor | Investigação d12, Ninjutsu d12, Controle de Chakra d10, Atletismo d10, Conhecimento Ninja d8, Furtividade d8, Medicina d8, Enganação d8, Influência d8 |
+| Infiltrador | Furtividade d12, Bukijutsu d12, Enganação d10, Atletismo d10, Investigação d8, Conhecimento Ninja d8, Controle de Chakra d8, Medicina d8, Influência d8 |
+| Generalista | Ninjutsu d12, Atletismo d10, Taijutsu d8, Bukijutsu d8, Controle de Chakra d8, Investigação d8, Furtividade d8, Conhecimento Ninja d8, Medicina d8, Enganação d8, Influência d6 |
+
+## 10. Técnicas conhecidas
+
+Um NPC simplificado conhece este número de técnicas. **Básica:** ataque ou defesa pronta, sem custo de aprendizado. **Característica:** a técnica que define o NPC. **Aprendida:** jutsu comum do Livro II até o rank natural do Grau. **Acima do rank:** uma só, com custo de chakra normal, e conta na ameaça.
+
+| Categoria | Básicas | Características | Aprendidas | Acima do rank |
+|---|---|---|---|---|
+| Figurante | 1 | 0 | 0 | 0 |
+| Soldado | 1 | 0 | 1 | 0 |
+| Comum | 1 | 1 | 2 | 0 |
+| Veterano | 1 | 1 | 3 | 0 |
+| Elite | 1 | 1 | 4 | 1 |
+| Minichefe | 1 | 2 | 4 | 1 |
+| Chefe | 1 | 2 | 5 | 2 |
+| Chefe de arco | 1 | 3 | 6 | 2 |
+
+NPC completo (aliado, rival recorrente) **não usa** esta tabela: aprende como jogador, pelas regras do Livro II.
+
+## 11. Limites por categoria
+
+A vida não é a única diferença entre as categorias: quem tem menos PA também tem menos recursos. Nenhuma ficha passa do limite da sua categoria sem subir de categoria.
+
+| Categoria | Dado máximo de atributo e disciplina | Dano por ataque | Reação | Controle | Traços |
+|---|---|---|---|---|---|
+| Figurante | d6 | um dado, bônus até +3 | nenhuma | nenhum | 0 |
+| Soldado | d8 | um dado | nenhuma | nenhum | 1 |
+| Comum | teto do Grau | normal | 1 | 1 efeito leve | 2 |
+| Veterano | teto do Grau | normal | 1 | 1 efeito leve | 3 |
+| Elite | teto do Grau | normal | 1 | 1 efeito moderado | 4 |
+| Minichefe | teto do Grau | normal | 1 | 1 moderado | 5 |
+| Chefe | teto do Grau | normal | 1 e Pontos de Chefe | 1 grave | 6 |
+| Chefe de arco | teto do Grau | normal | 1 e Pontos de Chefe | 1 grave | 6 a 10 |
+
+Controle leve é o que dura até o fim do próximo turno (por exemplo Cego ou Surdo); moderado dura uma rodada e dá a condição de movimento ou ação; grave é o que prende ou apaga (Atordoado, Paralisado), sempre com teste de resistência ativa do alvo.
+
+## 12. Vida, chakra, defesas e iniciativa
 
 **Vida** usa a fórmula do Livro I, sem segunda progressão: 10 + máximo do Vigor + (nível − 1) × metade do bônus de Vigor, arredondada para cima. Traço significa que o dado passa do teto do Grau naquele nível.
 
@@ -157,3 +307,7 @@ Assim um inimigo simplificado nunca fica mais treinado do que um jogador do mesm
 **Chakra:** ninjas seguem Vigor e Espírito do Livro I. Animal comum pode não ter chakra utilizável. Criatura especial define reserva máxima, recuperação, técnicas e se pode Forçar. **Nenhuma criatura tem chakra infinito.**
 
 **Defesas** (4 + bônus do atributo): d4 = 6, d6 = 7, d8 = 8, d10 = 9, d12 = 10, com as mesmas associações do Manual. Um chefe não ganha aumento simultâneo em todas as defesas, na vida, no dano e nas ações sem que isso mude a dificuldade.
+
+**Iniciativa:** o dado de Agilidade, rolado uma vez por luta (maior Percepção desempata), como no Manual. Unidade coletiva rola uma vez só.
+
+**Reação:** uma por rodada, voltando no início do turno do NPC. Figurante e Soldado não têm reação (a defesa passiva vale sempre).

@@ -57,16 +57,18 @@ Cada eixo vai de −3 a +3: −3 ruptura ou oposição, −2 relação negativa,
 
 ### Sincronia
 
-É treino conjunto, não amizade.
+É treino conjunto, não amizade. **A cooperação convencional do Livro II (manobras comuns, Ajudar) vale entre quaisquer personagens**, mesmo sem relação registrada. A Sincronia só **abre** o que é próprio de quem treinou junto.
 
 | Sincronia | Benefício |
 |---|---|
-| 0 ou menos | cooperação normal |
-| +1 | acesso a manobras conjuntas conhecidas |
-| +2 | uma vantagem em teste de combinação por confronto |
-| +3 | benefício limitado numa manobra de equipe por confronto |
+| 0 ou menos | cooperação normal do Livro II |
+| +1 | acesso às **manobras de equipe** desenvolvidas pela formação (as comuns já estão liberadas) |
+| +2 | **vantagem** em um teste de combinação por confronto |
+| +3 | em **uma** manobra de equipe por confronto, escolha: +1 passo de dado no teste de combinação, ou +1 dado de dano na manobra, ou pagar só metade do custo de chakra do coadjuvante (arredondado para cima) |
 
-Não acumula com vantagem equivalente e **não dá ação grátis**. O limite é da **dupla ou formação**, não de cada relação.
+**Limites:** os benefícios de Sincronia valem **por participante e por confronto** (cada um usa cada benefício uma vez, mesmo em várias duplas) e **não acumulam** com vantagem equivalente. **Não dá ação grátis.**
+
+**Quando a Sincronia sobe:** +1 a cada interlúdio de **treino conjunto** da dupla ou formação, ou depois de uma cooperação decisiva num confronto importante (no máximo +1 por arco). Cai −1 por uma longa separação ou por desrespeito grave. Independe de Afinidade, Confiança e Respeito.
 
 ### Manobras de equipe
 

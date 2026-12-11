@@ -19,22 +19,63 @@ Perigos têm ficha própria. Existem sem inimigos ou fazem parte de encontros e 
 | Temporal | perigo que evolui com as rodadas |
 | Narrativo | consequências ligadas à missão |
 
-## 2. Intensidade
+## 2. Intensidade, detecção e resistência
 
-| Intensidade | Rank | Dano base | DT |
-|---|---|---|---|
-| Insignificante | E | nenhum ou efeito leve | 5 |
-| Baixa | D | 1d6 | 8 |
-| Moderada | C | 2d6 | 11 |
-| Alta | B | 3d6 | 14 |
-| Severa | A | 4d6 | 17 |
-| Extrema | S | 6d6 | 17 ou desafio especial |
+Três coisas separadas, que o mestre combina: um perigo pode causar muito dano e ser fácil de perceber, ou causar pouco e ser quase invisível.
 
-As DT seguem a escala de dificuldade do Manual (5, 8, 11, 14, 17), não as Resistências de jutsu. São **referências**: o mestre confere os dados dos personagens e a chance real de sucesso. O perigo pode trocar dano por condição, duração, área ou outra consequência.
+| Intensidade do efeito | Rank | Dano base |
+|---|---|---|
+| Insignificante | E | nenhum ou efeito leve |
+| Baixa | D | 1d6 |
+| Moderada | C | 2d6 |
+| Alta | B | 3d6 |
+| Severa | A | 4d6 |
+| Extrema | S | 6d6 |
+
+| Dificuldade de detectar (Percepção ou Investigação) | DT |
+|---|---|
+| Óbvio | 5 |
+| Visível | 8 |
+| Escondido | 11 |
+| Muito escondido | 14 |
+| Quase indetectável | 17 |
+
+| Dificuldade de resistir ou evitar (Reflexos, Fortitude ou o teste do caso) | DT |
+|---|---|
+| Fácil | 5 |
+| Média | 8 |
+| Difícil | 11 |
+| Muito difícil | 14 |
+| Quase impossível | 17 |
+
+Cada coluna escolhe a sua DT: **intensidade** (dano) e **detecção** e **resistência** são independentes. Seguem a escala do Manual (5, 8, 11, 14, 17); são referências, o mestre confere o dado real dos personagens. O perigo pode trocar o dano por condição, duração, área ou outra consequência.
 
 ## 3. Ficha de perigo
 
-Nome, tipo, intensidade, efeito, área, sinal perceptível, como detectar, como resistir, como evitar ou neutralizar, frequência, duração, consequência de falha, consequência de sucesso parcial, interação com equipamento e jutsus, e se usa minigame.
+Nome, tipo, intensidade, DT de detecção, DT de resistência, efeito, área, sinal perceptível, como neutralizar, frequência, duração, consequência de falha e de sucesso parcial, interação com equipamento e jutsus, se usa minigame, **PA do perigo**.
+
+### Ameaça de um perigo (PA)
+
+PA = valor da intensidade × fatores. O mestre soma o PA do perigo ao do encontro.
+
+| Intensidade | PA base |
+|---|---|
+| Insignificante (E) | 0 |
+| Baixa (D) | 0,25 |
+| Moderada (C) | 0,5 |
+| Alta (B) | 1 |
+| Severa (A) | 1,5 |
+| Extrema (S) | 2 |
+
+| Fator | Multiplicador |
+|---|---|
+| Atinge só 1 alvo por rodada | × 1 |
+| Atinge até 3 alvos ou uma faixa | × 1,5 |
+| Atinge todos | × 2 |
+| Acontece uma vez | × 0,5 |
+| Dura vários turnos ou se repete | × 1,5 |
+| Dá para resistir com teste | × 0,75 |
+| Não dá para resistir | × 1,25 |
 
 ## 4. Queda
 
@@ -50,25 +91,25 @@ Mobilidade, jutsus e resistências apropriadas modificam o resultado (o protetor
 
 ## 5. Perigo contínuo
 
-Incêndio, frio, veneno e chakra instável usam um **contador de exposição**:
+Incêndio, frio, veneno e chakra instável usam um **contador de exposição**. O contador é a **consequência do perigo**; as **condições** que ele produz são as do Livro II. Se o perigo já aplica uma condição (veneno, queimadura), **use a condição**, e o contador mede só o desgaste que vem junto (não conte o mesmo efeito duas vezes).
 
-| Exposição | Consequência |
+| Exposição | Consequência-padrão (use as condições existentes) |
 |---|---|
-| 1 | sinal de desgaste |
-| 2 | penalidade leve |
-| 3 | dano ou condição moderada |
-| 4 | condição grave |
-| 5 | estado crítico |
+| 1 | sinal de desgaste, sem efeito mecânico |
+| 2 | desvantagem no teste que o perigo afeta, ou a condição "Lento" até o fim do turno |
+| 3 | dano da intensidade do perigo (uma vez), ou a condição moderada do perigo |
+| 4 | condição grave do perigo (por exemplo, Cego, Paralisado ou Atordoado, com resistência) |
+| 5 | estado crítico: a vida cai a metade, ou o personagem cai inconsciente pelas regras normais |
 
-Cada perigo diz quando o contador sobe e desce. Não crie condição nova que repita as do Livro II.
+Cada perigo diz quando o contador sobe e desce. O contador desce 1 por turno fora do perigo.
 
 ## 6. Vários papéis-bomba
 
-O Arsenal fixa a etiqueta explosiva em 2d6 sem bônus de disciplina. Quando vários fazem parte do **mesmo acontecimento**, resolva como **um efeito**, sem multiplicar pelo número de papéis:
+Uma **etiqueta usada por um personagem** segue o Arsenal: 2d6, sem bônus de disciplina. Esta seção trata de perigos **abstratos preparados pelo mestre**: vários papéis no **mesmo acontecimento** viram **um efeito**, sem multiplicar pelo número de papéis. A resolução é totalmente fictícia, com rank, dados, condições e testes do jogo:
 
 | Intensidade do acontecimento | Dano total |
 |---|---|
-| Individual | 2d6 (Arsenal) |
+| Individual | 2d6 (Arsenal, uso normal) |
 | Moderada | 3d6 |
 | Severa | 4d6 |
 | Extrema | 6d6 |

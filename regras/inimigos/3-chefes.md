@@ -35,6 +35,8 @@ As fases são definidas **antes** do confronto (pode haver caminhos alternativos
 
 ## 3. Distribuição da vida
 
+**Orçamento de vida por categoria** (porcentagem da vida de um inimigo Comum do mesmo nível): Minichefe 175%, Chefe 200%, **Chefe de arco 250%**, **Lendário 300%**. Calcule a **vida total do encontro** antes de dividir. Depois divida:
+
 | Fases | Distribuição inicial |
 |---|---|
 | 2 | 45% / 55% |
@@ -42,34 +44,43 @@ As fases são definidas **antes** do confronto (pode haver caminhos alternativos
 | 4 | 20% / 25% / 25% / 30% |
 | 5 | 15% / 20% / 20% / 20% / 25% |
 
-Calcule a **vida total do encontro** antes de dividir. Não aplique o multiplicador completo de chefe em cada fase. A distribuição pode mudar conforme a identidade do chefe.
+**Arredondamento:** arredonde cada fase para **baixo** e coloque o resto na **última** fase, para a soma bater com o orçamento. Não aplique o multiplicador completo de chefe em cada fase. A distribuição pode mudar conforme a identidade do chefe.
 
 ## 4. Poder por fase
 
-Cada fase tem orçamento próprio para atributos modificados, disciplinas, técnicas, traços, modos, resistências, fraquezas, recursos recuperados, ações especiais e minigames. Uma transformação **não** precisa subir tudo: pode tornar o chefe resistente e impreciso, veloz e instável, ou forte com reserva de chakra curta.
+Cada fase tem orçamento próprio para atributos modificados, disciplinas, técnicas, traços, modos, resistências, fraquezas, recursos recuperados, ações especiais e minigames. Uma transformação **não** precisa subir tudo: pode tornar o chefe resistente e impreciso, veloz e instável, ou forte com reserva de chakra curta. **Regra de neutralidade:** trocar passos de lugar entre atributos e disciplinas não custa PT; aumentar o total custa PT e entra na ameaça.
 
 ## 5. Exemplo: Marca da Maldição
 
-Chefe de Grau 3, três fases, vida total 90 (23 + 31 + 36).
+Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador, três fases. Vida de um Comum com Vigor d8: 10 + 8 + 9 × 2 = 36. Orçamento 250% = **90 de vida total**, dividida em 22 + 31 + 37 (arredondando para baixo e pondo o resto na última fase).
 
 | Característica | Forma normal | Estágio 1 | Estágio 2 |
 |---|---|---|---|
-| Vida da fase | 23 | 31 | 36 |
-| Chakra ao entrar | 8 | reserva restante +2 | reserva restante +3 |
-| Chakra máximo | 8 | 10 | 12 |
-| Disciplina principal | d10 | d12 | d12 |
-| Reflexos | 8 | 9 | 9 |
-| Fortitude | 8 | 9 | 10 |
-| Vontade | 8 | 7 | 7 |
-| Ações principais | 1 | 1 | 1 |
-| Reações | 1 | 1 | 1 |
+| Vida da fase | 22 | 31 | 37 |
+| Força / Agilidade / Vigor / Espírito / Intelecto | d6 / d8 / d8 / d8 / d4 | d10 / d6 / d8 / d6 / d4 | d12 / d6 / d8 / d4 / d4 |
+| Passos de atributo (orçamento 7) | 7 | 7 | 7 |
+| Iniciativa (dado de Agilidade) | d8 | d6 | d6 |
+| Chakra (dado, reserva máxima) | d8, 8 | d6, 6 | d6, 6 |
+| Reflexos / Fortitude / Vontade / Percepção | 8 / 8 / 8 / 6 | 7 / 8 / 7 / 6 | 7 / 8 / 6 / 6 |
+| Ninjutsu / Taijutsu / Controle de Chakra | d10 / d10 / d8 | d8 / d12 / d8 | d6 / d12 / d8 |
+| Ataque (rolagem) | por jutsu: Ninjutsu d10 + 4 (bônus do dado de Chakra d8) | Taijutsu d12 + 5 (Força d10) | Taijutsu d12 + 6 (Força d12) |
+| Dano de ataque natural | conforme o jutsu | garras d6 + 6 (bônus de Taijutsu d12) | garras d6 + 6 |
+| Reação | 1 | 1 | 1 (esquivar ou aparar) |
 
-**Forma normal:** técnicas convencionais. **Estágio 1:** ao perder a primeira reserva de vida, mostra a Marca da Maldição e passa a outra lista de capacidades. **Estágio 2:** ao ser derrotado de novo, transformação completa. **Derrota final:** segue as regras normais de queda, inconsciência ou fim do encontro. É um exemplo de construção, não uma ficha oficial.
+**Técnicas.** Forma normal: duas aprendidas de rank C do Livro II, uma de rank B e uma característica (a "Marca"). Sugestão do Livro II: Chikei Tansaku no Jutsu, Zōwan no Jutsu e Yoroigui. Estágio 1: ataque natural de garras de Taijutsu e a Marca vira Controle grave (Paralisado, resistência de Vontade). Estágio 2: o corpo todo é arma (mesmo ataque natural) e uma aura impõe Vontade 8 contra medo a quem começa o turno ao alcance.
+
+**Traços (6 PT, o mínimo de Chefe de arco).** Transformação corporal (3), Proteção corporal natural 1 (2, só no Estágio 2) e Sentido natural especializado (1). **PA final: 7** (Chefe de arco 6 + 2 formas extras × 0,5; os PT e os Pontos de Chefe da categoria já estão no 6).
+
+**Pontos de Chefe: 3 por rodada.** Habilidade anunciada "Maré da Maldição" (2 PdC): preparação de uma rodada, depois todos a perto fazem Fortitude contra 11 ou sofrem 2d6; interrompível por qualquer golpe que cause 10 de dano no chefe. Os outros pontos pagam movimento adicional ou interação com o cenário.
+
+É um exemplo de construção, não uma ficha oficial: serve para mostrar como montar um chefe do começo ao fim.
 
 ## 6. Regras de transição (padrão)
 
 - A iniciativa permanece, e a transformação **não** dá turno grátis.
-- O dano que sobra passa para a próxima fase.
+- **O dano que sobra passa para a próxima fase e continua passando** enquanto sobrar. Se uma fase obrigatória impede a passagem (o chefe fica imune até um evento), registre a exceção antes e conte-a na ameaça.
+- **Transição de fase prevista substitui a queda:** chegar a 0 de vida numa fase **não** dá inconsciência nem Ferimento Grave. As regras normais de derrota valem quando **não restam fases** ou a transformação é impedida.
+- **Troca voluntária:** a ficha diz o que acontece com a vida que sobrava na forma anterior (abandonada, transferida ou incorporada). Voltar a uma forma anterior **nunca restaura** vida: a vida das fases já usadas não volta.
 - O chakra que resta se mantém, salvo recuperação prevista.
 - Os contadores de uso **não** reiniciam.
 - As condições continuam, quando compatíveis com a nova forma.
@@ -79,7 +90,7 @@ Se a transformação tira condição, recupera recurso ou impede a passagem de d
 
 ## 7. Fases alternativas e secretas
 
-Uma forma final pode aparecer **só** se condições forem cumpridas, e a transformação pode ser impedida por um desafio do mestre. O desempenho dos jogadores muda o rumo do encontro.
+Uma forma final pode aparecer **só** se condições forem cumpridas, e a transformação pode ser impedida por um desafio do mestre. O desempenho dos jogadores muda o rumo do encontro. **Ameaça:** calcule o PA do **caminho mais perigoso possível** e **não some** fases mutuamente exclusivas.
 
 ## 8. Pontos de Chefe
 
@@ -92,17 +103,31 @@ Um chefe sozinho precisa enfrentar vários sem perder só por falta de ações. 
 | Chefe de arco | 3 |
 | Lendário | até 4 |
 
-| Capacidade | Custo |
-|---|---|
-| Movimento adicional | 1 |
-| Interação com o cenário | 1 |
-| Ativar uma característica | 1 |
-| Mudar de comportamento | 1 |
-| Defesa especial limitada | 2 |
-| Habilidade especial anunciada | 2 a 3 |
-| Técnica adicional | 3 |
+| Capacidade | Custo | Categoria mínima |
+|---|---|---|
+| Movimento adicional | 1 | Minichefe |
+| Interação com o cenário | 1 | Minichefe |
+| Ativar uma característica | 1 | Minichefe |
+| Mudar de comportamento | 1 | Minichefe |
+| Defesa especial limitada | 2 | Chefe |
+| Habilidade especial anunciada | 2 a 3 | Chefe |
+| Técnica adicional | 3 | Chefe de arco |
 
-A reserva **não acumula** entre rodadas e não vira chakra nem Ímpeto. Ações especiais **não** geram turnos, recuperações ou reações automáticas e entram na ameaça do chefe. Em campanha solo, ajuste a reserva ao número de aliados ativos.
+**Quando gastar:** Pontos de Chefe são gastos **no turno do chefe** ou **em resposta a um acontecimento previsto na ficha** (um alvo entrar em alcance, uma fase começar). Nunca para interromper à vontade, e cada ponto gasto vale uma única vez por rodada.
+
+- **Técnica adicional:** os Pontos pagam só a **oportunidade**. Chakra, esforço, testes e requisitos da técnica continuam pagos normalmente.
+- **Defesa especial:** diz na ficha se **ocupa a reação** (o padrão) ou é uma exceção; vale o limite das defesas automáticas do Livro II.
+- **A reserva não acumula** entre rodadas e não vira chakra nem Ímpeto. Ações especiais **não** geram turnos, recuperações ou reações automáticas e entram na ameaça do chefe.
+
+**Ajuste pela quantidade de combatentes ativos (campanha solo):**
+
+| Combatentes ativos do grupo | Pontos por rodada |
+|---|---|
+| 1 | reserva da categoria − 1 (mínimo 1) |
+| 2 | reserva da categoria − 1 (mínimo 1) |
+| 3 | reserva da categoria |
+| 4 | reserva da categoria |
+| 5 ou mais | reserva da categoria + 1 (máximo 4) |
 
 ### Habilidades anunciadas
 
@@ -123,7 +148,7 @@ Cada chefe tem **ficha, vida, recursos, fases e iniciativa** próprias, ou compa
 | Substituição | um ocupa o lugar do outro |
 | Rivalidade | podem brigar entre si |
 
-Cada vínculo diz como age sobre vida, cura, ações, condições e derrota. Dois chefes com reserva comum **não** usam cada um o recurso inteiro sem descontar.
+Cada vínculo diz como age sobre vida, cura, ações, condições e derrota. Dois chefes com reserva comum **não** usam cada um o recurso inteiro sem descontar. **Pontos de Chefe:** conte o **total de oportunidades especiais por rodada** do encontro, somando os chefes. O total não passa de **5**; se passar, reduza a reserva de cada chefe até caber (e conte isso no PA do encontro).
 
 ### Derrota parcial
 

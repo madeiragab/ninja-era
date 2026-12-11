@@ -49,7 +49,34 @@ Vida, chakra e defesas se recalculam como no Manual.
 | 3 ou mais abaixo | atualização de retorno à campanha |
 | Acima do protagonista | evolução própria, pela função narrativa |
 
-A **atualização de retorno** representa o desenvolvimento durante a ausência: os passos se distribuem normalmente, sem técnica avançada que não cumpra requisito. Mentores e NPCs naturalmente mais fortes **não** são enfraquecidos.
+A **atualização de retorno** representa o desenvolvimento durante a ausência. **Nível final:** o companheiro permanente retorna no nível do protagonista (progressão acompanhada) ou **no máximo um nível abaixo** (independente). Mentores e NPCs independentes de nível naturalmente mais alto **não** são enfraquecidos nem reduzidos.
+
+**Orçamento retroativo de treino:** o aliado recebe os passos normais dos níveis recuperados e **tantas tentativas de interlúdio quanto os períodos de desenvolvimento ocorridos na ausência** (2 por interlúdio nos Graus 1 e 2, 3 do Grau 3 em diante, no máximo **3 interlúdios** de retroativo por retorno). Assim um aliado de nível 15 não volta usando só técnicas de Genin, e também não ganha conhecimento ilimitado. Os requisitos de cada técnica continuam valendo.
+
+### Animal companheiro
+
+Evolui pelo seu Plano de Desenvolvimento: +1 passo de disciplina por nível e +1 passo de atributo nos níveis 4, 8, 12, 16 e 20, como o aluno. Recebe **1 PT** novo a cada **Grau** (níveis 5, 9, 13 e 17), sem passar do limite de traços da categoria Comum a Veterano, e pode trocar um traço antigo por outro de mesmo custo. Se usa chakra, aprende jutsus pelas regras de aprendizado dos jogadores, com 2 ou 3 tentativas por interlúdio.
+
+### Marionete companheira
+
+A **marionete convencional** não ganha atributos nem jutsus: é equipamento do controlador. O que cresce é o **controlador** (por nível) e as **melhorias estruturais** que ele compra para a marionete (qualidade, módulos, reparos), pelo Arsenal. Uma marionete **autônoma** (construto com ficha própria) só evolui como NPC completo se o mestre assim registrar na ficha, e então não precisa de controlador.
+
+### Controle tático
+
+No modo **tático** o jogador **só** decide as escolhas mecânicas do combate. Ele **não** pode alterar a ficha do aliado em definitivo, gastar o patrimônio dele fora do que foi combinado, nem ignorar as decisões pessoais do NPC (recusar ordem, abandonar a missão, aceitar um perigo que o personagem não aceitaria).
+
+### Entrada de um novo aliado permanente
+
+Quando um aliado novo entra no meio da campanha, o mestre o monta como **NPC completo** do **nível do protagonista menos 1** (ou igual, pela progressão acompanhada):
+
+| Item | Valor |
+|---|---|
+| Atributos | orçamento de passos do nível (seção "Orçamento de evolução") |
+| Disciplinas e perícias | orçamento de treino do nível |
+| Clã e linhagem | custo normal (seção "Linhagens de NPCs") |
+| Equipamento | inicial do Livro III para o nível (sem relíquia sem justificativa) |
+| Ryō | o que um personagem do nível teria acumulado por missões, sem passar do pagamento por ninja |
+| Técnicas | as que o nível permite pelas regras de aprendizado do Livro II, nunca acima do rank natural |
 
 ## 4. Plano de Desenvolvimento
 

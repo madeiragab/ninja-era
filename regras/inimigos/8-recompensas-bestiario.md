@@ -20,29 +20,150 @@ O Livro IV **não** cria experiência por inimigo derrotado: o Manual usa marcos
 
 Aliados permanentes podem ter recompensas individuais. Nem todo inimigo é fonte automática de equipamento ou dinheiro.
 
-## 2. Fichas reutilizáveis
+## 2. Fichas prontas para usar
 
-O livro pede estas fichas, preenchidas e em branco: NPC simplificado; NPC completo; criatura; entidade excepcional; unidade coletiva; chefe; fase de chefe; múltiplos chefes; aliado permanente; plano de desenvolvimento; linhagem; comportamento; relações; perigo; encontro; minigame; ação de minigame; evento de minigame; manobra conjunta; rival recorrente. Os campos de cada uma estão nos capítulos acima.
+Copie e preencha. Os campos estão na ordem em que o mestre precisa deles.
 
-**Ficha de NPC simplificado (campos mínimos):** nome; tipo; Grau e nível; categoria; função principal e secundária; tamanho; cinco atributos (dados); vida; chakra; defesas; ataque (disciplina, dado, dano); jutsus e traços (PT); fraquezas; comportamento; PA.
+### Ficha rápida de inimigo
+Nome, classificação (tipo, nível, Grau, categoria, funções, tamanho); atributos (Fo, Ag, Vi, Es, In); treino; iniciativa; vida; chakra; defesas (Reflexos, Fortitude, Vontade, Percepção); ataque (disciplina, dado, bônus, arma, dano); reação; técnicas; equipamento; traços e PT; comportamento; PA.
+
+### Ficha de criatura
+Os campos da ficha rápida, mais: ataques naturais (dado, alcance, condição), tamanho e espaço ocupado, partes do corpo (modalidade), fraquezas, sentidos e comportamento.
+
+### Ficha de horda ou unidade
+Nome, categoria do integrante, segmentos e vida por segmento, atributos principais, defesas, ataque único, efeitos por perda de segmento, regras de moral, como se cura, como sofre condições, PA da unidade.
+
+### Ficha de chefe multifásico
+Nome, categoria, orçamento de vida total e por fase; para **cada fase**: atributos, treino, defesas, ataque, técnicas, traços, condições de entrada, o que muda e o que se mantém; reação; Pontos de Chefe e habilidades anunciadas; vínculos com outros chefes; PA do caminho mais perigoso.
+
+### Ficha de aliado permanente
+Os campos do capítulo de aliados (seção 2): nome, nível, atributos, disciplinas, vida, chakra, defesas, clã e linhagem, jutsus, Ímpeto, equipamento, ryō, objetivos, relações e histórico.
+
+### Plano de Desenvolvimento
+Especialização, prioridade principal, prioridade secundária, prioridade de equipamento, técnicas-alvo, tentativas de interlúdio gastas e disponíveis, estado da linhagem.
+
+### Ficha de encontro
+Grupo (combatentes, nível médio, estado), dificuldade escolhida, PA alvo, composição, inimigos e PA de cada, ajuste de nível e de superioridade, perigos e PA, terreno, objetivos, ondas, recompensas.
+
+### Ficha de perigo
+Nome, tipo, intensidade, DT de detecção, DT de resistência, efeito, área, frequência, duração, contador de exposição, como neutralizar, PA.
+
+### Ficha de minigame, de ação e de evento
+Os campos da ficha universal de minigame (capítulo de minigames), a ficha de **ação** (nome, requisitos, custo, teste, sucesso, falha, excepcional, limite, efeitos) e a de **evento** (gatilho, efeito, resposta possível, quando aparece).
 
 ## 3. Bestiário de referência
 
-São **exemplos de construção**, não a lista completa: as tabelas dos capítulos 1 a 3 criam milhares de combinações válidas. Vida = vida da tabela do capítulo 1 × o multiplicador da categoria (arredondado para cima). Defesas = 4 + bônus do dado do atributo. Dano = dado da arma + bônus do dado da disciplina.
+São **exemplos de construção**, não a lista completa: as tabelas dos capítulos anteriores criam milhares de combinações válidas. Todas as fichas respeitam o **orçamento de passos** da sua classificação (conferido na geração do livro). Vida = vida do capítulo 1 × multiplicador da categoria (arredondada para cima). Defesas = 4 + bônus do dado. Ataque = dado da disciplina + bônus do atributo ligado (Bukijutsu: Agilidade; Kenjutsu e Taijutsu: Força ou Agilidade, a maior); dano = dado da arma + bônus da disciplina.
 
-| Nome | Tipo, nível, categoria | Atributos (Fo, Ag, Vi, Es, In) | Vida | Refl, Fort, Vont, Perc | Ataque | Notas |
-|---|---|---|---|---|---|---|
-| Bandido | Civil, nível 1 (Grau 1), Figurante | d6, d6, d6, d4, d4 | 4 | 7, 7, 6, 6 | Taijutsu d6, porrete d4 + 3 | sem jutsus |
-| Esquadrão de bandidos (unidade de 4) | Civil, nível 1 (Grau 1), Soldado | d6, d6, d6, d4, d4 | 32 | 7, 7, 6, 6 | Taijutsu d6, porretes d4 + 3 | unidade de 4 segmentos de 8 de vida (32 no total); age como uma só resolução por rodada |
-| Mercenário veterano | Samurai, nível 4 (Grau 1), Veterano | d8, d6, d8, d4, d6 | 30 | 7, 8, 6, 7 | Kenjutsu d8, espada d6 + 4 | — |
-| Genin rival | Shinobi, nível 3 (Grau 1), Comum | d6, d8, d6, d8, d6 | 20 | 8, 7, 8, 7 | Ninjutsu d6, kunai d4 + 3 | 2 jutsus rank D do Livro II |
-| Chunin de elite | Shinobi, nível 7 (Grau 2), Veterano | d8, d10, d8, d8, d8 | 38 | 9, 8, 8, 8 | Ninjutsu d8, kunai d6 + 4 | 3 jutsus rank C |
-| Jounin de guerra | Shinobi, nível 12 (Grau 3), Elite | d10, d10, d10, d10, d10 | 80 | 9, 9, 9, 9 | Ninjutsu d10, espada d8 + 5 | 4 jutsus rank B, 1 linhagem do Livro II |
-| Samurai mestre | Samurai, nível 8 (Grau 2), Veterano | d10, d8, d10, d6, d8 | 52 | 8, 9, 7, 8 | Kenjutsu d10, katana d8 + 5 | estilo próprio (criação marcial) |
-| Lobo | Animal comum, nível 2 (Grau 1), Comum | d6, d8, d6, d4, d6 | 18 | 8, 7, 6, 7 | Taijutsu d8, mordida d6 + 4 | faro (1 PT) |
-| Urso | Besta, nível 5 (Grau 2), Elite | d10, d6, d10, d4, d4 | 48 | 7, 9, 6, 6 | Taijutsu d10, garras d8 + 5 | Grande; proteção corporal natural 1 (2 PT) |
-| Cobra gigante | Besta, nível 9 (Grau 3), Elite | d8, d10, d8, d4, d6 | 51 | 9, 8, 6, 7 | Taijutsu d10, mordida d6 + 5 | escalada natural (1 PT), veneno: Fortitude contra 11 |
-| Marionete de combate | Marionete, nível 6 (Grau 2), Comum | d8, d8, d8, d4, d4 | 28 | 8, 8, 6, 6 | Bukijutsu d8, lâminas d6 + 4 | vida estrutural 28; imune a veneno; módulos do Livro III |
+### Bandido
+
+- **Classificação:** Civil, nível 1 (Grau 1), Figurante; função Agressor.
+- **Atributos** (Fo, Ag, Vi, Es, In): d6, d6, d6, d4, d4. Passos de atributo: 3 de 3 (civil e animal comum gastam metade).
+- **Treino:** Bukijutsu d6 (1 de 8 passos); o resto em d4.
+- **Iniciativa:** d6. **Vida:** 4. **Chakra:** reserva 4. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 7, 7, 6, 6.
+- **Ataque:** Bukijutsu d6 + 3; Bastão d6 + 3 de dano. **Reação:** nenhuma.
+- **Técnicas:** nenhuma (só o ataque básico com o bastão).
+- **Equipamento:** bastão, roupas comuns. **Traços:** nenhum (0 PT).
+- **Comportamento:** ataca em bando e foge se o grupo vencer; pega o que está à mão. **PA:** 0,25.
+
+### Genin rival
+
+- **Classificação:** Shinobi, nível 3 (Grau 1), Comum; função Duelista / Suporte.
+- **Atributos** (Fo, Ag, Vi, Es, In): d6, d8, d6, d6, d4. Passos de atributo: 5 de 5.
+- **Treino:** Bukijutsu d8, Ninjutsu d6, Controle de Chakra d6, Atletismo d6 (5 de 10 passos); o resto em d4.
+- **Iniciativa:** d8. **Vida:** 20. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 7, 6.
+- **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
+- **Técnicas:** Básica: kunai. Característica: Doton: Shinjū Zanshu no Jutsu (D). Aprendidas: Nekoesa Bunshin (D) e Oboro Bunshin no Jutsu (D).
+- **Equipamento:** 3 kunai, pergaminho de armazenamento, bandana. **Traços:** Sentido natural especializado (1), Adaptação ambiental (1): 2 PT.
+- **Comportamento:** compete com o grupo; recua se perder metade da vida. **PA:** 1.
+
+### Mercenário veterano
+
+- **Classificação:** Samurai, nível 4 (Grau 1), Veterano; função Defensor / Agressor.
+- **Atributos** (Fo, Ag, Vi, Es, In): d8, d6, d8, d4, d4. Passos de atributo: 5 de 6.
+- **Treino:** Kenjutsu d8, Atletismo d6 (3 de 11 passos); o resto em d4.
+- **Iniciativa:** d6. **Vida:** 30. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 7, 8, 6, 6.
+- **Ataque:** Kenjutsu d8 + 4; Espada reta d8 + 4 de dano. **Reação:** aparar (Kenjutsu).
+- **Técnicas:** Básica: golpe de espada. Característica e aprendidas: três técnicas marciais de rank D criadas pelas regras de criação marcial do Livro II.
+- **Equipamento:** espada reta, armadura leve (redução física 1). **Traços:** Sentido natural especializado (1), Adaptação ambiental (1), Comunicação incomum (1): 3 PT.
+- **Comportamento:** luta por contrato; negocia se o grupo paga mais. **PA:** 1,5.
+
+### Chunin de elite
+
+- **Classificação:** Shinobi, nível 7 (Grau 2), Veterano; função Controlador / Duelista.
+- **Atributos** (Fo, Ag, Vi, Es, In): d6, d8, d6, d8, d4. Passos de atributo: 6 de 6.
+- **Treino:** Ninjutsu d10, Controle de Chakra d8, Bukijutsu d8, Atletismo d6 (8 de 14 passos); o resto em d4.
+- **Iniciativa:** d8. **Vida:** 35. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 8, 6.
+- **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
+- **Técnicas:** Básica: kunai. Característica: Chikei Tansaku no Jutsu (C). Aprendidas: Zōwan no Jutsu (C), Chibari no Jutsu (C), Kōmori Seichū (C).
+- **Equipamento:** 4 kunai, pergaminho de armazenamento, colete tático (redução física 1). **Traços:** Sentido natural especializado (1), Capacidade natural alternativa (1), Comunicação incomum (1): 3 PT.
+- **Comportamento:** usa o terreno; protege o objetivo antes de atacar. **PA:** 1,5.
+
+### Samurai mestre
+
+- **Classificação:** Samurai, nível 8 (Grau 2), Veterano; função Duelista / Defensor.
+- **Atributos** (Fo, Ag, Vi, Es, In): d8, d8, d8, d4, d6. Passos de atributo: 7 de 7.
+- **Treino:** Kenjutsu d10, Atletismo d8, Furtividade d6 (6 de 15 passos); o resto em d4.
+- **Iniciativa:** d8. **Vida:** 40. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 8, 6, 7.
+- **Ataque:** Kenjutsu d10 + 4; Katana d8 + 5 de dano. **Reação:** aparar (Kenjutsu).
+- **Técnicas:** Básica: golpe de katana. Característica: Corte Cruzado (rank C, exemplo de criação marcial do Livro II). Aprendidas: duas técnicas marciais de rank C.
+- **Equipamento:** katana, armadura leve (redução física 1). **Traços:** Adaptação ambiental (1), Sentido natural especializado (1), Escalada natural (1): 3 PT.
+- **Comportamento:** prefere duelo honrado; recua se o grupo ataca em bando. **PA:** 1,5.
+
+### Jounin de guerra
+
+- **Classificação:** Shinobi, nível 12 (Grau 3), Elite; função Agressor / Controlador.
+- **Atributos** (Fo, Ag, Vi, Es, In): d6, d10, d8, d8, d4. Passos de atributo: 8 de 8.
+- **Treino:** Ninjutsu d12, Controle de Chakra d10, Kenjutsu d10, Atletismo d8 (12 de 19 passos); o resto em d4.
+- **Iniciativa:** d10. **Vida:** 60. **Chakra:** reserva 8. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 9, 8, 8, 6.
+- **Ataque:** Kenjutsu d10 + 5; Espada reta d8 + 5 de dano. **Reação:** esquivar ou aparar.
+- **Técnicas:** Básica: espada. Característica: Doton: Chikei Henka no Jutsu (B). Aprendidas: Yoroigui (B), Chakra no Yoroi (B), Jūha Shō (B), Tanso Sōsa (B). Acima do rank: Abusōbu Sufia (A).
+- **Equipamento:** espada reta, colete tático (redução física 1), 2 pergaminhos de armazenamento. **Traços:** Resistência elemental (2), Sentido natural especializado (1), Adaptação ambiental (1): 4 PT.
+- **Comportamento:** estratégico: manda os subordinados e fecha o terreno antes de atacar. **PA:** 2,25.
+
+### Lobo
+
+- **Classificação:** Animal comum, nível 2 (Grau 1), Comum; função Velocista / Desgastador.
+- **Atributos** (Fo, Ag, Vi, Es, In): d6, d8, d4, d4, d4. Passos de atributo: 3 de 3 (civil e animal comum gastam metade).
+- **Treino:** Taijutsu d8, Atletismo d6 (3 de 9 passos); o resto em d4.
+- **Iniciativa:** d8. **Vida:** 15. **Chakra:** sem chakra utilizável. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 6, 6, 6.
+- **Ataque:** Taijutsu d8 + 4; Mordida d6 + 4 de dano. **Reação:** esquivar.
+- **Técnicas:** Básica: mordida (ataque natural). Característica: derrubar com a mordida (condição Caído, teste de Atletismo + Força contra Reflexos do alvo).
+- **Equipamento:** nenhum. **Traços:** Sentido natural especializado: faro (1), Adaptação ambiental: frio (1): 2 PT.
+- **Comportamento:** caça em matilha; foge se ferido. **PA:** 1.
+
+### Urso
+
+- **Classificação:** Besta, nível 5 (Grau 2), Elite; função Agressor / Defensor.
+- **Atributos** (Fo, Ag, Vi, Es, In): d10, d6, d8, d4, d4. Passos de atributo: 6 de 6.
+- **Treino:** Taijutsu d10, Atletismo d8 (5 de 12 passos); o resto em d4.
+- **Iniciativa:** d6. **Vida:** 39. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 7, 8, 6, 6.
+- **Ataque:** Taijutsu d10 + 5; Garras d8 + 5 de dano. **Reação:** aparar (Taijutsu).
+- **Técnicas:** Básica: garras. Característica: abraço (agarrar, Atletismo + Força).
+- **Equipamento:** nenhum. **Traços:** Proteção corporal natural 1 (2), Sentido natural: faro (1), Escalada natural (1): 4 PT.
+- **Comportamento:** defende a toca; ataca quem se aproxima. **PA:** 2.
+
+### Cobra gigante
+
+- **Classificação:** Besta, nível 9 (Grau 3), Elite; função Controlador / Infiltrador.
+- **Atributos** (Fo, Ag, Vi, Es, In): d6, d10, d8, d4, d4. Passos de atributo: 6 de 7.
+- **Treino:** Taijutsu d10, Furtividade d8 (5 de 16 passos); o resto em d4.
+- **Iniciativa:** d10. **Vida:** 51. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 9, 8, 6, 6.
+- **Ataque:** Taijutsu d10 + 5; Mordida d6 + 5 de dano. **Reação:** esquivar.
+- **Técnicas:** Básica: mordida. Característica: veneno (condição Envenenado forte; o alvo resiste com Fortitude ativa: Vigor + Vigor, DT 11).
+- **Equipamento:** nenhum. **Traços:** Escalada natural (1), Adaptação ambiental (1), Imunidade ambiental: veneno (2): 4 PT.
+- **Comportamento:** embosca de esconderijo; recua para esperar a presa. **PA:** 2.
+
+### Marionete de combate (controlada)
+
+- **Classificação:** Marionete (equipamento do Arsenal, Livro III), tamanho Média, qualidade Especializada (3 PM), controlada por um Marionetista de nível 7 (por exemplo o Chunin de elite, trocando o treino por Ninjutsu d10 e Marionete d8).
+- **Estrutura:** tamanho Média: vida estrutural 20 + 5 do reforço = **25**, 3 espaços de módulo, alcance de controle perto (valores do Arsenal, capítulo de marionetes).
+- **Módulos (3 PM, 3 espaços):** arma embutida (1 PM, Tantō, Kenjutsu d6), reforço (1 PM, +5 de vida estrutural, uma vez só) e compartimento (1 PM, 2 espaços de carga).
+- **Defesas:** ligada, usa **Reflexos e Percepção do controlador**; inerte, Reflexos 5, Percepção 5, Fortitude 10, imune a veneno, gás e condições de corpo vivo.
+- **Ataque:** a rolagem usa a disciplina da arma e o atributo do controlador; o dano é o do Tantō (d6) + o bônus de Kenjutsu do controlador. **Economia de ações:** a marionete usa **as ações do controlador** (ela não age por conta própria); o controlador gasta a Ação dela.
+- **Reação, técnicas, iniciativa:** os do controlador. **PA:** 1 (Comum) enquanto controlada; uma marionete **autônoma** (construto) é outra ficha, de categoria própria.
+
+**Esquadrão de bandidos (unidade coletiva).** Quatro Bandidos como unidade de Soldados: 4 segmentos de 8 de vida (32), atributos do Bandido, defesas 7 / 7 / 6 / 6, **uma** resolução de ataque por rodada (Bukijutsu d6 + 3, bastão d6 + 3), efeitos por perda de segmento da tabela de hordas, **PA 1,2** (4 × 0,5 × 0,6).
 
 ## 4. Limites obrigatórios
 
