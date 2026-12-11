@@ -1,6 +1,6 @@
 # Aprendendo a mestrar
 
-Este livro presume que você nunca mestrou. Ele ensina o ofício do começo e, ao mesmo tempo, serve de consulta rápida para quem já tem estrada. Ele **complementa** os outros quatro: não cria versões novas das regras de NPCs, encontros, chefes, perigos ou minigames, só ensina a usá-las. Onde uma regra é nova (objetos, afogamento, clima, administração), ela é dita aqui e marcada como **proposta**, para você ajustar à sua mesa.
+Este livro presume que você nunca mestrou. Ele separa **regras padrão** (as que valem em qualquer mesa que use o Livro V: ciclo de narração, escala de DT, vida estrutural, perigos ambientais, fôlego, fichas ambientais) de **regras opcionais** (as que você liga quando a campanha pede: oráculo, relógios de crise, administração de vila, contadores de fome e sede). Cada regra opcional diz que é opcional. Ele ensina o ofício do começo e, ao mesmo tempo, serve de consulta rápida para quem já tem estrada. Ele **complementa** os outros quatro: não cria versões novas das regras de NPCs, encontros, chefes, perigos ou minigames, só ensina a usá-las. Onde uma regra é nova, ela é dita aqui por inteiro, e cada número pode ser ajustado à sua mesa sem quebrar o resto.
 
 | Livro | Finalidade |
 |---|---|
@@ -54,7 +54,7 @@ Termine cada descrição com a **pergunta implícita**: o que você faz? Se o jo
 | Ação impossível nas circunstâncias | Explique por que é impossível |
 | Ação incerta, com consequências | Peça um teste |
 | Ação contra outro personagem | Use a defesa ou a regra correspondente |
-| Ação complexa e prolongada | Sequência de testes ou minigame (capítulo 43) |
+| Ação complexa e prolongada | Sequência de testes ou minigame (seção 43) |
 | Ação coberta por um jutsu | Aplique a ficha da técnica |
 
 Pergunte-se: **se falhar, algo interessante acontece?** Se a falha não muda nada, não peça o teste. Um ninja não rola Atletismo para subir uma escada, e um médico não rola Medicina para reconhecer uma bandagem. Pedir teste para tudo cansa a mesa e tira o peso dos testes que importam.
@@ -126,3 +126,32 @@ Descrições não precisam ser longas para serem boas. Precisam dar informação
 Veja o que a falha fez: **não parou o jogo**. A cena avançou com uma consequência (alguém sabe da presença do personagem). Uma falha que só diz "você não descobre nada" empaca a sessão; uma falha que muda a situação a mantém viva. O mesmo vale para o sucesso: dê a informação **e** uma pista para o próximo passo.
 
 Perceba também que o mestre disse o dado, o atributo, o bônus e a DT antes da rolagem, e narrou o resultado sem decidir nada pelo personagem.
+
+## 6-b. Exemplo comentado de um combate (duas rodadas)
+
+Para ver as regras do Manual funcionando, acompanhe uma luta curta. **Kaito**, Genin de nível 1: Agilidade d8 (+4), Força d6 (+3), Taijutsu d6, Atletismo d6, treino da árvore, Reflexos 8, Vida 16, chakra d6 (reserva 6). Contra o **Genin rival** do Livro IV: Reflexos 8, vida 20, Bukijutsu d8 + 4, kunai d4 + 4, Atletismo d6, Agilidade d8. Estão em faixa **longe**.
+
+**Iniciativa (uma vez por luta).** Cada um rola o dado de Agilidade. Kaito tira 6, o rival tira 3. **Kaito age primeiro.**
+
+**Rodada 1, turno de Kaito.**
+- **Chakra:** no começo do turno o chakra sobe conforme o Grau (+1 no Grau 1). Kaito já está em 6, o teto do d6: continua em 6.
+- **Ação bônus:** usa o **Impulso** (1 de chakra) para ganhar um movimento extra. Chakra: **5**.
+- **Movimento:** com o movimento normal e o do Impulso, vai de longe a **corpo a corpo** (duas faixas).
+- **Ação:** ataca com Taijutsu. Rola d6 + 3 (Força) contra Reflexos 8. Tira 5, total **8: acerta**. Passou por 0, então não é acerto em cheio (precisaria passar por 5 ou mais).
+- **Reação do rival:** esquivar, Atletismo d6 + 4 (Agilidade). Tira 3, total 7, contra o ataque 8: **falha**. A reação do rival fica gasta até o turno dele.
+- **Dano:** d6 + 3 (Força). Tira 4, total **7**. Vida do rival: 20 − 7 = **13**.
+
+**Rodada 1, turno do rival.**
+- Chakra sobe +1 (ele não tinha gasto, fica no teto).
+- **Ação:** ataca Kaito com Bukijutsu d8 + 4 contra Reflexos 8. Tira 4, total **8: acerta**.
+- **Reação de Kaito:** esquivar, Atletismo d6 + 4. Tira 5, total **9**, igual ou maior que 8: **o ataque erra**.
+- Nenhuma condição foi aplicada. (Se o golpe derrubasse Kaito, ele ficaria **Caído**; nada aconteceu.)
+
+**Rodada 2, turno de Kaito.**
+- **Chakra:** sobe +1, de 5 para **6** (o teto).
+- **Ação:** Taijutsu, d6 + 3. Tira 6, total **9: acerta**, por 1 de margem. Reação do rival: ela voltou no começo do turno dele, então está livre. Ele esquiva, Atletismo d6 + 4: tira 2, total 6, contra 9: **falha**.
+- **Dano:** d6 + 3, tira 5, total **8**. Vida do rival: 13 − 8 = **5**.
+
+**Encerramento.** O rival tem 5 de 20, menos da metade. A ficha dele diz **recua se perder metade da vida**: ele foge. O mestre narra a fuga e a luta termina. Vida de Kaito: 16. Chakra: 6.
+
+**O que o exemplo mostra:** a iniciativa rola uma vez; o chakra sobe no começo do turno e nunca passa do teto; uma reação por rodada, que volta no início do turno de quem a usou; o acerto em cheio só aparece com margem de 5; e o comportamento da ficha encerra a luta sem precisar de mais dados. Nenhuma regra nova foi usada.

@@ -85,7 +85,7 @@ Zerou o fôlego: +1 exposição por rodada, intensidade B.
 
 ## I. Dimensionar um minigame
 
-Chance por teste = (faces − (DT − bônus) + 1) ÷ faces. Oportunidades = participantes × rodadas. Progresso esperado = oportunidades × chance. **Razão** = esperado ÷ necessário: 1,5 ou mais, Fácil; de 1 a menos de 1,5, Normal; de 0,75 a menos de 1, Difícil; abaixo de 0,75, Muito difícil.
+Chance por teste = (faces − (DT − bônus) + 1) ÷ faces, **sempre mantida entre 0 e 1** (se a conta der mais que 1, vale 1; se der menos que 0, vale 0). Oportunidades = participantes × rodadas. Progresso esperado = oportunidades × chance. **Razão** = esperado ÷ necessário: 1,5 ou mais, Fácil; de 1 a menos de 1,5, Normal; de 0,75 a menos de 1, Difícil; abaixo de 0,75, Muito difícil. Se há risco que encerra o desafio, **use também** a chance de P sucessos antes de R falhas (seção 45) e fique com o menor valor.
 
 ## J. Ficha em branco de relógio
 
@@ -111,3 +111,88 @@ Chance por teste = (faces − (DT − bônus) + 1) ÷ faces. Oportunidades = par
 | Desafio sem combate | |
 | Consequências definidas | |
 | Espaço para o inesperado | |
+
+## L. Ficha de mundo
+
+| Campo | Anotar |
+|---|---|
+| Tipo de universo | Canônico, canônico alternativo, era original ou mundo original |
+| Tom da campanha | Leve, sério ou sombrio |
+| Países (nomes) | |
+| Vila inicial | |
+| Seis eras em uma linha cada | |
+| Três problemas do mundo | |
+| Cinco relógios abertos | |
+
+## M. Ficha de vila
+
+| Campo | Anotar |
+|---|---|
+| Nome oficial e popular | |
+| Símbolo | |
+| Fundação | |
+| Filosofia | |
+| Governo | |
+| Geografia | |
+| Cultura | |
+| Economia | |
+| Especialização | |
+| Clãs | |
+| Relações externas | |
+| Problemas | |
+| Reputação | |
+| Porte | Posto, pequena, regional, grande ou potência |
+| Instituições principais | |
+
+## N. Ficha de clã
+
+| Campo | Anotar |
+|---|---|
+| Nome e símbolo | |
+| Origem | |
+| Vila | |
+| Líder | |
+| Estrutura | |
+| Tradições e filosofia | |
+| Especialidade | |
+| Linhagem (KKG) | |
+| Técnicas secretas | |
+| Patrimônio | |
+| Influência | Extinto, remanescente, pequeno, estabelecido, influente ou dominante |
+| Relações | |
+| Conflitos internos | |
+| Sucessão | |
+
+## O. Ficha de missão
+
+| Campo | Anotar |
+|---|---|
+| Nome e rank | |
+| Contratante | |
+| Objetivo | |
+| Local e prazo | |
+| Remuneração | 100 D, 300 C, 800 B, 2000 A, 5000 S, por ninja |
+| Informações iniciais e ocultas | |
+| NPCs | |
+| Obstáculos | |
+| Encontros (PA, Livro IV) | |
+| Complicações | |
+| Sucesso parcial | |
+| Falha | |
+| Recompensas | |
+| Repercussões | |
+
+## P. Registro de campanha
+
+| Registro | Anotar |
+|---|---|
+| Sessão (data, acontecimentos, decisões) | |
+| Cronologia | |
+| NPCs (nome, ficha, desenvolvimento) | |
+| Vila e clãs | |
+| Organizações | |
+| Aliados e inimigos | |
+| Segredos (quem sabe o quê) | |
+| Regras da casa | |
+| Pendências | |
+| Cinco linhas do fim da sessão | |

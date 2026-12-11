@@ -96,3 +96,27 @@ def relogio(n,cheias,aria,cap=''):
         b+=f'<path d="M{cx} {cy}L{x0:.1f} {y0:.1f}A{r} {r} 0 0 1 {x1:.1f} {y1:.1f}Z" fill="{VM if i<cheias else "#ece6d8"}" fill-opacity="{0.85 if i<cheias else 1}" stroke="{INK}" stroke-width="2.2"/>'
     b+=t(cx,cy+r+22,f'{cheias}/{n}',15,INK,'middle',700)
     return _fig(150,aria,b,cap)
+
+def _no(x,y,r,nome,dup=False):
+    c=f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ece6d8" stroke="{INK}" stroke-width="2.5"/>'
+    if dup: c+=f'<circle cx="{x}" cy="{y}" r="{r-5}" fill="none" stroke="{VM}" stroke-width="2"/>'
+    return c+t(x,y+r+16,nome,12.5,INK,'middle',700)
+def _li(x1,y1,x2,y2,rot):
+    mx,my=(x1+x2)/2,(y1+y2)/2
+    return f'<path d="M{x1} {y1}L{x2} {y2}" stroke="{INK}" stroke-width="2" stroke-dasharray="7 5"/>'+t(mx,my-6,rot,11.5,VM,'middle',400,True)
+def mapa_regional(aria,cap=''):
+    b=f'<rect x="10" y="8" width="580" height="276" rx="8" fill="{AZ}" fill-opacity="0.12" stroke="{INK}" stroke-width="1.5"/>'
+    b+=f'<path d="M20 30c60 20 40 70 100 90s30 30 30 30" fill="none" stroke="{AZ}" stroke-width="5" opacity="0.7"/>'+t(60,60,'rio Kuro',11.5,AZ,'middle',400,True)
+    b+=_li(150,150,320,90,'1 dia')+_li(150,150,200,240,'algumas horas')+_li(150,150,470,200,'1 a 2 dias, de barco')+_li(320,90,440,45,'1 dia')
+    b+=_no(150,150,18,'Vila das Marés',True)+_no(320,90,12,'Porto Mizuhara')+_no(470,200,12,'Ilha de Shioiwa (farol)')+_no(440,45,10,'Ilha do Norte')+_no(200,240,10,'Vila pesqueira')
+    b+=t(300,276,'Escala regional: tempos narrativos entre as ligações',11.5,TX,'middle',400,True)
+    return _fig(296,aria,b,cap)
+def mapa_vila(aria,cap=''):
+    def bl(x,y,w,h,n,cor='#ece6d8'): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{cor}" stroke="{INK}" stroke-width="2"/>'+t(x+w/2,y+h/2+4,n,12.5,INK,'middle',700)
+    b=f'<path d="M20 110H580M300 20V190" stroke="{INK}" stroke-width="10" opacity="0.18"/>'
+    b+=bl(220,16,160,60,'Sede do Kage e conselho')+bl(410,16,170,60,'Academia e hospital')
+    b+=''.join(bl(20+i*75,16,68,40,n,'#d9c49a') for i,n in enumerate(['Mizuhara','Hoshinami','Kurogane']))
+    b+=''.join(bl(20+i*75,64,68,40,n,'#d9c49a') for i,n in enumerate(['Amakiri','Shiranome']))
+    b+=bl(20,130,250,60,'Comércio')+bl(330,130,250,60,'Porto e mercado',f'{AZ}33')
+    b+=t(300,212,'Escala da vila: cada distrito é uma região narrativa',11.5,TX,'middle',400,True)
+    return _fig(224,aria,b,cap)

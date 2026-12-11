@@ -1,6 +1,6 @@
 # Objetos, construções e cenários destrutíveis
 
-Personagens esbarram em portas, árvores, paredes, mesas e pedras o tempo todo, e o mestre precisa resolver isso sem inventar números a cada sessão. Os valores deste capítulo são **propostas** do sistema: parâmetros iniciais para a sua mesa, a ajustar. A vida estrutural é uma abstração de RPG, não a resistência de nenhum material real.
+Personagens esbarram em portas, árvores, paredes, mesas e pedras o tempo todo, e o mestre precisa resolver isso sem inventar números a cada sessão. Estas são **regras padrão** do Livro V; os valores são parâmetros que você pode ajustar à sua mesa. A vida estrutural é uma abstração de RPG, não a resistência de nenhum material real.
 
 ## 28. Vida estrutural
 
@@ -72,12 +72,13 @@ Use o dano normal do ataque ou da técnica e **desconte a RE**: **dano estrutura
 **Exemplo 2.** Um ninja com Taijutsu d8 e bônus +4 causa no máximo 12 em um golpe. Contra uma parede comum (VE 20, RE 2), um golpe de 12 tira 10. Dois golpes de 12 derrubam a parede (20 − 10 − 10 = 0). Um golpe de 4 contra uma parede fortificada (RE 5) tira **0**.
 
 **Regras importantes:**
-- Objetos imóveis e acessíveis **não exigem teste de acerto**. Aplique o dano.
+- Objetos **imóveis, acessíveis e sem ninguém defendendo-os** não exigem teste de acerto. Aplique o dano. **Um objeto carregado, vestido, empunhado, protegido por um personagem ou disputado** (uma porta que alguém segura, um pergaminho na mão de um inimigo) **não tem essa dispensa**: o ataque rola contra a defesa de quem o protege ou carrega, e as regras de defesa e de deterioração do Arsenal continuam valendo.
 - Objetos não têm reação própria, salvo capacidades sobrenaturais.
 - **Não aplique acerto em cheio automaticamente** contra objetos imóveis.
 - Genjutsu e efeitos feitos só para seres vivos **não** causam dano estrutural.
 - O jutsu precisa ser **compatível** com a interação (um jato de água não derruba uma estátua).
 - Equipamentos e marionetes continuam usando as regras do Arsenal.
+- **Barreiras de chakra** seguem a ficha do jutsu que as criou: **não some VE nem RE** a uma barreira que já tem mecanismo próprio de absorção ou resistência. A tabela só dá VE a uma barreira que o jutsu não descreve.
 - Não duplique dano estrutural e **deterioração** quando os dois representarem o mesmo acontecimento.
 
 ## 31. Estados estruturais
@@ -90,7 +91,19 @@ Use o dano normal do ataque ou da técnica e **desconte a RE**: **dano estrutura
 | Acima de 0%, até 25% | Crítico |
 | 0 | Destruído ou inutilizado |
 
-Os estados orientam a **narração**. Um objeto comprometido mostra sinais de desgaste (rachaduras, vigas gemendo). Uma estrutura crítica pode virar um perigo ambiental, se isso estiver previsto na situação. Não faça de toda perda de VE um desabamento automático.
+**Os estados são narrativos por padrão**: orientam o que você descreve (rachaduras, vigas gemendo), sem efeito mecânico. **Penalidades, perda de funcionamento e perigos adicionais só acontecem quando a ficha do objeto ou da estrutura os prevê** (por exemplo, uma ponte que, ao chegar a Crítico, vira um perigo de desabamento). Não faça de toda perda de VE um desabamento automático.
+
+### Reparar estruturas
+
+Um objeto ou estrutura que **não** está Destruído se repara assim. Uma **hora de trabalho** com o **material adequado** e um teste de **Conhecimento Ninja** (ou de uma perícia de ofício que o mestre aceite) contra a DT da categoria: Comum 8, Resistente 11, Reforçado 14, Fortificado ou Excepcional 17.
+
+| Resultado | VE recuperada |
+|---|---|
+| Falha | 10% da VE máxima, arredondada para cima |
+| Sucesso | 25% da VE máxima, arredondada para cima |
+| Sucesso por 5 ou mais | 50% da VE máxima, arredondada para cima |
+
+Sem material adequado, **metade** desses valores. Cada hora de trabalho exige novo teste, e ajudantes dão vantagem. Um objeto **Destruído** não se repara: **reconstrói-se**, com tempo e material de um projeto (dias para uma parede, semanas para uma ponte). **Jutsus que restauram estruturas** seguem a própria ficha e não somam com esta regra.
 
 ## 32. Construções desabando
 

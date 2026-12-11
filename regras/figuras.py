@@ -47,7 +47,8 @@ L5={('0-mestrar','## 2. Os princípios da narração'):D.ciclo('O ciclo de jogo 
 ('6-perigos','## 36. Afogamento e falta de ar'):D.barras_h([('Vigor d4',2,'2 rodadas'),('Vigor d6',3,'3 rodadas'),('Vigor d8',4,'4 rodadas'),('Vigor d10',5,'5 rodadas'),('Vigor d12',6,'6 rodadas')],'Fôlego por dado de Vigor','Fôlego igual ao bônus de Vigor.',esc=7),
 ('7-minigames','## 45. Calculadora de dificuldade de minigames'):CALC,
 ('8-administracao','## 46. Criando e administrando uma vila durante a campanha'):D.vinheta(['torre','balanca','pergaminho'],'Uma vila se administra em escalas de 0 a 5.'),
-('9-exemplo','## 50. Um mundo original demonstrativo'):D.vinheta(['ponte','torre','kunai'],'País das Correntes.')}
+('9-exemplo','## 50. Um mundo original demonstrativo'):D.vinheta(['ponte','torre','kunai'],'País das Correntes.'),
+('9-exemplo','### O mapa em três escalas'):D.mapa_regional('Mapa regional do País das Correntes, com tempos de viagem','Mapa regional do exemplo.')+D.mapa_vila('Mapa da Vila das Marés, com distritos','Mapa da vila do exemplo.')}
 def inject(t,f,tabela):
     for (ff,h),html in tabela.items():
         if ff==f and html:

@@ -22,6 +22,8 @@ Uma campanha é uma sequência de missões ligadas por personagens e consequênc
 | Cotidiana | Relações, família e vida na vila |
 | Sandbox | Mundo aberto; os jogadores escolhem os objetivos |
 
+**A campanha de Academia é um prólogo narrativo, não uma modalidade de nível.** O Manual diz que todo personagem começa como Genin de nível 1, então a Academia acontece **antes da ficha**: os jogadores interpretam estudantes sem ficha completa (cenas de aula, rivalidades, o primeiro contato com o chakra), sem combate letal, sem técnicas acima do rank E e **sem subir de nível**. Cada escolha de treino do prólogo vira uma das 8 escolhas de treino da ficha de nível 1. A **graduação** (seção 47) encerra o prólogo: os jogadores montam as fichas e a campanha começa no nível 1.
+
 **Combine estilos.** Um jogador pode começar na Academia, formar uma equipe, passar pelos exames, criar um clã e, anos depois, fundar a própria vila. Cada fase é uma campanha curta dentro da maior. Pergunte aos jogadores, na sessão zero, qual é o **sonho final** do personagem; use-o como bússola.
 
 ## 19. Estrutura narrativa
@@ -36,7 +38,20 @@ Uma campanha é uma sequência de missões ligadas por personagens e consequênc
 | Saga | Conjunto de arcos |
 | Campanha | História completa dos personagens |
 
-Uma missão pode ocupar várias sessões. Uma sessão pode ter várias cenas e até mais de uma missão. **Não ligue sessões à evolução de nível**: quando subir de nível é decisão da campanha (marcos, fim de arco), não de quantas noites de jogo passaram.
+Uma missão pode ocupar várias sessões. Uma sessão pode ter várias cenas e até mais de uma missão. **Não ligue sessões à evolução de nível**: quando subir de nível é decisão da campanha, por **marcos**, não de quantas noites de jogo passaram.
+
+**Marcos de progressão (exemplos).** O Manual usa marcos. Conceda **um nível** quando acontecer um destes, e nunca mais de um por marco:
+
+| Tipo de marco | Exemplo |
+|---|---|
+| Missão | Concluir uma missão de rank igual ou superior ao do Grau do grupo |
+| Arco | Fechar um arco, com consequência no mundo |
+| Pessoal | Concluir o sonho de um personagem ou superar um grande medo |
+| Descoberta | Resolver um mistério central da campanha |
+| Treino | Terminar um treino longo com um mestre importante |
+| Prova | Passar em um exame (Chunin) ou ser promovido |
+
+Como **referência de ritmo, não regra**: um nível a cada dois ou três marcos mantém a campanha equilibrada do nível 1 ao 20. Um nível por missão deixa o grupo forte rápido demais; um nível por arco inteiro cansa. Avise a mesa do ritmo na sessão zero.
 
 ## 20. Criação de missões
 
