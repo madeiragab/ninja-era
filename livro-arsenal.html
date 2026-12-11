@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="Livro III">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsenal e Equipamento · Ninja Era</title>
+<meta name="description" content="Ninja Era, Livro III: Arsenal e Equipamento. Inventário, armas, armaduras, melhorias, criação de equipamento, selos, marionetes, ryō e relíquias lendárias.">
+<style>
+:root{
+  --tinta:#1b1714; --tinta2:#4a4038; --papel:#efe2c4; --papel2:#e4d2ab;
+  --selo:#a8231c; --borda:#8a7350; --fio:#2b2420;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mincho:"Yu Mincho","Hiragino Mincho ProN","MS Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#2a231d;color:var(--tinta);font:17px/1.65 var(--serif)}
+a{color:var(--selo)}
+.livro{width:210mm;margin:0 auto;padding:24px 0 80px}
+
+/* ---------- capa: livro costurado ---------- */
+.capa{position:relative;width:210mm;height:297mm;margin:0 auto 26px;
+  background:#d9c49a url(imagens/papel.webp) center/cover;
+  box-shadow:0 18px 40px #0009, inset 0 0 70px #6b4f2a66;border-radius:3px 8px 8px 3px;overflow:hidden}
+.capa::before{content:"";position:absolute;inset:0 auto 0 0;width:9%;
+  background:linear-gradient(90deg,#0000002e,#0000 70%);border-right:1px solid #6b4f2a55}
+.costura{position:absolute;left:4.2%;top:0;bottom:0;width:2px}
+.costura i{position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:#3a2d22;box-shadow:inset 0 1px 2px #000}
+.costura i:nth-child(1){top:7%}.costura i:nth-child(2){top:33%}.costura i:nth-child(3){top:64%}.costura i:nth-child(4){top:90%}
+.costura::before,.costura::after{content:"";position:absolute;left:0;width:2px;background:var(--fio)}
+.costura::before{top:7%;height:26%}.costura::after{top:64%;height:26%}
+.costura b{position:absolute;left:0;top:33%;height:31%;width:2px;background:var(--fio)}
+.etiqueta{position:absolute;top:5%;right:7%;writing-mode:vertical-rl;background:#f7efdc;
+  border:2px solid var(--tinta);outline:1px solid var(--tinta);outline-offset:3px;
+  padding:16px 9px;font:700 34px/1 var(--mincho);letter-spacing:.2em}
+.capa img{position:absolute;left:18%;bottom:8%;width:58%;height:auto}
+.titulo{position:absolute;left:14%;top:6%;right:24%}
+.titulo small{display:block;font:600 13px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--tinta2)}
+.titulo h1{margin:.25em 0 0;font:700 58px/1 var(--serif);letter-spacing:.02em}
+.rodape-capa{position:absolute;left:14%;right:7%;bottom:4%;display:flex;justify-content:space-between;align-items:end;
+  font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+.hanko{display:inline-grid;place-items:center;width:46px;height:46px;border:3px solid var(--selo);border-radius:4px;
+  color:var(--selo);font:700 22px/1 var(--mincho);transform:rotate(-4deg)}
+
+/* ---------- páginas ---------- */
+.pagina{position:relative;background:var(--papel) url(imagens/papel.webp) center/100% auto repeat-y;
+  width:210mm;height:297mm;padding:18mm 16mm 10mm 22mm;margin:0 auto 26px;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 10px 30px #0008, inset 0 0 50px #7a5a2c40;border-radius:2px}
+.pagina::before{content:"";position:absolute;top:0;bottom:0;left:11mm;border-left:2px solid var(--selo);opacity:.55}
+.cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.cab .hanko{flex:none;width:58px;height:58px;font-size:20px;writing-mode:vertical-rl;letter-spacing:-.05em}
+h2{margin:0;font:700 34px/1.15 var(--serif)}
+.corpo{flex:1;min-height:0;overflow:hidden}
+.corpo>:first-child{margin-top:0}
+.folio{flex:none;padding-top:4mm;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--tinta2)}
+.cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
+h3{margin:1.5em 0 .45em;font:700 21px/1.25 var(--serif);padding-bottom:.2em;
+  background:linear-gradient(90deg,var(--selo),#a8231c55 40%,#0000 85%) left bottom/100% 2px no-repeat}
+h3::before{content:"◆ ";color:var(--selo);font-size:.7em;vertical-align:.12em}
+p{margin:.55em 0}
+ul,ol{padding-left:1.3em;margin:.5em 0}
+li{margin:.25em 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:.9em 0;font-size:15px;background:#fbf4e3aa;
+  border:1.5px solid var(--tinta);border-radius:6px;overflow:hidden;box-shadow:3px 3px 0 #8a735055}
+th,td{padding:6px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #8a735055}
+td+td,th+th,th+td{border-left:1px solid #8a735040}
+tr:last-child>*{border-bottom:0}
+th{background:#2b231d;color:#f2e6cb;font-weight:600;border-bottom:2px solid var(--selo)}
+tr:nth-child(even)>td{background:#e9d6ad55}
+td[rowspan]{background:#e4d2ab99!important;font-weight:600}
+.tabela{overflow:visible}
+.nota{position:relative;margin:1.1em 0;padding:12px 16px 12px 54px;border:1.5px solid var(--tinta);border-radius:6px;
+  background:#fbf4e3cc;box-shadow:3px 3px 0 #a8231c44}
+.nota::before{content:"注";position:absolute;left:10px;top:10px;width:32px;height:32px;display:grid;place-items:center;
+  background:var(--selo);color:#fff;border-radius:50%;font:700 17px/1 var(--mincho)}
+.nota b:first-child{color:var(--selo)}
+.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.9em auto;padding:10px 18px;width:fit-content;max-width:100%;
+  background:var(--tinta);color:#f2e6cb;border-radius:4px;box-shadow:inset 0 0 0 2px var(--tinta),inset 0 0 0 3px #c9a55a}
+/* ---------- abertura de capítulo ---------- */
+.cab{position:relative}
+.corpo>.cab:not(:first-child){margin-top:30px;padding-top:24px;border-top:3px double var(--borda)}
+.cab+p::first-letter{float:left;font:700 3.1em/.8 var(--serif);color:var(--selo);margin:.08em .1em 0 0}
+/* ---------- figuras e diagramas ---------- */
+.fig,.diag{margin:1em 0}
+.fig img{display:block;width:100%;height:auto;max-height:290px;object-fit:contain;mix-blend-mode:multiply}
+.diag svg{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;color:var(--tinta2)}
+.regua{display:flex;gap:4px;margin:.9em 0;align-items:flex-end}
+.regua span{flex:1;text-align:center;font-size:13px;color:var(--tinta2);padding-top:6px;border-radius:4px 4px 0 0;
+  background:linear-gradient(#a8231c,#a8231c) bottom/100% calc(var(--n)*9px) no-repeat;padding-bottom:calc(var(--n)*9px + 6px)}
+.regua b{display:block;font-size:24px;color:var(--tinta)}
+.escudos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1em 0}
+.escudos div,.trio div{text-align:center;padding:12px 8px 30px;background:#fbf4e3cc;border:1.5px solid var(--tinta);
+  clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);line-height:1.3}
+.escudos i,.trio i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--selo);
+  color:#fff;font:700 21px/1 var(--mincho);font-style:normal}
+.escudos b,.trio b{display:block;font-size:17px}
+.escudos span{display:block;font-size:13px;color:var(--selo);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:2px 0 4px}
+.escudos small,.trio small{display:block;font-size:13px;color:var(--tinta2)}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin:1em 0}
+.trio div{clip-path:none;border-radius:8px;padding:12px 10px;box-shadow:3px 3px 0 #8a735055}
+.faixas{display:flex;margin:.8em 0;font-weight:700;text-align:center;font-size:15px}
+.faixas span{flex:1;padding:9px 4px;color:#fff;background:var(--selo);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.faixas span:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.faixas span:nth-child(2){opacity:.75}.faixas span:nth-child(3){opacity:.5;color:var(--tinta)}
+.ciclo{position:relative;width:300px;aspect-ratio:1;margin:.6em auto}
+.ciclo svg{position:absolute;inset:0;width:100%;height:100%}
+.el{position:absolute;width:26%;aspect-ratio:1;margin:-13% 0 0 -13%;border-radius:50%;display:grid;place-items:center;text-align:center;
+  color:#fff;font-size:13px;font-weight:700;box-shadow:0 3px 0 #0004,inset 0 0 0 3px #fff3}
+.el i{display:block;font:700 26px/1 var(--mincho);font-style:normal;margin-bottom:2px}
+.chances{margin:1em 0}
+.chances div{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;font-size:15px}
+.chances span{display:block;height:24px;line-height:24px;padding-left:8px;color:#fff;font-weight:700;font-size:13px;border-radius:3px;
+  background:linear-gradient(var(--c),var(--c)) left/var(--p) 100% no-repeat,#8a735033}
+.chances small{color:var(--tinta2);font-size:13px}
+/* ---------- vinheta de fim de capítulo ---------- */
+.fim{display:grid;place-items:center;align-content:center;min-height:0;overflow:hidden}
+.fim svg{width:min(62%,var(--t));height:auto;max-height:100%}
+.sumario ol{list-style:none;padding:0;columns:2;column-gap:28px}
+.sumario li{break-inside:avoid;margin:.35em 0}
+.sumario a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--borda)}
+.sumario span{color:var(--selo);font-family:var(--mincho);margin-right:.4em}
+.aviso{font-size:14px;color:var(--tinta2)}
+.topo{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:var(--selo);color:#fff;text-decoration:none;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+.imprimir{position:fixed;right:14px;bottom:68px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--tinta);color:#f2e6cb;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}.livro{zoom:1!important;width:auto;padding:0}.topo,.imprimir{display:none}
+  .capa,.pagina{box-shadow:none;border-radius:0;break-after:page;margin:0}
+  .pagina:last-child{break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+<style>
+.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa.ferro{background:#4a4d50;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
+.capa.ferro::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
+.capa.ferro::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
+.capa.ferro .costura{z-index:4}.capa.ferro .costura i{background:#cfc9bd;box-shadow:inset 0 1px 2px #000}
+.capa.ferro .costura::before,.capa.ferro .costura::after,.capa.ferro .costura b{background:#cfc9bd88}
+.capa.ferro .titulo small{color:#d8d4cc}.capa.ferro .titulo h1{color:#efe2c4;text-shadow:0 2px 10px #000a}
+.capa.ferro .rodape-capa{color:#d8d4cc}.capa.ferro .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa.ferro .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
+.capa.ferro .etiqueta{background:#efe2c4;color:#1b1714}
+.capa.contra3{background:#2e3033;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contra3 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra3 .hanko{color:#efe2c4;border-color:#c9a55a}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-acao" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.8l6.2 6.2L8 14.2 1.8 8z"/></symbol><symbol id="i-bonus" viewBox="0 0 16 16"><path fill="currentColor" d="M9.4 1L3 9.2h4.2L6.4 15l6.6-8.4H8.8z"/></symbol><symbol id="i-reacao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h6.8a3.2 3.2 0 0 1 0 6.4H6"/><path d="M6 3L3.5 5.5 6 8"/></g></symbol><symbol id="i-chakra" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2C8 1.2 3 6.8 3 10a5 5 0 0 0 10 0C13 6.8 8 1.2 8 1.2z"/><path fill="#fff" opacity=".45" d="M6 10.2a2 2 0 0 0 2 2" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/></symbol><symbol id="i-r1" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect x="6.3" y="6" width="3.4" height="8" rx=".8" fill="currentColor" opacity=".22"/><rect x="11.1" y="2.5" width="3.4" height="11.5" rx=".8" fill="currentColor" opacity=".22"/></symbol><symbol id="i-r2" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect fill="currentColor" x="6.3" y="6" width="3.4" height="8" rx=".8"/><rect x="11.1" y="2.5" width="3.4" height="11.5" rx=".8" fill="currentColor" opacity=".22"/></symbol><symbol id="i-r3" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect fill="currentColor" x="6.3" y="6" width="3.4" height="8" rx=".8"/><rect fill="currentColor" x="11.1" y="2.5" width="3.4" height="11.5" rx=".8"/></symbol><symbol id="i-pessoal" viewBox="0 0 16 16"><circle fill="currentColor" cx="8" cy="4.6" r="2.7"/><path fill="currentColor" d="M2.6 14.6c0-3.2 2.4-5.4 5.4-5.4s5.4 2.2 5.4 5.4z"/></symbol><symbol id="i-area" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.2" stroke-dasharray="2.2 1.8"/></g><circle fill="currentColor" cx="8" cy="8" r="2.6"/></symbol><symbol id="i-reflexos" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13.5C6 13.5 11 10 13.5 2.5"/><path d="M2 9.5c3 0 6-2 8-6"/><path d="M2 5.5c1.6 0 3.2-.8 4.4-2.6"/></g></symbol><symbol id="i-fortitude" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2l5.8 2.1v4.3c0 3.6-2.5 6.2-5.8 7.2-3.3-1-5.8-3.6-5.8-7.2V3.3z"/></symbol><symbol id="i-vontade" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.2a1.3 1.3 0 1 1 1.3-1.3 2.6 2.6 0 0 1-2.6 2.6A3.9 3.9 0 0 1 2.8 5.6 5.2 5.2 0 0 1 8 .9"/><path d="M9.3 6.9a3.9 3.9 0 0 1 3.9 3.9A5.2 5.2 0 0 1 8 15.1"/></g></symbol><symbol id="i-percepcao" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M1.2 8S3.8 3.2 8 3.2 14.8 8 14.8 8 12.2 12.8 8 12.8 1.2 8 1.2 8z"/><circle fill="currentColor" cx="8" cy="8" r="2.4"/></symbol><symbol id="i-dano" viewBox="0 0 16 16"><rect fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" x="2" y="2" width="12" height="12" rx="2.6"/><g fill="currentColor"><circle cx="5.3" cy="5.3" r="1.1"/><circle cx="8" cy="8" r="1.1"/><circle cx="10.7" cy="10.7" r="1.1"/></g></symbol><symbol id="i-coop" viewBox="0 0 16 16"><g fill="currentColor"><circle cx="5.2" cy="4.8" r="2.2"/><circle cx="11" cy="4.8" r="2.2"/><path d="M1 13.6c0-2.6 1.8-4.4 4.2-4.4s4.2 1.8 4.2 4.4z"/><path d="M10.2 9.3c2.6-.4 4.8 1.4 4.8 4.3h-4.1c0-1.6-.3-3-.7-4.3z"/></g></symbol><symbol id="i-c-ataque" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13.5l8-8"/><path d="M10.5 5.5l1-3 2 2-3 1"/><path d="M13.5 13.5l-8-8"/><path d="M5.5 5.5l-1-3-2 2 3 1"/></g></symbol><symbol id="i-c-prender" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="5.5" width="7" height="5" rx="2.5"/><rect x="7.5" y="5.5" width="7" height="5" rx="2.5"/></g></symbol><symbol id="i-c-defesa" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8 1.5l5.5 2v4c0 3.4-2.4 5.8-5.5 6.8-3.1-1-5.5-3.4-5.5-6.8v-4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5.5 8l1.8 1.8L10.8 6"/></symbol><symbol id="i-c-ilusao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.2a1.3 1.3 0 1 1 1.3-1.3 2.6 2.6 0 0 1-2.6 2.6A3.9 3.9 0 0 1 2.8 5.6 5.2 5.2 0 0 1 8 .9"/><path d="M9.3 6.9a3.9 3.9 0 0 1 3.9 3.9A5.2 5.2 0 0 1 8 15.1"/></g></symbol><symbol id="i-c-clone" viewBox="0 0 16 16"><circle fill="currentColor" cx="5.5" cy="5" r="2.3"/><path fill="currentColor" d="M1.4 14c0-2.8 1.8-4.8 4.1-4.8s4.1 2 4.1 4.8z"/><circle cx="11" cy="5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8.6 9.6c.6-.3 1.5-.4 2.4-.4 2.3 0 4 2 4 4.8h-4"/></symbol><symbol id="i-c-movimento" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h7"/><path d="M2 8h11"/><path d="M5 12.5h8"/><path d="M11 5.5L13.5 8 11 10.5"/></g></symbol><symbol id="i-c-suporte" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V3"/><path d="M4 7l4-4 4 4"/><path d="M3 14h10"/></g></symbol><symbol id="i-c-cura" viewBox="0 0 16 16"><path fill="currentColor" d="M6.2 1.5h3.6v4.7h4.7v3.6H9.8v4.7H6.2V9.8H1.5V6.2h4.7z"/></symbol><symbol id="i-c-selamento" viewBox="0 0 16 16"><rect fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" x="2" y="2" width="12" height="12" rx="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6M8 5v6M5 11h6"/></g></symbol><symbol id="i-c-invocacao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5a3 3 0 0 1 1.2-5.8 4 4 0 0 1 7.6 0 3 3 0 0 1 1.2 5.8z"/><path d="M5 14.5h6"/></g></symbol><symbol id="i-c-sensor" viewBox="0 0 16 16"><circle fill="currentColor" cx="8" cy="8" r="1.6"/><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a4.5 4.5 0 0 0 0 6.4M11.2 4.8a4.5 4.5 0 0 1 0 6.4"/><path d="M2.6 2.6a7.6 7.6 0 0 0 0 10.8M13.4 2.6a7.6 7.6 0 0 1 0 10.8"/></g></symbol><symbol id="i-c-utilidade" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2.2a3.4 3.4 0 0 0-4 4.4L2 11.1 4.9 14l4.5-4.5a3.4 3.4 0 0 0 4.4-4L11.6 7.7 8.3 4.4z"/></g></symbol><symbol id="i-alvo" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.6"/><path d="M8 .8v3.4M8 11.8v3.4M.8 8h3.4M11.8 8h3.4"/></g><circle fill="currentColor" cx="8" cy="8" r="1.6"/></symbol><symbol id="i-duracao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.8h8M4 14.2h8"/><path d="M4.8 1.8c0 3.4 3.2 4.2 3.2 6.2s-3.2 2.8-3.2 6.2M11.2 1.8c0 3.4-3.2 4.2-3.2 6.2s3.2 2.8 3.2 6.2"/></g><path fill="currentColor" d="M6.2 13.4c.4-1.6 1.8-2.2 1.8-2.2s1.4.6 1.8 2.2z"/></symbol></svg>
+<div class="livro">
+<header class="capa ferro" aria-label="Capa: Arsenal e Equipamento, Livro III de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo"><small>Ninja Era · Livro III</small><h1>Arsenal e<br>Equipamento</h1></div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">忍具の書</div>
+  <div class="grande" lang="ja" aria-hidden="true">忍具</div>
+  <div class="rodape-capa"><span>inventário · armas · melhorias</span><span class="hanko" lang="ja" aria-hidden="true">具</span></div>
+</header>
+
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>O que o ninja leva, e como cresce</p></div></div>
+  <ol>
+    <li><a href="#principios"><span>則</span>Princípios do Arsenal</a></li>
+    <li><a href="#inventario"><span>荷</span>Inventário e transporte</a></li>
+    <li><a href="#armas"><span>武</span>Armas</a></li>
+    <li><a href="#armaduras"><span>鎧</span>Armaduras e proteções</a></li>
+    <li><a href="#melhorias"><span>造</span>Qualidade, melhorias e criação</a></li>
+    <li><a href="#chakra"><span>印</span>Chakra, selos e marionetes</a></li>
+    <li><a href="#ferramentas"><span>具</span>Ferramentas, ryō e requisição</a></li>
+    <li><a href="#lendarias"><span>伝</span>Armas e artefatos lendários</a></li>
+  </ol>
+</section>
+<section class="pagina" id="principios">
+  <div class="cab"><span class="hanko" lang="ja">則</span><div><h2>Princípios do Arsenal</h2><p>Valem para todos os equipamentos</p></div></div>
+  <p>Este livro diz o que o ninja carrega, onde guarda, quanto tempo leva para sacar e como o equipamento cresce com ele. Armas e armaduras dão <b>variedade e personalização</b>, nunca poder de graça: o dano do ninja continua vindo do dado da arma mais o bônus da disciplina, e todo benefício ofensivo obedece às regras dos Livros I e II.</p>
+  <h3>As regras de ouro</h3>
+  <ul class="lista"><li>Equipamento não gera ações extras além das que o texto diz, nem Reações extras.</li><li>Equipamento não cria nem duplica chakra. Só as pílulas e jutsus do Livro II passam do teto.</li><li>Equipamento não dispensa requisitos de jutsus (elemento dominado, Controle de Chakra, selos).</li><li>Melhorias iguais não se acumulam; cada melhoria vale uma vez por peça.</li><li>Duas armas não dão dois ataques completos: ver capítulo 2.</li><li>Armaduras dão <b>uma</b> redução fixa (a do torso). Proteções pequenas dão benefícios situacionais, nunca redução somada.</li><li>Materiais raros mudam propriedades específicas, não os atributos do portador.</li><li>Clones não duplicam equipamento: um clone usa o que o original lhe passa, e o que ele tiver some ou volta quando ele se desfaz.</li><li>Pergaminhos não guardam pergaminhos; não há armazenamento recursivo.</li><li>Arma comum não reproduz capacidade lendária escolhendo propriedades.</li><li>Taijutsu, Kenjutsu e Bukijutsu continuam sendo disciplinas; equipamento melhora a ferramenta, não substitui o treino.</li><li>Estes valores são do Livro III. Os valores dos Livros I e II não mudam. As cinco armas do Manual (Kunai d4, Shuriken d4, Fūma shuriken d8, Tantō d6, Katana d8) ficam exatamente como estão.</li></ul>
+  <h3>Termos usados</h3>
+  <ul class="lista"><li><b>Físico</b>: dano de armas, Taijutsu, Kenjutsu, Bukijutsu e de quedas. Jutsus de chakra (Ninjutsu, Genjutsu) não são físicos, a menos que uma armadura especial ou melhoria diga o contrário.</li><li><b>Espaço</b>: a unidade de inventário (capítulo 1). <b>PM</b>: Pontos de Melhoria (capítulo 4). <b>Ryō</b>: o dinheiro do mundo ninja (capítulo 6).</li><li><b>Requisito de dado</b>: &quot;Força d8&quot; quer dizer que o personagem precisa ter pelo menos esse dado em Força para usar a peça sem penalidade. Sem o requisito, o ninja ataca com desvantagem com a arma ou sofre a penalidade da armadura.</li></ul>
+</section>
+<section class="pagina" id="inventario">
+  <div class="cab"><span class="hanko" lang="ja">荷</span><div><h2>Inventário e transporte</h2><p>O que o ninja carrega</p></div></div>
+  <p>Não existe peso em quilos. Existem <b>locais</b> (onde o objeto está) e <b>espaços</b> (quanto cabe). O que importa em combate é o que o ninja consegue alcançar.</p>
+  <h3>Onde o equipamento fica</h3>
+  <div class="tabela"><table><tr><th>Local</th><th>Cabe</th></tr><tr><td>Cabeça, Rosto, Torso, Antebraços, Mãos, Pernas, Pés</td><td>1 peça cada (torso: 1 armadura ou colete)</td></tr><tr><td>Costas</td><td>mochila, ou 1 arma grande em suporte</td></tr><tr><td>Cintura</td><td>até 2 compartimentos</td></tr><tr><td>Coxa direita, Coxa esquerda</td><td>1 suporte cada</td></tr><tr><td>Mão direita, Mão esquerda</td><td>1 arma ou objeto cada</td></tr></table></div>
+  <p>Roupa comum não ocupa os locais de proteção.</p>
+  <h3>Compartimentos</h3>
+  <div class="tabela"><table><tr><th>Compartimento</th><th>Capacidade</th><th>Preço (ryō)</th></tr><tr><td>Porta-kunai individual</td><td>1 kunai</td><td>5</td></tr><tr><td>Porta-shuriken</td><td>5 shuriken</td><td>10</td></tr><tr><td>Bolsa ninja de cintura</td><td>3 espaços</td><td>30</td></tr><tr><td>Bolsa de coxa</td><td>2 espaços</td><td>20</td></tr><tr><td>Bainha pequena</td><td>1 arma pequena</td><td>10</td></tr><tr><td>Bainha de espada</td><td>1 espada</td><td>20</td></tr><tr><td>Suporte de arma grande</td><td>1 arma grande, nas costas</td><td>25</td></tr><tr><td>Mochila pequena</td><td>6 espaços</td><td>40</td></tr><tr><td>Mochila de viagem</td><td>12 espaços</td><td>90</td></tr><tr><td>Porta-pergaminhos</td><td>3 pergaminhos pequenos</td><td>25</td></tr></table></div>
+  <p>O ninja pode ter muitas kunai, mas só a que está no <b>suporte individual</b> está pronta. O resto está na bolsa: tem custo de acesso.</p>
+  <h3>Espaços</h3>
+  <div class="tabela"><table><tr><th>Objeto</th><th>Espaços</th></tr><tr><td>Até 5 kunai, até 10 shuriken ou até 5 senbon</td><td>1</td></tr><tr><td>Arma pequena</td><td>1</td></tr><tr><td>Arma média</td><td>2</td></tr><tr><td>Arma grande</td><td>3</td></tr><tr><td>Arma colossal</td><td>5</td></tr><tr><td>Até 3 pergaminhos pequenos</td><td>1</td></tr><tr><td>Pergaminho grande</td><td>2</td></tr><tr><td>Kit médico</td><td>2</td></tr><tr><td>Consumível comum (pílula, antídoto, bomba)</td><td>1</td></tr><tr><td>Até 4 porções de comida</td><td>1</td></tr></table></div>
+  <p>Objeto vestido ou em suporte próprio <b>não</b> gasta espaço de mochila ou bolsa.</p>
+  <h3>Acesso em combate</h3>
+  <div class="tabela"><table><tr><th>Situação</th><th>Custo</th></tr><tr><td>Usar a arma que já está na mão</td><td>nenhum</td></tr><tr><td>Sacar do suporte individual ou da bainha</td><td>parte da ação que usa a arma, <b>uma vez por turno</b></td></tr><tr><td>Tirar um item de uma bolsa ninja</td><td>Ação bônus</td></tr><tr><td>Tirar <b>e usar</b> um consumível de bolsa (pílula, antídoto)</td><td>a Ação do próprio item; tirar não custa a mais</td></tr><tr><td>Tirar um item da mochila</td><td>Ação</td></tr><tr><td>Guardar ou trocar de arma</td><td>Ação bônus</td></tr><tr><td>Soltar o que está na mão</td><td>livre</td></tr><tr><td>Pegar objeto do chão ao alcance</td><td>Ação bônus</td></tr><tr><td>Vestir ou tirar armadura</td><td>só fora de combate</td></tr><tr><td>Tirar algo de um pergaminho de armazenamento</td><td>Ação bônus (jutsu Fūnyū, Livro II)</td></tr></table></div>
+  <p>Um consumível que o Manual já dá como <b>Ação</b> continua sendo uma Ação: tirar da bolsa não soma outra ação.</p>
+  <h3>Exemplo: um Genin</h3>
+  <p><b>Equipado:</b> bandana, roupa ninja, porta-kunai na coxa direita com 1 kunai, bolsa ninja na cintura, bainha nas costas com um tantō.</p>
+  <p><b>Bolsa (3/3 espaços):</b> 4 kunai (1 espaço), 10 shuriken (1 espaço), 1 pílula de soldado (1 espaço).</p>
+  <p>O ninja leva tudo, mas na luta só alcança de graça o tantō e a kunai do suporte. Uma kunai da bolsa custa uma Ação bônus.</p>
+  <h3>Carga excepcional</h3>
+  <p>Quem precisa levar mais do que os compartimentos comportam carrega <b>carga solta</b> (nos braços ou no ombro). O limite sem penalidade é <b>2 + bônus de Força</b> espaços. Acima disso:</p>
+  <div class="tabela"><table><tr><th>Carga</th><th>Efeito</th></tr><tr><td>Normal (até o limite)</td><td>nenhum</td></tr><tr><td>Sobrecarga (até +4 espaços)</td><td>desvantagem em Atletismo e Furtividade</td></tr><tr><td>Extrema (de +5 a +8)</td><td>condição Lento</td></tr><tr><td>Acima disso</td><td>impossível sozinho; só em dupla ou com jutsu</td></tr></table></div>
+  <p>Força muda quanto se carrega solto, não o tamanho das bolsas. Carga solta de mais de 3 espaços ocupa uma mão.</p>
+  <h3>Ficha de inventário</h3>
+  <p>A ficha do personagem ganha uma folha com estes campos, para ver de relance o que está ao alcance:</p>
+  <div class="tabela"><table><tr><th>Campo</th><th>O que anotar</th></tr><tr><td>Vestido</td><td>cabeça, rosto, torso, antebraços, mãos, pernas, pés</td></tr><tr><td>Nas mãos</td><td>arma ou objeto de cada mão</td></tr><tr><td>Acesso rápido</td><td>suportes de coxa, bainhas, porta-kunai (o que está pronto)</td></tr><tr><td>Bolsas</td><td>cada bolsa, seus espaços e o conteúdo</td></tr><tr><td>Mochila e carga solta</td><td>conteúdo e espaços</td></tr><tr><td>Pergaminhos</td><td>capacidade e o que está selado</td></tr><tr><td>Em casa</td><td>o que ficou na vila</td></tr><tr><td>Requisitado</td><td>o que é da vila (devolver)</td></tr><tr><td>Consumíveis</td><td>o que resta de cada um</td></tr><tr><td>Ryō</td><td>dinheiro</td></tr><tr><td>Estado e melhorias</td><td>estado de conservação e PM usados de cada peça</td></tr></table></div>
+</section>
+<section class="pagina" id="armas">
+  <div class="cab"><span class="hanko" lang="ja">武</span><div><h2>Armas</h2><p>Lâminas, hastes, arremesso e distância</p></div></div>
+  <p>O dano de um ataque com arma é sempre <b>dado da arma + bônus da disciplina</b> (Kenjutsu para espadas e lâminas na mão, Bukijutsu para kunai, arremesso, hastes, fios e armas de distância, Taijutsu para garras e punhos). A arma escolhe a ferramenta; o treino faz o dano.</p>
+  <h3>Categorias</h3>
+  <ul class="lista"><li><b>Pequenas:</b> kunai, tantō, facas, lâminas de punho, garras.</li><li><b>Espadas:</b> katana, wakizashi, ninjatō e as espadas pesadas.</li><li><b>Hastes:</b> bastão, lança, naginata.</li><li><b>Flexíveis:</b> correntes, chicotes, fios, kusarigama.</li><li><b>Arremesso:</b> kunai, shuriken, senbon, Fūma shuriken.</li><li><b>Distância:</b> arco, besta, zarabatana, lançador de pulso.</li><li><b>Pesadas:</b> espadas colossais, machados, martelos, grandes foices, leque de guerra.</li><li><b>Especiais, Lendárias:</b> capítulos 4 (qualidade) e 7.</li></ul>
+  <p>Duas armas com nome ou aparência diferente mas as mesmas regras são a mesma ficha: a diferença é de estética (capítulo 6).</p>
+  <h3>Construtor de armas</h3>
+  <p>Toda arma, do catálogo ou inventada, se monta com as tabelas abaixo. Escolha o <b>tamanho</b>, gaste os <b>PF</b> (Pontos de Forma) em dado, alcance e propriedades, e pronto: o preço e os requisitos saem das tabelas.</p>
+  <p><b>Passo 1: o tamanho</b></p>
+  <div class="tabela"><table><tr><th>Tam.</th><th>Espaços</th><th>Dado base</th><th>Dado máximo</th><th>Mãos normais</th><th>PF</th><th>Requisito</th><th>Preço base</th></tr><tr><td>Pequena (P)</td><td>1</td><td>d4</td><td>d6</td><td>1</td><td>4</td><td>nenhum</td><td>5</td></tr><tr><td>Média (M)</td><td>2</td><td>d6</td><td>d8</td><td>1</td><td>5</td><td>nenhum</td><td>30</td></tr><tr><td>Grande (G)</td><td>3</td><td>d8</td><td>d10</td><td>2</td><td>6</td><td>nenhum</td><td>50</td></tr><tr><td>Pesada (Pes)</td><td>3</td><td>d10</td><td>d10</td><td>2</td><td>7</td><td>Força d8 e Grau 2</td><td>150</td></tr><tr><td>Colossal (Col)</td><td>5</td><td>d12</td><td>d12</td><td>2</td><td>8</td><td>Força d10 e Grau 3</td><td>400</td></tr></table></div>
+  <p>Pequena e Média cabem no suporte individual; as outras exigem bainha grande ou suporte nas costas. Munição pequena (kunai, shuriken, senbon) conta 1 espaço por 5 ou por 10 unidades.</p>
+  <p><b>Passo 2: a disciplina</b></p>
+  <div class="tabela"><table><tr><th>Disciplina</th><th>Serve para</th></tr><tr><td>Kenjutsu</td><td>espadas e lâminas na mão, machados, foices</td></tr><tr><td>Bukijutsu</td><td>kunai, hastes, correntes, fios, armas de arremesso e de distância, martelos</td></tr><tr><td>Taijutsu</td><td>garras e proteções de mão que estendem o soco</td></tr></table></div>
+  <p>A disciplina define o bônus de dano e de Aparar.</p>
+  <p><b>Passo 3: dado, alcance e mãos</b></p>
+  <div class="tabela"><table><tr><th>Escolha</th><th>PF</th></tr><tr><td>Subir o dado um passo (até o dado máximo do tamanho)</td><td>2 por passo</td></tr><tr><td>Descer o dado um passo (mínimo d4)</td><td>devolve 1 por passo</td></tr><tr><td>Alcance: corpo a corpo</td><td>0</td></tr><tr><td>Alcance: perto</td><td>1</td></tr><tr><td>Alcance: corpo a corpo ou perto</td><td>1</td></tr><tr><td>Alcance: perto ou longe</td><td>2</td></tr><tr><td>Alcance: longe (arco, besta e semelhantes)</td><td>2</td></tr><tr><td>Mãos: uma mão a menos que o normal do tamanho</td><td>1</td></tr><tr><td>Mãos: uma mão a mais que o normal do tamanho</td><td>devolve 1</td></tr></table></div>
+  <p><b>Passo 4: propriedades</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>PF</th><th>O que faz</th></tr><tr><td>Leve</td><td>1</td><td>pode ser a arma de segunda mão do combate duplo (seção 5)</td></tr><tr><td>Pesada / Colossal</td><td>0</td><td>vêm do tamanho: exigem os requisitos da tabela; sem eles, ataca com desvantagem</td></tr><tr><td>Duas mãos</td><td>0</td><td>a mão a mais já está na linha de mãos</td></tr><tr><td>Arremessável</td><td>1</td><td>pode ser arremessada até perto com Bukijutsu e cai ao lado do alvo</td></tr><tr><td>Defensiva</td><td>1</td><td>ao Aparar com a arma, o dano reduzido sobe em 1</td></tr><tr><td>Flexível</td><td>1</td><td>permite as manobras Prender e Derrubar até perto, sem mudar teste ou custo</td></tr><tr><td>Discreta</td><td>1</td><td>vantagem em Furtividade para escondê-la; fora isso, nada</td></tr><tr><td>Condutora</td><td>1</td><td>aceita fluxo de chakra (capítulo 5)</td></tr><tr><td>Articulada</td><td>2</td><td>a ficha lista as duas formas; trocar de forma é uma Ação bônus</td></tr><tr><td>Retornável</td><td>1</td><td>uma Ação bônus faz a arma arremessada, a até perto, voltar à mão</td></tr><tr><td>Selável</td><td>1</td><td>já tem marca de selo; entra e sai de pergaminho sem teste</td></tr><tr><td>Contundente</td><td>1</td><td>ignora 1 ponto de redução de armadura</td></tr><tr><td>Envenenável</td><td>1</td><td>aceita veneno aplicado antes; o efeito é o do veneno</td></tr><tr><td>Munição</td><td>devolve 1</td><td>gasta uma munição por ataque; sem munição, não ataca</td></tr><tr><td>Recarga</td><td>devolve 1</td><td>entre dois ataques, uma Ação bônus para recarregar</td></tr><tr><td>Frágil</td><td>devolve 1</td><td>o teste de resistência do equipamento (capítulo 4) sai com desvantagem</td></tr><tr><td>Colossal (extra)</td><td>0</td><td>exige suporte nas costas; quem a usa não anda mais que uma faixa no turno em que ataca</td></tr></table></div>
+  <p>Nenhuma propriedade dá condição, ação, dano ou chakra de graça. Efeitos ofensivos a mais vêm de jutsu ou de melhoria (capítulo 4).</p>
+  <p><b>Passo 5: conta final</b></p>
+  <ul class="lista"><li><b>PF usados</b> = dado + alcance + mãos + propriedades. Não pode passar dos PF do tamanho.</li><li><b>Preço</b> (ryō) = preço base do tamanho + 10 por PF usado. Qualidade e material mudam o preço pelas tabelas do capítulo 4.</li><li><b>Requisito de Grau e de Força</b> são os do tamanho. Propriedades não criam requisito novo.</li></ul>
+  <h3>Catálogo</h3>
+  <p>Gerado pelas tabelas acima. As cinco armas do Manual (<b>M</b>) mantêm os valores do Manual. <b>PF</b> é o gasto de cada arma; as que não usam todos os PF do tamanho deixam espaço para você personalizar.</p>
+  <div class="tabela"><table><tr><th>Arma</th><th>Tam.</th><th>Disciplina</th><th>Dano</th><th>Alcance</th><th>Mãos</th><th>Propriedades</th><th>PF</th><th>Preço</th></tr><tr><td>Kunai (M)</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>corpo a corpo ou perto</td><td>1</td><td>Leve, Arremessável</td><td>3/4</td><td>35</td></tr><tr><td>Shuriken (M)</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>perto</td><td>1</td><td>Arremessável</td><td>2/4</td><td>25</td></tr><tr><td>Senbon</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>perto</td><td>1</td><td>Arremessável, Discreta</td><td>3/4</td><td>35</td></tr><tr><td>Faca de combate</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>corpo a corpo</td><td>1</td><td>Leve, Discreta</td><td>2/4</td><td>25</td></tr><tr><td>Lâmina de punho</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>corpo a corpo</td><td>1</td><td>Leve, Discreta</td><td>2/4</td><td>25</td></tr><tr><td>Garras de mão</td><td>P</td><td>Taijutsu</td><td>d6</td><td>corpo a corpo</td><td>1</td><td>Leve</td><td>3/4</td><td>35</td></tr><tr><td>Kunai de argola</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>corpo a corpo ou perto</td><td>1</td><td>Arremessável, Retornável</td><td>3/4</td><td>35</td></tr><tr><td>Tantō (M)</td><td>P</td><td>Kenjutsu</td><td>d6</td><td>corpo a corpo</td><td>1</td><td>Leve, Discreta</td><td>4/4</td><td>45</td></tr><tr><td>Corrente</td><td>P</td><td>Bukijutsu</td><td>d6</td><td>perto</td><td>1</td><td>Flexível</td><td>4/4</td><td>45</td></tr><tr><td>Fio de aço</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>perto</td><td>1</td><td>Flexível, Discreta</td><td>3/4</td><td>35</td></tr><tr><td>Zarabatana</td><td>P</td><td>Bukijutsu</td><td>d4</td><td>perto</td><td>1</td><td>Discreta, Munição</td><td>1/4</td><td>15</td></tr><tr><td>Lançador de pulso</td><td>P</td><td>Bukijutsu</td><td>d6</td><td>perto</td><td>1</td><td>Discreta, Munição</td><td>3/4</td><td>35</td></tr><tr><td>Wakizashi</td><td>M</td><td>Kenjutsu</td><td>d6</td><td>corpo a corpo</td><td>1</td><td>Leve</td><td>1/5</td><td>40</td></tr><tr><td>Ninjatō</td><td>M</td><td>Kenjutsu</td><td>d6</td><td>corpo a corpo</td><td>1</td><td>Discreta, Condutora</td><td>2/5</td><td>50</td></tr><tr><td>Katana (M)</td><td>M</td><td>Kenjutsu</td><td>d8</td><td>corpo a corpo</td><td>1</td><td>nenhuma</td><td>2/5</td><td>50</td></tr><tr><td>Espada reta</td><td>M</td><td>Kenjutsu</td><td>d8</td><td>corpo a corpo</td><td>1</td><td>Defensiva</td><td>3/5</td><td>60</td></tr><tr><td>Bastão</td><td>M</td><td>Bukijutsu</td><td>d6</td><td>corpo a corpo</td><td>2</td><td>Defensiva</td><td>0/5</td><td>30</td></tr><tr><td>Bastão articulado</td><td>M</td><td>Bukijutsu</td><td>d6</td><td>corpo a corpo</td><td>1</td><td>Articulada, Flexível</td><td>3/5</td><td>60</td></tr><tr><td>Kusarigama</td><td>M</td><td>Bukijutsu</td><td>d6</td><td>corpo a corpo ou perto</td><td>2</td><td>Flexível</td><td>1/5</td><td>40</td></tr><tr><td>Fūma shuriken (M)</td><td>M</td><td>Bukijutsu</td><td>d8</td><td>perto ou longe</td><td>2</td><td>Arremessável, Selável</td><td>5/5</td><td>80</td></tr><tr><td>Lança</td><td>G</td><td>Bukijutsu</td><td>d8</td><td>corpo a corpo ou perto</td><td>2</td><td>Arremessável</td><td>2/6</td><td>70</td></tr><tr><td>Naginata</td><td>G</td><td>Bukijutsu</td><td>d8</td><td>corpo a corpo</td><td>2</td><td>Defensiva</td><td>1/6</td><td>60</td></tr><tr><td>Arco</td><td>G</td><td>Bukijutsu</td><td>d8</td><td>longe</td><td>2</td><td>Munição</td><td>1/6</td><td>60</td></tr><tr><td>Besta</td><td>G</td><td>Bukijutsu</td><td>d10</td><td>longe</td><td>2</td><td>Munição, Recarga</td><td>2/6</td><td>70</td></tr><tr><td>Leque de guerra</td><td>G</td><td>Bukijutsu</td><td>d6</td><td>corpo a corpo</td><td>2</td><td>Defensiva, Condutora</td><td>1/6</td><td>60</td></tr><tr><td>Espada pesada</td><td>Pes</td><td>Kenjutsu</td><td>d10</td><td>corpo a corpo</td><td>2</td><td>nenhuma</td><td>0/7</td><td>150</td></tr><tr><td>Machado de guerra</td><td>Pes</td><td>Kenjutsu</td><td>d10</td><td>corpo a corpo</td><td>2</td><td>nenhuma</td><td>0/7</td><td>150</td></tr><tr><td>Martelo de guerra</td><td>Pes</td><td>Bukijutsu</td><td>d10</td><td>corpo a corpo</td><td>2</td><td>Contundente</td><td>1/7</td><td>160</td></tr><tr><td>Grande foice</td><td>Pes</td><td>Kenjutsu</td><td>d10</td><td>corpo a corpo</td><td>2</td><td>Flexível</td><td>1/7</td><td>160</td></tr><tr><td>Espada colossal</td><td>Col</td><td>Kenjutsu</td><td>d12</td><td>corpo a corpo</td><td>2</td><td>nenhuma</td><td>0/8</td><td>400</td></tr></table></div>
+  <h3>Exemplos de arma inventada</h3>
+  <ul class="lista"><li><b>Wakizashi de duas pontas (M):</b> Média d6; Kenjutsu; Leve (1) e Discreta (1) = 2 PF de 5; sobram 3 PF para subir o dado (2): vira d8 por 4 PF. Preço 30 + 40 = 70.</li><li><b>Lança de caça (G):</b> Grande d8; Bukijutsu; perto ou longe (2), Arremessável (1), Retornável (1) = 4 PF de 6; preço 50 + 40 = 90.</li><li><b>Foice de elite (Pes):</b> Pesada d10; Kenjutsu; Flexível (1), Condutora (1), Selável (1), Defensiva (1) = 4 PF de 7; preço 150 + 40 = 190.</li><li><b>Garra de batalha (P):</b> Pequena d4 → d6 (2); Taijutsu; Leve (1) e Envenenável (1) = 4 PF de 4; preço 5 + 40 = 45.</li></ul>
+  <h3>Armas duplas</h3>
+  <p>Uma arma em cada mão não dá dois ataques completos. O <b>combate duplo</b> funciona assim: quem usa a Ação para atacar com a arma da mão principal pode, <b>uma vez por turno</b>, atacar também com a arma da outra mão como <b>Ação bônus</b>, desde que as duas sejam Leves. O segundo ataque rola normalmente, mas causa só o <b>dado da arma, sem o bônus da disciplina</b>. Esse segundo ataque conta no limite global de ações adicionais do Livro II e não soma com manobras ou jutsus que também dêem ataque adicional no mesmo turno.</p>
+  <p>Outras combinações:</p>
+  <ul class="lista"><li><b>Espada e kunai</b> ou <b>arma e escudo:</b> a arma de uma mão e o item de outra; só o combate duplo permite o segundo ataque, e o escudo não ataca.</li><li><b>Arma principal e secundária sem Leve:</b> pode empunhar as duas, mas ataca só com uma por turno.</li></ul>
+  <h3>Atacar com arma: o essencial</h3>
+  <ul class="lista"><li><b>Atributo do ataque:</b> o que o Manual diz para a disciplina (Agilidade ou Força, no Kenjutsu).</li><li><b>Aparar</b> com arma usa o bônus de Kenjutsu ou Taijutsu como no Manual.</li><li><b>Arma em mão errada ou sem requisito:</b> desvantagem no ataque.</li><li><b>Sacar:</b> o saque do suporte individual faz parte da ação do ataque (capítulo 1).</li></ul>
+</section>
+<section class="pagina" id="armaduras">
+  <div class="cab"><span class="hanko" lang="ja">鎧</span><div><h2>Armaduras e proteções</h2><p>Proteção leve, sem invulnerabilidade</p></div></div>
+  <p>A proteção ninja é leve: ela tira um pedaço do dano, não torna ninguém invulnerável. A escolha é entre <b>proteção, mobilidade e discrição</b>.</p>
+  <h3>Como a armadura funciona</h3>
+  <ul class="lista"><li><b>Uma redução só:</b> vale a da peça do <b>torso</b>. Ela reduz o dano <b>físico</b> (armas, Taijutsu, Kenjutsu, Bukijutsu, queda) em um valor fixo.</li><li><b>Quando entra:</b> é a etapa 6 da ordem de dano (reduções fixas, regras globais do Livro II), <b>depois</b> do Aparar. Quem Apara e tem armadura soma as duas reduções.</li><li><b>Mínimo 1:</b> um ataque que acertou e só foi reduzido causa pelo menos 1 de dano.</li><li><b>O dado de acerto em cheio</b> (superar a defesa por 5 ou mais) <b>ignora</b> a armadura.</li><li><b>Jutsus de chakra</b> (Ninjutsu, Genjutsu) não são reduzidos, a menos que a armadura especial ou a melhoria diga que protege contra aquele tipo.</li><li>Armadura não muda Reflexos, Fortitude, Vontade nem Percepção.</li></ul>
+  <div class="tabela"><table><tr><th>Armadura</th><th>Redução</th><th>Requisito</th><th>Efeito colateral</th><th>Preço</th></tr><tr><td>Roupa comum</td><td>0</td><td>nenhum</td><td>nenhum</td><td>5</td></tr><tr><td>Roupa reforçada</td><td>1</td><td>nenhum</td><td>nenhum</td><td>40</td></tr><tr><td>Colete ninja leve</td><td>1</td><td>nenhum</td><td>cabem 1 bolsa de cintura a mais</td><td>60</td></tr><tr><td>Colete chunin</td><td>2</td><td>patente chunin ou requisição</td><td>cabem 2 espaços de bolso</td><td>150</td></tr><tr><td>Armadura ANBU</td><td>2</td><td>obtida por patente ANBU ou missão</td><td>silenciosa: sem penalidade em Furtividade</td><td>300</td></tr><tr><td>Armadura de placas</td><td>3</td><td>Força d8</td><td>desvantagem em Furtividade</td><td>450</td></tr><tr><td>Armadura samurai</td><td>4</td><td>Força d10, Grau 2</td><td>desvantagem em Furtividade e em Esquivar</td><td>700</td></tr></table></div>
+  <p>Vestir e tirar só fora de combate. Sem o requisito de Força, a armadura vale a metade (arredonde para baixo) e dá desvantagem em Atletismo.</p>
+  <h3>1b. Construtor de armadura</h3>
+  <p>Para montar uma armadura qualquer, gaste até <b>4 PF</b> (Pontos de Forma). Os custos e as devoluções:</p>
+  <div class="tabela"><table><tr><th>Escolha</th><th>PF</th></tr><tr><td>Redução física 1</td><td>1</td></tr><tr><td>Redução física 2</td><td>3</td></tr><tr><td>Redução física 3</td><td>5</td></tr><tr><td>Redução física 4</td><td>7</td></tr><tr><td>Bolsos (+2 espaços de bolso)</td><td>1</td></tr><tr><td>Silenciosa (sem penalidade de Furtividade)</td><td>1</td></tr><tr><td>Requisito de patente ou de obtenção</td><td>devolve 1</td></tr><tr><td>Requisito Força d8</td><td>devolve 1</td></tr><tr><td>Requisito Força d10 e Grau 2</td><td>devolve 2</td></tr><tr><td>Desvantagem em Furtividade</td><td>devolve 1</td></tr><tr><td>Desvantagem em Esquivar</td><td>devolve 1</td></tr></table></div>
+  <p>O catálogo acima cabe nessa conta (o colete chunin: redução 2 = 3, patente devolve 1, total 2; a armadura de placas: 5, Força d8 devolve 1, Furtividade devolve 1, total 3). <b>Preço</b> = 20 + 30 por PF usado. Efeitos especiais vêm de melhorias (capítulo 4).</p>
+  <h3>Proteções individuais</h3>
+  <p>Cada peça abaixo dá <b>um benefício situacional</b> e <b>nenhuma redução de dano</b>. Um personagem pode usar todas elas; o que não pode é somar redução de peça pequena. Cada benefício vale uma vez por turno.</p>
+  <div class="tabela"><table><tr><th>Peça</th><th>Local</th><th>Benefício</th><th>Preço</th></tr><tr><td>Bandana metálica</td><td>cabeça</td><td>vantagem contra ser Atordoado por golpe na cabeça, uma vez por cena</td><td>25</td></tr><tr><td>Capacete</td><td>cabeça</td><td>como a bandana, e cobre a nuca</td><td>40</td></tr><tr><td>Máscara</td><td>rosto</td><td>vantagem contra gases, fumaça e venenos inalados</td><td>30</td></tr><tr><td>Protetor de pescoço</td><td>torso (acessório)</td><td>o dado extra do acerto em cheio de arma cortante contra o portador vale pela metade</td><td>35</td></tr><tr><td>Protetor de antebraço</td><td>antebraços</td><td>o Aparar sem arma reduz 1 a mais</td><td>30</td></tr><tr><td>Luvas reforçadas</td><td>mãos</td><td>vantagem em segurar, agarrar e se soltar de agarrões; socos não machucam quem bate</td><td>25</td></tr><tr><td>Protetor de perna</td><td>pernas</td><td>dano de queda reduzido em 1d4</td><td>30</td></tr><tr><td>Botas ninja</td><td>pés</td><td>vantagem em Atletismo para equilíbrio em terreno ruim</td><td>35</td></tr><tr><td>Escudo leve</td><td>mão</td><td>o Aparar com ele reduz 2 a mais; ocupa uma mão; só vale contra o que vem de frente</td><td>50</td></tr><tr><td>Escudo de corpo</td><td>mão</td><td>cobertura portátil: quem se esconde atrás dele tem cobertura; Lento enquanto o empunha</td><td>120</td></tr><tr><td>Veste especial</td><td>torso (roupa)</td><td>um benefício de ambiente à escolha do mestre, a partir da lista da seção 3</td><td>150</td></tr></table></div>
+  <h3>Armaduras e vestes especiais</h3>
+  <p>Uma armadura especial é uma armadura comum mais <b>melhorias</b> pagas com PM (capítulo 4). Os efeitos possíveis são os da lista, e cada um tem preço e limite dentro do orçamento de PM da peça:</p>
+  <div class="tabela"><table><tr><th>Efeito</th><th>PM</th><th>Limite</th></tr><tr><td>Resistência a um elemento</td><td>2</td><td>a armadura reduz em 2 o dano daquele elemento, mas esse efeito não soma com a redução física</td></tr><tr><td>Absorção limitada de chakra</td><td>3</td><td>recupera até o Grau de chakra no máximo uma vez por cena, só do chakra de um jutsu que acertou o portador; nunca mais que o jutsu custou</td></tr><tr><td>Proteção contra uma condição</td><td>2</td><td>vantagem contra uma condição específica (Cego, Envenenado, Lento, Preso…)</td></tr><tr><td>Isolamento sensorial</td><td>2</td><td>vantagem contra ilusões que dependem de ver ou ouvir; só uma das duas</td></tr><tr><td>Camuflagem</td><td>2</td><td>vantagem em Furtividade em um tipo de ambiente</td></tr><tr><td>Proteção ambiental</td><td>1</td><td>ignora o clima extremo de um tipo (frio, calor, gás)</td></tr><tr><td>Regulação de temperatura</td><td>1</td><td>acaba com a desvantagem de calor ou frio</td></tr><tr><td>Selo defensivo</td><td>3</td><td>uma vez por missão, anula o dano de um ataque físico, se o portador gastar 2 de chakra</td></tr></table></div>
+  <p>Nenhum desses efeitos substitui a redução física do torso, e os de resistência contra condições não anulam a proteção contra controle forte do Livro II.</p>
+</section>
+<section class="pagina" id="melhorias">
+  <div class="cab"><span class="hanko" lang="ja">造</span><div><h2>Qualidade, melhorias e criação</h2><p>Qualidade, melhorias e criação</p></div></div>
+  <p>Uma peça boa não é uma peça mágica. <b>Qualidade</b> diz como a peça foi feita e quantas melhorias ela comporta. <b>Raridade</b> diz o quanto é difícil de achar. Qualidade não aumenta dado de dano sozinha.</p>
+  <h3>Qualidade</h3>
+  <div class="tabela"><table><tr><th>Qualidade</th><th>Melhorias (PM)</th><th>Resistência do equipamento</th><th>Preço</th></tr><tr><td>Improvisada</td><td>0</td><td>DT 11 (d8)</td><td>metade</td></tr><tr><td>Comum</td><td>1</td><td>DT 8</td><td>tabela</td></tr><tr><td>Superior</td><td>2</td><td>DT 6</td><td>× 3</td></tr><tr><td>Especializada</td><td>3</td><td>DT 5</td><td>× 6</td></tr><tr><td>Obra-prima</td><td>4</td><td>DT 4</td><td>× 12</td></tr><tr><td>Lendária</td><td>ficha própria</td><td>ficha própria</td><td>ficha própria</td></tr></table></div>
+  <p><b>PM</b> (Pontos de Melhoria) é a capacidade de personalização da peça: cada melhoria ocupa parte dela. O que está acima no catálogo é de qualidade <b>Comum</b>, salvo se a linha disser outra.</p>
+  <h3>Melhorias de arma</h3>
+  <div class="tabela"><table><tr><th>Melhoria</th><th>PM</th></tr><tr><td>Durabilidade aprimorada (a resistência do equipamento melhora 1 passo)</td><td>1</td></tr><tr><td>Empunhadura aprimorada (remove um requisito de dado de Força, no máximo um passo)</td><td>1</td></tr><tr><td>Redução de volume (−1 espaço, no mínimo 1)</td><td>1</td></tr><tr><td>Acabamento discreto (ganha Discreta)</td><td>1</td></tr><tr><td>Compatibilidade com chakra (ganha Condutora)</td><td>1</td></tr><tr><td>Suporte integrado (guardada em local sem gastar espaço do compartimento)</td><td>1</td></tr><tr><td>Propriedade defensiva (ganha Defensiva)</td><td>2</td></tr><tr><td>Configuração alternativa (ganha Articulada, com a segunda forma da ficha)</td><td>2</td></tr><tr><td>Selo de retorno (ganha Retornável)</td><td>2</td></tr><tr><td>Canalização elemental especializada (um elemento flui melhor: vantagem no teste do jutsu de fluxo, uma vez por cena)</td><td>2</td></tr><tr><td>Aumento de um passo de dano</td><td>3</td></tr></table></div>
+  <p>O aumento de dano vale <b>uma vez por peça</b>, e o dado nunca passa de d12 (salvo as lendárias, que têm ficha).</p>
+  <h3>Melhorias de armadura</h3>
+  <div class="tabela"><table><tr><th>Melhoria</th><th>PM</th></tr><tr><td>Durabilidade aprimorada</td><td>1</td></tr><tr><td>Bolsos adicionais (+2 espaços de bolso)</td><td>1</td></tr><tr><td>Regulação térmica</td><td>1</td></tr><tr><td>Acabamento silencioso</td><td>1</td></tr><tr><td>Revestimento ambiental</td><td>1</td></tr><tr><td>Resistência elemental específica</td><td>2</td></tr><tr><td>Redução de uma penalidade de mobilidade (uma só)</td><td>2</td></tr><tr><td>Selo defensivo</td><td>3</td></tr><tr><td>Aumento de proteção física (+1 na redução, máximo 4 na peça)</td><td>3</td></tr></table></div>
+  <h3>Melhorias de compartimento</h3>
+  <p>Cada bolsa ou mochila tem 1 PM de qualidade Comum. Exemplos: bolsa expandida (+1 espaço), compartimento oculto (um espaço que só se acha revistando), fechamento silencioso, proteção contra água, compartimento protegido por selo (abre só com o chakra do dono), suporte de acesso rápido (um item pronto como se fosse suporte individual), identificação por assinatura de chakra. Cada um custa 1 PM.</p>
+  <p><b>Regras comuns:</b> a mesma melhoria não se compra duas vezes na mesma peça; a soma de PM não passa da capacidade da qualidade; mudar a aparência de uma peça não gasta PM (capítulo 6).</p>
+  <h3>Materiais</h3>
+  <p>Um material dá <b>uma ou duas aplicações próprias</b>, nunca um bônus geral.</p>
+  <div class="tabela"><table><tr><th>Material</th><th>O que muda</th></tr><tr><td>Ferro comum</td><td>base</td></tr><tr><td>Aço ninja</td><td>resistência do equipamento um passo melhor</td></tr><tr><td>Metal condutor de chakra</td><td>conta como Condutora sem gastar PM</td></tr><tr><td>Madeira especial</td><td>peça compatível com selos: ganha Selável</td></tr><tr><td>Metal leve</td><td>−1 espaço (mínimo 1) ou um requisito de Força um passo menor</td></tr><tr><td>Liga resistente</td><td>resistência um passo melhor e imune ao desgaste por ambiente (ferrugem, água)</td></tr><tr><td>Tecido ninja</td><td>sem penalidade de mobilidade em peça leve</td></tr><tr><td>Tecido camuflado</td><td>vantagem em Furtividade num ambiente</td></tr><tr><td>Material isolante</td><td>ganha um efeito ambiental ou de resistência elemental da lista de armaduras, sem gastar PM, só um</td></tr><tr><td>Material de linhagem</td><td>só funciona na mão de quem tem a linhagem correspondente</td></tr><tr><td>Material lendário</td><td>só em peça lendária</td></tr></table></div>
+  <p>O preço do material soma ao da peça: comum +0, especial +50%, raro +150%, lendário só em ficha.</p>
+  <h3>Criar equipamento</h3>
+  <p>Todo jogador pode inventar armas, armaduras e ferramentas. A criação é um jogo de regras, sem conhecimento de forja real.</p>
+  <p>1. <b>Modelo básico:</b> uma peça do catálogo (ou uma ferramenta do capítulo 6).</p>
+  <p>2. <b>Material.</b></p>
+  <p>3. <b>Qualidade</b> pretendida.</p>
+  <p>4. <b>Melhorias</b>, dentro do PM da qualidade.</p>
+  <p>5. <b>Requisitos, nome e aparência.</b></p>
+  <p><b>Dificuldade</b> de projeto (o Manual usa 5, 8, 11, 14): Comum 5, Superior 8, Especializada 11, Obra-prima 14. O teste é <b>Conhecimento Ninja + Intelecto</b>, com acesso a um artesão ou oficina. Lendária não se cria: é um projeto especial do mestre.</p>
+  <div class="tabela"><table><tr><th>Qualidade</th><th>Tempo de trabalho</th><th>Custo em ryō</th></tr><tr><td>Comum</td><td>1 dia</td><td>preço de tabela</td></tr><tr><td>Superior</td><td>1 interlúdio</td><td>× 3</td></tr><tr><td>Especializada</td><td>2 interlúdios</td><td>× 6</td></tr><tr><td>Obra-prima</td><td>3 interlúdios</td><td>× 12</td></tr></table></div>
+  <p>Uma falha não destrói o projeto: gasta mais um interlúdio ou uma nova tentativa. Quem não faz o próprio equipamento <b>encomenda</b> a um artesão; o preço é o mesmo e o prazo é o da tabela.</p>
+  <h3>Durabilidade e manutenção</h3>
+  <p>Não se rola durabilidade a cada golpe. Cada peça tem um <b>estado</b>:</p>
+  <div class="tabela"><table><tr><th>Estado</th><th>Efeito</th></tr><tr><td>Intacto</td><td>normal</td></tr><tr><td>Desgastado</td><td>sem penalidade</td></tr><tr><td>Danificado</td><td>perde uma propriedade (a de menor valor) ou recebe desvantagem em um uso</td></tr><tr><td>Comprometido</td><td>pelo menos metade da eficiência: dano um passo menor, redução −1</td></tr><tr><td>Quebrado</td><td>não pode ser usado normalmente</td></tr></table></div>
+  <p><b>Quando se rola:</b> o equipamento faz um <b>teste de resistência</b> (d8 contra a DT da qualidade) quando (a) Apara um ataque de rank B ou maior, (b) a armadura leva um acerto em cheio, (c) sofre fogo, ácido ou raio de forma sustentada, (d) é usado em fluxo de chakra sem a propriedade Condutora. Falhou, desce um estado.</p>
+  <p><b>Reparo:</b> no interlúdio, um artesão sobe um estado por interlúdio com custo de 10% do preço por estado, ou o dono faz com Conhecimento Ninja + Intelecto contra a DT do projeto. Quebrado só volta com oficina. Peça lendária se restaura pela ficha dela.</p>
+</section>
+<section class="pagina" id="chakra">
+  <div class="cab"><span class="hanko" lang="ja">印</span><div><h2>Chakra, selos e marionetes</h2><p>Chakra, selos e marionetes</p></div></div>
+  <p>O equipamento conversa com o chakra, mas não o substitui: a arma carrega o jutsu, <b>o jutsu continua sendo do ninja</b>.</p>
+  <h3>Fluxo de chakra nas armas</h3>
+  <p>Uma arma <b>Condutora</b> (ou feita de metal condutor) aceita os jutsus do Livro II que dizem &quot;exige uma espada&quot; ou &quot;exige uma arma&quot; (como Chakra Nagashi: Shōgekizan), além de revestimentos de elemento.</p>
+  <ul class="lista"><li><b>Quem paga:</b> o ninja, com o custo de chakra do jutsu. A arma não gera chakra.</li><li><b>Requisitos:</b> o ninja precisa ter o jutsu, o elemento dominado e o Controle exigidos, como em qualquer jutsu. Arma nenhuma dá elemento.</li><li><b>Revestimentos possíveis:</b> Fogo, Água, Vento, Raio, Terra, chakra sem elemento e chakra de linhagem (só para quem tem a linhagem).</li><li><b>Sem Condutora:</b> o fluxo é possível, mas a arma faz o teste de resistência do equipamento (capítulo 4) cada vez, e o ninja tem desvantagem no ataque do jutsu.</li><li><b>Um benefício, uma fonte:</b> o mesmo efeito não conta ao mesmo tempo como propriedade da arma, melhoria e jutsu. Vale o jutsu.</li></ul>
+  <h3>Selos e armazenamento</h3>
+  <p>Pergaminhos guardam equipamento além do que o ninja carrega. Selar e tirar seguem os jutsus de Fūinjutsu do Livro II (<b>Fūnyū no Jutsu</b>, rank C: tirar o item é uma Ação bônus). Este capítulo só define o tamanho dos pergaminhos.</p>
+  <div class="tabela"><table><tr><th>Pergaminho</th><th>Capacidade (espaços)</th><th>Preço</th></tr><tr><td>Pequeno</td><td>3</td><td>15</td></tr><tr><td>Médio</td><td>6</td><td>45</td></tr><tr><td>Grande</td><td>12</td><td>120</td></tr><tr><td>Especializado</td><td>24</td><td>400</td></tr><tr><td>Lendário</td><td>ficha própria</td><td>ficha própria</td></tr></table></div>
+  <ul class="lista"><li>Cada pergaminho tem inventário próprio; o que está selado não conta como transportado.</li><li><b>Nunca</b> se guarda um pergaminho dentro de outro pergaminho, nem dentro de um selo de armazenamento.</li><li>Tipos: de armas, de suprimentos, de marionetes, de equipamento médico, de registro, protegido (só abre para o dono ou com condição), vinculado (só abre para um usuário) e de transporte especial (carga grande, uma vez por missão).</li><li>Quem tem o jutsu pode selar <b>objetos, armas, comida e marionetes</b>. Seres vivos seguem a ficha do jutsu.</li><li>Um pergaminho pode ser requisitado, comprado ou feito (capítulo 4, com DT de Comum e o selo do jutsu).</li></ul>
+  <h3>Marionetes</h3>
+  <p>Uma marionete é uma peça de equipamento controlada pela <b>Técnica da Marionete</b> (Kugutsu no Jutsu) e pelas fichas Kugutsu do Livro II. O ninja precisa da especialização de Marionete.</p>
+  <div class="tabela"><table><tr><th>Tamanho</th><th>Vida estrutural</th><th>Espaços de módulo</th><th>Alcance de controle</th><th>Para carregar</th><th>Preço</th></tr><tr><td>Pequena</td><td>10</td><td>2</td><td>perto</td><td>2 espaços</td><td>150</td></tr><tr><td>Média</td><td>20</td><td>3</td><td>perto</td><td>3 espaços</td><td>400</td></tr><tr><td>Grande</td><td>30</td><td>4</td><td>longe, só perto sem ver</td><td>5 espaços</td><td>900</td></tr><tr><td>Colossal</td><td>45</td><td>5</td><td>longe</td><td>8 espaços (transporte especial ou selo)</td><td>2000</td></tr></table></div>
+  <ul class="lista"><li><b>Vida estrutural:</b> é a vida da marionete. Em zero ela vira Quebrada (capítulo 4) e sai do jogo até ser reparada.</li><li><b>Módulos:</b> cada espaço comporta um módulo, que é uma <b>melhoria</b> com PM de 1 ou 2: · 1 PM: compartimento (2 espaços de carga), reforço (+5 de vida estrutural), arma embutida (uma arma pequena do catálogo, ataca por Bukijutsu), disfarce. · 2 PM: mecanismo de arremesso (lança kunai ou etiqueta explosiva), mobilidade especial (escalar, deslizar), proteção (redução física 1 na marionete).</li><li>A marionete <b>não age sozinha</b>: é uma extensão do ninja e usa as ações dele. O limite de entidades independentes das regras globais do Livro II vale para marionetes autônomas e construtos, e o limite de marionetes ligadas ao mesmo tempo é o da ficha da Técnica da Marionete.</li><li>Marionete pode ser selada (cabe em pergaminho de marionetes, pelo número de espaços &quot;para carregar&quot;).</li></ul>
+</section>
+<section class="pagina" id="ferramentas">
+  <div class="cab"><span class="hanko" lang="ja">具</span><div><h2>Ferramentas, ryō e requisição</h2><p>Ferramentas, ryō e requisição</p></div></div>
+  <p>Todo equipamento tem uma função mecânica ou narrativa. Estes itens não são armas.</p>
+  <h3>Ferramentas</h3>
+  <div class="tabela"><table><tr><th>Ferramenta</th><th>Espaços</th><th>O que faz</th><th>Preço</th></tr><tr><td>Corda e gancho</td><td>1</td><td>vantagem em Atletismo para escalar ou descer com apoio</td><td>10</td></tr><tr><td>Kit de escalada</td><td>1</td><td>acaba com a desvantagem de escalar parede lisa sem chakra</td><td>30</td></tr><tr><td>Lanterna</td><td>1</td><td>luz de uma faixa; sem ela, no escuro, ataques têm desvantagem</td><td>8</td></tr><tr><td>Mapa e bússola</td><td>1</td><td>vantagem em orientação, viagem e Conhecimento Ninja sobre o terreno</td><td>15</td></tr><tr><td>Kit de acampamento (tenda, manta, panela)</td><td>2</td><td>o interlúdio em campo vale como na vila</td><td>40</td></tr><tr><td>Cantil e ração (3 dias)</td><td>1</td><td>sem eles, a comida e a água precisam ser achadas</td><td>6</td></tr><tr><td>Kit de disfarce</td><td>1</td><td>+1 passo em Enganação para se disfarçar</td><td>25</td></tr><tr><td>Kit de investigação (lupa, pós, recipientes)</td><td>1</td><td>+1 passo em Investigação sobre uma cena</td><td>35</td></tr><tr><td>Rádio de campo</td><td>1</td><td>fala com o time até longe, sem jutsu; qualquer um escuta se tiver o canal</td><td>60</td></tr><tr><td>Pergaminho de mensagem</td><td>1</td><td>uma mensagem enviada por ave ou mensageiro</td><td>3</td></tr><tr><td>Identificação (placa da vila)</td><td>0</td><td>prova quem é o portador; dá vantagem em Enganação com quem a respeita</td><td>10</td></tr><tr><td>Kit de primeiros socorros</td><td>2</td><td>como no Manual (+1 passo em Medicina)</td><td>30</td></tr><tr><td>Bandagem, pomada, tala</td><td>1</td><td>como no Manual</td><td>3 a 8</td></tr><tr><td>Papel de afinidade elemental</td><td>0</td><td>revela o elemento do chakra do portador</td><td>4</td></tr><tr><td>Selo de identificação</td><td>0</td><td>marca uma pessoa ou um objeto com chakra; sensor o acha até longe, uma vez</td><td>20</td></tr><tr><td>Recipiente de coleta</td><td>1</td><td>guarda amostras sem estragar</td><td>5</td></tr><tr><td>Ferramenta de treino (pesos, alvos)</td><td>2</td><td>dá +1 em um teste de treino no interlúdio, uma vez por interlúdio</td><td>25</td></tr><tr><td>Bomba de fumaça, sinalizador</td><td>1</td><td>como no Manual</td><td>8</td></tr><tr><td><b>Etiqueta explosiva</b></td><td>1 por 3</td><td>Ação: Bukijutsu contra Reflexos, dano fixo <b>2d6</b>, sem bônus de disciplina; ou fixada num objeto, explode por Ação bônus ou ao ser mexida</td><td>40</td></tr></table></div>
+  <p>As ferramentas que o Manual já descreve seguem o Manual. A etiqueta explosiva é item de requisição e conta 1 item da cota por etiqueta; um clone não duplica etiquetas.</p>
+  <p><b>Construtor de ferramenta</b></p>
+  <p>Para criar uma ferramenta nova, escolha o efeito e gaste até <b>3 PF</b>. <b>Preço</b> = 5 + 10 por PF usado.</p>
+  <div class="tabela"><table><tr><th>Efeito</th><th>PF</th></tr><tr><td>Vantagem em um tipo estreito de teste (escalar, rastrear, forjar um documento)</td><td>1</td></tr><tr><td>+1 passo em uma perícia, só nesse tipo de teste</td><td>2</td></tr><tr><td>Permite o que seria impossível sem ela (luz, comunicação, alcance)</td><td>1</td></tr><tr><td>Acaba uma desvantagem de ambiente</td><td>1</td></tr><tr><td>Protege um item ou um local (cadeado, alarme)</td><td>1</td></tr><tr><td>Consumível: some depois de 1 uso</td><td>devolve 1</td></tr><tr><td>Três usos</td><td>devolve 0 (só limita)</td></tr><tr><td>Ocupa 2 espaços</td><td>devolve 1</td></tr></table></div>
+  <p>A ferramenta usa os espaços de inventário do capítulo 1 (1 por padrão).</p>
+  <h3>Ryō</h3>
+  <p>O dinheiro do mundo ninja é o <b>ryō</b>. Ele convive com a requisição por patente: a vila entrega e o ninja também compra.</p>
+  <div class="tabela"><table><tr><th>Raridade</th><th>Preço em relação ao catálogo</th><th>Onde se acha</th></tr><tr><td>Comum</td><td>tabela</td><td>qualquer loja da vila</td></tr><tr><td>Incomum</td><td>× 3</td><td>oficinas e mercadores</td></tr><tr><td>Raro</td><td>× 10</td><td>artesãos mestres, leilões</td></tr><tr><td>Único</td><td>sem preço</td><td>só por missão, herança ou descoberta</td></tr></table></div>
+  <p><b>Pagamento de missão (por equipe):</b> D 100 · C 300 · B 800 · A 2000 · S 5000. A equipe divide como combinar.</p>
+  <p><b>Equipamento inicial de um Genin:</b> 5 kunai, 10 shuriken e uma arma à escolha (Manual), mais <b>150 ryō</b> para gastar.</p>
+  <p>Não se compra equipamento acima do Grau do ninja se ele exigir requisito que o personagem não cumpre, mas pode-se <b>ter</b>.</p>
+  <h3>De onde vem o equipamento</h3>
+  <div class="tabela"><table><tr><th>Origem</th><th>Regra</th></tr><tr><td>Pessoal</td><td>fica com o personagem entre missões</td></tr><tr><td>Concedido pela vila (para sempre)</td><td>patente, herança da vila, prêmio: vira pessoal</td></tr><tr><td>Requisitado</td><td>é da vila; volta no fim da missão; <b>conta como 1 item da cota por peça</b></td></tr><tr><td>Encontrado ou saqueado</td><td>o que o mestre der; pode ter dono antigo ou rastro</td></tr><tr><td>Encomendado</td><td>feito por um artesão (capítulo 4)</td></tr><tr><td>Restrito</td><td>só com autorização (armas de clã, armaduras de elite, selos de guerra)</td></tr><tr><td>Ilegal ou proibido</td><td>só no mercado negro, com risco e preço × 3</td></tr><tr><td>Artefato único</td><td>peça lendária, só pelo mestre</td></tr></table></div>
+  <p>Equipamento avançado não é só da patente: um Genin pode herdar, achar ou ganhar uma peça especial. Ele a <b>possui</b>, mas só a usa bem se cumprir os requisitos de dado e de Grau.</p>
+  <h3>Personalização estética</h3>
+  <p>Cor, formato, comprimento narrativo, símbolos, brasão de clã, nome próprio, inscrições, bainha e enfeites são de graça, quando não mudam o que a peça faz. Mudar a aparência de uma katana não custa PM.</p>
+</section>
+<section class="pagina" id="lendarias">
+  <div class="cab"><span class="hanko" lang="ja">伝</span><div><h2>Armas e artefatos lendários</h2><p>Relíquias do mundo ninja</p></div></div>
+  <p>Uma arma lendária é uma <b>ficha própria</b>, não uma montagem do sistema comum. Ela tem capacidade, requisito, limite, custo e um jeito de ser obtida. Escolher propriedades e melhorias no sistema de criação nunca reproduz uma lenda. O texto de cada arma aqui é original; as armas inspiram-se em relíquias do universo ninja.</p>
+  <p><b>Regras comuns:</b> um ninja tem no máximo <b>uma arma lendária ativa</b>. Capacidades que gastam chakra usam o custo de chakra do jutsu equivalente do Livro II. Nenhuma lenda dispensa requisito de jutsu, quebra o limite de ações ou cria chakra: onde a ficha move chakra, o ninja nunca recebe mais do que foi tirado. Se a arma é destruída, o mestre decide se há reparo.</p>
+  <h3>As Sete Espadas da Névoa</h3>
+  <p><b>Samehada (a Devoradora)</b></p>
+  <p>Kenjutsu d12, duas mãos, Colossal, Força d10, Grau 3. <b>Escama que bebe:</b> ao acertar ou ao Aparar, drena 1d4 de chakra do alvo (no máximo o Grau do portador), uma vez por turno; o portador recupera esse chakra (não passa do teto). <b>Dono único:</b> quem não é o dono precisa de Controle de Chakra contra 14 para empunhá-la, e falha leva dano de 1d4 ao tocá-la. <b>Limite:</b> sem chakra do alvo por uma cena inteira, ela fica &quot;faminta&quot; e o portador sofre desvantagem na primeira jogada da cena seguinte.</p>
+  <p><b>Kubikiribōchō (a Decapitadora)</b></p>
+  <p>Kenjutsu d12, duas mãos, Colossal, Força d10, Grau 3. <b>Corte limpo:</b> quando é Aparada por arma comum, a arma faz o teste de resistência do equipamento sem poder se defender (falha automática se Frágil). <b>Reforja-se:</b> quando fica Quebrada, volta a Danificada depois de uma cena em contato com ferro ou aço. <b>Limite:</b> o ferro que ela come é um espaço do inventário por reparo.</p>
+  <p><b>Kiba (as Presas Gêmeas)</b></p>
+  <p>Kenjutsu d6 cada, Leves, Condutoras de Raio. <b>Dupla de verdade:</b> o combate duplo vale sem precisar de segunda arma Leve. <b>Fluxo de trovão:</b> os jutsus de fluxo de chakra de Raio que o portador já conhece custam 1 de chakra a menos (mínimo 1). <b>Limite:</b> só funcionam em par; com uma só, perdem as duas capacidades.</p>
+  <p><b>Hiramekarei (a espada de duas metades)</b></p>
+  <p>Articulada. Forma única: Kenjutsu d10, duas mãos, Força d8. Forma dupla: duas lâminas Leves de Kenjutsu d6 cada. <b>Reservatório:</b> uma vez por cena, o portador guarda até o seu Grau em chakra nela (como Ação bônus) e o recupera depois na mesma cena; o que não for usado na cena evapora. <b>Limite:</b> trocar de forma custa uma Ação bônus, e o chakra guardado nunca passa do teto do portador.</p>
+  <p><b>Kabutowari (o Quebra-Elmos)</b></p>
+  <p>Kenjutsu d10, duas mãos, Pesada (Força d8, Grau 2). <b>Quebra o que protege:</b> ignora 2 pontos de redução de armadura, e uma armadura atingida pelo acerto em cheio faz o teste de resistência com desvantagem. <b>Limite:</b> quem a usa não usa Reação defensiva no mesmo turno em que atacou com ela.</p>
+  <p><b>Nuibari (as Agulhas de Fio)</b></p>
+  <p>Bukijutsu d4, perto, Flexível. <b>Costura:</b> uma vez por cena, quem é acertado faz Atletismo + Força contra 14 ou fica Preso até o fim do próximo turno do portador; valem as regras de proteção contra controle forte. <b>Limite:</b> o fio é cortado por qualquer ataque cortante que acerte o fio, e a arma fica Danificada.</p>
+  <p><b>Shibuki (as Espadas Estourantes)</b></p>
+  <p>Kenjutsu d8 cada, Leves, Selável. <b>Cada espada carrega 3 etiquetas:</b> o portador pode, gastando 2 de chakra, explodir uma no acerto (2d6 de dano, sem bônus de disciplina). <b>Limite:</b> as etiquetas são consumíveis e contam como requisitadas na cota; só duas explosões por cena.</p>
+  <h3>Outras relíquias</h3>
+  <p><b>Kusanagi (a Lâmina Serpente)</b></p>
+  <p>Kenjutsu d8, Defensiva. <b>Estica-se:</b> como Ação bônus, a lâmina chega a perto, e o primeiro ataque do turno com ela ignora 1 ponto de redução de armadura. <b>Limite:</b> quem a empunha por muito tempo sofre influência da arma: no começo de cada cena longa o mestre pode pedir Vontade contra 11 para resistir a um impulso do portador.</p>
+  <p><b>Gunbai (o Gunbai Ancestral)</b></p>
+  <p>Bukijutsu d6, duas mãos, Defensiva, Condutora, Grau 3. <b>Rebate:</b> como Reação, por 3 de chakra, reduz em 2d6 o dano de um jutsu à distância de rank até B que viria de frente. <b>Limite:</b> só uma vez por rodada, e só quem tem o requisito de Grau consegue segurá-lo sem desvantagem.</p>
+  <p><b>Bashōsen (o Leque das Cinco Brisas)</b></p>
+  <p>Bukijutsu d6, duas mãos, Condutora. <b>Abano:</b> o portador pode usar, sem selos, jutsus de Vento, Fogo, Raio, Água ou Terra de rank até C <b>que já conhece</b>, pagando o custo normal. <b>Limite:</b> só um jutsu de abano por cena por elemento.</p>
+  <h3>Relíquias dos irmãos de ouro e de prata</h3>
+  <p><b>Benihisago (a Cabaça do Chamado)</b></p>
+  <p><b>Como se usa:</b> Ação, 6 de chakra. Um alvo de rank até B que responda ao nome dado em voz alta faz Vontade (Espírito + Controle de Chakra) contra 14 ou fica Preso na cabaça por 1 rodada (proteção contra controle forte vale). <b>Limite:</b> só uma vez por missão, e a cabaça deve estar aberta e à vista.</p>
+  <p><b>Kōkinjō (a Corda de Ouro)</b></p>
+  <p>Bukijutsu d4, perto, Flexível. <b>Prende melhor:</b> o alvo Preso por ela faz Atletismo + Força contra <b>14</b> (em vez de 11). <b>Limite:</b> só prende uma criatura por vez.</p>
+  <p><b>Shichiseiken (a Espada das Sete Estrelas)</b></p>
+  <p>Kenjutsu d8, Leve. <b>Sete marcas na lâmina:</b> o portador acende uma marca para ter vantagem em um ataque com ela; são <b>sete por missão</b>, no máximo uma por turno. <b>Limite:</b> quando as sete se apagam, a espada só volta a brilhar numa fogueira de uma noite.</p>
+  <p><b>Kohaku no Jōhei (o Frasco de Âmbar)</b></p>
+  <p><b>Ação, 4 de chakra:</b> sela, no frasco, uma criatura <b>já Presa ou inconsciente</b>, que fica fora de jogo até alguém abri-lo; uma por vez. <b>Limite:</b> o frasco não sela quem está de pé e livre.</p>
+  <h3>Criar uma lenda original</h3>
+  <p>O mestre pode criar relíquias novas, sempre fichas próprias:</p>
+  <p>1. <b>Uma capacidade principal</b>, do efeito de um jutsu do Livro II de <b>rank até B</b>, que o ninja pague com o chakra dele.</p>
+  <p>2. <b>Um custo ou limite</b> (uma vez por cena, uma vez por missão, risco, dono único).</p>
+  <p>3. <b>Um requisito de obtenção</b> (missão, herança, rito, descoberta).</p>
+  <p>4. <b>Uma propriedade ou modo de uso</b> de arma do catálogo, tratado como o resto.</p>
+  <p>5. <b>Teto:</b> o dado da arma segue o catálogo (até d12), a redução de armadura não passa de 4, e nada na lenda dá ação extra ou chakra a mais.</p>
+  <p>Se o mestre quiser uma capacidade acima do rank B, ela deve ser uma <b>recompensa de campanha</b>, uma vez, anunciada como tal.</p>
+</section>
+<footer class="capa contra3" aria-label="Contracapa">
+  <div class="rodape-capa"><span>Ninja Era · Livro III</span><span class="hanko" lang="ja" aria-hidden="true">具</span></div>
+</footer>
+</div>
+<button class="imprimir" type="button" onclick="print()" aria-label="Imprimir o manual" title="Imprimir" lang="ja">印</button>
+<a class="topo" href="#sumario" aria-label="Voltar ao sumário" lang="ja">巻</a>
+<script>
+// Quebra cada seção em folhas A4 de tamanho fixo: o que não cabe passa para a folha seguinte.
+(function(){
+  const livro=document.querySelector('.livro');
+  const cheio=c=>c.scrollHeight>c.clientHeight+1;
+  let num=1;
+  function folha(orig,ref){
+    const s=document.createElement('section');
+    s.className=orig.className;
+    const c=document.createElement('div');c.className='corpo';
+    const f=document.createElement('footer');f.className='folio';f.textContent=++num;
+    s.append(c,f);livro.insertBefore(s,ref);
+    return c;
+  }
+  // Tira linhas/itens do fim até caber; devolve o resto num bloco novo, ou null se nada couber.
+  function dividir(no,corpo){
+    const wrap=no.classList.contains('tabela')?no:null;
+    const el=wrap?wrap.querySelector('table'):no;
+    if(!el||!/^(TABLE|UL|OL)$/.test(el.tagName))return null;
+    const tabela=el.tagName==='TABLE';
+    const itens=tabela?[...el.rows]:[...el.children];
+    const cab=tabela&&[...itens[0].cells].every(x=>x.tagName==='TH')?1:0;
+    // em tabelas com rowspan só dá para cortar onde nenhuma célula atravessa
+    const cobre=[];let ate=-1;
+    itens.forEach((r,i)=>{cobre[i]=ate>=i;if(tabela)for(const x of r.cells)ate=Math.max(ate,i+x.rowSpan-1)});
+    const pai=itens[itens.length-1].parentNode;
+    let k=itens.length;const fora=[];
+    // nunca deixa uma linha sozinha de nenhum lado do corte
+    while(k>cab+2&&(cheio(corpo)||cobre[k]||fora.length<2)){k--;fora.unshift(itens[k]);itens[k].remove()}
+    if(cheio(corpo)||cobre[k]||fora.length<2){pai.append(...fora);return null}
+    const novo=el.cloneNode(false);
+    if(tabela){const tb=document.createElement('tbody');if(cab)tb.append(itens[0].cloneNode(true));tb.append(...fora);novo.append(tb)}
+    else{novo.append(...fora);if(el.tagName==='OL')novo.start=(el.start||1)+k}
+    if(!wrap)return novo;
+    const w=wrap.cloneNode(false);w.append(novo);return w;
+  }
+  const livre=c=>c.getBoundingClientRect().bottom-c.lastElementChild.getBoundingClientRect().bottom;
+  function paginar(){
+    let corpo=null,kAnt='';
+    for(const orig of [...livro.querySelectorAll(':scope>section.pagina')]){
+      const k=orig.querySelector('.hanko').textContent;
+      const cab=orig.querySelector('.cab');
+      if(cab&&orig.id)cab.id=orig.id;
+      // o capítulo começa na mesma folha se ela ainda tiver 40% livres (o sumário fica sozinho)
+      if(!corpo||orig.classList.contains('sumario')||corpo.closest('.sumario')||livre(corpo)<corpo.clientHeight*.4){
+        if(corpo)vinheta(corpo,kAnt);
+        corpo=folha(orig,orig);
+      }
+      kAnt=k;
+      for(let no of [...orig.children]){
+        while(no){
+          corpo.append(no);
+          if(!cheio(corpo)){no=null;break}
+          const resto=dividir(no,corpo);
+          if(resto){corpo=folha(orig,orig);no=resto;continue}
+          if(corpo.children.length===1){no=null;break} // bloco maior que a folha: fica cortado
+          no.remove();
+          // títulos do fim da folha (de capítulo ou de seção) vão junto com o que vem depois deles
+          const leva=[];
+          while(corpo.children.length>leva.length+1){const t=corpo.children[corpo.children.length-1-leva.length];
+            if(t.tagName==='H3'||t.classList.contains('cab'))leva.unshift(t);else break}
+          corpo=folha(orig,orig);
+          corpo.append(...leva);
+        }
+      }
+      orig.remove();
+    }
+    vinheta(corpo,kAnt);
+  }
+  // Espaço sobrando no fim do capítulo vira um ensō com o kanji do capítulo.
+  function vinheta(corpo,k){
+    const l=livre(corpo)-30;
+    if(l<170)return;
+    const d=document.createElement('div');d.className='fim';d.setAttribute('aria-hidden','true');
+    d.style.height=l+'px';d.style.setProperty('--t',Math.min(l,360)+'px');
+    d.innerHTML='<svg viewBox="0 0 200 200"><path d="M148 42A72 72 0 1 0 170 92" fill="none" stroke="#1b1714" stroke-width="13" stroke-linecap="round" opacity=".78"/><path d="M60 40A72 72 0 0 0 40 150" fill="none" stroke="#1b1714" stroke-width="4" stroke-linecap="round" opacity=".35"/><text x="100" y="'+(k.length>1?122:118)+'" text-anchor="middle" font-family="Yu Mincho,MS Mincho,serif" font-weight="700" font-size="'+(k.length>1?46:58)+'" fill="#a8231c">'+k+'</text></svg>';
+    corpo.append(d);
+  }
+  function encaixar(){livro.style.zoom=Math.min(1,(document.documentElement.clientWidth-8)/livro.querySelector('.capa').offsetWidth)}
+  addEventListener('load',()=>{(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{paginar();encaixar();
+    if(location.hash){const a=document.getElementById(location.hash.slice(1));if(a)a.scrollIntoView()}})});
+  addEventListener('resize',encaixar);
+})();
+</script>
+</body>
+</html>
