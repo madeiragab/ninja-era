@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="Livro V v0.1, publicado junto com os Livros I a IV do mesmo commit (base 27f1df8)">
+<meta name="build" content="Livro V v0.1, publicado junto com os Livros I a IV do mesmo commit (base 02e5430)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manual do Mestre · Ninja Era</title>
 <meta name="description" content="Ninja Era, Livro V: Manual do Mestre. Como mestrar, criar mundos, vilas e clãs, conduzir campanhas e campanhas solo, regras de objetos, perigos ambientais, tutorial de minigames e uma aventura completa.">
@@ -148,8 +148,8 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
 .capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .capa.jade .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
 .capa.jade .etiqueta{background:#efe2c4;color:#1b1714}
-.capa.contra5{background:#12302b;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
-.capa.contra5 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.capa.contra5 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra5 .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa.contra5{background:#d9c49a;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contra5 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contra5 .rodape-capa{color:#3a2f20;z-index:2}.capa.contra5 .hanko{color:#3a2f20;border-color:#6b5530}
 </style><script>
 function calcMini(){var g=function(i){return +document.getElementById(i).value},n=g('cm-n'),N=g('cm-d'),b=g('cm-b'),dt=g('cm-dt'),r=g('cm-r'),pr=g('cm-p');
 var p=Math.max(0,Math.min(1,(N-(dt-b)+1)/N)),o=n*r,E=o*p,c=0,bn=function(k){var a=1,i;for(i=0;i<k;i++)a=a*(o-i)/(i+1);return a*Math.pow(p,k)*Math.pow(1-p,o-k)};
@@ -165,7 +165,7 @@ document.addEventListener('input',function(ev){if(ev.target.id&&ev.target.id.ind
   <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="titulo"><small>Ninja Era · Livro V</small><h1>Manual<br>do Mestre</h1></div>
   <div class="etiqueta" lang="ja" aria-hidden="true">導きの書</div>
-  <div class="grande" lang="ja" aria-hidden="true">導</div>
+  <div class="painel"><img class="solta" src="imagens/livro5/capa.webp" width="1024" height="1536" alt="Uma vila ninja desenhada em tinta preta"></div>
   <div class="rodape-capa"><span>mundos · campanhas · sessões</span><span class="hanko" lang="ja" aria-hidden="true">導</span></div>
 </header>
 
@@ -628,7 +628,7 @@ document.addEventListener('input',function(ev){if(ev.target.id&&ev.target.id.ind
   <div class="tabela"><table><tr><th>Item</th><th>Pronto?</th></tr><tr><td>Vila inicial</td><td></td></tr><tr><td>Três NPCs</td><td></td></tr><tr><td>Fichas lidas</td><td></td></tr><tr><td>Acontecimento inicial</td><td></td></tr><tr><td>Missão ou objetivo</td><td></td></tr><tr><td>Encontro de combate (Livro IV)</td><td></td></tr><tr><td>Desafio sem combate</td><td></td></tr><tr><td>Consequências definidas</td><td></td></tr><tr><td>Espaço para o inesperado</td><td></td></tr></table></div>
 </section>
 <footer class="capa contra5" aria-label="Contracapa">
-  
+  <img class="fundo" src="imagens/livro5/contracapa.webp" width="1024" height="1536" alt="Contracapa em tinta preta" loading="lazy">
   <div class="rodape-capa"><span>Ninja Era · Livro V</span><span class="hanko" lang="ja" aria-hidden="true">導</span></div>
 </footer>
 </div>

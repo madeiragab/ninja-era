@@ -64,8 +64,8 @@ CSSL='''<style>
 .capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .capa.jade .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
 .capa.jade .etiqueta{background:#efe2c4;color:#1b1714}
-.capa.contra5{background:#12302b;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
-.capa.contra5 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.capa.contra5 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra5 .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa.contra5{background:#d9c49a;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contra5 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contra5 .rodape-capa{color:#3a2f20;z-index:2}.capa.contra5 .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
 head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro V v0.1, publicado junto com os Livros I a IV do mesmo commit (base '+_sha+')">',1)
