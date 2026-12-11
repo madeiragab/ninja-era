@@ -180,7 +180,7 @@ Quem luta só com o corpo, a espada ou as ferramentas cria técnicas com a **mes
 
 **Sem chakra.** A técnica marcial **não** pede domínio elemental, Controle de Chakra, selos de mão, Ninjutsu nem chakra: o custo de chakra dela é 0. **Com chakra** (amplificação do corpo ou da lâmina), ela exige Controle de Chakra, paga o custo de chakra do rank e **não** paga esforço nem usa Ímpeto. As técnicas marciais **não recebem** a condição leve gratuita dos jutsus de chakra: a condição se compra pela tabela de extras (+1 PP).
 
-**Esforço.** Rank C ou mais, sem custo de chakra: o primeiro uso na luta é de graça (uma gratuidade por luta, de todas as técnicas físicas juntas) e cada uso seguinte custa vida (C 2, B 3, A 4, S 5; regras globais, seção 6). Rank E e D não custam esforço.
+**Esforço.** Rank C ou mais, sem custo de chakra: o primeiro uso na luta é de graça (uma gratuidade por luta, de todas as técnicas físicas juntas, mais a extra da Especialização Marcial da disciplina, como nas regras globais) e cada uso seguinte custa vida (C 2, B 3, A 4, S 5; regras globais, seção 6). Rank E e D não custam esforço.
 
 **Ímpeto.** É o recurso do lutador marcial no lugar do chakra (regras globais, seção 6): ele o ganha acertando e se defendendo bem, e o gasta para turbinar as técnicas.
 
@@ -205,7 +205,7 @@ Quem luta só com o corpo, a espada ou as ferramentas cria técnicas com a **mes
 
 **Alcance.** O alcance acima de corpo a corpo e perto precisa ser justificado pelo equipamento ou pela ficção: o Taijutsu puro fica em corpo a corpo e perto; arremesso, arma de haste e ferramenta de alcance levam o Kenjutsu e o Bukijutsu mais longe, conforme o equipamento. Pagar PP não dá poder sobrenatural.
 
-**Técnica mantida.** Dano contínuo e efeitos sustentados são possíveis, mas a manutenção gasta a **Ação principal** do usuário por rodada e o esforço do rank na primeira vez; nunca é de graça.
+**Técnica mantida.** Dano contínuo e efeitos sustentados são possíveis, mas a manutenção gasta a **Ação principal** do usuário por rodada e o esforço do rank na primeira vez; nunca é de graça. **Exceção: a Postura**, que paga esforço e Ação só ao assumir e dura sem manutenção por rodada até o fim da luta.
 
 ### Limites
 
@@ -239,7 +239,7 @@ Ranks E e D fazem só as etapas 1 a 3. Ao fim das etapas a técnica fica **apren
 - **Dança do Vendaval** (rank B, 4 PP): Ataque 1 + 3d6. Taijutsu + Agilidade contra Reflexos; 3d6 + bônus de Taijutsu, descrito como uma sequência de golpes. Esforço 3.
 - **Colapso Celestial** (rank S, 7 PP): Ataque 1 + 6d6. Taijutsu + Força contra Reflexos; 6d6 + bônus de Taijutsu. Esforço 5, Grau 4 ou mais.
 - **Corte Cruzado** (rank C, 3 PP, Kenjutsu): Ataque 1 + 2d6, o primeiro dado é o da arma (a katana, d8) e o outro é d6. Kenjutsu + Agilidade contra Reflexos; exige a espada. Esforço 2.
-- **Chuva de Lâminas** (rank C, 3 PP, Bukijutsu): Ataque 1 + vários alvos até 3 (+1) + 1d6. Bukijutsu + Agilidade contra Reflexos em cada alvo (ataque dividido: metade do bônus fixo em cada); exige kunai ou shuriken. Esforço 2.
+- **Chuva de Lâminas** (rank C, 3 PP, Bukijutsu): Ataque 1 + vários alvos até 3 (+1) + 1d6. Bukijutsu + Agilidade contra Reflexos em cada alvo; rola-se **1d6 em cada alvo** (um ataque por alvo), o bônus fixo é dividido entre os alvos (ataque dividido) e gasta-se **1 kunai ou shuriken por alvo**. Esforço 2.
 
 ## 11. Calibração com o Livro II
 
