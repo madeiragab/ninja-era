@@ -1,0 +1,104 @@
+import re,os,sys,html,subprocess
+from icones import SPRITE,CSS
+sys.stdout.reconfigure(encoding='utf-8')
+HERE=os.path.dirname(os.path.abspath(__file__))
+man,dest=sys.argv[1:3]
+M=open(man,encoding='utf-8').read().split('\n')
+head='\n'.join(M[:M.index('<div class="livro">')+1])
+script='\n'.join(M[next(i for i,l in enumerate(M) if l.startswith('</div>') and i>700):])
+def md2html(md,sid,kanji,sub):
+    L=md.split('\n');out=[]
+    inl=lambda s:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',html.escape(s))
+    i=0
+    while i<len(L):
+        l=L[i]
+        if l.startswith('# '): out.append(f'  <div class="cab"><span class="hanko" lang="ja">{kanji}</span><div><h2>{inl(l[2:].strip())}</h2><p>{inl(sub)}</p></div></div>')
+        elif l.startswith('## '): out.append(f'  <h3>{inl(l[3:].strip())}</h3>')
+        elif l.startswith('### '): out.append(f'  <p><b>{inl(l[4:].strip())}</b></p>')
+        elif l.startswith('|'):
+            rows=[]
+            while i<len(L) and L[i].startswith('|'):
+                if not re.match(r'^[|:\-\s]+$',L[i]): rows.append([c.strip() for c in L[i].strip().strip('|').split('|')])
+                i+=1
+            i-=1
+            th=''.join(f'<th>{inl(c)}</th>' for c in rows[0]); tr=''.join('<tr>'+''.join(f'<td>{inl(c)}</td>' for c in r)+'</tr>' for r in rows[1:])
+            out.append(f'  <div class="tabela"><table><tr>{th}</tr>{tr}</table></div>')
+        elif l.startswith('- '):
+            its=[]
+            while i<len(L) and L[i].startswith('- '):
+                x=L[i][2:].strip();i+=1
+                while i<len(L) and L[i].startswith('  - '): x+=' · '+L[i][4:].strip();i+=1
+                its.append(x)
+            i-=1
+            out.append('  <ul class="lista">'+''.join(f'<li>{inl(x)}</li>' for x in its)+'</ul>')
+        elif l.strip(): out.append(f'  <p>{inl(l.strip())}</p>')
+        i+=1
+    return f'<section class="pagina" id="{sid}">\n'+'\n'.join(out)+'\n</section>'
+txt=open(os.path.join(HERE,'extra','senjutsu.md'),encoding='utf-8').read()
+parts=re.split(r'(?m)^(?=## \d+\. )',txt)[1:]
+S={int(re.match(r'## (\d+)\.',p).group(1)):p for p in parts}
+assert sorted(S)==list(range(1,16))
+CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração',[1]),
+('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu',[2,3]),
+('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios',[4,5,6]),
+('Marca da Maldição','marca','印','Aplicação, esgotamento, Refluxo e criação',[7,8,9,10,11,12]),
+('Interações e consulta','consulta','表','Limites gerais, tabelas e registro',[13,14,15])]
+secs=[];src={}
+for titulo,sid,k,sub,ns in CAP:
+    md=f'# {titulo}\n\n'+'\n'.join(S[n].strip()+'\n' for n in ns)
+    src[sid]=md
+    secs.append(md2html(md,sid,k,sub))
+# verificações dos números do capítulo
+Vg={'d4':4,'d6':6,'d8':8,'d10':10,'d12':12}
+assert all(min(Vg[a],Vg[b])==v for a,b,v in (('d4','d12',4),('d8','d10',8),('d12','d12',12),('d6','d4',4)))
+assert 'Clones máximos' in src['sabio'] and '14 sucessos' in src['sabio'] and 3+3+3+5==14
+assert src['marca'].count('PMa')>10
+CSSL='''<style>
+.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
+.capa.ouro{background:#8a6a2a;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
+.capa.ouro::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
+.capa.ouro::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
+.capa.ouro .costura{z-index:4}.capa.ouro .costura i{background:#f3ead4;box-shadow:inset 0 1px 2px #000}
+.capa.ouro .costura::before,.capa.ouro .costura::after,.capa.ouro .costura b{background:#f3ead488}
+.capa.ouro .titulo small{color:#fff}.capa.ouro .titulo h1{color:#fff;text-shadow:0 2px 10px #000a}
+.capa.ouro .rodape-capa{color:#fff}.capa.ouro .hanko{color:#fff;border-color:#fff}
+.capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.capa.ouro .etiqueta{background:#f7efdc;color:#1b1714}
+.capa.contrax{background:#d9c49a;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
+</style>'''
+_sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.1, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural e Senjutsu. Modo Sábio, Clones Sábios e Marca da Maldição.">',head)
+head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
+head=head.replace('</head>',CSSL+'</head>')
+_E=lambda n:os.path.exists(os.path.join(HERE,'..','imagens','extra',n))
+_PAINEL='<div class="painel"><img class="solta" src="imagens/extra/capa.webp" width="1024" height="1536" alt="Uma marca da maldição desenhada em tinta preta"></div>' if _E('capa.webp') else ''
+capa='''
+<header class="capa ouro" aria-label="Capa: Livro Extra de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo"><small>Ninja Era · Extra</small><h1>Livro<br>Extra</h1></div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">秘伝</div>
+  {_PAINEL}
+  <div class="rodape-capa"><span>energia natural · senjutsu · marca da maldição</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
+</header>
+'''.replace('{_PAINEL}',_PAINEL)
+sumario='\n'.join(f'    <li><a href="#{sid}"><span>{k}</span>{html.escape(t)}</a></li>' for t,sid,k,sub,ns in CAP)
+sum_=f'''
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Energia Natural e Senjutsu</p></div></div>
+  <ol>
+{sumario}
+  </ol>
+</section>
+'''
+_IMG='<img class="fundo" src="imagens/extra/contracapa.webp" width="1024" height="1536" alt="Contracapa em tinta preta" loading="lazy">' if _E('contracapa.webp') else ''
+contra='''
+<footer class="capa contrax" aria-label="Contracapa">
+  {_IMG}
+  <div class="rodape-capa"><span>Ninja Era · Livro Extra</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
+</footer>
+'''.replace('{_IMG}',_IMG)
+open(dest,'w',encoding='utf-8').write(head+capa+sum_+'\n'.join(secs)+contra+script)
+print('ok',len(secs))

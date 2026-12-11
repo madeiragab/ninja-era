@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="Livro Extra v0.1, publicado junto com os Livros I a V do mesmo commit (base 392257f)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livro Extra · Ninja Era</title>
+<meta name="description" content="Ninja Era, Livro Extra: Energia Natural e Senjutsu. Modo Sábio, Clones Sábios e Marca da Maldição.">
+<style>
+:root{
+  --tinta:#1b1714; --tinta2:#4a4038; --papel:#efe2c4; --papel2:#e4d2ab;
+  --selo:#a8231c; --borda:#8a7350; --fio:#2b2420;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mincho:"Yu Mincho","Hiragino Mincho ProN","MS Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#2a231d;color:var(--tinta);font:17px/1.65 var(--serif)}
+a{color:var(--selo)}
+.livro{width:210mm;margin:0 auto;padding:24px 0 80px}
+
+/* ---------- capa: livro costurado ---------- */
+.capa{position:relative;width:210mm;height:297mm;margin:0 auto 26px;
+  background:#d9c49a url(imagens/papel.webp) center/cover;
+  box-shadow:0 18px 40px #0009, inset 0 0 70px #6b4f2a66;border-radius:3px 8px 8px 3px;overflow:hidden}
+.capa::before{content:"";position:absolute;inset:0 auto 0 0;width:9%;
+  background:linear-gradient(90deg,#0000002e,#0000 70%);border-right:1px solid #6b4f2a55}
+.costura{position:absolute;left:4.2%;top:0;bottom:0;width:2px}
+.costura i{position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:#3a2d22;box-shadow:inset 0 1px 2px #000}
+.costura i:nth-child(1){top:7%}.costura i:nth-child(2){top:33%}.costura i:nth-child(3){top:64%}.costura i:nth-child(4){top:90%}
+.costura::before,.costura::after{content:"";position:absolute;left:0;width:2px;background:var(--fio)}
+.costura::before{top:7%;height:26%}.costura::after{top:64%;height:26%}
+.costura b{position:absolute;left:0;top:33%;height:31%;width:2px;background:var(--fio)}
+.etiqueta{position:absolute;top:5%;right:7%;writing-mode:vertical-rl;background:#f7efdc;
+  border:2px solid var(--tinta);outline:1px solid var(--tinta);outline-offset:3px;
+  padding:16px 9px;font:700 34px/1 var(--mincho);letter-spacing:.2em}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.capa .costura,.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}.capa::before{z-index:3}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}.capa .titulo h1,.capa .titulo small{color:#fff;text-shadow:0 2px 12px #000c}.capa .rodape-capa{color:#fff}.capa .rodape-capa .hanko{color:#fff;border-color:#fff}
+.titulo{position:absolute;left:14%;top:6%;right:24%}
+.titulo small{display:block;font:600 13px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--tinta2)}
+.titulo h1{margin:.25em 0 0;font:700 58px/1 var(--serif);letter-spacing:.02em}
+.rodape-capa{position:absolute;left:14%;right:7%;bottom:4%;display:flex;justify-content:space-between;align-items:end;
+  font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+.hanko{display:inline-grid;place-items:center;width:46px;height:46px;border:3px solid var(--selo);border-radius:4px;
+  color:var(--selo);font:700 22px/1 var(--mincho);transform:rotate(-4deg)}
+
+/* ---------- páginas ---------- */
+.pagina{position:relative;background:var(--papel) url(imagens/papel.webp) center/100% auto repeat-y;
+  width:210mm;height:297mm;padding:18mm 16mm 10mm 22mm;margin:0 auto 26px;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 10px 30px #0008, inset 0 0 50px #7a5a2c40;border-radius:2px}
+.pagina::before{content:"";position:absolute;top:0;bottom:0;left:11mm;border-left:2px solid var(--selo);opacity:.55}
+.cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.cab .hanko{flex:none;width:58px;height:58px;font-size:20px;writing-mode:vertical-rl;letter-spacing:-.05em}
+h2{margin:0;font:700 34px/1.15 var(--serif)}
+.corpo{flex:1;min-height:0;overflow:hidden}
+.pagina.estoura{height:auto;min-height:297mm;overflow:visible}.pagina.estoura .corpo{overflow:visible}
+.corpo>:first-child{margin-top:0}
+.folio{flex:none;padding-top:4mm;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--tinta2)}
+.cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
+h3{margin:1.5em 0 .45em;font:700 21px/1.25 var(--serif);padding-bottom:.2em;
+  background:linear-gradient(90deg,var(--selo),#a8231c55 40%,#0000 85%) left bottom/100% 2px no-repeat}
+h3::before{content:"◆ ";color:var(--selo);font-size:.7em;vertical-align:.12em}
+p{margin:.55em 0}
+ul,ol{padding-left:1.3em;margin:.5em 0}
+li{margin:.25em 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:.9em 0;font-size:15px;background:#fbf4e3aa;
+  border:1.5px solid var(--tinta);border-radius:6px;overflow:hidden;box-shadow:3px 3px 0 #8a735055}
+th,td{padding:6px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #8a735055}
+td+td,th+th,th+td{border-left:1px solid #8a735040}
+tr:last-child>*{border-bottom:0}
+th{background:#2b231d;color:#f2e6cb;font-weight:600;border-bottom:2px solid var(--selo)}
+tr:nth-child(even)>td{background:#e9d6ad55}
+td[rowspan]{background:#e4d2ab99!important;font-weight:600}
+.tabela{overflow:visible}
+.nota{position:relative;margin:1.1em 0;padding:12px 16px 12px 54px;border:1.5px solid var(--tinta);border-radius:6px;
+  background:#fbf4e3cc;box-shadow:3px 3px 0 #a8231c44}
+.nota::before{content:"注";position:absolute;left:10px;top:10px;width:32px;height:32px;display:grid;place-items:center;
+  background:var(--selo);color:#fff;border-radius:50%;font:700 17px/1 var(--mincho)}
+.nota b:first-child{color:var(--selo)}
+.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.9em auto;padding:10px 18px;width:fit-content;max-width:100%;
+  background:var(--tinta);color:#f2e6cb;border-radius:4px;box-shadow:inset 0 0 0 2px var(--tinta),inset 0 0 0 3px #c9a55a}
+/* ---------- abertura de capítulo ---------- */
+.cab{position:relative}
+.corpo>.cab:not(:first-child){margin-top:30px;padding-top:24px;border-top:3px double var(--borda)}
+.cab+p::first-letter{float:left;font:700 3.1em/.8 var(--serif);color:var(--selo);margin:.08em .1em 0 0}
+/* ---------- figuras e diagramas ---------- */
+.fig,.diag{margin:1em 0}
+.fig img{display:block;width:100%;height:auto;max-height:290px;object-fit:contain;mix-blend-mode:multiply}
+.diag svg{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;color:var(--tinta2)}
+.regua{display:flex;gap:4px;margin:.9em 0;align-items:flex-end}
+.regua span{flex:1;text-align:center;font-size:13px;color:var(--tinta2);padding-top:6px;border-radius:4px 4px 0 0;
+  background:linear-gradient(#a8231c,#a8231c) bottom/100% calc(var(--n)*9px) no-repeat;padding-bottom:calc(var(--n)*9px + 6px)}
+.regua b{display:block;font-size:24px;color:var(--tinta)}
+.escudos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1em 0}
+.escudos div,.trio div{text-align:center;padding:12px 8px 30px;background:#fbf4e3cc;border:1.5px solid var(--tinta);
+  clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);line-height:1.3}
+.escudos i,.trio i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--selo);
+  color:#fff;font:700 21px/1 var(--mincho);font-style:normal}
+.escudos b,.trio b{display:block;font-size:17px}
+.escudos span{display:block;font-size:13px;color:var(--selo);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:2px 0 4px}
+.escudos small,.trio small{display:block;font-size:13px;color:var(--tinta2)}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin:1em 0}
+.trio div{clip-path:none;border-radius:8px;padding:12px 10px;box-shadow:3px 3px 0 #8a735055}
+.faixas{display:flex;margin:.8em 0;font-weight:700;text-align:center;font-size:15px}
+.faixas span{flex:1;padding:9px 4px;color:#fff;background:var(--selo);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.faixas span:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.faixas span:nth-child(2){opacity:.75}.faixas span:nth-child(3){opacity:.5;color:var(--tinta)}
+.ciclo{position:relative;width:300px;aspect-ratio:1;margin:.6em auto}
+.ciclo svg{position:absolute;inset:0;width:100%;height:100%}
+.el{position:absolute;width:26%;aspect-ratio:1;margin:-13% 0 0 -13%;border-radius:50%;display:grid;place-items:center;text-align:center;
+  color:#fff;font-size:13px;font-weight:700;box-shadow:0 3px 0 #0004,inset 0 0 0 3px #fff3}
+.el i{display:block;font:700 26px/1 var(--mincho);font-style:normal;margin-bottom:2px}
+.chances{margin:1em 0}
+.chances div{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;font-size:15px}
+.chances span{display:block;height:24px;line-height:24px;padding-left:8px;color:#fff;font-weight:700;font-size:13px;border-radius:3px;
+  background:linear-gradient(var(--c),var(--c)) left/var(--p) 100% no-repeat,#8a735033}
+.chances small{color:var(--tinta2);font-size:13px}
+/* ---------- vinheta de fim de capítulo ---------- */
+.fim{display:grid;place-items:center;align-content:center;min-height:0;overflow:hidden}
+.fim svg{width:min(62%,var(--t));height:auto;max-height:100%}
+.sumario ol{list-style:none;padding:0;columns:2;column-gap:28px}
+.sumario li{break-inside:avoid;margin:.35em 0}
+.sumario a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--borda)}
+.sumario span{color:var(--selo);font-family:var(--mincho);margin-right:.4em}
+.aviso{font-size:14px;color:var(--tinta2)}
+.topo{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:var(--selo);color:#fff;text-decoration:none;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+.imprimir{position:fixed;right:14px;bottom:68px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--tinta);color:#f2e6cb;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}.livro{zoom:1!important;width:auto;padding:0}.topo,.imprimir{display:none}
+  .capa,.pagina{box-shadow:none;border-radius:0;break-after:page;margin:0}
+  .pagina:last-child{break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.capa.contra1 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contra1 .rodape-capa{z-index:2}
+</style>
+<style>
+.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
+.capa.ouro{background:#8a6a2a;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
+.capa.ouro::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
+.capa.ouro::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
+.capa.ouro .costura{z-index:4}.capa.ouro .costura i{background:#f3ead4;box-shadow:inset 0 1px 2px #000}
+.capa.ouro .costura::before,.capa.ouro .costura::after,.capa.ouro .costura b{background:#f3ead488}
+.capa.ouro .titulo small{color:#fff}.capa.ouro .titulo h1{color:#fff;text-shadow:0 2px 10px #000a}
+.capa.ouro .rodape-capa{color:#fff}.capa.ouro .hanko{color:#fff;border-color:#fff}
+.capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.capa.ouro .etiqueta{background:#f7efdc;color:#1b1714}
+.capa.contrax{background:#d9c49a;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
+</style></head>
+<body>
+<div class="livro">
+<header class="capa ouro" aria-label="Capa: Livro Extra de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo"><small>Ninja Era · Extra</small><h1>Livro<br>Extra</h1></div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">秘伝</div>
+  <div class="painel"><img class="solta" src="imagens/extra/capa.webp" width="1024" height="1536" alt="Uma marca da maldição desenhada em tinta preta"></div>
+  <div class="rodape-capa"><span>energia natural · senjutsu · marca da maldição</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
+</header>
+
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Energia Natural e Senjutsu</p></div></div>
+  <ol>
+    <li><a href="#energia"><span>気</span>Energia Natural</a></li>
+    <li><a href="#transformacoes"><span>変</span>Transformações e Potencialização</a></li>
+    <li><a href="#sabio"><span>仙</span>Modo Sábio</a></li>
+    <li><a href="#marca"><span>印</span>Marca da Maldição</a></li>
+    <li><a href="#consulta"><span>表</span>Interações e consulta</a></li>
+  </ol>
+</section>
+<section class="pagina" id="energia">
+  <div class="cab"><span class="hanko" lang="ja">気</span><div><h2>Energia Natural</h2><p>Capacidade, absorção e concentração</p></div></div>
+  <h3>1. Energia Natural</h3>
+  <p>A Energia Natural (EN) é um recurso independente do chakra convencional. Sua utilização exige que o organismo consiga equilibrar sua energia corporal, seu chakra e a energia absorvida do ambiente.</p>
+  <p>A EN é utilizada por duas formas de transformação: o Modo Sábio e a Marca da Maldição.</p>
+  <p><b>1.1. Capacidade máxima</b></p>
+  <p>A capacidade máxima de Energia Natural corresponde ao menor valor entre o máximo do dado natural de Vigor e o máximo do dado natural de Chakra.</p>
+  <p><b>EN máxima = mínimo entre Vigor e Chakra.</b></p>
+  <div class="tabela"><table><tr><th>Vigor \ Chakra</th><th>d4</th><th>d6</th><th>d8</th><th>d10</th><th>d12</th></tr><tr><td>d4</td><td>4</td><td>4</td><td>4</td><td>4</td><td>4</td></tr><tr><td>d6</td><td>4</td><td>6</td><td>6</td><td>6</td><td>6</td></tr><tr><td>d8</td><td>4</td><td>6</td><td>8</td><td>8</td><td>8</td></tr><tr><td>d10</td><td>4</td><td>6</td><td>8</td><td>10</td><td>10</td></tr><tr><td>d12</td><td>4</td><td>6</td><td>8</td><td>10</td><td>12</td></tr></table></div>
+  <p>Utilize exclusivamente os valores naturais da ficha.</p>
+  <p>Transformações, equipamentos, consumíveis, chakra de Bijū e amplificações temporárias não aumentam a capacidade máxima de EN.</p>
+  <p>A Energia Natural não substitui chakra, esforço físico ou pontos de vida. Cada recurso possui sua própria reserva.</p>
+  <p><b>1.2. Absorção e recuperação</b></p>
+  <p>A Energia Natural não possui recuperação passiva por rodada.</p>
+  <p>Ela deve ser preparada antes do confronto, mediante absorção consciente ou recuperação da Marca da Maldição.</p>
+  <div class="tabela"><table><tr><th>Forma de absorção</th><th>Recuperação</th></tr><tr><td>Sábio fora de combate</td><td>Bônus natural de Vigor por rodada de concentração</td></tr><tr><td>Sábio durante combate</td><td>Bônus natural de Vigor por rodada completamente imóvel</td></tr><tr><td>Marca da Maldição ativa</td><td>Nenhuma</td></tr><tr><td>Marca da Maldição desativada</td><td>Recuperação completa após descanso curto de uma hora</td></tr><tr><td>Clone Sábio</td><td>Bônus natural de Vigor por rodada de concentração</td></tr></table></div>
+  <p>A absorção de EN não desconta chakra pessoal. O chakra natural determina a capacidade de equilíbrio, enquanto a energia absorvida constitui uma reserva independente.</p>
+  <p><b>1.3. Concentração</b></p>
+  <p>Durante um confronto, absorver Energia Natural exige um turno inteiro de concentração.</p>
+  <p>O personagem renuncia à Ação, Ação Bônus, Movimento e Reação. A absorção é concluída imediatamente antes do início de seu próximo turno.</p>
+  <p>Receber dano, ser deslocado involuntariamente, ficar inconsciente ou sofrer uma condição que impeça a concentração interrompe a absorção.</p>
+  <div class="tabela"><table><tr><th>Vigor natural</th><th>EN absorvida</th></tr><tr><td>d4</td><td>2</td></tr><tr><td>d6</td><td>3</td></tr><tr><td>d8</td><td>4</td></tr><tr><td>d10</td><td>5</td></tr><tr><td>d12</td><td>6</td></tr></table></div>
+  <p>Caso o Modo Sábio esteja ativo, sua manutenção continua sendo cobrada normalmente.</p>
+  <p>A Energia Natural absorvida nunca ultrapassa a capacidade máxima.</p>
+</section>
+<section class="pagina" id="transformacoes">
+  <div class="cab"><span class="hanko" lang="ja">変</span><div><h2>Transformações e Potencialização</h2><p>Quatro patamares, ativação e Senjutsu</p></div></div>
+  <h3>2. Transformações de Energia Natural</h3>
+  <p>Existem quatro patamares de transformação.</p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Marca I</th><th>Marca II</th><th>Sábio Imperfeito</th><th>Sábio Perfeito</th></tr><tr><td>Passos adicionais de atributos</td><td>2</td><td>4</td><td>5</td><td>6</td></tr><tr><td>Limite de passos por atributo</td><td>1</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Pontos de personalização</td><td>0</td><td>3 PMa</td><td>3 PS</td><td>5 PS</td></tr><tr><td>Manutenção</td><td>1 EN</td><td>3 EN</td><td>3 EN</td><td>2 EN</td></tr><tr><td>Potencialização de jutsus</td><td>Não</td><td>Sim</td><td>Sim</td><td>Sim</td></tr><tr><td>Recuperação de EN enquanto ativo</td><td>Não</td><td>Não</td><td>Sim</td><td>Sim</td></tr><tr><td>Consumo de PV sem EN</td><td>Sim</td><td>Sim</td><td>Não</td><td>Não</td></tr><tr><td>Refluxo ao desativar</td><td>Não</td><td>Sim</td><td>Não</td><td>Não</td></tr></table></div>
+  <p><b>2.1. Ativação</b></p>
+  <div class="tabela"><table><tr><th>Transformação</th><th>Ativação</th><th>Desativação voluntária</th></tr><tr><td>Marca I</td><td>Ação Bônus</td><td>Ação Livre</td></tr><tr><td>Marca II</td><td>Ação</td><td>Ação Livre</td></tr><tr><td>Sábio Imperfeito</td><td>Ação</td><td>Ação Livre</td></tr><tr><td>Sábio Perfeito</td><td>Ação Bônus</td><td>Ação Livre</td></tr></table></div>
+  <p>O primeiro custo de manutenção é pago imediatamente na ativação.</p>
+  <p>Nos turnos seguintes, o custo é pago no início do turno, antes de realizar ações.</p>
+  <p>O personagem não paga duas vezes pela mesma manutenção no turno em que ativa a transformação.</p>
+  <p>Para ativar voluntariamente uma transformação, é necessário possuir EN suficiente para pagar seu primeiro custo de manutenção.</p>
+  <p>A ativação involuntária da Marca constitui uma exceção.</p>
+  <p><b>2.2. Mudança de estágio</b></p>
+  <p>Um portador da Marca pode ativar diretamente qualquer estágio desbloqueado.</p>
+  <p>Subir do Estágio 1 para o Estágio 2 utiliza uma Ação.</p>
+  <p>Caso a manutenção do Estágio 1 já tenha sido paga naquele turno, o personagem paga somente a diferença de 2 EN.</p>
+  <p>Retornar do Estágio 2 ao Estágio 1 provoca integralmente o Refluxo da Maldição.</p>
+  <p>Desativar e reativar transformações não restaura recursos nem reinicia limites por confronto.</p>
+  <p><b>2.3. Modos sustentados</b></p>
+  <p>As transformações deste capítulo ocupam o espaço de modo sustentado estabelecido no Livro II.</p>
+  <p>Não podem permanecer simultaneamente ativas com outras amplificações sustentadas, salvo uma exceção expressamente autorizada por outra regra.</p>
+  <p>Ativar uma transformação encerra o modo anterior e aplica todas as consequências de sua desativação.</p>
+  <p>Enquanto uma transformação de Energia Natural permanece ativa, a recuperação passiva de chakra fica bloqueada. O carregamento ativo de chakra continua disponível.</p>
+  <p><b>2.4. Amplificação de atributos</b></p>
+  <p>Os passos adicionais são distribuídos quando a transformação é criada ou aprendida.</p>
+  <p>Sua distribuição permanece fixa entre ativações.</p>
+  <p>O dado máximo de um atributo continua sendo d12. Cada passo que ultrapassaria esse limite aumenta em +1 o bônus do atributo durante a transformação.</p>
+  <div class="tabela"><table><tr><th>Atributo natural</th><th>Amplificação</th><th>Atributo transformado</th></tr><tr><td>d4 (+2)</td><td>+2 passos</td><td>d8 (+4)</td></tr><tr><td>d6 (+3)</td><td>+2 passos</td><td>d10 (+5)</td></tr><tr><td>d8 (+4)</td><td>+2 passos</td><td>d12 (+6)</td></tr><tr><td>d10 (+5)</td><td>+2 passos</td><td>d12 (+7)</td></tr><tr><td>d12 (+6)</td><td>+1 passo</td><td>d12 (+7)</td></tr><tr><td>d12 (+6)</td><td>+2 passos</td><td>d12 (+8)</td></tr></table></div>
+  <p>O bônus máximo proveniente dessa amplificação é +8.</p>
+  <p>Os aumentos afetam testes, bônus de atributos e defesas derivadas.</p>
+  <p>Não alteram:</p>
+  <ul class="lista"><li>PV máximos.</li><li>Dado natural de Chakra.</li><li>Reserva máxima de chakra.</li><li>Capacidade máxima de Energia Natural.</li><li>Grau ou requisitos de aprendizado.</li><li>Orçamento permanente de evolução.</li></ul>
+  <h3>3. Potencialização por Senjutsu</h3>
+  <p>Um usuário transformado pode utilizar Energia Natural para potencializar uma técnica conhecida.</p>
+  <p>A potencialização exige o pagamento normal de chakra da técnica, acrescido de um custo em EN.</p>
+  <p>Somente o Modo Sábio e o Estágio 2 da Marca da Maldição permitem potencializar técnicas.</p>
+  <p><b>3.1. Custo</b></p>
+  <div class="tabela"><table><tr><th>Rank</th><th>Modo Sábio</th><th>Marca II</th></tr><tr><td>E</td><td>1 EN</td><td>2 EN</td></tr><tr><td>D</td><td>1 EN</td><td>2 EN</td></tr><tr><td>C</td><td>1 EN</td><td>2 EN</td></tr><tr><td>B</td><td>2 EN</td><td>3 EN</td></tr><tr><td>A</td><td>3 EN</td><td>4 EN</td></tr><tr><td>S</td><td>4 EN</td><td>5 EN</td></tr></table></div>
+  <p>O custo depende do rank original da técnica.</p>
+  <p>O usuário deve possuir toda a EN necessária antes de declarar a potencialização.</p>
+  <p>Não é permitido substituir EN faltante por PV, chakra ou esforço.</p>
+  <p><b>3.2. Benefícios</b></p>
+  <p>Escolha um benefício compatível com a técnica antes de sua execução.</p>
+  <div class="tabela"><table><tr><th>Benefício</th><th>Efeito</th></tr><tr><td>Potência</td><td>+1d6 no dano total da técnica</td></tr><tr><td>Precisão</td><td>+1 passo no dado do teste de execução</td></tr><tr><td>Alcance</td><td>+1 faixa de alcance, limitado à faixa Longe</td></tr><tr><td>Proteção</td><td>+2 na proteção concedida pela técnica contra uma resolução de dano</td></tr><tr><td>Duração</td><td>+1 rodada de duração para técnicas de duração fixa</td></tr></table></div>
+  <p>Uma técnica pode receber somente uma potencialização por execução.</p>
+  <p>A potencialização não altera seu rank, quantidade de alvos, requisitos ou economia de ações.</p>
+  <p>Potência não transforma técnicas sem dano em técnicas ofensivas.</p>
+  <p>Precisão não ultrapassa o dado d12.</p>
+  <p>Alcance não aumenta a quantidade de alvos ou a área de efeito.</p>
+  <p>Proteção exige que a técnica já conceda proteção ou redução de dano.</p>
+  <p>Duração não aumenta gratuitamente a duração de condições graves, transformações, técnicas sustentadas ou efeitos cuja duração seja determinada por manutenção.</p>
+  <p>Todos os benefícios respeitam os limites globais de amplificação do Livro II.</p>
+  <p>O custo em EN é consumido mesmo quando o teste de execução falha.</p>
+  <p><b>3.3. Esgotamento durante uma técnica</b></p>
+  <p>Caso o sábio utilize sua última unidade de EN para potencializar uma técnica, a técnica é resolvida integralmente antes que o Modo Sábio termine.</p>
+  <p><b>Exemplo:</b> um sábio perfeito possui 12 EN e potencializa duas técnicas Rank S em turnos consecutivos.</p>
+  <div class="tabela"><table><tr><th>Turno</th><th>Manutenção</th><th>Potencialização</th><th>EN restante</th></tr><tr><td>Inicial</td><td>—</td><td>—</td><td>12</td></tr><tr><td>1</td><td>−2</td><td>−4</td><td>6</td></tr><tr><td>2</td><td>−2</td><td>−4</td><td>0</td></tr></table></div>
+  <p>Após a resolução da segunda técnica, o Modo Sábio termina.</p>
+</section>
+<section class="pagina" id="sabio">
+  <div class="cab"><span class="hanko" lang="ja">仙</span><div><h2>Modo Sábio</h2><p>Aprendizado, poderes e Clones Sábios</p></div></div>
+  <h3>4. Modo Sábio — Sennin Mōdo</h3>
+  <p>O Modo Sábio é adquirido por meio do domínio consciente da Energia Natural.</p>
+  <p>Possui dois estágios: Imperfeito e Perfeito.</p>
+  <p><b>4.1. Requisitos de aprendizado</b></p>
+  <div class="tabela"><table><tr><th>Requisito</th><th>Mínimo</th></tr><tr><td>Grau</td><td>3</td></tr><tr><td>Chakra natural</td><td>d10</td></tr><tr><td>Vigor natural</td><td>d10</td></tr><tr><td>Controle de Chakra</td><td>d10</td></tr><tr><td>Treinamentos de chakra</td><td>Árvore e água concluídos</td></tr><tr><td>Instrutor</td><td>Usuário capacitado a ensinar Senjutsu</td></tr></table></div>
+  <p>Todos os requisitos devem ser atendidos antes do início do aprendizado.</p>
+  <p>Bônus temporários não satisfazem requisitos.</p>
+  <p><b>4.2. Minigame de aprendizado</b></p>
+  <p>O treinamento é dividido em quatro etapas obrigatórias e sequenciais.</p>
+  <div class="tabela"><table><tr><th>Etapa</th><th>Teste</th><th>DT</th><th>Sucessos necessários</th></tr><tr><td>Percepção da Energia Natural</td><td>Investigação + Espírito</td><td>11</td><td>3</td></tr><tr><td>Absorção</td><td>Controle de Chakra + Espírito</td><td>14</td><td>3</td></tr><tr><td>Resistência corporal</td><td>Dado de Vigor + bônus de Espírito</td><td>14</td><td>3</td></tr><tr><td>Equilíbrio</td><td>Controle de Chakra + Espírito</td><td>14</td><td>5</td></tr></table></div>
+  <p>Cada teste consome uma tentativa do orçamento normal de treinamento por interlúdio.</p>
+  <p>Testes realizados antes de concluir a etapa anterior não concedem progresso.</p>
+  <p>Sucessos permanecem registrados entre interlúdios.</p>
+  <p>Falhas não removem sucessos adquiridos, mas podem provocar Petrificação.</p>
+  <p>O aprendizado exige um total de 14 sucessos.</p>
+  <p>Ao concluir todas as etapas, o personagem desbloqueia o Modo Sábio Imperfeito.</p>
+  <p><b>4.3. Petrificação</b></p>
+  <p>Durante as etapas de Absorção, Resistência Corporal e Equilíbrio, cada falha aumenta o contador de Petrificação em 1.</p>
+  <p>Falhas por cinco pontos ou mais aumentam o contador em 2.</p>
+  <div class="tabela"><table><tr><th>Petrificação</th><th>Consequência</th></tr><tr><td>0</td><td>Nenhuma</td></tr><tr><td>1</td><td>−1 passo em Agilidade</td></tr><tr><td>2</td><td>−2 passos em Agilidade e −1 em Força</td></tr><tr><td>3</td><td>Preso</td></tr><tr><td>4</td><td>Paralisado</td></tr><tr><td>5</td><td>Petrificação completa</td></tr></table></div>
+  <p>As penalidades de atributo e condições dos estágios anteriores permanecem até a reversão da Petrificação.</p>
+  <p>Ao atingir 3 ou 4, o treinamento é interrompido.</p>
+  <p>Um instrutor de Senjutsu presente pode reverter a Petrificação antes que ela alcance o estágio 5.</p>
+  <p>Essa intervenção encerra todas as tentativas restantes do aluno naquele interlúdio e reduz sua Petrificação a zero.</p>
+  <p>Caso o contador alcance 5 antes da intervenção, ocorre Petrificação completa. O personagem permanece incapacitado permanentemente e deixa de ser jogável, salvo uma técnica que expressamente reverta esse efeito.</p>
+  <p>A absorção normal realizada por um sábio já treinado respeita automaticamente sua capacidade máxima e não provoca Petrificação.</p>
+  <p><b>4.4. Modo Sábio Imperfeito</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Valor</th></tr><tr><td>Ativação</td><td>Ação</td></tr><tr><td>Manutenção</td><td>3 EN</td></tr><tr><td>Passos de atributos</td><td>5</td></tr><tr><td>Pontos Sábios</td><td>3 PS</td></tr><tr><td>Potencialização</td><td>Disponível</td></tr><tr><td>Recuperação de EN</td><td>Concentração</td></tr></table></div>
+  <p>Distribua cinco passos entre os atributos, com máximo de dois passos por atributo.</p>
+  <p>Enquanto transformado, o personagem recebe +1 em Percepção.</p>
+  <p>Além disso, pode realizar testes de Investigação + Espírito para detectar fontes de chakra na faixa Perto, mesmo quando não são visualmente perceptíveis.</p>
+  <p>Contra fontes ocultadas por técnicas, utilize a resistência ou dificuldade da ocultação. Contra fontes sem ocultação, utilize DT 8.</p>
+  <p><b>4.5. Modo Sábio Perfeito</b></p>
+  <p>Para aperfeiçoar o Modo Sábio, o personagem deve cumprir os seguintes requisitos:</p>
+  <div class="tabela"><table><tr><th>Requisito</th><th>Valor</th></tr><tr><td>Grau mínimo</td><td>4</td></tr><tr><td>Controle de Chakra natural</td><td>d12</td></tr><tr><td>Modo Sábio Imperfeito</td><td>Aprendido</td></tr><tr><td>Teste</td><td>Controle de Chakra + Espírito</td></tr><tr><td>DT</td><td>17</td></tr><tr><td>Sucessos necessários</td><td>6</td></tr></table></div>
+  <p>Cada teste utiliza uma tentativa normal de treinamento.</p>
+  <p>Falhas seguem as regras de Petrificação.</p>
+  <p>Ao concluir o aperfeiçoamento, o personagem recebe:</p>
+  <ul class="lista"><li>Um passo adicional de atributo.</li><li>Dois Pontos Sábios adicionais.</li><li>Redução da manutenção para 2 EN.</li><li>Ativação como Ação Bônus.</li><li>Aumento do bônus de Percepção para +2.</li><li>Aumento do alcance da detecção básica de chakra para Longe.</li><li>Acesso à preparação de Clones Sábios, caso cumpra seus requisitos.</li></ul>
+  <p>Os poderes adquiridos durante o Modo Imperfeito são preservados.</p>
+  <p>O bônus de Percepção do Modo Perfeito substitui o anterior.</p>
+  <p><b>4.6. Encerramento</b></p>
+  <p>O Modo Sábio termina automaticamente quando a reserva de EN chega a zero.</p>
+  <p>Caso a última unidade seja gasta em uma técnica ou poder, o efeito é resolvido antes do encerramento.</p>
+  <p>O usuário não sofre dano, Exaustão ou penalidades adicionais pelo encerramento normal do Modo Sábio.</p>
+  <p>EN remanescente é preservada caso o personagem desative voluntariamente o modo antes de esgotá-la.</p>
+  <h3>5. Criação de Modos Sábios</h3>
+  <p>Cada tradição de Senjutsu pode possuir capacidades próprias.</p>
+  <p>O jogador pode criar seu próprio Modo Sábio utilizando os Pontos Sábios (PS).</p>
+  <div class="tabela"><table><tr><th>Estágio</th><th>Orçamento total</th></tr><tr><td>Imperfeito</td><td>3 PS</td></tr><tr><td>Perfeito</td><td>5 PS</td></tr></table></div>
+  <p>Os pontos podem permanecer reservados para aquisição posterior.</p>
+  <p>Poderes adquiridos não podem ser redistribuídos a cada transformação.</p>
+  <p><b>5.1. Poderes Sábios</b></p>
+  <div class="tabela"><table><tr><th>Poder</th><th>Custo</th><th>Efeito</th></tr><tr><td>Kumite Sábio</td><td>2 PS</td><td>Todos os ataques físicos corpo a corpo do usuário passam a alcançar Perto.</td></tr><tr><td>Sensor Sábio</td><td>2 PS</td><td>Detecta automaticamente fontes de chakra não ocultadas até Longe. Contra ocultações, recebe +2 no teste de detecção.</td></tr><tr><td>Reflexos Sábios</td><td>2 PS</td><td>+1 passo no dado utilizado para Esquivar.</td></tr><tr><td>Resistência Sábia</td><td>2 PS</td><td>Redução fixa de 2 pontos de dano por resolução.</td></tr><tr><td>Mobilidade Sábia</td><td>2 PS</td><td>Recebe um Movimento adicional por turno.</td></tr><tr><td>Instinto Sábio</td><td>1 PS</td><td>+2 em Percepção contra surpresa e ameaças ocultas.</td></tr><tr><td>Concentração Sábia</td><td>2 PS</td><td>Absorve +2 EN quando conclui uma rodada de concentração.</td></tr><tr><td>Afinidade Sábia</td><td>2 PS</td><td>Escolha um elemento. Potencializar técnicas desse elemento custa −1 EN, mínimo 1.</td></tr><tr><td>Regeneração Sábia</td><td>3 PS</td><td>Ação Bônus e 2 EN: recupera 10% dos PV máximos naturais, arredondados para cima. Máximo de duas utilizações por confronto.</td></tr><tr><td>Sentido Sábio</td><td>1 PS</td><td>Escolha visão, audição, olfato ou tato. Vantagem em Investigação quando utilizar o sentido escolhido.</td></tr><tr><td>Resistência Elemental</td><td>1 PS</td><td>Escolha um tipo de dano elemental. Reduz em 2 o dano recebido desse tipo.</td></tr><tr><td>Mente Sábia</td><td>2 PS</td><td>+2 em Vontade.</td></tr><tr><td>Corpo Sábio</td><td>2 PS</td><td>+2 em Fortitude.</td></tr><tr><td>Precisão Sábia</td><td>2 PS</td><td>Escolha uma disciplina. +1 em testes ofensivos dessa disciplina.</td></tr><tr><td>Eficiência Sábia</td><td>3 PS</td><td>A primeira potencialização de cada confronto custa −2 EN, mínimo 1.</td></tr><tr><td>Adaptação Aquática</td><td>1 PS</td><td>Movimento aquático sem penalidades convencionais de terreno.</td></tr><tr><td>Equilíbrio Sábio</td><td>1 PS</td><td>Vantagem nos testes para evitar a condição Caído.</td></tr></table></div>
+  <p><b>5.2. Limites dos poderes</b></p>
+  <p>Os poderes funcionam exclusivamente enquanto o Modo Sábio está ativo.</p>
+  <p>Cada poder pode ser adquirido somente uma vez.</p>
+  <p>Modificadores equivalentes provenientes de poderes sábios não se acumulam: utilize o maior benefício aplicável.</p>
+  <p>As reduções de dano respeitam a ordem de resolução e os limites globais de proteção.</p>
+  <p>Descontos de Afinidade Sábia e Eficiência Sábia não se acumulam na mesma técnica.</p>
+  <p>O Kumite Sábio não concede ataques adicionais, não aumenta a área de efeito e não altera a quantidade de alvos.</p>
+  <p>A Regeneração Sábia não permite ultrapassar a vida máxima nem restaurar Ferimentos Graves automaticamente.</p>
+  <p>Os limites por confronto não reiniciam ao desativar e reativar o modo.</p>
+  <p><b>5.3. Criação de novos poderes</b></p>
+  <p>Novos poderes podem ser construídos utilizando os efeitos da tabela anterior como referência de custo.</p>
+  <div class="tabela"><table><tr><th>Custo</th><th>Potência permitida</th></tr><tr><td>1 PS</td><td>Vantagem situacional, adaptação específica ou benefício limitado</td></tr><tr><td>2 PS</td><td>Benefício contínuo relevante em movimento, defesa, alcance ou precisão</td></tr><tr><td>3 PS</td><td>Recuperação limitada, economia relevante de recursos ou capacidade excepcional</td></tr></table></div>
+  <p>Todo poder personalizado deve informar custo em PS, requisitos, ação necessária, custo em EN, alcance, efeito exato, duração e limite de utilizações.</p>
+  <p>Não é permitido criar poderes que concedam recuperação ilimitada, ações ofensivas adicionais, imunidade geral ao dano ou amplificações superiores aos limites deste capítulo.</p>
+  <p><b>5.4. Exemplos de Modos Sábios</b></p>
+  <div class="tabela"><table><tr><th>Tradição</th><th>Poderes</th><th>Total</th></tr><tr><td>Sapo</td><td>Kumite Sábio, Sensor Sábio, Instinto Sábio</td><td>5 PS</td></tr><tr><td>Cobra</td><td>Reflexos Sábios, Regeneração Sábia</td><td>5 PS</td></tr><tr><td>Falcão</td><td>Mobilidade Sábia, Sensor Sábio, Sentido Sábio</td><td>5 PS</td></tr><tr><td>Tartaruga</td><td>Resistência Sábia, Corpo Sábio, Resistência Elemental</td><td>5 PS</td></tr><tr><td>Lobo</td><td>Reflexos Sábios, Mobilidade Sábia, Instinto Sábio</td><td>5 PS</td></tr><tr><td>Salamandra</td><td>Regeneração Sábia, Resistência Elemental, Sentido Sábio</td><td>5 PS</td></tr><tr><td>Macaco</td><td>Kumite Sábio, Precisão Sábia, Equilíbrio Sábio</td><td>5 PS</td></tr></table></div>
+  <p>O jogador pode utilizar uma dessas tradições ou criar uma combinação própria.</p>
+  <h3>6. Clones Sábios</h3>
+  <p>Clones Sábios são uma aplicação especializada do Kage Bunshin no Jutsu.</p>
+  <p>São utilizados exclusivamente para preparar e armazenar Energia Natural.</p>
+  <p><b>6.1. Requisitos</b></p>
+  <ul class="lista"><li>Modo Sábio Perfeito.</li><li>Chakra natural d12.</li><li>Controle de Chakra natural d12.</li><li>Kage Bunshin no Jutsu com Domínio 2.</li><li>Pelo menos quatro pontos de chakra destinados a cada clone e ao personagem original.</li></ul>
+  <p><b>6.2. Quantidade máxima</b></p>
+  <p>O custo efetivo do Kage Bunshin é pago antes da divisão de chakra.</p>
+  <p>Cada clone sábio e o original devem receber pelo menos quatro pontos de chakra.</p>
+  <p><b>Clones máximos = mínimo entre 2 e o resultado de (chakra disponível − custo do jutsu) ÷ 4, arredondado para baixo, menos 1.</b></p>
+  <p>Resultados negativos são tratados como zero.</p>
+  <p>O limite normal de clones e entidades do Livro II também continua aplicável.</p>
+  <p>Considerando um custo efetivo de quatro pontos de chakra:</p>
+  <div class="tabela"><table><tr><th>Chakra disponível</th><th>Clones máximos</th></tr><tr><td>0–11</td><td>0</td></tr><tr><td>12–15</td><td>1</td></tr><tr><td>16 ou mais</td><td>2</td></tr></table></div>
+  <p>A reserva de chakra pode ultrapassar o máximo natural somente quando uma capacidade existente autorizar isso.</p>
+  <p>Clones Sábios devem ser criados juntos, mediante uma única execução do jutsu. Não é permitido criar um segundo grupo enquanto ainda houver um Clone Sábio ativo.</p>
+  <p><b>6.3. Capacidade de armazenamento</b></p>
+  <p>Cada clone possui uma reserva independente de Energia Natural.</p>
+  <p>Sua capacidade corresponde ao dobro do chakra recebido, limitada à capacidade máxima natural de EN do original.</p>
+  <p><b>EN máxima do clone = mínimo entre EN máxima do original e duas vezes o chakra recebido pelo clone.</b></p>
+  <div class="tabela"><table><tr><th>Chakra recebido</th><th>EN máxima possível</th></tr><tr><td>4</td><td>8</td></tr><tr><td>5</td><td>10</td></tr><tr><td>6 ou mais</td><td>12</td></tr></table></div>
+  <p>A EN inicial do clone é zero.</p>
+  <p>Criar o clone não duplica a Energia Natural atualmente armazenada pelo usuário.</p>
+  <p><b>6.4. Absorção</b></p>
+  <p>O clone absorve uma quantidade de EN equivalente ao bônus natural de Vigor do original por rodada de concentração.</p>
+  <p>O poder Concentração Sábia não aumenta a absorção dos clones.</p>
+  <p>Clones Sábios não precisam manter o Modo Sábio ativo enquanto armazenam energia.</p>
+  <p><b>6.5. Restrições</b></p>
+  <p>Clones Sábios:</p>
+  <ul class="lista"><li>Devem ser preparados antes do confronto.</li><li>Não podem ser criados durante o combate.</li><li>Não podem atacar.</li><li>Não podem utilizar jutsus.</li><li>Não possuem reações.</li><li>Não participam de manobras ou minigames.</li><li>Não auxiliam testes.</li><li>Não podem carregar chakra.</li><li>Não podem criar outros clones.</li><li>Não concedem tentativas adicionais de treinamento.</li><li>Continuam ocupando o limite global de entidades.</li></ul>
+  <p>Qualquer ataque bem-sucedido contra um Clone Sábio o desfaz, conforme as regras do Kage Bunshin.</p>
+  <p>Não é permitido converter um Clone Sábio em clone combatente.</p>
+  <p><b>6.6. Transferência</b></p>
+  <p>Ao dissipar voluntariamente um Clone Sábio, o usuário recebe a EN armazenada, respeitando sua capacidade máxima.</p>
+  <p>A dissipação utiliza a regra de alcance sensorial do Kage Bunshin. O usuário precisa enxergar ou detectar o clone para dissipá-lo voluntariamente.</p>
+  <p>A energia excedente é perdida.</p>
+  <p>O chakra destinado ao Clone Sábio não retorna ao original. Essa é uma exceção específica às regras convencionais do Kage Bunshin.</p>
+  <p>Caso o clone seja destruído involuntariamente ou se desfaça pela inconsciência do original, toda a EN armazenada é perdida.</p>
+  <p>A transferência não ativa automaticamente o Modo Sábio. Caso esteja desativado, o usuário deve pagar normalmente sua ativação.</p>
+</section>
+<section class="pagina" id="marca">
+  <div class="cab"><span class="hanko" lang="ja">印</span><div><h2>Marca da Maldição</h2><p>Aplicação, esgotamento, Refluxo e criação</p></div></div>
+  <h3>7. Marca da Maldição — Juin</h3>
+  <p>A Marca da Maldição permite utilizar Energia Natural sem dominar o Senjutsu verdadeiro.</p>
+  <p>Sua aquisição não exige treinamento prévio, grandes reservas de chakra ou domínio avançado de Controle de Chakra.</p>
+  <p>Entretanto, o portador precisa sobreviver à aplicação inicial e, posteriormente, a uma segunda transformação para desbloquear seu estágio superior.</p>
+  <p>A Marca da Maldição permanece inferior ao Modo Sábio em amplificação de atributos, eficiência energética e segurança.</p>
+  <p><b>7.1. Aplicação da Marca</b></p>
+  <p>A aplicação inicia imediatamente um minigame de sobrevivência.</p>
+  <p>O personagem não precisa possuir um valor mínimo de Vigor, Espírito ou Chakra.</p>
+  <p><b>Requisito:</b> Grau 1 ou superior.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso necessário</td><td>3</td></tr><tr><td>Limite de risco</td><td>3</td></tr><tr><td>DT de todos os testes</td><td>8</td></tr></table></div>
+  <p>Realize os testes na seguinte ordem:</p>
+  <div class="tabela"><table><tr><th>Etapa</th><th>Teste</th></tr><tr><td>1</td><td>Dado de Vigor + bônus de Força</td></tr><tr><td>2</td><td>Dado de Espírito + bônus de Intelecto</td></tr><tr><td>3</td><td>Controle de Chakra + Espírito</td></tr></table></div>
+  <p>Após a terceira etapa, retorne à primeira.</p>
+  <p>Cada sucesso concede um ponto de Progresso.</p>
+  <p>Cada falha acrescenta um ponto de Risco.</p>
+  <p>Sucessos excepcionais não concedem progresso adicional.</p>
+  <p>Os testes utilizam os atributos naturais do hospedeiro. Não é permitido utilizar os benefícios de uma Marca ainda não adquirida.</p>
+  <p>Outros personagens não podem realizar esses testes no lugar do hospedeiro.</p>
+  <p><b>Sucesso:</b> alcançar três pontos de Progresso antes de três pontos de Risco. O Estágio 1 é desbloqueado permanentemente.</p>
+  <p><b>Falha definitiva:</b> alcançar três pontos de Risco. O hospedeiro não sobrevive à aplicação.</p>
+  <p><b>7.2. Marca da Maldição — Estágio 1</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Valor</th></tr><tr><td>Ativação</td><td>Ação Bônus</td></tr><tr><td>Manutenção</td><td>1 EN</td></tr><tr><td>Passos adicionais de atributos</td><td>2</td></tr><tr><td>Máximo por atributo</td><td>1 passo</td></tr><tr><td>Alterações corporais mecânicas</td><td>Nenhuma</td></tr><tr><td>Potencialização de jutsus</td><td>Não</td></tr><tr><td>Recuperação de EN enquanto ativa</td><td>Não</td></tr></table></div>
+  <p>Escolha dois atributos diferentes para receber um passo adicional.</p>
+  <p>Essa escolha permanece fixa.</p>
+  <p>As alterações físicas visíveis do Estágio 1 não concedem capacidades mecânicas adicionais.</p>
+  <p><b>7.3. Desbloqueio do Estágio 2</b></p>
+  <p>O Estágio 2 exige uma segunda prova de sobrevivência.</p>
+  <p>Não é necessário realizar treinamento de Senjutsu.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Grau mínimo</td><td>3</td></tr><tr><td>Progresso necessário</td><td>5</td></tr><tr><td>Limite de risco</td><td>3</td></tr><tr><td>DT de todos os testes</td><td>14</td></tr></table></div>
+  <p>Utilize a mesma sequência de testes da aplicação inicial, com os atributos naturais do hospedeiro.</p>
+  <p>Cada sucesso concede um ponto de Progresso.</p>
+  <p>Cada falha acrescenta um ponto de Risco.</p>
+  <p><b>Sucesso:</b> desbloqueia permanentemente o Estágio 2.</p>
+  <p><b>Falha definitiva:</b> o hospedeiro não sobrevive à transformação.</p>
+  <p><b>7.4. Marca da Maldição — Estágio 2</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Valor</th></tr><tr><td>Ativação</td><td>Ação</td></tr><tr><td>Manutenção</td><td>3 EN</td></tr><tr><td>Passos adicionais de atributos</td><td>4</td></tr><tr><td>Máximo por atributo</td><td>2 passos</td></tr><tr><td>Pontos de Marca</td><td>3 PMa</td></tr><tr><td>Potencialização</td><td>Disponível, com custo adicional</td></tr><tr><td>Recuperação de EN enquanto ativa</td><td>Não</td></tr><tr><td>Refluxo</td><td>Obrigatório</td></tr><tr><td>Condição Cansado</td><td>Obrigatória ao desativar</td></tr></table></div>
+  <p>O Estágio 2 preserva os dois passos de atributo do primeiro estágio e acrescenta outros dois.</p>
+  <p>Esses passos não se somam novamente aos do Estágio 1. O benefício total é de quatro passos.</p>
+  <p>O personagem recebe três Pontos de Marca para adquirir alterações corporais.</p>
+  <p><b>7.5. Recuperação de Energia Natural</b></p>
+  <p>A Marca da Maldição não recupera EN enquanto permanece ativa.</p>
+  <p>Para recuperar sua reserva, o portador precisa:</p>
+  <ul class="lista"><li>Desativar completamente a Marca.</li><li>Completar um descanso curto de uma hora.</li><li>Permanecer sem utilizar qualquer estágio da Marca durante todo o descanso.</li></ul>
+  <p>Ao concluir o descanso, toda a reserva de EN é recuperada.</p>
+  <p>Alternar entre os estágios não conta como desativação para fins de recuperação.</p>
+  <p>O descanso é interrompido caso a Marca seja ativada involuntariamente.</p>
+  <h3>8. Esgotamento da Marca da Maldição</h3>
+  <p>A Marca não se encerra automaticamente quando a Energia Natural acaba.</p>
+  <p>Caso permaneça ativa sem EN suficiente para pagar sua manutenção, o custo faltante é descontado dos PV.</p>
+  <p><b>8.1. Consumo percentual</b></p>
+  <p>Cada unidade de EN faltante custa 5% dos PV máximos naturais do personagem.</p>
+  <p><b>Consumo de PV = PV máximos naturais × 0,05 × EN faltante.</b></p>
+  <p>Arredonde o resultado total para cima.</p>
+  <div class="tabela"><table><tr><th>Transformação</th><th>Manutenção sem EN</th><th>Consumo de PV</th></tr><tr><td>Marca I</td><td>1 EN faltante</td><td>5%</td></tr><tr><td>Marca II</td><td>3 EN faltantes</td><td>15%</td></tr></table></div>
+  <p><b>8.2. Exemplos</b></p>
+  <div class="tabela"><table><tr><th>PV máximos naturais</th><th>Marca I sem EN</th><th>Marca II sem EN</th></tr><tr><td>20</td><td>1 PV</td><td>3 PV</td></tr><tr><td>40</td><td>2 PV</td><td>6 PV</td></tr><tr><td>60</td><td>3 PV</td><td>9 PV</td></tr><tr><td>80</td><td>4 PV</td><td>12 PV</td></tr></table></div>
+  <p>Caso um portador do Estágio 2 possua somente 1 EN, essa unidade é consumida e as outras duas são pagas com 10% de seus PV máximos.</p>
+  <p><b>8.3. Regras do consumo</b></p>
+  <p>O consumo da Marca:</p>
+  <ul class="lista"><li>Ignora armaduras, resistências e reduções de dano.</li><li>Não pode ser transferido para clones ou aliados.</li><li>Pode reduzir o personagem a zero PV.</li><li>Não é contabilizado como Forçar chakra.</li><li>Não permite financiar potencializações de Senjutsu.</li><li>Entra no cálculo do Refluxo da Maldição.</li></ul>
+  <p>O personagem que controla voluntariamente a Marca pode desativá-la antes de pagar uma manutenção que não deseja suportar.</p>
+  <p>Essa possibilidade não se aplica durante uma ativação involuntária.</p>
+  <h3>9. Ativação involuntária</h3>
+  <p>A Marca da Maldição reage ao esgotamento do chakra pessoal.</p>
+  <p>Sempre que o chakra pessoal do portador atingir zero, a Marca ativa automaticamente seu Estágio 1.</p>
+  <p>Caso já esteja transformado no Estágio 2, permanece nele.</p>
+  <p>A ativação involuntária não exige ação, teste ou autorização do jogador.</p>
+  <p>Reservas externas de chakra não impedem essa ativação se o chakra pessoal tiver atingido zero.</p>
+  <p><b>9.1. Consumo involuntário</b></p>
+  <p>Enquanto estiver involuntariamente ativa, a Marca consome EN e PV simultaneamente.</p>
+  <div class="tabela"><table><tr><th>Transformação</th><th>Manutenção de EN</th><th>Consumo adicional obrigatório de PV</th></tr><tr><td>Marca I</td><td>1 EN</td><td>5% dos PV máximos</td></tr><tr><td>Marca II</td><td>3 EN</td><td>10% dos PV máximos</td></tr></table></div>
+  <p>Caso a EN seja insuficiente, aplique também o consumo por unidade faltante.</p>
+  <div class="tabela"><table><tr><th>Transformação</th><th>Consumo com EN suficiente</th><th>Consumo sem EN</th></tr><tr><td>Marca I</td><td>5% dos PV máximos</td><td>10% dos PV máximos</td></tr><tr><td>Marca II</td><td>10% dos PV máximos</td><td>25% dos PV máximos</td></tr></table></div>
+  <p>Some as porcentagens antes de arredondar o dano total para cima.</p>
+  <p><b>9.2. Momento da ativação</b></p>
+  <p>Se o chakra atingir zero durante a execução de uma técnica, resolva integralmente a técnica antes de aplicar a ativação involuntária.</p>
+  <p>A primeira manutenção é cobrada imediatamente.</p>
+  <p>Caso a manutenção da Marca já tenha sido paga naquele turno, não cobre novamente a EN. Aplique somente o consumo adicional obrigatório de PV.</p>
+  <p>Nos turnos seguintes, todos os custos são aplicados no início do turno.</p>
+  <p><b>9.3. Recuperando o controle</b></p>
+  <p>Durante a ativação involuntária:</p>
+  <ul class="lista"><li>O portador não pode desativar a Marca livremente.</li><li>Não pode trocar voluntariamente de estágio.</li><li>Não recupera chakra passivamente.</li><li>Pode carregar chakra utilizando sua Ação.</li><li>Pode utilizar itens e capacidades que recuperem chakra pessoal.</li><li>Continua controlando suas demais ações.</li></ul>
+  <p>Para recuperar o controle, o personagem deve restaurar pelo menos metade de sua reserva natural máxima de chakra, arredondada para cima.</p>
+  <p>Ao atingir esse valor, pode utilizar uma Ação Bônus para desativar a Marca.</p>
+  <p>Apenas recuperar chakra não encerra automaticamente a transformação.</p>
+  <p>Caso o personagem chegue a zero PV, a Marca desativa imediatamente e são aplicadas as regras normais de queda, inconsciência e Ferimentos Graves.</p>
+  <h3>10. Refluxo da Maldição</h3>
+  <p>O Estágio 2 produz um efeito obrigatório de desgaste quando termina.</p>
+  <p><b>10.1. Dano de Refluxo</b></p>
+  <p>Ao desativar o Estágio 2, voluntariamente ou involuntariamente, o portador sofre dano equivalente à metade de todo o dano efetivamente sofrido durante aquele confronto.</p>
+  <p><b>Refluxo = dano acumulado no confronto ÷ 2, arredondado para baixo.</b></p>
+  <p>O contador considera toda perda efetiva de PV por dano desde o início do confronto, inclusive antes da primeira ativação do Estágio 2.</p>
+  <p>Também inclui o consumo de vida provocado pela Marca.</p>
+  <p>Curas recebidas não reduzem o dano registrado.</p>
+  <p>O próprio Refluxo não entra no contador.</p>
+  <p>O Refluxo ignora proteções e resistências.</p>
+  <p>Entretanto, não pode reduzir um personagem que possua PV positivos abaixo de 1 PV.</p>
+  <p>Caso o personagem já esteja com zero PV, o Refluxo não restaura sua vida.</p>
+  <p><b>10.2. Exemplo</b></p>
+  <div class="tabela"><table><tr><th>Acontecimento</th><th>PV</th></tr><tr><td>Vida inicial</td><td>60</td></tr><tr><td>Dano sofrido</td><td>−30</td></tr><tr><td>Cura recebida</td><td>+10</td></tr><tr><td>Vida antes da desativação</td><td>40</td></tr><tr><td>Refluxo</td><td>−15</td></tr><tr><td>Vida final</td><td>25</td></tr></table></div>
+  <p>Embora o personagem tenha recuperado dez pontos de vida, sofreu trinta pontos de dano durante o confronto. O Refluxo continua sendo quinze.</p>
+  <p><b>10.3. Encerramento fora de combate</b></p>
+  <p>Ao terminar um confronto, o portador não perde seu registro de dano enquanto permanecer no Estágio 2.</p>
+  <p>O registro é encerrado somente depois da aplicação do Refluxo.</p>
+  <p>Caso uma transformação tenha ocorrido inteiramente fora de combate, contabilize o dano sofrido desde sua ativação.</p>
+  <p>O mestre não pode encerrar artificialmente o confronto para apagar o dano acumulado.</p>
+  <h3>11. Condição Cansado</h3>
+  <p>Ao encerrar o Estágio 2, o personagem recebe automaticamente a condição Cansado, mesmo quando o Refluxo não causa perda efetiva de PV.</p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Testes físicos</td><td>Desvantagem</td></tr><tr><td>Controle de Chakra</td><td>Desvantagem</td></tr><tr><td>Carregamento de chakra</td><td>Desvantagem</td></tr><tr><td>Ativação voluntária da Marca II</td><td>Proibida</td></tr><tr><td>Ativação involuntária da Marca I</td><td>Permitida</td></tr><tr><td>Remoção</td><td>Descanso curto completo de uma hora</td></tr></table></div>
+  <p>Cansado não pode ser removido por recuperação de PV, antídotos ou tratamentos destinados exclusivamente à Exaustão.</p>
+  <p>A condição não acumula desvantagem com Exaustão.</p>
+  <p>Remover Cansado não remove dias de Exaustão anteriormente adquiridos.</p>
+  <p>Enquanto Cansado, o personagem pode utilizar voluntariamente o Estágio 1 da Marca, mas precisa desativá-lo antes de iniciar o descanso necessário para remover a condição.</p>
+  <h3>12. Criação de Marcas da Maldição</h3>
+  <p>Cada Marca possui sua própria distribuição de atributos e alterações corporais.</p>
+  <p>Sua personalização é realizada quando o primeiro estágio é adquirido e complementada ao desbloquear o segundo estágio.</p>
+  <div class="tabela"><table><tr><th>Estágio</th><th>Passos de atributos</th><th>Pontos de Marca</th></tr><tr><td>1</td><td>2</td><td>0</td></tr><tr><td>2</td><td>4 no total</td><td>3 PMa</td></tr></table></div>
+  <p>Pontos de Marca não utilizados podem ser reservados.</p>
+  <p>As capacidades corporais funcionam exclusivamente durante o Estágio 2.</p>
+  <p><b>12.1. Alterações corporais</b></p>
+  <div class="tabela"><table><tr><th>Alteração</th><th>Custo</th><th>Efeito mecânico</th></tr><tr><td>Asas</td><td>3 PMa</td><td>Permite deslocamento aéreo utilizando o Movimento normal.</td></tr><tr><td>Cauda</td><td>1 PMa</td><td>Concede um ataque natural de Taijutsu, corpo a corpo, contra Reflexos, causando 1d6 + bônus de Taijutsu e utilizando uma Ação.</td></tr><tr><td>Garras</td><td>1 PMa</td><td>Ataques básicos desarmados recebem +1d4 de dano.</td></tr><tr><td>Carapaça</td><td>2 PMa</td><td>Redução fixa de 2 pontos de dano físico por resolução.</td></tr><tr><td>Membros alongados</td><td>2 PMa</td><td>Ataques naturais corpo a corpo alcançam Perto.</td></tr><tr><td>Olhos modificados</td><td>1 PMa</td><td>+2 em Percepção.</td></tr><tr><td>Braços adicionais</td><td>2 PMa</td><td>Dois espaços adicionais de mão. Não concede ações, ataques ou reações adicionais.</td></tr><tr><td>Membranas aquáticas</td><td>1 PMa</td><td>Movimento aquático sem penalidades convencionais de terreno.</td></tr><tr><td>Brânquias</td><td>1 PMa</td><td>Não acumula exposição por afogamento enquanto transformado.</td></tr><tr><td>Corpo flexível</td><td>1 PMa</td><td>Vantagem em testes para escapar da condição Preso.</td></tr><tr><td>Pernas modificadas</td><td>2 PMa</td><td>Um Movimento adicional por turno.</td></tr><tr><td>Pele resistente</td><td>1 PMa</td><td>Escolha um tipo de dano elemental. Redução fixa de 2 contra esse tipo.</td></tr><tr><td>Regeneração corporal</td><td>3 PMa</td><td>Ação Bônus e 3 EN: recupera 10% dos PV máximos naturais, arredondados para cima. Máximo de duas utilizações por confronto.</td></tr><tr><td>Sentido especializado</td><td>1 PMa</td><td>Escolha um sentido. Vantagem em testes de Investigação que dependam desse sentido.</td></tr><tr><td>Articulações adaptadas</td><td>1 PMa</td><td>Vantagem em testes de Atletismo para manter o equilíbrio.</td></tr></table></div>
+  <p><b>12.2. Limites</b></p>
+  <p>Alterações corporais não concedem ações ofensivas adicionais.</p>
+  <p>Braços adicionais não aumentam o limite de ataques com armas, não multiplicam os benefícios de escudos e não permitem ignorar requisitos de técnicas.</p>
+  <p>Garras respeitam os limites globais de dano adicional.</p>
+  <p>Resistências corporais respeitam a ordem normal de cálculo do dano e os limites globais de proteção.</p>
+  <p>A Regeneração Corporal não pode utilizar PV para pagar sua EN faltante.</p>
+  <p>O Refluxo continua considerando todo o dano sofrido, mesmo quando a Marca restaura parte da vida perdida.</p>
+  <p>Ao perder uma alteração corporal pela desativação da Marca, cessam imediatamente todos os seus benefícios.</p>
+  <p>Objetos mantidos exclusivamente por membros adicionais passam a ocupar espaços livres de mão ou são soltos.</p>
+  <p>Caso o personagem esteja voando exclusivamente graças às asas da Marca, utilize as regras normais de queda do Manual do Mestre quando a transformação terminar.</p>
+  <p><b>12.3. Criação de novas alterações</b></p>
+  <p>Uma nova alteração corporal deve possuir custo de um a três PMa.</p>
+  <div class="tabela"><table><tr><th>Custo</th><th>Capacidade permitida</th></tr><tr><td>1 PMa</td><td>Sentido específico, adaptação ambiental ou benefício físico situacional</td></tr><tr><td>2 PMa</td><td>Proteção contínua, ampliação de alcance ou mobilidade adicional</td></tr><tr><td>3 PMa</td><td>Voo, recuperação limitada ou outra capacidade corporal excepcional</td></tr></table></div>
+  <p>Toda alteração personalizada deve possuir efeito numérico ou interação mecânica expressamente definida.</p>
+  <p>Alterações puramente estéticas não consomem Pontos de Marca.</p>
+  <p>Não é permitido criar alterações que concedam regeneração ilimitada, imunidade geral ao dano, novos turnos ou recuperação passiva de Energia Natural.</p>
+  <p><b>12.4. Exemplos de Marcas</b></p>
+  <div class="tabela"><table><tr><th>Marca</th><th>Atributos do Estágio 1</th><th>Atributos do Estágio 2</th><th>Alterações</th></tr><tr><td>Marca do Céu</td><td>Força +1, Agilidade +1</td><td>Força +2, Agilidade +2</td><td>Asas</td></tr><tr><td>Marca da Terra</td><td>Força +1, Vigor +1</td><td>Força +2, Vigor +2</td><td>Carapaça e Garras</td></tr><tr><td>Marca da Serpente</td><td>Agilidade +1, Vigor +1</td><td>Agilidade +2, Vigor +2</td><td>Membros alongados e Corpo flexível</td></tr><tr><td>Marca das Profundezas</td><td>Força +1, Vigor +1</td><td>Força +2, Vigor +2</td><td>Brânquias, Membranas aquáticas e Sentido especializado</td></tr><tr><td>Marca da Fera</td><td>Força +1, Agilidade +1</td><td>Força +2, Agilidade +2</td><td>Garras, Cauda e Sentido especializado</td></tr><tr><td>Marca do Inseto</td><td>Vigor +1, Agilidade +1</td><td>Vigor +2, Agilidade +2</td><td>Braços adicionais e Olhos modificados</td></tr><tr><td>Marca da Regeneração</td><td>Vigor +1, Espírito +1</td><td>Vigor +2, Espírito +2</td><td>Regeneração corporal</td></tr></table></div>
+  <p>Todos os exemplos utilizam os mesmos custos, riscos e condições de aquisição.</p>
+</section>
+<section class="pagina" id="consulta">
+  <div class="cab"><span class="hanko" lang="ja">表</span><div><h2>Interações e consulta</h2><p>Limites gerais, tabelas e registro</p></div></div>
+  <h3>13. Interações e limites gerais</h3>
+  <p>As seguintes regras aplicam-se a todos os usuários de Energia Natural:</p>
+  <ul class="lista"><li>O Modo Sábio e a Marca da Maldição não podem permanecer ativos simultaneamente.</li><li>Possuir uma Kekkei Genkai não impede aprender Senjutsu ou receber uma Marca.</li><li>A Energia Natural não pode ser transferida entre personagens, salvo por capacidade que expressamente permita essa transferência.</li><li>Clones Sábios transferem EN exclusivamente ao próprio criador.</li><li>Cura não recupera EN.</li><li>Recuperação de chakra não recupera EN.</li><li>Energia Natural não pode financiar invocações ou outros jutsus em substituição ao chakra.</li><li>A Marca da Maldição não pode utilizar Clones Sábios para recuperar sua reserva.</li><li>Limites por confronto não reiniciam com mudanças de estágio ou transformações.</li><li>Passos de atributos provenientes de modos sustentados diferentes não se acumulam.</li><li>Minigames de aprendizado não concedem tentativas adicionais de treinamento.</li><li>Minigames de sobrevivência da Marca são resolvidos separadamente do orçamento de treinamento.</li><li>Transformações não aumentam permanentemente atributos, disciplinas, níveis ou Graus.</li></ul>
+  <h3>14. Tabela de consulta rápida</h3>
+  <div class="tabela"><table><tr><th>Mecânica</th><th>Marca I</th><th>Marca II</th><th>Sábio Imperfeito</th><th>Sábio Perfeito</th></tr><tr><td>Grau mínimo</td><td>1</td><td>3</td><td>3</td><td>4</td></tr><tr><td>Aquisição</td><td>Sobrevivência</td><td>Sobrevivência</td><td>Treinamento</td><td>Aperfeiçoamento</td></tr><tr><td>Passos adicionais</td><td>2</td><td>4</td><td>5</td><td>6</td></tr><tr><td>Máximo por atributo</td><td>1</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Personalização</td><td>0</td><td>3 PMa</td><td>3 PS</td><td>5 PS</td></tr><tr><td>Ativação</td><td>Bônus</td><td>Ação</td><td>Ação</td><td>Bônus</td></tr><tr><td>Manutenção</td><td>1 EN</td><td>3 EN</td><td>3 EN</td><td>2 EN</td></tr><tr><td>Potencialização</td><td>Não</td><td>Custo +1 EN</td><td>Sim</td><td>Sim</td></tr><tr><td>Percepção básica</td><td>—</td><td>—</td><td>+1</td><td>+2</td></tr><tr><td>Absorção imóvel</td><td>Não</td><td>Não</td><td>Sim</td><td>Sim</td></tr><tr><td>Consumo sem EN</td><td>5% PV</td><td>15% PV</td><td>Encerra</td><td>Encerra</td></tr><tr><td>Consumo involuntário sem EN</td><td>10% PV</td><td>25% PV</td><td>—</td><td>—</td></tr><tr><td>Refluxo</td><td>Não</td><td>50% do dano acumulado</td><td>Não</td><td>Não</td></tr><tr><td>Cansado</td><td>Não</td><td>Sim</td><td>Não</td><td>Não</td></tr><tr><td>Clones Sábios</td><td>Não</td><td>Não</td><td>Não</td><td>Sim</td></tr></table></div>
+  <p><b>Duração máxima sem potencializações</b></p>
+  <div class="tabela"><table><tr><th>EN preparada</th><th>Marca I</th><th>Marca II</th><th>Sábio Imperfeito</th><th>Sábio Perfeito</th></tr><tr><td>4</td><td>4 turnos</td><td>1 turno</td><td>—</td><td>—</td></tr><tr><td>6</td><td>6 turnos</td><td>2 turnos</td><td>—</td><td>—</td></tr><tr><td>8</td><td>8 turnos</td><td>2 turnos</td><td>—</td><td>—</td></tr><tr><td>10</td><td>10 turnos</td><td>3 turnos</td><td>3 turnos</td><td>5 turnos</td></tr><tr><td>12</td><td>12 turnos</td><td>4 turnos</td><td>4 turnos</td><td>6 turnos</td></tr></table></div>
+  <p>Os valores representam turnos cuja manutenção pode ser integralmente paga, sem recuperação de energia.</p>
+  <p>A Marca pode ultrapassar essa duração consumindo os PV do hospedeiro.</p>
+  <p>O Modo Sábio termina quando não possui Energia Natural suficiente para continuar.</p>
+  <h3>15. Registro de transformação</h3>
+  <p><b>Nome da transformação:</b></p>
+  <p><b>Tipo:</b> Modo Sábio ou Marca da Maldição.</p>
+  <p><b>Estágio desbloqueado:</b></p>
+  <p><b>EN atual / máxima:</b></p>
+  <p><b>Distribuição dos atributos:</b></p>
+  <p><b>Pontos de personalização utilizados / disponíveis:</b></p>
+  <p><b>Poderes ou alterações adquiridas:</b></p>
+  <p><b>Custo de ativação:</b></p>
+  <p><b>Custo de manutenção:</b></p>
+  <p><b>Potencializações disponíveis:</b></p>
+  <p><b>Limites por confronto:</b></p>
+  <p><b>Clones Sábios preparados, se aplicável:</b></p>
+  <p><b>Progresso de aprendizado:</b></p>
+  <p><b>Contador de Petrificação:</b></p>
+  <p><b>Dano acumulado para Refluxo:</b></p>
+  <p><b>Ativação involuntária:</b> Sim / Não.</p>
+  <p><b>Condição Cansado:</b> Sim / Não.</p>
+</section>
+<footer class="capa contrax" aria-label="Contracapa">
+  <img class="fundo" src="imagens/extra/contracapa.webp" width="1024" height="1536" alt="Contracapa em tinta preta" loading="lazy">
+  <div class="rodape-capa"><span>Ninja Era · Livro Extra</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
+</footer>
+</div>
+<button class="imprimir" type="button" onclick="print()" aria-label="Imprimir o manual" title="Imprimir" lang="ja">印</button>
+<a class="topo" href="#sumario" aria-label="Voltar ao sumário" lang="ja">巻</a>
+<script>
+// Quebra cada seção em folhas A4 de tamanho fixo: o que não cabe passa para a folha seguinte.
+(function(){
+  const livro=document.querySelector('.livro');
+  const cheio=c=>c.scrollHeight>c.clientHeight+1;
+  let num=1;
+  function folha(orig,ref){
+    const s=document.createElement('section');
+    s.className=orig.className;
+    const c=document.createElement('div');c.className='corpo';
+    const f=document.createElement('footer');f.className='folio';f.textContent=++num;
+    s.append(c,f);livro.insertBefore(s,ref);
+    return c;
+  }
+  // Tira linhas/itens do fim até caber; devolve o resto num bloco novo, ou null se nada couber.
+  function dividir(no,corpo){
+    const wrap=no.classList.contains('tabela')?no:null;
+    const el=wrap?wrap.querySelector('table'):no;
+    if(!el||!/^(TABLE|UL|OL)$/.test(el.tagName))return null;
+    const tabela=el.tagName==='TABLE';
+    const itens=tabela?[...el.rows]:[...el.children];
+    const cab=tabela&&[...itens[0].cells].every(x=>x.tagName==='TH')?1:0;
+    // em tabelas com rowspan só dá para cortar onde nenhuma célula atravessa
+    const cobre=[];let ate=-1;
+    itens.forEach((r,i)=>{cobre[i]=ate>=i;if(tabela)for(const x of r.cells)ate=Math.max(ate,i+x.rowSpan-1)});
+    const pai=itens[itens.length-1].parentNode;
+    let k=itens.length;const fora=[];
+    // nunca deixa uma linha sozinha de nenhum lado do corte
+    while(k>cab+2&&(cheio(corpo)||cobre[k]||fora.length<2)){k--;fora.unshift(itens[k]);itens[k].remove()}
+    if(cheio(corpo)||cobre[k]||fora.length<2){pai.append(...fora);return null}
+    const novo=el.cloneNode(false);
+    if(tabela){const tb=document.createElement('tbody');if(cab)tb.append(itens[0].cloneNode(true));tb.append(...fora);novo.append(tb)}
+    else{novo.append(...fora);if(el.tagName==='OL')novo.start=(el.start||1)+k}
+    if(!wrap)return novo;
+    const w=wrap.cloneNode(false);w.append(novo);return w;
+  }
+  const livre=c=>c.getBoundingClientRect().bottom-c.lastElementChild.getBoundingClientRect().bottom;
+  function paginar(){
+    let corpo=null,kAnt='';
+    for(const orig of [...livro.querySelectorAll(':scope>section.pagina')]){
+      const k=orig.querySelector('.hanko').textContent;
+      const cab=orig.querySelector('.cab');
+      if(cab&&orig.id)cab.id=orig.id;
+      // o capítulo começa na mesma folha se ela ainda tiver 40% livres (o sumário fica sozinho)
+      if(!corpo||orig.classList.contains('sumario')||corpo.closest('.sumario')||livre(corpo)<corpo.clientHeight*.4){
+        if(corpo)vinheta(corpo,kAnt);
+        corpo=folha(orig,orig);
+      }
+      kAnt=k;
+      for(let no of [...orig.children]){
+        while(no){
+          corpo.append(no);
+          if(!cheio(corpo)){no=null;break}
+          const resto=dividir(no,corpo);
+          if(resto){corpo=folha(orig,orig);no=resto;continue}
+          if(corpo.children.length===1){corpo.closest('.pagina').classList.add('estoura');no=null;break} // bloco maior que a folha: a folha cresce, nada é cortado
+          no.remove();
+          // títulos do fim da folha (de capítulo ou de seção) vão junto com o que vem depois deles
+          const leva=[];
+          while(corpo.children.length>leva.length+1){const t=corpo.children[corpo.children.length-1-leva.length];
+            if(t.tagName==='H3'||t.classList.contains('cab'))leva.unshift(t);else break}
+          corpo=folha(orig,orig);
+          corpo.append(...leva);
+        }
+      }
+      orig.remove();
+    }
+    vinheta(corpo,kAnt);
+  }
+  // Espaço sobrando no fim do capítulo vira um ensō com o kanji do capítulo.
+  function vinheta(corpo,k){
+    const l=livre(corpo)-30;
+    if(l<170)return;
+    const d=document.createElement('div');d.className='fim';d.setAttribute('aria-hidden','true');
+    d.style.height=l+'px';d.style.setProperty('--t',Math.min(l,360)+'px');
+    d.innerHTML='<svg viewBox="0 0 200 200"><path d="M148 42A72 72 0 1 0 170 92" fill="none" stroke="#1b1714" stroke-width="13" stroke-linecap="round" opacity=".78"/><path d="M60 40A72 72 0 0 0 40 150" fill="none" stroke="#1b1714" stroke-width="4" stroke-linecap="round" opacity=".35"/><text x="100" y="'+(k.length>1?122:118)+'" text-anchor="middle" font-family="Yu Mincho,MS Mincho,serif" font-weight="700" font-size="'+(k.length>1?46:58)+'" fill="#a8231c">'+k+'</text></svg>';
+    corpo.append(d);
+  }
+  function encaixar(){livro.style.zoom=Math.min(1,(document.documentElement.clientWidth-8)/livro.querySelector('.capa').offsetWidth)}
+  addEventListener('load',()=>{(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{paginar();encaixar();
+    if(location.hash){const a=document.getElementById(location.hash.slice(1));if(a)a.scrollIntoView()}})});
+  addEventListener('resize',encaixar);
+})();
+</script>
+</body>
+</html>
