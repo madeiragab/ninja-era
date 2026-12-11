@@ -39,7 +39,7 @@ Os valores de PA acima valem para um grupo **descansado**. Ao **planejar**, mult
 
 **Aliado ou NPC que luta ao lado do grupo conta pelas capacidades efetivas, não pelo formato da ficha.** Um método só:
 
-**Combatentes do grupo = personagens jogadores + a soma do PA efetivo de cada aliado** (um aliado vale no máximo o PA da sua categoria: Comum 1, Veterano 1,5, Elite 2; Soldado 0,5; apoio sem combate 0,25). O PA do encontro é **PA da dificuldade × combatentes do grupo**. Um Elite aliado simplificado vale 2 combatentes; um aliado completo equivalente a personagem vale 1.
+**Combatentes do grupo = personagens jogadores + a soma do PA efetivo de cada aliado.** O **PA efetivo** do aliado é o PA da sua categoria (Comum 1, Veterano 1,5, Elite 2; Soldado 0,5; apoio sem combate 0,25), **limitado primeiro por essa categoria** e **depois multiplicado** pelo multiplicador de Grau (seção 2) e pelo ajuste de nível do mesmo Grau (se houver), tudo em relação ao grupo. Exemplo: um aliado Comum dois Graus acima do grupo vale 1 × 4 = **4** combatentes. O PA do encontro é **PA da dificuldade × combatentes do grupo**. Um Elite aliado simplificado do mesmo Grau vale 2 combatentes; um aliado completo equivalente a personagem vale 1.
 
 Não use a alternativa de "abater" o PA dos aliados do orçamento: ela daria o mesmo resultado só por coincidência.
 
@@ -87,7 +87,7 @@ O Grau reúne quatro níveis. **Este ajuste vale só quando o inimigo e o grupo 
 | Pontos de Chefe acima da reserva da categoria (por ponto por rodada) | + 0,25 |
 | Entidade auxiliar (invocação, marionete, clone) que age de forma independente | + o PA dela (× 0,5 se age só por comando) |
 
-Regeneração, reação adicional e transformação são traços de PT: **não** têm linha própria de PA, só o +0,25 por PT acima do inicial.
+Regeneração, reação adicional e transformação são traços de PT: **não** têm linha própria de PA, só o +0,25 por PT acima do inicial. **Única exceção:** a regeneração **permanente** (capítulo de traços), que soma **+1 PA** *além* do +0,25 por PT excedente que ela custar.
 
 Exemplo: um Elite de Grau 2 tem 4 PT iniciais (incluídos na categoria); compra mais 2 PT (Reação adicional ocupa 3 PT dos 6) e um jutsu um rank acima. PA = 2 (categoria) + 0,5 (2 PT acima) + 0,25 (jutsu) = **2,75**. Os 4 PT iniciais e o que eles compraram não somam nada.
 
@@ -182,7 +182,7 @@ Cura convencional restaura a vida dos segmentos **presentes**, sem trazer de vol
 | Condição de alvo único | segmentos **não têm ações próprias**: cada segmento atingido **conta como segmento perdido** na tabela de perda de segmentos até o fim da condição; a unidade só sofre a condição inteira se **metade ou mais** dos segmentos forem atingidos |
 | Condição de área | atinge a unidade inteira |
 | Efeito mental (Genjutsu, medo) | **um** teste de Vontade para a unidade inteira, com o dado do líder ou o melhor da ficha |
-| Controle grave (Atordoado, Paralisado) | só funciona com técnica de área ou contra todos os segmentos; senão afeta só o segmento atingido |
+| Controle grave (Atordoado, Paralisado) | **exceção à regra da metade**: só funciona com técnica de área ou contra todos os segmentos; senão afeta só o segmento atingido |
 
 ### Facções com objetivos diferentes
 

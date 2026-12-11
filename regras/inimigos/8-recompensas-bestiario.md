@@ -74,7 +74,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Iniciativa:** d8. **Vida:** 20. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 7, 6.
 - **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: kunai. Característica: Doton: Shinjū Zanshu no Jutsu (D, custo 2). Aprendidas: Nekoesa Bunshin (D, custo 2) e Oboro Bunshin no Jutsu (D, custo 2). **Requisitos cumpridos:** aptidão e domínio do elemento **Terra** (exigido pelo Doton); nenhum dos três pede treino de Controle (marca "—" no Livro II).
-- **Equipamento:** 3 kunai, pergaminho de armazenamento, bandana. **Traços:** Sentido natural especializado (1), Adaptação ambiental (1): 2 PT.
+- **Equipamento:** 3 kunai, pergaminho de armazenamento, bandana. **Traços:** Sentido natural especializado: **audição aguçada** (vantagem em Percepção para ouvir) (1), Adaptação ambiental: **mata densa** (sem penalidade por vegetação ou penumbra) (1): 2 PT.
 - **Comportamento:** compete com o grupo; recua se perder metade da vida. **PA:** 1.
 
 ### Mercenário veterano
@@ -85,7 +85,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Iniciativa:** d6. **Vida:** 30. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 7, 8, 6, 6.
 - **Ataque:** Kenjutsu d8 + 4; Espada reta d8 + 4 de dano. **Reação:** aparar (Kenjutsu).
 - **Técnicas:** Só a básica: golpe de espada, mais **Aparar** (Kenjutsu), do Manual. É um combatente de ficha enxuta: não usa técnicas nem chakra. (A tabela de técnicas conhecidas dá o **máximo**; uma ficha pode usar menos.)
-- **Equipamento:** espada reta, armadura leve (redução física 1). **Traços:** Sentido natural especializado (1), Adaptação ambiental (1), Comunicação incomum (1): 3 PT.
+- **Equipamento:** espada reta, armadura leve (redução física 1). **Traços:** Sentido natural especializado: **visão de emboscada** (vantagem em Percepção contra ataques de surpresa visíveis) (1), Adaptação ambiental: **calor e estrada seca** (sem penalidade por calor) (1), Comunicação incomum: **sinais de mercenários** de várias nações (1): 3 PT.
 - **Comportamento:** luta por contrato; negocia se o grupo paga mais. **PA:** 1,5.
 
 ### Chunin de elite
@@ -96,7 +96,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Iniciativa:** d8. **Vida:** 35. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 8, 6.
 - **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: kunai. Característica: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore). Aprendidas: Zōwan no Jutsu (C, custo 4, marca Água), Chibari no Jutsu (C, custo 4, marca Árvore), Kōmori Seichū (C, custo 4, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água; nenhum pede elemento dominado.
-- **Equipamento:** 4 kunai, pergaminho de armazenamento, colete tático (redução física 1). **Traços:** Sentido natural especializado (1), Capacidade natural alternativa (1), Comunicação incomum (1): 3 PT.
+- **Equipamento:** 4 kunai, pergaminho de armazenamento, colete tático (redução física 1). **Traços:** Sentido natural especializado: **vibrações do chão** (vantagem em Percepção contra aproximação por terra) (1), Capacidade natural alternativa: **nadar** (move-se na água sem os efeitos de Nadando) (1), Comunicação incomum: **sinais de mão do esquadrão** (1): 3 PT.
 - **Comportamento:** usa o terreno; protege o objetivo antes de atacar. **PA:** 1,5.
 
 ### Samurai mestre
@@ -107,7 +107,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Iniciativa:** d8. **Vida:** 40. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 8, 6, 7.
 - **Ataque:** Kenjutsu d10 + 4; Katana d8 + 5 de dano. **Reação:** aparar (Kenjutsu).
 - **Técnicas:** Básica: golpe de katana. Característica: **Corte Cruzado** (rank C, 3 PP, Kenjutsu; Ataque 1 + 2d6, o primeiro dado é o da katana d8; Kenjutsu + Agilidade contra Reflexos; exige a espada; esforço 2 a partir do segundo uso na luta). **Aparar** (Kenjutsu) como reação. Sem chakra nem Ninjutsu.
-- **Equipamento:** katana, armadura leve (redução física 1). **Traços:** Adaptação ambiental (1), Sentido natural especializado (1), Escalada natural (1): 3 PT.
+- **Equipamento:** katana, armadura leve (redução física 1). **Traços:** Adaptação ambiental: **montanha e frio** (sem penalidade) (1), Sentido natural especializado: **audição do fio da lâmina** (vantagem em Percepção contra ataque furtivo) (1), Escalada natural (1): 3 PT.
 - **Comportamento:** prefere duelo honrado; recua se o grupo ataca em bando. **PA:** 1,5.
 
 ### Jounin de guerra
@@ -151,7 +151,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Iniciativa:** d10. **Vida:** 51. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 9, 8, 6, 6.
 - **Ataque:** Taijutsu d10 + 5; Mordida d6 + 5 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: mordida. Característica: **veneno**: se a mordida acerta, o alvo faz **resistência ativa de Fortitude** (dado de Vigor + bônus de Vigor) contra **11**; falhando, fica **Envenenado forte** (2 de dano no começo do turno dele) até antídoto ou o fim da cena.
-- **Equipamento:** nenhum. **Traços:** Escalada natural (1), Adaptação ambiental (1), Imunidade ambiental: veneno (2): 4 PT.
+- **Equipamento:** nenhum. **Traços:** Escalada natural (1), Adaptação ambiental: **pântano e calor** (sem penalidade) (1), Imunidade ambiental: **veneno** (imune a Envenenado) (2): 4 PT.
 - **Comportamento:** embosca de esconderijo; recua para esperar a presa. **PA:** 2.
 
 ### Marionete de combate (controlada)
@@ -162,7 +162,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Módulos (3 PM, 3 espaços):** arma embutida (1 PM, Tantō, Kenjutsu d6), reforço (1 PM, +5 de vida estrutural, uma vez só) e compartimento (1 PM, 2 espaços de carga).
 - **Defesas:** ligada, usa **Reflexos e Percepção do controlador**; inerte, Reflexos 5, Percepção 5, Fortitude 10, imune a veneno, gás e condições de corpo vivo.
 - **Ataque:** a rolagem usa a disciplina da arma e o atributo do controlador; o dano é o do Tantō (d6) + o bônus de Kenjutsu do controlador. **Economia de ações:** a marionete usa **as ações do controlador** (ela não age por conta própria); o controlador gasta a Ação dela.
-- **Reação, técnicas, iniciativa:** os do controlador. **PA:** 1 (Comum) enquanto controlada; uma marionete **autônoma** (construto) é outra ficha, de categoria própria.
+- **Reação, técnicas, iniciativa:** os do controlador. **PA do conjunto controlador + marionete: 2** (Veterano 1,5 do controlador + 0,5 da marionete, que age só por comando e compartilha as ações dele; **não** conte como dois combatentes). Uma marionete **autônoma** (construto) é outra ficha, de categoria própria.
 
 **Esquadrão de bandidos (unidade coletiva).** Quatro Bandidos como unidade de Soldados: 4 segmentos de 8 de vida (32), atributos do Bandido, defesas 7 / 7 / 6 / 6, **uma** resolução de ataque por rodada (Bukijutsu d6 + 3, bastão d6 + 3), efeitos por perda de segmento da tabela de hordas, **PA 1,2** (4 × 0,5 × 0,6).
 

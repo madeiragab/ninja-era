@@ -247,7 +247,7 @@ Não há versão oficial de cada atividade: combine as estruturas.
 
 ### Fórmula de dimensionamento
 
-**Progresso esperado = oportunidades × (pₛ + pₑ)**, onde pₛ é a probabilidade **total** de sucesso (já incluindo os excepcionais) e pₑ a probabilidade **absoluta** de sucesso excepcional (cada excepcional rende 1 ponto a mais). Compare com o progresso necessário: **E ≥ 1,5 × necessário** é Fácil; de 1 a 1,5, Normal; de 0,75 a 1, Difícil; abaixo de 0,75, Muito difícil. Exemplo: 5 oportunidades, pₛ = 75%, pₑ = 10% (absoluto): 5 × (0,75 + 0,10) = **4,25**. Para progresso necessário 3 (4,25 ÷ 3 = 1,42) é Normal; para 5 (0,85) é Difícil.
+**Progresso esperado = oportunidades × (pₛ + pₑ)**, onde pₛ é a probabilidade **total** de sucesso (já incluindo os excepcionais) e pₑ a probabilidade **absoluta** de sucesso excepcional (cada excepcional rende 1 ponto a mais). Compare com o progresso necessário pela razão E ÷ necessário: **1,5 ou mais** é Fácil; **de 1 a menos de 1,5**, Normal; **de 0,75 a menos de 1**, Difícil; **abaixo de 0,75**, Muito difícil. É uma **estimativa**: ela não considera integralmente a chance de o risco chegar ao limite antes. Exemplo: 5 oportunidades, pₛ = 75%, pₑ = 10% (absoluto): 5 × (0,75 + 0,10) = **4,25**. Para progresso necessário 3 (4,25 ÷ 3 = 1,42) é Normal; para 5 (0,85) é Difícil.
 
 ### Barras e limites
 

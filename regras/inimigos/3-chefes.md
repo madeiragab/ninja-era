@@ -67,7 +67,7 @@ Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador,
 | Dano de ataque natural | conforme o jutsu | garras d6 + 6 (bônus de Taijutsu d12) | garras d6 + 6 |
 | Reação | 1 | 1 | 1 (esquivar ou aparar) |
 
-**Técnicas.** Forma normal: duas aprendidas de rank C do Livro II, uma de rank B e uma característica (a "Marca"). Sugestão do Livro II: Chikei Tansaku no Jutsu, Zōwan no Jutsu e Yoroigui. Estágio 1: ataque natural de garras de Taijutsu e a Marca vira Controle grave (Paralisado, resistência de Vontade). Estágio 2: o corpo todo é arma (mesmo ataque natural) e uma aura impõe Vontade 8 contra medo a quem começa o turno ao alcance.
+**Técnicas e requisitos.** Forma normal: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore) como característica, Zōwan no Jutsu (C, custo 4, marca Água) e Yoroigui (B, custo 6, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água, Controle de Chakra d8; nenhum pede elemento dominado. Reserva máxima 8, então Yoroigui cabe com folga. Estágio 1: ataque natural de garras de Taijutsu e a Marca vira Controle grave (Paralisado, resistência de Vontade). Estágio 2: o corpo todo é arma (mesmo ataque natural) e uma aura impõe Vontade 8 contra medo a quem começa o turno ao alcance.
 
 **Traços (6 PT, o mínimo de Chefe de arco).** Transformação corporal (3), Proteção corporal natural 1 (2, só no Estágio 2) e Sentido natural especializado (1). **PA final: 7** (Chefe de arco 6 + 2 formas extras × 0,5; os PT e os Pontos de Chefe da categoria já estão no 6).
 
@@ -87,7 +87,7 @@ Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador,
 - **O dano que sobra passa para a próxima fase e continua passando** enquanto sobrar. Se uma fase obrigatória impede a passagem (o chefe fica imune até um evento), registre a exceção antes e conte-a na ameaça.
 - **Transição de fase prevista substitui a queda:** chegar a 0 de vida numa fase **não** dá inconsciência nem Ferimento Grave. As regras normais de derrota valem quando **não restam fases** ou a transformação é impedida.
 - **Troca voluntária:** a ficha diz o que acontece com a vida que sobrava na forma anterior (abandonada, transferida ou incorporada). Voltar a uma forma anterior **nunca restaura** vida: a vida das fases já usadas não volta.
-- O chakra que resta se mantém, salvo recuperação prevista.
+- O chakra que resta se mantém, **limitado ao novo máximo** da fase (se a reserva máxima cai, o excesso se perde); qualquer recuperação na transição também respeita esse teto.
 - Os contadores de uso **não** reiniciam.
 - As condições continuam, quando compatíveis com a nova forma.
 - Os limites de cura são os do mesmo confronto.

@@ -272,9 +272,9 @@ NPC completo (aliado, rival recorrente) **não usa** esta tabela: aprende como j
 
 ## 11. Limites por categoria
 
-A vida não é a única diferença entre as categorias: quem tem menos PA também tem menos recursos. Nenhuma ficha passa do limite da sua categoria sem subir de categoria.
+A vida não é a única diferença entre as categorias: quem tem menos PA também tem menos recursos. Há dois tipos de limite. **Limites absolutos** (dado máximo de atributo e disciplina, dano por ataque, reação base) **nunca** são ultrapassados sem subir de categoria. **Limites de orçamento** (PT iniciais, controle incluído) são o que a categoria já traz de graça: o mestre pode **exceder** esses com características excepcionais autorizadas, pagando o **PA adicional** da fórmula de ameaça (capítulo de encontros), mas sem passar do máximo de traços e de controle permitido para o Grau.
 
-| Categoria | Dado máximo de atributo e disciplina | Dano por ataque | Reação | Controle | Traços |
+| Categoria | Dado máximo (absoluto) | Dano por ataque (absoluto) | Reação base (absoluto) | Controle incluído (orçamento) | PT iniciais (orçamento) |
 |---|---|---|---|---|---|
 | Figurante | d6 | um dado, bônus até +3 | nenhuma | nenhum | 0 |
 | Soldado | d8 | um dado | nenhuma | nenhum | 1 |

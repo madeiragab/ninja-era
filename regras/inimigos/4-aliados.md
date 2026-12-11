@@ -55,7 +55,7 @@ A **atualização de retorno** representa o desenvolvimento durante a ausência.
 
 ### Animal companheiro
 
-Evolui pelo seu Plano de Desenvolvimento: +1 passo de disciplina por nível e +1 passo de atributo nos níveis 4, 8, 12, 16 e 20, como o aluno. Recebe **1 PT** novo a cada **Grau** (níveis 5, 9, 13 e 17). Ao passar do limite de traços da categoria (Comum ou Veterano), o animal **sobe de categoria** (Veterano, depois Elite) e o PT excedente é **reservado** para o desenvolvimento seguinte; a categoria nova entra no PA da equipe. Pode trocar um traço antigo por outro de mesmo custo. Se usa chakra, aprende jutsus pelas regras de aprendizado dos jogadores, com 2 ou 3 tentativas por interlúdio.
+Evolui pelo seu Plano de Desenvolvimento: +1 passo de disciplina por nível e +1 passo de atributo nos níveis 4, 8, 12, 16 e 20, como o aluno. Recebe **1 PT** novo a cada **Grau** (níveis 5, 9, 13 e 17). Ao passar do limite de traços da categoria (Comum ou Veterano), o animal **sobe de categoria** (Veterano, depois Elite) e o PT excedente é **reservado** para o desenvolvimento seguinte; a categoria nova entra no PA da equipe. **Limite definitivo: Elite.** Chegando a Elite, os PT que sobrarem só podem ser usados para **substituir** traços (de mesmo custo) ou, com aprovação do mestre, **além** do limite pagando o PA adicional da fórmula (+0,25 por PT acima do inicial). Nunca sobem de categoria além de Elite. Pode trocar um traço antigo por outro de mesmo custo. Se usa chakra, aprende jutsus pelas regras de aprendizado dos jogadores, com 2 ou 3 tentativas por interlúdio.
 
 ### Marionete companheira
 

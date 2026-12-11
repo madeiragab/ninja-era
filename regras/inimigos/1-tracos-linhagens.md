@@ -43,7 +43,7 @@
 | Imunidade ampla | imune a um **grupo** de condições (todas de movimento, ou todas de mente). Chefe ou acima |
 | Capacidade especial de chakra | uma das opções: reserva de chakra **+1 passo** no dado (até o teto do Grau); ou recuperação de chakra por rodada **+1** além da do Grau; ou um jutsu de custo 0 por rodada do rank D. Escolha só **uma** |
 
-**Regeneração permanente** (sem limite por confronto) é característica **excepcional**: só Chefe de arco ou acima, custa 4 PT além do preço da regeneração e soma **+1 PA**. As vezes não usadas não acumulam entre confrontos.
+**Regeneração permanente** (sem limite por confronto) é característica **excepcional**: só Chefe de arco ou acima, custa 4 PT além do preço da regeneração e soma **+1 PA** (**exceção** à regra de que regeneração não tem PA próprio; acumula com o +0,25 por PT acima do inicial desse custo). As vezes não usadas não acumulam entre confrontos.
 
 **Aumento de atributos numa transformação:** trocar passos entre atributos é grátis. **Aumentar o total** custa **1 PT por passo de atributo** acrescentado e **1 PT por 2 passos de disciplina ou perícia**, no máximo **+2 passos de atributo e +4 de disciplina por forma**, sempre respeitando o teto de dado do Grau.
 
