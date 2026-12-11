@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="Livro V v0.1, publicado junto com os Livros I a IV do mesmo commit (base 27f1df8)">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual do Mestre · Ninja Era</title>
+<meta name="description" content="Ninja Era, Livro V: Manual do Mestre. Como mestrar, criar mundos, vilas e clãs, conduzir campanhas e campanhas solo, regras de objetos, perigos ambientais, tutorial de minigames e uma aventura completa.">
+<style>
+:root{
+  --tinta:#1b1714; --tinta2:#4a4038; --papel:#efe2c4; --papel2:#e4d2ab;
+  --selo:#a8231c; --borda:#8a7350; --fio:#2b2420;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --mincho:"Yu Mincho","Hiragino Mincho ProN","MS Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#2a231d;color:var(--tinta);font:17px/1.65 var(--serif)}
+a{color:var(--selo)}
+.livro{width:210mm;margin:0 auto;padding:24px 0 80px}
+
+/* ---------- capa: livro costurado ---------- */
+.capa{position:relative;width:210mm;height:297mm;margin:0 auto 26px;
+  background:#d9c49a url(imagens/papel.webp) center/cover;
+  box-shadow:0 18px 40px #0009, inset 0 0 70px #6b4f2a66;border-radius:3px 8px 8px 3px;overflow:hidden}
+.capa::before{content:"";position:absolute;inset:0 auto 0 0;width:9%;
+  background:linear-gradient(90deg,#0000002e,#0000 70%);border-right:1px solid #6b4f2a55}
+.costura{position:absolute;left:4.2%;top:0;bottom:0;width:2px}
+.costura i{position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:#3a2d22;box-shadow:inset 0 1px 2px #000}
+.costura i:nth-child(1){top:7%}.costura i:nth-child(2){top:33%}.costura i:nth-child(3){top:64%}.costura i:nth-child(4){top:90%}
+.costura::before,.costura::after{content:"";position:absolute;left:0;width:2px;background:var(--fio)}
+.costura::before{top:7%;height:26%}.costura::after{top:64%;height:26%}
+.costura b{position:absolute;left:0;top:33%;height:31%;width:2px;background:var(--fio)}
+.etiqueta{position:absolute;top:5%;right:7%;writing-mode:vertical-rl;background:#f7efdc;
+  border:2px solid var(--tinta);outline:1px solid var(--tinta);outline-offset:3px;
+  padding:16px 9px;font:700 34px/1 var(--mincho);letter-spacing:.2em}
+.capa img{position:absolute;left:18%;bottom:8%;width:58%;height:auto}
+.titulo{position:absolute;left:14%;top:6%;right:24%}
+.titulo small{display:block;font:600 13px/1 var(--serif);letter-spacing:.35em;text-transform:uppercase;color:var(--tinta2)}
+.titulo h1{margin:.25em 0 0;font:700 58px/1 var(--serif);letter-spacing:.02em}
+.rodape-capa{position:absolute;left:14%;right:7%;bottom:4%;display:flex;justify-content:space-between;align-items:end;
+  font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+.hanko{display:inline-grid;place-items:center;width:46px;height:46px;border:3px solid var(--selo);border-radius:4px;
+  color:var(--selo);font:700 22px/1 var(--mincho);transform:rotate(-4deg)}
+
+/* ---------- páginas ---------- */
+.pagina{position:relative;background:var(--papel) url(imagens/papel.webp) center/100% auto repeat-y;
+  width:210mm;height:297mm;padding:18mm 16mm 10mm 22mm;margin:0 auto 26px;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 10px 30px #0008, inset 0 0 50px #7a5a2c40;border-radius:2px}
+.pagina::before{content:"";position:absolute;top:0;bottom:0;left:11mm;border-left:2px solid var(--selo);opacity:.55}
+.cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.cab .hanko{flex:none;width:58px;height:58px;font-size:20px;writing-mode:vertical-rl;letter-spacing:-.05em}
+h2{margin:0;font:700 34px/1.15 var(--serif)}
+.corpo{flex:1;min-height:0;overflow:hidden}
+.pagina.estoura{height:auto;min-height:297mm;overflow:visible}.pagina.estoura .corpo{overflow:visible}
+.corpo>:first-child{margin-top:0}
+.folio{flex:none;padding-top:4mm;text-align:center;font-size:13px;letter-spacing:.2em;color:var(--tinta2)}
+.cab p{margin:.2em 0 0;color:var(--tinta2);font-style:italic}
+h3{margin:1.5em 0 .45em;font:700 21px/1.25 var(--serif);padding-bottom:.2em;
+  background:linear-gradient(90deg,var(--selo),#a8231c55 40%,#0000 85%) left bottom/100% 2px no-repeat}
+h3::before{content:"◆ ";color:var(--selo);font-size:.7em;vertical-align:.12em}
+p{margin:.55em 0}
+ul,ol{padding-left:1.3em;margin:.5em 0}
+li{margin:.25em 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:.9em 0;font-size:15px;background:#fbf4e3aa;
+  border:1.5px solid var(--tinta);border-radius:6px;overflow:hidden;box-shadow:3px 3px 0 #8a735055}
+th,td{padding:6px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #8a735055}
+td+td,th+th,th+td{border-left:1px solid #8a735040}
+tr:last-child>*{border-bottom:0}
+th{background:#2b231d;color:#f2e6cb;font-weight:600;border-bottom:2px solid var(--selo)}
+tr:nth-child(even)>td{background:#e9d6ad55}
+td[rowspan]{background:#e4d2ab99!important;font-weight:600}
+.tabela{overflow:visible}
+.nota{position:relative;margin:1.1em 0;padding:12px 16px 12px 54px;border:1.5px solid var(--tinta);border-radius:6px;
+  background:#fbf4e3cc;box-shadow:3px 3px 0 #a8231c44}
+.nota::before{content:"注";position:absolute;left:10px;top:10px;width:32px;height:32px;display:grid;place-items:center;
+  background:var(--selo);color:#fff;border-radius:50%;font:700 17px/1 var(--mincho)}
+.nota b:first-child{color:var(--selo)}
+.formula{font:600 18px/1.4 var(--serif);text-align:center;margin:.9em auto;padding:10px 18px;width:fit-content;max-width:100%;
+  background:var(--tinta);color:#f2e6cb;border-radius:4px;box-shadow:inset 0 0 0 2px var(--tinta),inset 0 0 0 3px #c9a55a}
+/* ---------- abertura de capítulo ---------- */
+.cab{position:relative}
+.corpo>.cab:not(:first-child){margin-top:30px;padding-top:24px;border-top:3px double var(--borda)}
+.cab+p::first-letter{float:left;font:700 3.1em/.8 var(--serif);color:var(--selo);margin:.08em .1em 0 0}
+/* ---------- figuras e diagramas ---------- */
+.fig,.diag{margin:1em 0}
+.fig img{display:block;width:100%;height:auto;max-height:290px;object-fit:contain;mix-blend-mode:multiply}
+.diag svg{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;color:var(--tinta2)}
+.regua{display:flex;gap:4px;margin:.9em 0;align-items:flex-end}
+.regua span{flex:1;text-align:center;font-size:13px;color:var(--tinta2);padding-top:6px;border-radius:4px 4px 0 0;
+  background:linear-gradient(#a8231c,#a8231c) bottom/100% calc(var(--n)*9px) no-repeat;padding-bottom:calc(var(--n)*9px + 6px)}
+.regua b{display:block;font-size:24px;color:var(--tinta)}
+.escudos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1em 0}
+.escudos div,.trio div{text-align:center;padding:12px 8px 30px;background:#fbf4e3cc;border:1.5px solid var(--tinta);
+  clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);line-height:1.3}
+.escudos i,.trio i{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--selo);
+  color:#fff;font:700 21px/1 var(--mincho);font-style:normal}
+.escudos b,.trio b{display:block;font-size:17px}
+.escudos span{display:block;font-size:13px;color:var(--selo);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:2px 0 4px}
+.escudos small,.trio small{display:block;font-size:13px;color:var(--tinta2)}
+.trio{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin:1em 0}
+.trio div{clip-path:none;border-radius:8px;padding:12px 10px;box-shadow:3px 3px 0 #8a735055}
+.faixas{display:flex;margin:.8em 0;font-weight:700;text-align:center;font-size:15px}
+.faixas span{flex:1;padding:9px 4px;color:#fff;background:var(--selo);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.faixas span:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.faixas span:nth-child(2){opacity:.75}.faixas span:nth-child(3){opacity:.5;color:var(--tinta)}
+.ciclo{position:relative;width:300px;aspect-ratio:1;margin:.6em auto}
+.ciclo svg{position:absolute;inset:0;width:100%;height:100%}
+.el{position:absolute;width:26%;aspect-ratio:1;margin:-13% 0 0 -13%;border-radius:50%;display:grid;place-items:center;text-align:center;
+  color:#fff;font-size:13px;font-weight:700;box-shadow:0 3px 0 #0004,inset 0 0 0 3px #fff3}
+.el i{display:block;font:700 26px/1 var(--mincho);font-style:normal;margin-bottom:2px}
+.chances{margin:1em 0}
+.chances div{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;font-size:15px}
+.chances span{display:block;height:24px;line-height:24px;padding-left:8px;color:#fff;font-weight:700;font-size:13px;border-radius:3px;
+  background:linear-gradient(var(--c),var(--c)) left/var(--p) 100% no-repeat,#8a735033}
+.chances small{color:var(--tinta2);font-size:13px}
+/* ---------- vinheta de fim de capítulo ---------- */
+.fim{display:grid;place-items:center;align-content:center;min-height:0;overflow:hidden}
+.fim svg{width:min(62%,var(--t));height:auto;max-height:100%}
+.sumario ol{list-style:none;padding:0;columns:2;column-gap:28px}
+.sumario li{break-inside:avoid;margin:.35em 0}
+.sumario a{color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--borda)}
+.sumario span{color:var(--selo);font-family:var(--mincho);margin-right:.4em}
+.aviso{font-size:14px;color:var(--tinta2)}
+.topo{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:var(--selo);color:#fff;text-decoration:none;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+.imprimir{position:fixed;right:14px;bottom:68px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--tinta);color:#f2e6cb;font:700 18px var(--mincho);box-shadow:0 4px 12px #0008}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}.livro{zoom:1!important;width:auto;padding:0}.topo,.imprimir{display:none}
+  .capa,.pagina{box-shadow:none;border-radius:0;break-after:page;margin:0}
+  .pagina:last-child{break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.capa.contra1 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contra1 .rodape-capa{z-index:2}
+</style>
+<style>
+.capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
+.capa.jade{background:#1f4a43;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
+.capa.jade::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
+.capa.jade::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
+.capa.jade .costura{z-index:4}.capa.jade .costura i{background:#cfc9bd;box-shadow:inset 0 1px 2px #000}
+.capa.jade .costura::before,.capa.jade .costura::after,.capa.jade .costura b{background:#cfc9bd88}
+.capa.jade .titulo small{color:#d8d4cc}.capa.jade .titulo h1{color:#efe2c4;text-shadow:0 2px 10px #000a}
+.capa.jade .rodape-capa{color:#d8d4cc}.capa.jade .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.capa.jade .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
+.capa.jade .etiqueta{background:#efe2c4;color:#1b1714}
+.capa.contra5{background:#12302b;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
+.capa.contra5 img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.capa.contra5 .rodape-capa{color:#d8d4cc;z-index:2}.capa.contra5 .hanko{color:#efe2c4;border-color:#c9a55a}
+</style><script>
+function calcMini(){var g=function(i){return +document.getElementById(i).value},n=g('cm-n'),N=g('cm-d'),b=g('cm-b'),dt=g('cm-dt'),r=g('cm-r'),pr=g('cm-p');
+var p=Math.max(0,Math.min(1,(N-(dt-b)+1)/N)),o=n*r,E=o*p,c=0,bn=function(k){var a=1,i;for(i=0;i<k;i++)a=a*(o-i)/(i+1);return a*Math.pow(p,k)*Math.pow(1-p,o-k)};
+for(var k=pr;k<=o;k++)c+=bn(k);var q=E/pr,f=function(x,d){return x.toFixed(d).replace('.',',')};
+var e=function(i,v){document.getElementById(i).textContent=v};e('cm-o1',f(p*100,1)+'%');e('cm-o2',o);e('cm-o3',f(E,2));e('cm-o4',f(Math.min(1,c)*100,1)+'%');e('cm-o5',f(q,2));e('cm-o6',q>=1.5?'Fácil':q>=1?'Normal':q>=.75?'Difícil':'Muito difícil')}
+document.addEventListener('input',function(ev){if(ev.target.id&&ev.target.id.indexOf('cm-')==0)calcMini()});
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-acao" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.8l6.2 6.2L8 14.2 1.8 8z"/></symbol><symbol id="i-bonus" viewBox="0 0 16 16"><path fill="currentColor" d="M9.4 1L3 9.2h4.2L6.4 15l6.6-8.4H8.8z"/></symbol><symbol id="i-reacao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h6.8a3.2 3.2 0 0 1 0 6.4H6"/><path d="M6 3L3.5 5.5 6 8"/></g></symbol><symbol id="i-chakra" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2C8 1.2 3 6.8 3 10a5 5 0 0 0 10 0C13 6.8 8 1.2 8 1.2z"/><path fill="#fff" opacity=".45" d="M6 10.2a2 2 0 0 0 2 2" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/></symbol><symbol id="i-r1" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect x="6.3" y="6" width="3.4" height="8" rx=".8" fill="currentColor" opacity=".22"/><rect x="11.1" y="2.5" width="3.4" height="11.5" rx=".8" fill="currentColor" opacity=".22"/></symbol><symbol id="i-r2" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect fill="currentColor" x="6.3" y="6" width="3.4" height="8" rx=".8"/><rect x="11.1" y="2.5" width="3.4" height="11.5" rx=".8" fill="currentColor" opacity=".22"/></symbol><symbol id="i-r3" viewBox="0 0 16 16"><rect fill="currentColor" x="1.5" y="9" width="3.4" height="5" rx=".8"/><rect fill="currentColor" x="6.3" y="6" width="3.4" height="8" rx=".8"/><rect fill="currentColor" x="11.1" y="2.5" width="3.4" height="11.5" rx=".8"/></symbol><symbol id="i-pessoal" viewBox="0 0 16 16"><circle fill="currentColor" cx="8" cy="4.6" r="2.7"/><path fill="currentColor" d="M2.6 14.6c0-3.2 2.4-5.4 5.4-5.4s5.4 2.2 5.4 5.4z"/></symbol><symbol id="i-area" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.2" stroke-dasharray="2.2 1.8"/></g><circle fill="currentColor" cx="8" cy="8" r="2.6"/></symbol><symbol id="i-reflexos" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13.5C6 13.5 11 10 13.5 2.5"/><path d="M2 9.5c3 0 6-2 8-6"/><path d="M2 5.5c1.6 0 3.2-.8 4.4-2.6"/></g></symbol><symbol id="i-fortitude" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2l5.8 2.1v4.3c0 3.6-2.5 6.2-5.8 7.2-3.3-1-5.8-3.6-5.8-7.2V3.3z"/></symbol><symbol id="i-vontade" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.2a1.3 1.3 0 1 1 1.3-1.3 2.6 2.6 0 0 1-2.6 2.6A3.9 3.9 0 0 1 2.8 5.6 5.2 5.2 0 0 1 8 .9"/><path d="M9.3 6.9a3.9 3.9 0 0 1 3.9 3.9A5.2 5.2 0 0 1 8 15.1"/></g></symbol><symbol id="i-percepcao" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M1.2 8S3.8 3.2 8 3.2 14.8 8 14.8 8 12.2 12.8 8 12.8 1.2 8 1.2 8z"/><circle fill="currentColor" cx="8" cy="8" r="2.4"/></symbol><symbol id="i-dano" viewBox="0 0 16 16"><rect fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" x="2" y="2" width="12" height="12" rx="2.6"/><g fill="currentColor"><circle cx="5.3" cy="5.3" r="1.1"/><circle cx="8" cy="8" r="1.1"/><circle cx="10.7" cy="10.7" r="1.1"/></g></symbol><symbol id="i-coop" viewBox="0 0 16 16"><g fill="currentColor"><circle cx="5.2" cy="4.8" r="2.2"/><circle cx="11" cy="4.8" r="2.2"/><path d="M1 13.6c0-2.6 1.8-4.4 4.2-4.4s4.2 1.8 4.2 4.4z"/><path d="M10.2 9.3c2.6-.4 4.8 1.4 4.8 4.3h-4.1c0-1.6-.3-3-.7-4.3z"/></g></symbol><symbol id="i-c-ataque" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13.5l8-8"/><path d="M10.5 5.5l1-3 2 2-3 1"/><path d="M13.5 13.5l-8-8"/><path d="M5.5 5.5l-1-3-2 2 3 1"/></g></symbol><symbol id="i-c-prender" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="5.5" width="7" height="5" rx="2.5"/><rect x="7.5" y="5.5" width="7" height="5" rx="2.5"/></g></symbol><symbol id="i-c-defesa" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8 1.5l5.5 2v4c0 3.4-2.4 5.8-5.5 6.8-3.1-1-5.5-3.4-5.5-6.8v-4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5.5 8l1.8 1.8L10.8 6"/></symbol><symbol id="i-c-ilusao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8.2a1.3 1.3 0 1 1 1.3-1.3 2.6 2.6 0 0 1-2.6 2.6A3.9 3.9 0 0 1 2.8 5.6 5.2 5.2 0 0 1 8 .9"/><path d="M9.3 6.9a3.9 3.9 0 0 1 3.9 3.9A5.2 5.2 0 0 1 8 15.1"/></g></symbol><symbol id="i-c-clone" viewBox="0 0 16 16"><circle fill="currentColor" cx="5.5" cy="5" r="2.3"/><path fill="currentColor" d="M1.4 14c0-2.8 1.8-4.8 4.1-4.8s4.1 2 4.1 4.8z"/><circle cx="11" cy="5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8.6 9.6c.6-.3 1.5-.4 2.4-.4 2.3 0 4 2 4 4.8h-4"/></symbol><symbol id="i-c-movimento" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h7"/><path d="M2 8h11"/><path d="M5 12.5h8"/><path d="M11 5.5L13.5 8 11 10.5"/></g></symbol><symbol id="i-c-suporte" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V3"/><path d="M4 7l4-4 4 4"/><path d="M3 14h10"/></g></symbol><symbol id="i-c-cura" viewBox="0 0 16 16"><path fill="currentColor" d="M6.2 1.5h3.6v4.7h4.7v3.6H9.8v4.7H6.2V9.8H1.5V6.2h4.7z"/></symbol><symbol id="i-c-selamento" viewBox="0 0 16 16"><rect fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" x="2" y="2" width="12" height="12" rx="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h6M8 5v6M5 11h6"/></g></symbol><symbol id="i-c-invocacao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5a3 3 0 0 1 1.2-5.8 4 4 0 0 1 7.6 0 3 3 0 0 1 1.2 5.8z"/><path d="M5 14.5h6"/></g></symbol><symbol id="i-c-sensor" viewBox="0 0 16 16"><circle fill="currentColor" cx="8" cy="8" r="1.6"/><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a4.5 4.5 0 0 0 0 6.4M11.2 4.8a4.5 4.5 0 0 1 0 6.4"/><path d="M2.6 2.6a7.6 7.6 0 0 0 0 10.8M13.4 2.6a7.6 7.6 0 0 1 0 10.8"/></g></symbol><symbol id="i-c-utilidade" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2.2a3.4 3.4 0 0 0-4 4.4L2 11.1 4.9 14l4.5-4.5a3.4 3.4 0 0 0 4.4-4L11.6 7.7 8.3 4.4z"/></g></symbol><symbol id="i-alvo" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.6"/><path d="M8 .8v3.4M8 11.8v3.4M.8 8h3.4M11.8 8h3.4"/></g><circle fill="currentColor" cx="8" cy="8" r="1.6"/></symbol><symbol id="i-duracao" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.8h8M4 14.2h8"/><path d="M4.8 1.8c0 3.4 3.2 4.2 3.2 6.2s-3.2 2.8-3.2 6.2M11.2 1.8c0 3.4-3.2 4.2-3.2 6.2s3.2 2.8 3.2 6.2"/></g><path fill="currentColor" d="M6.2 13.4c.4-1.6 1.8-2.2 1.8-2.2s1.4.6 1.8 2.2z"/></symbol></svg>
+<div class="livro">
+<header class="capa jade" aria-label="Capa: Manual do Mestre, Livro V de Ninja Era">
+  <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="titulo"><small>Ninja Era · Livro V</small><h1>Manual<br>do Mestre</h1></div>
+  <div class="etiqueta" lang="ja" aria-hidden="true">導きの書</div>
+  <div class="grande" lang="ja" aria-hidden="true">導</div>
+  <div class="rodape-capa"><span>mundos · campanhas · sessões</span><span class="hanko" lang="ja" aria-hidden="true">導</span></div>
+</header>
+
+<section class="pagina sumario" id="sumario">
+  <div class="cab"><span class="hanko" lang="ja">目次</span><div><h2>Sumário</h2><p>Criar mundos e conduzir campanhas</p></div></div>
+  <ol>
+    <li><a href="#mestrar"><span>導</span>Aprendendo a mestrar</a></li>
+    <li><a href="#mundo"><span>世</span>Criando o seu mundo ninja</a></li>
+    <li><a href="#vivo"><span>動</span>Mundo vivo: organizações, ameaças e tempo</a></li>
+    <li><a href="#campanhas"><span>任</span>Campanhas e missões</a></li>
+    <li><a href="#solo"><span>独</span>Campanhas solo</a></li>
+    <li><a href="#estruturas"><span>壊</span>Objetos, construções e cenários destrutíveis</a></li>
+    <li><a href="#perigos"><span>険</span>Perigos ambientais e sobrevivência</a></li>
+    <li><a href="#minigames"><span>遊</span>Como criar minigames</a></li>
+    <li><a href="#admin"><span>治</span>Administração e continuidade</a></li>
+    <li><a href="#exemplo"><span>例</span>Campanha de exemplo</a></li>
+    <li><a href="#apendices"><span>附</span>Apêndices e consulta rápida</a></li>
+  </ol>
+</section>
+<section class="pagina" id="mestrar">
+  <div class="cab"><span class="hanko" lang="ja">導</span><div><h2>Aprendendo a mestrar</h2><p>Fundamentos, testes, narração e exemplos</p></div></div>
+  <p>Este livro presume que você nunca mestrou. Ele ensina o ofício do começo e, ao mesmo tempo, serve de consulta rápida para quem já tem estrada. Ele <b>complementa</b> os outros quatro: não cria versões novas das regras de NPCs, encontros, chefes, perigos ou minigames, só ensina a usá-las. Onde uma regra é nova (objetos, afogamento, clima, administração), ela é dita aqui e marcada como <b>proposta</b>, para você ajustar à sua mesa.</p>
+  <div class="tabela"><table><tr><th>Livro</th><th>Finalidade</th></tr><tr><td>I, Manual do Ninja</td><td>Criar personagens e jogar</td></tr><tr><td>II, Jutsus e Kekkei Genkai</td><td>Criar técnicas, linhagens e estilos</td></tr><tr><td>III, Arsenal</td><td>Criar equipamentos e administrar recursos</td></tr><tr><td>IV, Inimigos, Aliados e Desafios</td><td>Criar NPCs, encontros, chefes e minigames</td></tr><tr><td>V, Manual do Mestre</td><td>Criar mundos, campanhas e conduzir sessões</td></tr></table></div>
+  <h3>O que é ser mestre</h3>
+  <p>O RPG de mesa é uma conversa com regras. Cada jogador controla <b>um</b> personagem. O <b>mestre</b> controla todo o resto: o mundo, o clima, os vilões, os moradores e as consequências. O mestre também é o árbitro: lê as regras, decide quando uma rolagem é necessária e diz o que acontece.</p>
+  <p>O trabalho do mestre tem dez partes, e este livro ensina cada uma:</p>
+  <ul class="lista"><li><b>Descrever</b> lugares e acontecimentos para que os jogadores imaginem a cena.</li><li><b>Interpretar</b> NPCs com personalidade e objetivos.</li><li><b>Pedir testes</b> só quando o resultado é incerto e importa.</li><li><b>Estabelecer dificuldades</b> coerentes com o problema.</li><li><b>Resolver consequências</b>, boas e ruins.</li><li><b>Improvisar</b> quando os jogadores saem do roteiro.</li><li><b>Conduzir combates</b> com ritmo.</li><li><b>Preparar sessões</b> sem se esgotar.</li><li><b>Desenvolver campanhas</b> que durem.</li><li><b>Mestrar para uma só pessoa</b>, com uma equipe de aliados.</li></ul>
+  <p>O mestre <b>não é adversário</b> dos jogadores: ele não joga para vencer, joga para que a história seja boa. Mas também não garante que os protagonistas sempre vençam. Um mundo em que ninguém pode perder não tem tensão. O combinado de toda mesa é: o mestre é justo, os jogadores se arriscam, e as consequências valem de verdade.</p>
+  <h3>Os princípios da narração</h3>
+    <figure class="diag"><svg viewBox="0 0 600 160" role="img" aria-label="O ciclo de jogo em quatro passos"><g font-family="Georgia,serif"><rect x="30" y="40" width="120" height="70" rx="6" fill="#ece6d8" fill-opacity="1" stroke="#1b1714" stroke-width="2"/><text x="90" y="66" text-anchor="middle" font-size="20" fill="#a8231c" font-weight="700">1</text><text x="90" y="88" text-anchor="middle" font-size="14" fill="#1b1714" font-weight="700">Situação</text><text x="90" y="103" text-anchor="middle" font-size="11.5" fill="#4a4038" font-weight="400" font-style="italic">mestre</text><path d="M152 75H168" stroke="#1b1714" stroke-width="2.5" marker-end="url(#ar)"/><rect x="170" y="40" width="120" height="70" rx="6" fill="#2d6390" fill-opacity="0.22" stroke="#1b1714" stroke-width="2"/><text x="230" y="66" text-anchor="middle" font-size="20" fill="#a8231c" font-weight="700">2</text><text x="230" y="88" text-anchor="middle" font-size="14" fill="#1b1714" font-weight="700">Declaração</text><text x="230" y="103" text-anchor="middle" font-size="11.5" fill="#4a4038" font-weight="400" font-style="italic">jogador</text><path d="M292 75H308" stroke="#1b1714" stroke-width="2.5" marker-end="url(#ar)"/><rect x="310" y="40" width="120" height="70" rx="6" fill="#ece6d8" fill-opacity="1" stroke="#1b1714" stroke-width="2"/><text x="370" y="66" text-anchor="middle" font-size="20" fill="#a8231c" font-weight="700">3</text><text x="370" y="88" text-anchor="middle" font-size="14" fill="#1b1714" font-weight="700">Resolução</text><text x="370" y="103" text-anchor="middle" font-size="11.5" fill="#4a4038" font-weight="400" font-style="italic">mestre</text><path d="M432 75H448" stroke="#1b1714" stroke-width="2.5" marker-end="url(#ar)"/><rect x="450" y="40" width="120" height="70" rx="6" fill="#ece6d8" fill-opacity="1" stroke="#1b1714" stroke-width="2"/><text x="510" y="66" text-anchor="middle" font-size="20" fill="#a8231c" font-weight="700">4</text><text x="510" y="88" text-anchor="middle" font-size="14" fill="#1b1714" font-weight="700">Consequência</text><text x="510" y="103" text-anchor="middle" font-size="11.5" fill="#4a4038" font-weight="400" font-style="italic">mestre</text><defs><marker id="ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b1714"/></marker></defs><path d="M530 116c0 28-80 34-230 34S70 144 90 116" fill="none" stroke="#a8231c" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/><text x="300" y="146" text-anchor="middle" font-size="12.5" fill="#a8231c" font-weight="400" font-style="italic">o ciclo recomeça</text></g></svg><figcaption>Situação, declaração, resolução, consequência.</figcaption></figure>
+  <p>Todo o jogo gira em um ciclo curto de quatro passos.</p>
+  <div class="tabela"><table><tr><th>Passo</th><th>Quem</th><th>O que acontece</th></tr><tr><td>1. Situação</td><td>Mestre</td><td>Descreve ambiente, acontecimentos e o que é perceptível</td></tr><tr><td>2. Declaração</td><td>Jogador</td><td>Diz o que o personagem pretende fazer</td></tr><tr><td>3. Resolução</td><td>Mestre</td><td>Decide: sucesso direto, teste ou outra mecânica</td></tr><tr><td>4. Consequência</td><td>Mestre</td><td>O mundo reage e uma nova situação aparece</td></tr></table></div>
+  <p>Depois do passo 4 o ciclo recomeça. Quase tudo no livro é uma ferramenta para o passo 3.</p>
+  <p><b>Regra de ouro da narração:</b> o mestre descreve o que acontece <b>ao redor</b> do personagem, o que ele percebe e o resultado mecânico das suas ações. Não narra o que o personagem <b>decide, pensa ou sente</b> sem autorização do jogador. &quot;Você corre até a porta&quot; é invasão; &quot;a porta está a cinco passos, e os passos no corredor se aproximam&quot; é narração.</p>
+  <p>Termine cada descrição com a <b>pergunta implícita</b>: o que você faz? Se o jogador tem de adivinhar o que pode fazer, a descrição faltou com informação.</p>
+  <h3>Quando solicitar testes</h3>
+  <div class="tabela"><table><tr><th>Situação</th><th>Resolução</th></tr><tr><td>Ação simples e possível</td><td>Sucesso automático</td></tr><tr><td>Ação impossível nas circunstâncias</td><td>Explique por que é impossível</td></tr><tr><td>Ação incerta, com consequências</td><td>Peça um teste</td></tr><tr><td>Ação contra outro personagem</td><td>Use a defesa ou a regra correspondente</td></tr><tr><td>Ação complexa e prolongada</td><td>Sequência de testes ou minigame (capítulo 43)</td></tr><tr><td>Ação coberta por um jutsu</td><td>Aplique a ficha da técnica</td></tr></table></div>
+  <p>Pergunte-se: <b>se falhar, algo interessante acontece?</b> Se a falha não muda nada, não peça o teste. Um ninja não rola Atletismo para subir uma escada, e um médico não rola Medicina para reconhecer uma bandagem. Pedir teste para tudo cansa a mesa e tira o peso dos testes que importam.</p>
+  <h3>Estabelecendo dificuldades</h3>
+    <figure class="diag"><svg viewBox="0 0 600 210" role="img" aria-label="Escala de dificuldades do Manual"><g font-family="Georgia,serif"><text x="150" y="40" text-anchor="end" font-size="13.5" fill="#1b1714">5, muito fácil</text><rect x="162" y="24" width="100" height="22" rx="3" fill="#2d6390" opacity="0.58"/><text x="270" y="40" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 5</text><text x="150" y="74" text-anchor="end" font-size="13.5" fill="#1b1714">8, fácil</text><rect x="162" y="58" width="160" height="22" rx="3" fill="#2d6390" opacity="0.66"/><text x="330" y="74" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 8</text><text x="150" y="108" text-anchor="end" font-size="13.5" fill="#1b1714">11, moderada</text><rect x="162" y="92" width="220" height="22" rx="3" fill="#2d6390" opacity="0.74"/><text x="390" y="108" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 11</text><text x="150" y="142" text-anchor="end" font-size="13.5" fill="#1b1714">14, difícil</text><rect x="162" y="126" width="280" height="22" rx="3" fill="#2d6390" opacity="0.82"/><text x="450" y="142" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 14</text><text x="150" y="176" text-anchor="end" font-size="13.5" fill="#1b1714">17, extrema</text><rect x="162" y="160" width="340" height="22" rx="3" fill="#2d6390" opacity="0.90"/><text x="510" y="176" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 17</text><path d="M162 14V202" stroke="#1b1714" stroke-width="1.5"/></g></svg><figcaption>A escala não muda com o poder do personagem.</figcaption></figure>
+  <p>A escala é a do Manual do Ninja e não muda.</p>
+  <div class="tabela"><table><tr><th>DT</th><th>Dificuldade</th><th>Exemplo</th></tr><tr><td>5</td><td>Muito fácil</td><td>Notar uma informação evidente</td></tr><tr><td>8</td><td>Fácil</td><td>Achar uma pista razoavelmente acessível</td></tr><tr><td>11</td><td>Moderada</td><td>Resolver um problema que exige treino</td></tr><tr><td>14</td><td>Difícil</td><td>Entender um fenômeno complexo</td></tr><tr><td>17</td><td>Extrema</td><td>Realizar uma façanha extraordinária</td></tr></table></div>
+  <p>A DT descreve o <b>problema</b>, não o personagem. Ela não sobe só porque o grupo ficou mais forte: o que era difícil para um Genin vira fácil para um Jounin, e isso é o crescimento aparecendo na mesa. Para desafiar quem evoluiu, ofereça problemas <b>diferentes</b>, não o mesmo problema com DT maior.</p>
+  <p><b>Informação obrigatória ao pedir um teste:</b> diga a perícia, o atributo, o dado, o bônus, a DT e os modificadores conhecidos, para que o jogador saiba exatamente o que rolar. Exemplo: &quot;Investigação d8 + Intelecto (+4), DT 11, com vantagem por causa da ferramenta&quot;.</p>
+  <p><b>Como escolher a DT em dez segundos:</b> pense em quem poderia fazer a coisa sem treino (5 ou 8), com treino (11), só um especialista (14) ou quase ninguém (17).</p>
+  <h3>Como narrar diferentes situações</h3>
+  <div class="tabela"><table><tr><th>Situação</th><th>O que realçar</th></tr><tr><td>Exploração</td><td>Ambiente, sentidos, pontos de interesse</td></tr><tr><td>Combate</td><td>Movimento, impacto, mudanças no cenário</td></tr><tr><td>Investigação</td><td>Pistas, inconsistências, descobertas</td></tr><tr><td>Suspense</td><td>Incerteza, silêncio, o que está fora do lugar</td></tr><tr><td>Terror sobrenatural</td><td>Atmosfera, consequências, o desconhecido</td></tr><tr><td>Conversação</td><td>Personalidade, objetivos, linguagem corporal</td></tr><tr><td>Romance</td><td>Desenvolvimento gradual e reciprocidade</td></tr><tr><td>Treinamento</td><td>Dificuldade, progresso, aprendizado</td></tr><tr><td>Derrota</td><td>Consequências coerentes, sem humilhação arbitrária</td></tr><tr><td>Morte</td><td>Impacto, respeito, consequências</td></tr><tr><td>Transformação</td><td>Mudanças perceptíveis e novas capacidades</td></tr><tr><td>Viagem</td><td>Paisagem, passagem do tempo, acontecimentos</td></tr><tr><td>Vida cotidiana</td><td>Rotina, relações e atividades independentes</td></tr><tr><td>Política</td><td>Interesses em conflito, alianças, negociações</td></tr></table></div>
+  <p><b>Três dicas que servem para todas:</b></p>
+  <ul class="lista"><li><b>Use três sentidos.</b> Não só o que se vê: o cheiro de chuva no telhado, o som de uma tábua que range.</li><li><b>Descreva menos e deixe perguntar.</b> Uma descrição boa tem uma ou duas frases de ambiente e um detalhe que <b>chama uma decisão</b>.</li><li><b>Devolva o controle.</b> Quando o jogador já tem informação suficiente para decidir, pare de falar.</li></ul>
+  <p>Descrições não precisam ser longas para serem boas. Precisam dar informação para que o jogador escolha.</p>
+  <h3>Exemplo completo de uma cena</h3>
+  <p><b>Mestre:</b> A chuva cai sobre os telhados da pequena vila. A loja que você procurava está fechada, mas há uma luz acesa no andar de cima. Uma mulher observa a rua da janela da casa vizinha.</p>
+  <p><b>Jogador:</b> Aproximo-me da mulher e pergunto se conhece o dono da loja.</p>
+  <p><b>Mestre:</b> Ela olha para a sua bandana antes de responder. &quot;Conheço. Mas ele não aparece desde ontem.&quot;</p>
+  <p><b>Jogador:</b> Tento descobrir se ela está escondendo alguma coisa.</p>
+  <p><b>Mestre:</b> Faça Investigação + Intelecto, DT 8. Seu dado é d8 com bônus +3, então você precisa de 5 ou mais no dado.</p>
+  <p><b>O jogador rola 6, total 9. Sucesso.</b></p>
+  <p><b>Mestre:</b> Você nota que ela olhou duas vezes para o andar de cima enquanto falava. Ela sabe quem acendeu aquela luz e não quer dizer. Ela aperta a cortina com a mão.</p>
+  <p><b>Se o jogador rolasse 2, total 5, falha:</b></p>
+  <p><b>Mestre:</b> Ela parece só uma vizinha preocupada, e você não encontra nenhum sinal de mentira. Mas, enquanto conversa, a luz do andar de cima se apaga. Alguém percebeu você.</p>
+  <p>Veja o que a falha fez: <b>não parou o jogo</b>. A cena avançou com uma consequência (alguém sabe da presença do personagem). Uma falha que só diz &quot;você não descobre nada&quot; empaca a sessão; uma falha que muda a situação a mantém viva. O mesmo vale para o sucesso: dê a informação <b>e</b> uma pista para o próximo passo.</p>
+  <p>Perceba também que o mestre disse o dado, o atributo, o bônus e a DT antes da rolagem, e narrou o resultado sem decidir nada pelo personagem.</p>
+</section>
+<section class="pagina" id="mundo">
+  <div class="cab"><span class="hanko" lang="ja">世</span><div><h2>Criando o seu mundo ninja</h2><p>Mapas, países, vilas, clãs e história</p></div></div>
+  <p>Você não precisa de um mundo pronto antes da primeira sessão. Precisa de uma vila, três pessoas e um problema. O resto cresce com a campanha. Este capítulo mostra como construir de forma progressiva, do mapa ao passado do mundo.</p>
+  <h3>Escolhendo o tipo de universo</h3>
+  <div class="tabela"><table><tr><th>Universo</th><th>Funcionamento</th></tr><tr><td>Canônico</td><td>Usa o mundo e os acontecimentos de Naruto</td></tr><tr><td>Canônico alternativo</td><td>Preserva o universo, mas altera acontecimentos</td></tr><tr><td>Era original</td><td>Cria uma época anterior ou posterior ao cânone</td></tr><tr><td>Mundo original</td><td>Cria países, vilas, clãs e história próprios</td></tr></table></div>
+  <p>As regras do Ninja Era <b>não dependem</b> de Konoha, dos Uchiha, dos Hokages ou de qualquer personagem conhecido. Funcionam inteiras em um mundo totalmente original, e este livro foi escrito para isso. Se você usa o universo canônico, trate o que está nas obras como <b>fatos estabelecidos</b>, e inventar o resto é com você.</p>
+  <p><b>Para iniciantes:</b> escolha o mundo original. Ele não exige que ninguém conheça nenhuma obra e ninguém pode &quot;corrigir&quot; você.</p>
+  <h3>Construção do mapa mundial</h3>
+    <figure class="diag"><svg viewBox="0 0 600 92" role="img" aria-label="Vinheta decorativa em tinta: torre, ponte, pergaminho"><g font-family="Georgia,serif"><g transform="translate(120,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 54V26l8-10 8 10v28ZM14 26h32M18 20h24M26 54v-10h8v10"/></g></g><g transform="translate(270,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 38h52M4 44h52M10 38v14M50 38v14M16 38v6M24 38v6M32 38v6M40 38v6M4 24c10 14 42 14 52 0" /></g></g><g transform="translate(420,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="36" height="36" rx="2" fill="#ece6d8"/><path d="M12 12c-6 0-6 8 0 8M48 40c6 0 6 8 0 8M20 24h20M20 32h20M20 40h12"/></g><circle cx="30" cy="30" r="0"/></g><path d="M40 82c120-7 200 5 520-2" stroke="#1b1714" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/></g></svg><figcaption>Do mundo à vila, só até onde a campanha precisa.</figcaption></figure>
+  <p>Construa de fora para dentro, <b>só até onde a campanha precisa</b>.</p>
+  <div class="tabela"><table><tr><th>Escala</th><th>Conteúdo</th></tr><tr><td>Mundial</td><td>Continentes, oceanos, grandes nações</td></tr><tr><td>Nacional</td><td>Fronteiras, cidades, regiões, vilas</td></tr><tr><td>Regional</td><td>Estradas, rios, florestas, montanhas</td></tr><tr><td>Local</td><td>Comunidades, instalações, locais de missão</td></tr><tr><td>Vila</td><td>Distritos, estabelecimentos, instituições</td></tr><tr><td>Interior</td><td>Construções, salas, áreas específicas</td></tr></table></div>
+  <p>Não é preciso mapa quadriculado: o sistema usa <b>faixas abstratas de distância</b>. Um desenho à mão, com nomes e setas, basta.</p>
+  <p><b>8.1. Geografia</b></p>
+  <p>Distribua montanhas, rios, desertos, florestas, ilhas, pântanos e outras regiões. Cada região molda <b>cultura, economia, arquitetura, alimentação e a especialização ninja</b> de quem vive nela.</p>
+  <div class="tabela"><table><tr><th>Bioma</th><th>Características possíveis</th></tr><tr><td>Floresta</td><td>Comunidades arborizadas, recursos naturais abundantes</td></tr><tr><td>Deserto</td><td>Água escassa, arquitetura adaptada ao clima</td></tr><tr><td>Montanhas</td><td>Isolamento, mineração, comunidades elevadas</td></tr><tr><td>Litoral</td><td>Comércio marítimo, pesca, viagens aquáticas</td></tr><tr><td>Arquipélago</td><td>Vilas espalhadas entre ilhas</td></tr><tr><td>Tundra</td><td>Frio, isolamento, resistência ambiental</td></tr><tr><td>Pântano</td><td>Umidade, fauna peculiar, deslocamento difícil</td></tr><tr><td>Região vulcânica</td><td>Fenômenos geológicos, recursos minerais</td></tr><tr><td>Planície</td><td>Agricultura, grandes centros urbanos</td></tr><tr><td>Região sobrenatural</td><td>Fenômenos de chakra, criaturas incomuns</td></tr></table></div>
+  <p><b>8.2. Rotas e distâncias</b></p>
+  <p>Defina uma duração de referência para cada ligação do mapa. Ela muda com o transporte, o clima e as capacidades especiais.</p>
+  <div class="tabela"><table><tr><th>Ligação</th><th>Tempo narrativo sugerido</th></tr><tr><td>Dentro da vila</td><td>Minutos a horas</td></tr><tr><td>Comunidade vizinha</td><td>Algumas horas</td></tr><tr><td>Entre regiões próximas</td><td>1 a 3 dias</td></tr><tr><td>Travessia de um país</td><td>Vários dias</td></tr><tr><td>Viagem internacional</td><td>Dias ou semanas</td></tr></table></div>
+  <p>Não faça da viagem uma fila de testes. Use um desafio só quando a jornada tiver um obstáculo que <b>mereça</b> ser jogado (uma tempestade, uma emboscada, uma ponte caída). O resto se resume em uma frase: &quot;dois dias depois, vocês chegam ao porto&quot;.</p>
+  <h3>Criação de países</h3>
+  <p>Cada país tem uma ficha curta. Preencha só o que a campanha vai tocar.</p>
+  <div class="tabela"><table><tr><th>Campo</th><th>Descrição</th></tr><tr><td>Nome</td><td>Identidade do país</td></tr><tr><td>Capital</td><td>Centro administrativo</td></tr><tr><td>Governo</td><td>Estrutura política</td></tr><tr><td>Líder</td><td>Governante atual</td></tr><tr><td>Território</td><td>Regiões controladas</td></tr><tr><td>População</td><td>Escala populacional</td></tr><tr><td>Economia</td><td>Principais atividades</td></tr><tr><td>Recursos</td><td>Produtos e materiais</td></tr><tr><td>Vila ninja</td><td>Organização shinobi associada, se existir</td></tr><tr><td>Cultura</td><td>Costumes e tradições</td></tr><tr><td>Religião e crenças</td><td>Elementos culturais</td></tr><tr><td>Aliados</td><td>Relações favoráveis</td></tr><tr><td>Rivais</td><td>Relações conflitantes</td></tr><tr><td>Problemas internos</td><td>Questões sociais, políticas ou econômicas</td></tr><tr><td>História</td><td>Origem e acontecimentos importantes</td></tr></table></div>
+  <p><b>Governo civil e governo ninja são coisas diferentes.</b> Um país pode ter um governante civil (um senhor feudal, por exemplo) e uma vila comandada por um Kage, com interesses que nem sempre coincidem. Mas você pode criar qualquer sistema político.</p>
+  <p><b>9.1. Modelos de governo</b></p>
+  <div class="tabela"><table><tr><th>d8</th><th>Estrutura</th></tr><tr><td>1</td><td>Monarquia</td></tr><tr><td>2</td><td>Conselho de famílias</td></tr><tr><td>3</td><td>República</td></tr><tr><td>4</td><td>Governo militar shinobi</td></tr><tr><td>5</td><td>Federação de comunidades</td></tr><tr><td>6</td><td>Liderança religiosa</td></tr><tr><td>7</td><td>Governo comercial</td></tr><tr><td>8</td><td>Sistema político original</td></tr></table></div>
+  <p>Tabelas aleatórias são <b>inspiração opcional</b>. Role ou escolha, nunca obrigue.</p>
+  <h3>Criação de vilas ninjas</h3>
+    <figure class="diag"><svg viewBox="0 0 600 92" role="img" aria-label="Vinheta decorativa em tinta: torre, mascara, kunai, colete"><g font-family="Georgia,serif"><g transform="translate(90,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 54V26l8-10 8 10v28ZM14 26h32M18 20h24M26 54v-10h8v10"/></g></g><g transform="translate(210,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12h40v18c0 14-8 22-20 24C18 52 10 44 10 30Z" fill="#ece6d8"/><path d="M20 26h8M32 26h8M26 40h8"/></g></g><g transform="translate(330,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 6 38 24 30 44 22 24Z" fill="#1b1714"/><path d="M30 44V52"/><circle cx="30" cy="55" r="3"/></g></g><g transform="translate(450,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8 24 12h12l8-4 10 12-8 6v26H14V26L6 20Z" fill="#ece6d8"/><path d="M30 12v42M22 30h-2M40 30h-2"/></g></g><path d="M40 82c120-7 200 5 520-2" stroke="#1b1714" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/></g></svg><figcaption>Uma vila é onde os personagens voltam.</figcaption></figure>
+  <p>Uma vila é muito mais que um nome, uma bandana e um líder. Ela é onde os personagens moram, treinam e voltam. Cuide dela.</p>
+  <p><b>10.1. Identidade da vila</b></p>
+  <div class="tabela"><table><tr><th>Elemento</th><th>O que definir</th></tr><tr><td>Nome</td><td>Oficial e popular</td></tr><tr><td>Símbolo</td><td>Identidade visual</td></tr><tr><td>Fundação</td><td>Como e por quem surgiu</td></tr><tr><td>Filosofia</td><td>Valores defendidos</td></tr><tr><td>Governo</td><td>Kage, conselho ou outra estrutura</td></tr><tr><td>Geografia</td><td>Localização e ambiente</td></tr><tr><td>Cultura</td><td>Tradições e costumes</td></tr><tr><td>Economia</td><td>Fontes de renda</td></tr><tr><td>Especialização</td><td>Disciplinas e técnicas características</td></tr><tr><td>Clãs</td><td>Famílias e organizações influentes</td></tr><tr><td>Relações externas</td><td>Aliados e rivais</td></tr><tr><td>Problemas</td><td>Conflitos internos e externos</td></tr><tr><td>Reputação</td><td>Como as outras comunidades a enxergam</td></tr></table></div>
+  <p><b>10.2. Porte das vilas</b></p>
+  <div class="tabela"><table><tr><th>Categoria</th><th>População narrativa sugerida</th></tr><tr><td>Posto ninja</td><td>Até 100 habitantes</td></tr><tr><td>Pequena vila</td><td>100 a 1.000</td></tr><tr><td>Vila regional</td><td>1.000 a 10.000</td></tr><tr><td>Grande vila</td><td>10.000 a 50.000</td></tr><tr><td>Potência ninja</td><td>Mais de 50.000</td></tr></table></div>
+  <p>São referências para mundos originais, não números oficiais de nenhum universo. A população <b>não</b> determina a quantidade de ninjas poderosos: uma vila pequena pode ter um Jounin lendário.</p>
+  <p><b>10.3. Instituições e locais</b></p>
+  <p>Para o mapa da vila, escolha as instituições que a campanha vai visitar.</p>
+  <div class="tabela"><table><tr><th>Local</th><th>Função</th></tr><tr><td>Sede do Kage</td><td>Administração ninja</td></tr><tr><td>Academia</td><td>Formação de estudantes</td></tr><tr><td>Hospital</td><td>Tratamento e pesquisa médica</td></tr><tr><td>Centro de missões</td><td>Distribuição de trabalhos</td></tr><tr><td>Campos de treinamento</td><td>Desenvolvimento de capacidades</td></tr><tr><td>Biblioteca</td><td>Conhecimento e pergaminhos</td></tr><tr><td>Distrito comercial</td><td>Comércio e serviços</td></tr><tr><td>Distrito residencial</td><td>Moradia</td></tr><tr><td>Distritos de clãs</td><td>Territórios familiares</td></tr><tr><td>Oficina</td><td>Fabricação de equipamentos</td></tr><tr><td>Restaurante</td><td>Alimentação e convivência</td></tr><tr><td>Arquivo histórico</td><td>Registros da vila</td></tr><tr><td>Conselho</td><td>Discussões políticas</td></tr><tr><td>Espaços religiosos</td><td>Tradições culturais</td></tr><tr><td>Prisão</td><td>Custódia de personagens</td></tr><tr><td>Centro de pesquisa</td><td>Desenvolvimento científico e ninja</td></tr><tr><td>Patrimônio histórico</td><td>Monumentos e locais importantes</td></tr><tr><td>Áreas públicas</td><td>Festivais e acontecimentos cotidianos</td></tr></table></div>
+  <p><b>Ficha de instituição</b> (use para as três ou quatro mais importantes): <b>funcionários</b> (quem trabalha lá, com nome e uma característica), <b>personagens importantes</b> (quem manda e quem sabe segredos), <b>serviços</b> (o que os personagens podem obter e a que custo, pelo Arsenal) e <b>acontecimentos possíveis</b> (três coisas que podem acontecer lá). Exemplo, o hospital: funcionários, uma chefe de plantão exausta e um estagiário curioso; serviços, tratar Ferimento Grave em um dia; acontecimentos, falta de remédios, um paciente que não devia estar ali, um surto de veneno.</p>
+  <p><b>10.4. Especializações da vila</b></p>
+  <div class="tabela"><table><tr><th>Especialização</th><th>Identidade</th></tr><tr><td>Taijutsu</td><td>Formação marcial</td></tr><tr><td>Kenjutsu</td><td>Escolas de espada</td></tr><tr><td>Bukijutsu</td><td>Desenvolvimento de ferramentas</td></tr><tr><td>Ninjutsu elemental</td><td>Pesquisa de naturezas de chakra</td></tr><tr><td>Genjutsu</td><td>Técnicas ilusórias</td></tr><tr><td>Medicina</td><td>Hospitais e pesquisadores</td></tr><tr><td>Fūinjutsu</td><td>Técnicas de selamento</td></tr><tr><td>Marionetes</td><td>Engenharia e controle</td></tr><tr><td>Sensoriamento</td><td>Técnicas de percepção</td></tr><tr><td>Invocações</td><td>Relações com criaturas sobrenaturais</td></tr><tr><td>Tecnologia</td><td>Ferramentas e inovação</td></tr><tr><td>Generalista</td><td>Formação diversificada</td></tr></table></div>
+  <p>A especialização cultural <b>não dá bônus mecânico</b> automático aos personagens. Ela determina <b>acesso</b>: a mestres, pergaminhos, instituições e oportunidades de treino. Um jogador da vila das marés encontra com mais facilidade um mestre de água; o dado dele continua sendo o dele.</p>
+  <p><b>10.5. Patentes e organizações</b></p>
+  <p>O Livro I define as patentes. Cada vila decide como as administra: equipes convencionais, unidades médicas, pesquisadores, instrutores, diplomatas, guardiões, organizações especiais.</p>
+  <p>Entenda a diferença entre quatro coisas que parecem uma só: <b>nível</b> (poder mecânico), <b>Grau</b> (faixa de poder), <b>patente</b> (posição na vila) e <b>autoridade</b> (quem obedece a quem). Um Genin pode ser extremamente poderoso e não ter autoridade política nenhuma. Um Chunin diplomata pode mandar em uma missão sem ser o mais forte.</p>
+  <h3>Criação de clãs</h3>
+  <p>Um clã é uma família com <b>cultura e história</b>, não só uma Kekkei Genkai.</p>
+  <div class="tabela"><table><tr><th>Campo</th><th>Informação</th></tr><tr><td>Nome</td><td>Identificação da família</td></tr><tr><td>Símbolo</td><td>Emblema</td></tr><tr><td>Origem</td><td>Fundação e antepassados</td></tr><tr><td>Vila</td><td>Localização principal</td></tr><tr><td>Líder</td><td>Autoridade atual</td></tr><tr><td>Estrutura</td><td>Organização interna</td></tr><tr><td>Tradições</td><td>Costumes</td></tr><tr><td>Filosofia</td><td>Valores</td></tr><tr><td>Especialidade</td><td>Capacidades características</td></tr><tr><td>Linhagem</td><td>Kekkei Genkai, se possuir</td></tr><tr><td>Técnicas secretas</td><td>Jutsus exclusivos</td></tr><tr><td>Patrimônio</td><td>Recursos e propriedades</td></tr><tr><td>Influência</td><td>Poder social e político</td></tr><tr><td>Relações</td><td>Alianças e rivalidades</td></tr><tr><td>Conflitos internos</td><td>Divergências entre membros</td></tr><tr><td>Sucessão</td><td>Como se escolhem líderes</td></tr></table></div>
+  <p><b>11.1. Influência dos clãs</b></p>
+  <div class="tabela"><table><tr><th>Categoria</th><th>Característica</th></tr><tr><td>Extinto</td><td>Restam registros ou sobreviventes isolados</td></tr><tr><td>Remanescente</td><td>Poucos membros ativos</td></tr><tr><td>Pequeno</td><td>Influência familiar limitada</td></tr><tr><td>Estabelecido</td><td>Presença reconhecida na comunidade</td></tr><tr><td>Influente</td><td>Participação relevante nas decisões</td></tr><tr><td>Dominante</td><td>Grande influência institucional</td></tr></table></div>
+  <p>Crie também famílias <b>sem</b> Kekkei Genkai: clãs mercantis, famílias médicas, linhagens de tradição só marcial. Elas dão vida ao mundo sem inflar o poder.</p>
+  <p><b>11.2. Kekkei Genkai originais</b></p>
+  <p>A criação mecânica é do Livro II. Aqui você ensina o <b>mundo</b> a conviver com a linhagem. Responda:</p>
+  <ul class="lista"><li>Como surgiu?</li><li>Como é transmitida?</li><li>Qual a frequência (quantas pessoas a têm)?</li><li>Como desperta?</li><li>Como seus membros são treinados?</li><li>Quais responsabilidades culturais existem?</li><li>Como as outras vilas a enxergam?</li><li>Quais evoluções estão documentadas?</li><li>Quais capacidades ainda são desconhecidas?</li></ul>
+  <p>Não crie uma linhagem excepcional só para justificar que todo membro do clã seja invencível. A raridade e o custo de PL do Livro II existem por isso.</p>
+  <p><b>11.3. Política interna dos clãs</b></p>
+  <p>Um clã tem correntes: <b>tradicionais</b>, <b>reformistas</b>, <b>independentes</b> e grupos com objetivos diferentes. Não dê a todos da família a mesma personalidade. Dois primos do mesmo clã podem ser rivais, e um rebelde dentro do clã rende mais história que um vilão de fora.</p>
+  <h3>Construção da história do mundo</h3>
+  <p>Não escreva milhares de anos de história antes da primeira sessão. Escreva <b>seis linhas</b>, uma por era, e só aprofunde o que os jogadores tocarem.</p>
+  <div class="tabela"><table><tr><th>Período</th><th>O que desenvolver</th></tr><tr><td>Era ancestral</td><td>Origem do chakra e das primeiras tradições</td></tr><tr><td>Era dos clãs</td><td>Formação das famílias e linhagens</td></tr><tr><td>Era das fundações</td><td>Surgimento das vilas</td></tr><tr><td>Era dos conflitos</td><td>Grandes mudanças históricas</td></tr><tr><td>Era recente</td><td>Acontecimentos que afetam os personagens</td></tr><tr><td>Era atual</td><td>Situação no início da campanha</td></tr></table></div>
+  <p>Cada acontecimento histórico responde a cinco perguntas: <b>o que aconteceu? Quem participou? Por que aconteceu? O que mudou? Como isso afeta o presente?</b> Se a última resposta for &quot;não afeta&quot;, corte o acontecimento.</p>
+  <p>Separe quatro camadas: <b>fatos</b> (o que de fato ocorreu), <b>versão oficial</b> (o que a vila conta), <b>rumores</b> (o que o povo diz) e <b>segredos</b> (o que quase ninguém sabe). A versão ensinada na Academia <b>não precisa ser verdadeira</b>: descobrir a diferença é uma das melhores histórias que um mestre pode oferecer.</p>
+</section>
+<section class="pagina" id="vivo">
+  <div class="cab"><span class="hanko" lang="ja">動</span><div><h2>Mundo vivo: organizações, ameaças e tempo</h2><p>Organizações, ameaças e relógios</p></div></div>
+  <p>O mundo continua funcionando quando os protagonistas não estão olhando. Este capítulo dá as ferramentas para isso: organizações com motivos próprios, ameaças com escala, relógios de acontecimentos e um calendário.</p>
+  <h3>Criação de organizações</h3>
+  <p>Nem toda organização é vila ou clã: grupos comerciais, instituições religiosas, associações de mercenários, escolas independentes, partidos políticos, ninjas renegados e sociedades secretas também contam.</p>
+  <div class="tabela"><table><tr><th>Campo</th><th>Descrição</th></tr><tr><td>Nome</td><td>Identidade</td></tr><tr><td>Fundação</td><td>Origem</td></tr><tr><td>Liderança</td><td>Responsáveis pelas decisões</td></tr><tr><td>Objetivo</td><td>O que pretende alcançar</td></tr><tr><td>Ideologia</td><td>No que seus membros acreditam</td></tr><tr><td>Recursos</td><td>Patrimônio e capacidades</td></tr><tr><td>Hierarquia</td><td>Organização interna</td></tr><tr><td>Influência</td><td>Regiões onde atua</td></tr><tr><td>Relações</td><td>Aliados e adversários</td></tr><tr><td>Recrutamento</td><td>Perfil dos integrantes</td></tr><tr><td>Conflitos internos</td><td>Divergências e disputas</td></tr><tr><td>Situação atual</td><td>O que está acontecendo no início da campanha</td></tr></table></div>
+  <p>Crie organizações que tenham <b>motivo para existir sem os protagonistas</b>. Uma organização que só existe para ser derrotada pelo grupo é um cenário de papelão. Pergunte: o que ela quer na semana que vem, mesmo que ninguém a incomode?</p>
+  <h3>Ameaças do mundo</h3>
+  <div class="tabela"><table><tr><th>Tipo de ameaça</th><th>Exemplos</th></tr><tr><td>Política</td><td>Crises diplomáticas, disputas de sucessão</td></tr><tr><td>Econômica</td><td>Escassez, corrupção, crises comerciais</td></tr><tr><td>Social</td><td>Conflitos entre comunidades e clãs</td></tr><tr><td>Criminal</td><td>Desaparecimentos, roubos, organizações clandestinas</td></tr><tr><td>Ambiental</td><td>Tempestades, secas, inundações</td></tr><tr><td>Sobrenatural</td><td>Maldições, fenômenos de chakra</td></tr><tr><td>Biológica</td><td>Doenças, criaturas extraordinárias</td></tr><tr><td>Histórica</td><td>Retorno de problemas antigos</td></tr><tr><td>Tecnológica</td><td>Experimentos e invenções instáveis</td></tr><tr><td>Militar</td><td>Conflitos entre nações</td></tr><tr><td>Interna</td><td>Disputas dentro de uma vila</td></tr><tr><td>Lendária</td><td>Entidades de poder excepcional</td></tr></table></div>
+  <p>Toda ameaça precisa de quatro respostas escritas: <b>origem</b> (de onde veio), <b>consequências atuais</b> (o que já está dando errado), <b>evolução possível</b> (o que acontece se ninguém agir) e <b>formas alternativas de resolução</b> (pelo menos duas que não sejam &quot;vencer o vilão na luta&quot;).</p>
+  <h3>Escala das ameaças</h3>
+  <div class="tabela"><table><tr><th>Escala</th><th>Impacto</th></tr><tr><td>Pessoal</td><td>Um personagem ou família</td></tr><tr><td>Local</td><td>Uma comunidade</td></tr><tr><td>Regional</td><td>Várias localidades</td></tr><tr><td>Nacional</td><td>Um país ou grande vila</td></tr><tr><td>Internacional</td><td>Diversas nações</td></tr><tr><td>Mundial</td><td>Grande parte do mundo</td></tr><tr><td>Lendária</td><td>Acontecimentos excepcionais que alteram a própria realidade</td></tr></table></div>
+  <p><b>Escala narrativa não é Grau mecânico.</b> Uma crise política mundial pode ser causada por personagens sem poder de combate: um diplomata, um contador. Uma criatura de Grau 5 pode ser só uma ameaça local, presa em uma caverna. Use o Livro IV para medir o <b>perigo do encontro</b>, e esta tabela para medir o <b>peso da história</b>.</p>
+  <h3>Relógios de acontecimentos</h3>
+    <figure class="diag"><svg viewBox="0 0 600 150" role="img" aria-label="Um relógio de seis casas com três preenchidas"><g font-family="Georgia,serif"><path d="M300 70L300.0 18.0A52 52 0 0 1 345.0 44.0Z" fill="#a8231c" fill-opacity="0.85" stroke="#1b1714" stroke-width="2.2"/><path d="M300 70L345.0 44.0A52 52 0 0 1 345.0 96.0Z" fill="#a8231c" fill-opacity="0.85" stroke="#1b1714" stroke-width="2.2"/><path d="M300 70L345.0 96.0A52 52 0 0 1 300.0 122.0Z" fill="#a8231c" fill-opacity="0.85" stroke="#1b1714" stroke-width="2.2"/><path d="M300 70L300.0 122.0A52 52 0 0 1 255.0 96.0Z" fill="#ece6d8" fill-opacity="1" stroke="#1b1714" stroke-width="2.2"/><path d="M300 70L255.0 96.0A52 52 0 0 1 255.0 44.0Z" fill="#ece6d8" fill-opacity="1" stroke="#1b1714" stroke-width="2.2"/><path d="M300 70L255.0 44.0A52 52 0 0 1 300.0 18.0Z" fill="#ece6d8" fill-opacity="1" stroke="#1b1714" stroke-width="2.2"/><text x="300" y="144" text-anchor="middle" font-size="15" fill="#1b1714" font-weight="700">3/6</text></g></svg><figcaption>Um relógio de 6 casas, na casa 3.</figcaption></figure>
+  <p>Um <b>relógio</b> é uma barra de progresso com um número fixo de casas, que representa um problema do mundo avançando. Funciona como a barra de progresso dos minigames do Livro IV, mas move-se <b>com o tempo da campanha</b>, não com as rodadas.</p>
+  <p>Exemplo, um relógio de 6 casas:</p>
+  <div class="tabela"><table><tr><th>Progresso</th><th>Situação</th></tr><tr><td>0/6</td><td>Insatisfação crescente entre dois clãs</td></tr><tr><td>1/6</td><td>Surgem discussões públicas</td></tr><tr><td>2/6</td><td>Representantes exigem mudanças</td></tr><tr><td>3/6</td><td>O conselho se divide</td></tr><tr><td>4/6</td><td>Negociações são interrompidas</td></tr><tr><td>5/6</td><td>A vila enfrenta uma crise institucional</td></tr><tr><td>6/6</td><td>Ocorre uma mudança política significativa</td></tr></table></div>
+  <p><b>Como usar:</b></p>
+  <ul class="lista"><li>Escreva a situação de <b>cada casa</b>, não só da última. Assim o relógio vira cena.</li><li><b>Avance</b> o relógio quando passa o tempo previsto (por exemplo, uma casa por interlúdio) ou quando os jogadores fazem algo que o piora.</li><li><b>Recue</b> quando os jogadores resolvem parte do problema.</li><li><b>Pare</b> o relógio se o motivo desapareceu.</li><li>Avise os jogadores sobre os <b>sinais</b> (o que a casa atual mostra), não sobre o número. Eles percebem a pressão sem ver a barra.</li></ul>
+  <p>Alguns acontecimentos evoluem <b>independentemente</b> deles. Mantenha uma lista com três a cinco relógios abertos, e avance cada um a cada interlúdio. Isso é o que faz o mundo parecer vivo.</p>
+  <h3>Calendário e passagem do tempo</h3>
+  <p>Registre datas, aniversários, festivais, estações, períodos de treino, exames, missões, viagens, mudanças de liderança e acontecimentos importantes. Um calendário de uma página (doze meses com quatro eventos fixos cada) já evita contradições.</p>
+  <div class="tabela"><table><tr><th>Salto</th><th>Como conduzir</th></tr><tr><td>Algumas horas</td><td>Uma frase; recupere só o que o descanso curto permite</td></tr><tr><td>Dias</td><td>Resuma; aplique descanso, cura e custos de viagem</td></tr><tr><td>Interlúdio entre missões</td><td>Treino, compras, relações, relógios avançam</td></tr><tr><td>Meses</td><td>Treino prolongado, mudanças na vila, novos NPCs</td></tr><tr><td>Anos</td><td>Mudanças de patente, nascimentos, mortes, guerras</td></tr></table></div>
+  <p>Campanhas que acompanham o <b>crescimento</b> dos personagens (da Academia ao topo) pedem saltos de meses e anos. Nesses saltos:</p>
+  <ul class="lista"><li><b>Aliados e inimigos recorrentes evoluem</b> pelas regras do Livro IV (progressão e atualização de retorno).</li><li><b>Ferimentos, treino, gastos e acontecimentos</b> são contabilizados de forma coerente: um Ferimento Grave some em uma semana de repouso, a exaustão em dias, o dinheiro gasto é descontado.</li><li><b>Os relógios avançam</b> o que for compatível com o intervalo.</li><li><b>Avise os jogadores</b> do que aconteceu enquanto estavam &quot;fora&quot;: um resumo de três linhas evita surpresas.</li></ul>
+</section>
+<section class="pagina" id="campanhas">
+  <div class="cab"><span class="hanko" lang="ja">任</span><div><h2>Campanhas e missões</h2><p>Missões, estrutura e improviso</p></div></div>
+  <p>Uma campanha é uma sequência de missões ligadas por personagens e consequências. Este capítulo ensina a escolher o tipo, estruturar o tempo, criar missões, preparar a primeira sessão e improvisar.</p>
+  <h3>Tipos de campanhas</h3>
+  <div class="tabela"><table><tr><th>Campanha</th><th>Foco principal</th></tr><tr><td>Academia</td><td>Formação e vida escolar</td></tr><tr><td>Equipe Genin</td><td>Primeiras missões e crescimento</td></tr><tr><td>Exames Chunin</td><td>Competições e amadurecimento</td></tr><tr><td>Exploração</td><td>Descoberta de regiões e mistérios</td></tr><tr><td>Investigação</td><td>Segredos e acontecimentos inexplicáveis</td></tr><tr><td>Política</td><td>Clãs, organizações e governos</td></tr><tr><td>Mercenários</td><td>Trabalhos independentes</td></tr><tr><td>Ninja médico</td><td>Tratamento, pesquisa e apoio</td></tr><tr><td>Artesão ninja</td><td>Criação de equipamentos e comércio</td></tr><tr><td>Mestre marcial</td><td>Desenvolvimento de estilos e técnicas</td></tr><tr><td>Fundação de vila</td><td>Administração e construção de uma comunidade</td></tr><tr><td>Ascensão a Kage</td><td>Responsabilidade e liderança</td></tr><tr><td>Épica</td><td>Grandes ameaças sobrenaturais</td></tr><tr><td>Cotidiana</td><td>Relações, família e vida na vila</td></tr><tr><td>Sandbox</td><td>Mundo aberto; os jogadores escolhem os objetivos</td></tr></table></div>
+  <p><b>Combine estilos.</b> Um jogador pode começar na Academia, formar uma equipe, passar pelos exames, criar um clã e, anos depois, fundar a própria vila. Cada fase é uma campanha curta dentro da maior. Pergunte aos jogadores, na sessão zero, qual é o <b>sonho final</b> do personagem; use-o como bússola.</p>
+  <h3>Estrutura narrativa</h3>
+  <div class="tabela"><table><tr><th>Unidade</th><th>Definição</th></tr><tr><td>Cena</td><td>Acontecimento individual</td></tr><tr><td>Sessão</td><td>Período real de jogo</td></tr><tr><td>Missão</td><td>Objetivo assumido pelos personagens</td></tr><tr><td>Interlúdio</td><td>Intervalo entre atividades importantes</td></tr><tr><td>Arco</td><td>Conjunto de acontecimentos relacionados</td></tr><tr><td>Saga</td><td>Conjunto de arcos</td></tr><tr><td>Campanha</td><td>História completa dos personagens</td></tr></table></div>
+  <p>Uma missão pode ocupar várias sessões. Uma sessão pode ter várias cenas e até mais de uma missão. <b>Não ligue sessões à evolução de nível</b>: quando subir de nível é decisão da campanha (marcos, fim de arco), não de quantas noites de jogo passaram.</p>
+  <h3>Criação de missões</h3>
+  <p><b>Classificação</b></p>
+  <div class="tabela"><table><tr><th>Rank</th><th>Perfil da missão</th></tr><tr><td>D</td><td>Trabalhos cotidianos e tarefas simples</td></tr><tr><td>C</td><td>Serviços externos e riscos limitados</td></tr><tr><td>B</td><td>Missões com oposição relevante</td></tr><tr><td>A</td><td>Operações de grande importância</td></tr><tr><td>S</td><td>Trabalhos excepcionais e consequências elevadas</td></tr></table></div>
+  <p>O rank diz a <b>natureza, a responsabilidade e o risco previsto</b>. A dificuldade <b>efetiva</b> dos encontros continua sendo calculada pelo Livro IV: uma missão Rank C pode virar uma situação muito mais perigosa conforme os acontecimentos, e é por isso que o mestre revisa o orçamento de ameaça quando algo muda.</p>
+  <p><b>Ficha universal de missão</b></p>
+  <div class="tabela"><table><tr><th>Campo</th><th>Informação</th></tr><tr><td>Nome</td><td>Identificação</td></tr><tr><td>Rank</td><td>Classificação inicial</td></tr><tr><td>Contratante</td><td>Quem solicita o trabalho</td></tr><tr><td>Objetivo</td><td>O que precisa ser realizado</td></tr><tr><td>Local</td><td>Onde acontece</td></tr><tr><td>Prazo</td><td>Tempo disponível</td></tr><tr><td>Remuneração</td><td>Valor em ryō, pelos preços do Arsenal</td></tr><tr><td>Informações iniciais</td><td>O que a equipe sabe</td></tr><tr><td>Informações ocultas</td><td>O que ainda não descobriu</td></tr><tr><td>NPCs</td><td>Participantes relevantes</td></tr><tr><td>Obstáculos</td><td>Desafios esperados</td></tr><tr><td>Encontros</td><td>Ameaças, pelo Livro IV</td></tr><tr><td>Complicações</td><td>Acontecimentos possíveis</td></tr><tr><td>Sucesso parcial</td><td>Resultado intermediário</td></tr><tr><td>Falha</td><td>Consequências</td></tr><tr><td>Recompensas</td><td>Benefícios adicionais (Livro IV, recompensas)</td></tr><tr><td>Repercussões</td><td>Alterações posteriores no mundo</td></tr></table></div>
+  <p>Crie a <b>situação e os objetivos</b>, não as ações dos protagonistas. Uma boa ficha de missão deixa <b>três caminhos</b> possíveis e aceita um quarto que você não previu.</p>
+  <h3>Gerador de missões</h3>
+    <figure class="diag"><svg viewBox="0 0 600 92" role="img" aria-label="Vinheta decorativa em tinta: dado, pergaminho, mascara"><g font-family="Georgia,serif"><g transform="translate(120,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 4 54 20v22L30 56 6 42V20Z" fill="#ece6d8"/><path d="M6 20 30 34 54 20M30 34v22"/></g></g><g transform="translate(270,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="36" height="36" rx="2" fill="#ece6d8"/><path d="M12 12c-6 0-6 8 0 8M48 40c6 0 6 8 0 8M20 24h20M20 32h20M20 40h12"/></g><circle cx="30" cy="30" r="0"/></g><g transform="translate(420,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12h40v18c0 14-8 22-20 24C18 52 10 44 10 30Z" fill="#ece6d8"/><path d="M20 26h8M32 26h8M26 40h8"/></g></g><path d="M40 82c120-7 200 5 520-2" stroke="#1b1714" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/></g></svg><figcaption>Três dados, uma missão.</figcaption></figure>
+  <p>Role um d10 em cada coluna, ou escolha. Os resultados são pontos de partida.</p>
+  <div class="tabela"><table><tr><th>d10</th><th>Objetivo</th><th>Contratante</th><th>Complicação</th></tr><tr><td>1</td><td>Localizar alguém</td><td>Morador</td><td>Informação incorreta</td></tr><tr><td>2</td><td>Transportar objeto</td><td>Comerciante</td><td>Clima inesperado</td></tr><tr><td>3</td><td>Investigar acontecimento</td><td>Conselho</td><td>Prazo reduzido</td></tr><tr><td>4</td><td>Acompanhar pessoa</td><td>Família</td><td>Conflito de interesses</td></tr><tr><td>5</td><td>Recuperar artefato</td><td>Pesquisador</td><td>Rival interessado</td></tr><tr><td>6</td><td>Explorar região</td><td>Organização</td><td>Fenômeno de chakra</td></tr><tr><td>7</td><td>Auxiliar comunidade</td><td>Governo</td><td>Recursos limitados</td></tr><tr><td>8</td><td>Mediar conflito</td><td>Clã</td><td>Contratante omite informação</td></tr><tr><td>9</td><td>Preservar patrimônio</td><td>Instituição</td><td>Acontecimento sobrenatural</td></tr><tr><td>10</td><td>Resolver mistério</td><td>Autoridade ninja</td><td>Objetivos incompatíveis</td></tr></table></div>
+  <p><b>Exemplo.</b> Rolagens 5, 2 e 8. Objetivo: recuperar artefato. Contratante: comerciante. Complicação: o contratante omite informação. Transformando em missão: um comerciante contrata a equipe para recuperar um baú de selos que, diz ele, foi roubado. O que ele não conta é que o baú pertence a um clã e foi <b>penhorado</b>, não roubado. A equipe descobre ao falar com o clã. Agora há um dilema: entregar ao comerciante, devolver ao clã ou fazer um acordo. Perceba que <b>uma única complicação transformou uma tarefa em uma decisão</b>.</p>
+  <h3>Preparando a primeira sessão</h3>
+  <p>Para o mestre iniciante, a preparação mínima é esta lista curta:</p>
+  <p>1. Definir a vila inicial.</p>
+  <p>2. Criar <b>três NPCs</b> relevantes (nome, desejo, um segredo).</p>
+  <p>3. Ler as fichas dos personagens.</p>
+  <p>4. Estabelecer um acontecimento inicial (o que acontece no minuto zero).</p>
+  <p>5. Criar uma missão ou objetivo.</p>
+  <p>6. Preparar um encontro de combate, pelo Livro IV.</p>
+  <p>7. Preparar um desafio que <b>não</b> dependa de combate.</p>
+  <p>8. Definir possíveis consequências.</p>
+  <p>9. Deixar espaço para decisões inesperadas.</p>
+  <p>Não é preciso terminar o mapa mundial, criar vinte vilas ou desenvolver todos os clãs. O resto do mundo se constrói <b>progressivamente</b>, conforme os jogadores o visitam. Prepare para uma, no máximo duas sessões à frente.</p>
+  <p><b>Sessão zero.</b> Antes de começar, uma conversa de meia hora: o tom (leve, sério, sombrio), os limites do que os jogadores querem ver, o sonho de cada personagem e a ligação entre eles. É a ferramenta mais útil e a mais ignorada.</p>
+  <h3>Improvisação</h3>
+  <p>Os jogadores vão fazer o que você não previu. É normal, é bom, e esta tabela mostra como responder.</p>
+  <div class="tabela"><table><tr><th>Situação inesperada</th><th>Procedimento</th></tr><tr><td>Conversam com um NPC secundário</td><td>Crie na hora personalidade, objetivo e uma informação</td></tr><tr><td>Visitam outro local</td><td>Defina ambiente, pessoas e acontecimentos</td></tr><tr><td>Abandonam a missão</td><td>Aplique consequências coerentes</td></tr><tr><td>Usam uma técnica inesperada</td><td>Consulte o funcionamento real da técnica</td></tr><tr><td>Criam uma solução alternativa</td><td>Avalie viabilidade e custo</td></tr><tr><td>Evitam um confronto</td><td>Reconheça a solução</td></tr><tr><td>Derrotam um inimigo rapidamente</td><td>Respeite o resultado</td></tr><tr><td>Falham em um objetivo importante</td><td>Desenvolva as consequências</td></tr></table></div>
+  <p><b>Não altere em segredo</b> as estatísticas de um inimigo ou o resultado de um dado só para preservar a cena que você planejou. Se a luta acabou cedo, ela acabou: o mundo seguiu em frente e a história se adapta. Os jogadores percebem quando as regras mudam no escuro, e isso desfaz a confiança da mesa.</p>
+  <p><b>Três perguntas de improviso:</b> o que esse NPC <b>quer</b>? O que acontece <b>se ninguém interferir</b>? Qual é a consequência <b>mais coerente</b>, e não a mais dramática?</p>
+</section>
+<section class="pagina" id="solo">
+  <div class="cab"><span class="hanko" lang="ja">独</span><div><h2>Campanhas solo</h2><p>Aliados, autonomia e oráculos</p></div></div>
+  <p>Mestrar para uma pessoa é uma das formas mais íntimas de jogar. O Livro IV já entrega a criação, a progressão e o comportamento de aliados. Este capítulo ensina a usá-los <b>narrativamente</b>.</p>
+  <h3>Ensinando a mestrar para uma pessoa</h3>
+  <p>O protagonista pode fazer parte de uma equipe completa, mesmo sendo o único personagem controlado por um jogador. O mestre interpreta os companheiros, sem transformar a sessão em uma longa conversa entre NPCs com o jogador assistindo.</p>
+  <p><b>Regras de ouro do solo:</b></p>
+  <ul class="lista"><li>Cada companheiro tem <b>uma frase de voz</b> (um jeito de falar) e <b>um objetivo na cena</b>. Isso evita falas longas.</li><li>Em cenas com vários NPCs, fale com <b>dois por vez</b>, no máximo.</li><li>O jogador decide <b>o que o protagonista faz</b>; os companheiros decidem o resto.</li><li>Se uma cena só se resolve entre NPCs, resuma em duas frases e volte ao jogador.</li></ul>
+  <h3>Companheiros com vida própria</h3>
+    <figure class="diag"><svg viewBox="0 0 600 92" role="img" aria-label="Vinheta decorativa em tinta: fogueira, mascara, pergaminho"><g font-family="Georgia,serif"><g transform="translate(120,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8c8 10 14 16 8 28-3 6-13 6-16 0-5-10 4-14 8-28Z"/><path d="M10 54l40-8M10 46l40 8"/></g><path d="M30 28c4 5 4 9 0 11-4-2-4-6 0-11Z" fill="#a8231c" stroke="none"/></g><g transform="translate(270,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12h40v18c0 14-8 22-20 24C18 52 10 44 10 30Z" fill="#ece6d8"/><path d="M20 26h8M32 26h8M26 40h8"/></g></g><g transform="translate(420,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="36" height="36" rx="2" fill="#ece6d8"/><path d="M12 12c-6 0-6 8 0 8M48 40c6 0 6 8 0 8M20 24h20M20 32h20M20 40h12"/></g><circle cx="30" cy="30" r="0"/></g><path d="M40 82c120-7 200 5 520-2" stroke="#1b1714" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/></g></svg><figcaption>Cada companheiro tem a sua própria vida.</figcaption></figure>
+  <p>Cada aliado tem uma <b>ficha pessoal</b>, além da ficha mecânica do Livro IV.</p>
+  <div class="tabela"><table><tr><th>Aspecto</th><th>Exemplo</th></tr><tr><td>Sonho</td><td>Tornar-se uma grande médica</td></tr><tr><td>Ambição</td><td>Superar determinado rival</td></tr><tr><td>Medo</td><td>Perder alguém importante</td></tr><tr><td>Defeito</td><td>Impulsividade ou arrogância</td></tr><tr><td>Relações</td><td>Família, amigos e desafetos</td></tr><tr><td>Rotina</td><td>Estudos, trabalho e treino</td></tr><tr><td>Opiniões</td><td>Visões próprias sobre a vila</td></tr><tr><td>Desenvolvimento</td><td>Evolução mecânica pelo Livro IV</td></tr></table></div>
+  <p>Companheiros conversam entre si, desenvolvem amizades, discordam, tomam decisões e fazem coisas <b>fora da presença do protagonista</b>. Não transforme todos os NPCs em admiradores do personagem do jogador: um aliado que <b>discorda</b> é um aliado de verdade.</p>
+  <h3>Divisão de atenção</h3>
+  <p>Em uma campanha solo:</p>
+  <ul class="lista"><li>O protagonista tem oportunidades de <b>decisões importantes</b>, e a decisão pesa.</li><li>Aliados <b>não esperam ordens</b> para agir.</li><li>Companheiros resolvem problemas por conta própria.</li><li>Cada integrante tem <b>momentos de destaque</b>.</li><li>Interrompa a narração quando uma resposta do jogador for necessária.</li><li>A dificuldade dos encontros considera a equipe <b>efetivamente presente</b> (Livro IV, aliados).</li></ul>
+  <p>Alterne entre <b>cenas individuais</b> (o protagonista sozinho), <b>cenas da equipe</b>, <b>treinos</b>, <b>atividades cotidianas</b> e <b>acontecimentos do mundo</b>. Uma boa sessão solo tem pelo menos duas dessas texturas. O Livro IV já limita o controle tático do jogador sobre os aliados; use essa regra para os companheiros não virarem peças de um tabuleiro.</p>
+  <h3>Oráculos opcionais</h3>
+  <p>Uma ferramenta para quando você quer <b>deixar um acontecimento ao acaso</b>: &quot;a ponte está vigiada?&quot;, &quot;o mercador tem o que procuramos?&quot;.</p>
+  <div class="tabela"><table><tr><th>d6</th><th>Resposta narrativa</th></tr><tr><td>1</td><td>Não, e surge uma complicação</td></tr><tr><td>2</td><td>Não</td></tr><tr><td>3</td><td>Não, mas existe uma alternativa</td></tr><tr><td>4</td><td>Sim, mas existe uma condição</td></tr><tr><td>5</td><td>Sim</td></tr><tr><td>6</td><td>Sim, e surge uma oportunidade</td></tr></table></div>
+  <p>Faça uma pergunta de <b>sim ou não</b>. Se a resposta for pouco provável pela situação, role <b>duas vezes</b> e fique com a pior; se for muito provável, fique com a melhor. O oráculo <b>não substitui testes</b>, <b>não contradiz fatos estabelecidos</b> e <b>não decide pelo protagonista</b>. Serve para resolver acontecimentos ainda indefinidos, sobretudo em campanhas improvisadas.</p>
+</section>
+<section class="pagina" id="estruturas">
+  <div class="cab"><span class="hanko" lang="ja">壊</span><div><h2>Objetos, construções e cenários destrutíveis</h2><p>Vida estrutural e cenários</p></div></div>
+  <p>Personagens esbarram em portas, árvores, paredes, mesas e pedras o tempo todo, e o mestre precisa resolver isso sem inventar números a cada sessão. Os valores deste capítulo são <b>propostas</b> do sistema: parâmetros iniciais para a sua mesa, a ajustar. A vida estrutural é uma abstração de RPG, não a resistência de nenhum material real.</p>
+  <h3>Vida estrutural</h3>
+    <figure class="diag"><svg viewBox="0 0 600 210" role="img" aria-label="Vida estrutural de objetos e paredes"><g font-family="Georgia,serif"><text x="150" y="40" text-anchor="end" font-size="13.5" fill="#1b1714">Cadeira</text><rect x="162" y="24" width="21" height="22" rx="3" fill="#2d6390" opacity="0.48"/><text x="191" y="40" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">VE 4</text><text x="150" y="74" text-anchor="end" font-size="13.5" fill="#1b1714">Porta externa</text><rect x="162" y="58" width="76" height="22" rx="3" fill="#2d6390" opacity="0.55"/><text x="246" y="74" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">VE 14</text><text x="150" y="108" text-anchor="end" font-size="13.5" fill="#1b1714">Árvore grande</text><rect x="162" y="92" width="162" height="22" rx="3" fill="#2d6390" opacity="0.66"/><text x="332" y="108" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">VE 30</text><text x="150" y="142" text-anchor="end" font-size="13.5" fill="#1b1714">Parede comum</text><rect x="162" y="126" width="108" height="22" rx="3" fill="#2d6390" opacity="0.59"/><text x="278" y="142" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">VE 20</text><text x="150" y="176" text-anchor="end" font-size="13.5" fill="#1b1714">Parede fortificada</text><rect x="162" y="160" width="325" height="22" rx="3" fill="#2d6390" opacity="0.88"/><text x="495" y="176" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">VE 60</text><path d="M162 14V202" stroke="#1b1714" stroke-width="1.5"/></g></svg><figcaption>VE de alguns objetos da tabela.</figcaption></figure>
+  <p>Objetos têm <b>VE (Vida Estrutural)</b>, separada dos PV de criaturas vivas. Cada objeto pode ter: VE máxima, VE atual, <b>RE (Redução de dano Estrutural)</b>, tamanho, resistências especiais, estado atual e consequência de destruição.</p>
+  <p><b>28.1. Objetos cotidianos</b></p>
+  <div class="tabela"><table><tr><th>Objeto</th><th>VE</th><th>RE</th></tr><tr><td>Garrafa</td><td>1</td><td>0</td></tr><tr><td>Janela comum</td><td>2</td><td>0</td></tr><tr><td>Vaso</td><td>2</td><td>0</td></tr><tr><td>Cadeira</td><td>4</td><td>0</td></tr><tr><td>Caixa pequena</td><td>4</td><td>0</td></tr><tr><td>Mesa pequena</td><td>6</td><td>0</td></tr><tr><td>Mesa grande</td><td>10</td><td>1</td></tr><tr><td>Armário comum</td><td>10</td><td>1</td></tr><tr><td>Armário resistente</td><td>16</td><td>2</td></tr><tr><td>Baú comum</td><td>8</td><td>1</td></tr><tr><td>Baú reforçado</td><td>16</td><td>2</td></tr><tr><td>Porta interna</td><td>8</td><td>1</td></tr><tr><td>Porta externa</td><td>14</td><td>2</td></tr><tr><td>Porta reforçada</td><td>25</td><td>3</td></tr><tr><td>Portão pesado</td><td>40</td><td>4</td></tr><tr><td>Árvore pequena</td><td>12</td><td>1</td></tr><tr><td>Árvore grande</td><td>30</td><td>3</td></tr><tr><td>Rocha grande</td><td>35</td><td>4</td></tr><tr><td>Estátua</td><td>25</td><td>3</td></tr></table></div>
+  <p><b>28.2. Construções e partes estruturais</b></p>
+  <div class="tabela"><table><tr><th>Estrutura</th><th>VE</th><th>RE</th></tr><tr><td>Divisória leve</td><td>8</td><td>0</td></tr><tr><td>Parede comum</td><td>20</td><td>2</td></tr><tr><td>Parede resistente</td><td>35</td><td>3</td></tr><tr><td>Parede fortificada</td><td>60</td><td>5</td></tr><tr><td>Telhado simples</td><td>15</td><td>1</td></tr><tr><td>Plataforma</td><td>20</td><td>2</td></tr><tr><td>Estrutura de ponte</td><td>50</td><td>3</td></tr><tr><td>Barreira de chakra</td><td>Conforme o jutsu</td><td>Conforme o jutsu</td></tr><tr><td>Estrutura sobrenatural</td><td>80 ou mais</td><td>Conforme a ficha</td></tr></table></div>
+  <p>Construções grandes se dividem em <b>regiões narrativas</b> (uma parede, um andar, um vão de ponte). Não dê vida a cada tijolo.</p>
+  <h3>Criando objetos que não estão na tabela</h3>
+  <p>Escolha uma <b>categoria de durabilidade</b> e use o valor de referência.</p>
+  <div class="tabela"><table><tr><th>Categoria</th><th>VE de referência</th><th>RE</th></tr><tr><td>Extremamente frágil</td><td>1 a 2</td><td>0</td></tr><tr><td>Frágil</td><td>3 a 5</td><td>0</td></tr><tr><td>Comum</td><td>6 a 12</td><td>0 a 1</td></tr><tr><td>Resistente</td><td>13 a 25</td><td>1 a 2</td></tr><tr><td>Reforçado</td><td>26 a 40</td><td>2 a 3</td></tr><tr><td>Fortificado</td><td>41 a 60</td><td>3 a 5</td></tr><tr><td>Excepcional</td><td>61 a 100</td><td>Conforme a ficha</td></tr><tr><td>Lendário</td><td>Personalizado</td><td>Personalizado</td></tr></table></div>
+  <p>Assim qualquer objeto tem número em dez segundos, sem lista infinita.</p>
+  <h3>Resolvendo dano estrutural</h3>
+  <p>Use o dano normal do ataque ou da técnica e <b>desconte a RE</b>: <b>dano estrutural = maior valor entre 0 e (dano − RE)</b>.</p>
+  <p><b>Exemplo 1.</b> Um golpe causa 12 de dano a uma porta reforçada (VE 25, RE 3). Perde 12 − 3 = <b>9</b> VE e fica com 16.</p>
+  <p><b>Exemplo 2.</b> Um ninja com Taijutsu d8 e bônus +4 causa no máximo 12 em um golpe. Contra uma parede comum (VE 20, RE 2), um golpe de 12 tira 10. Dois golpes de 12 derrubam a parede (20 − 10 − 10 = 0). Um golpe de 4 contra uma parede fortificada (RE 5) tira <b>0</b>.</p>
+  <p><b>Regras importantes:</b></p>
+  <ul class="lista"><li>Objetos imóveis e acessíveis <b>não exigem teste de acerto</b>. Aplique o dano.</li><li>Objetos não têm reação própria, salvo capacidades sobrenaturais.</li><li><b>Não aplique acerto em cheio automaticamente</b> contra objetos imóveis.</li><li>Genjutsu e efeitos feitos só para seres vivos <b>não</b> causam dano estrutural.</li><li>O jutsu precisa ser <b>compatível</b> com a interação (um jato de água não derruba uma estátua).</li><li>Equipamentos e marionetes continuam usando as regras do Arsenal.</li><li>Não duplique dano estrutural e <b>deterioração</b> quando os dois representarem o mesmo acontecimento.</li></ul>
+  <h3>Estados estruturais</h3>
+  <div class="tabela"><table><tr><th>Vida restante</th><th>Estado</th></tr><tr><td>Acima de 75%</td><td>Íntegro</td></tr><tr><td>Acima de 50%, até 75%</td><td>Danificado</td></tr><tr><td>Acima de 25%, até 50%</td><td>Comprometido</td></tr><tr><td>Acima de 0%, até 25%</td><td>Crítico</td></tr><tr><td>0</td><td>Destruído ou inutilizado</td></tr></table></div>
+  <p>Os estados orientam a <b>narração</b>. Um objeto comprometido mostra sinais de desgaste (rachaduras, vigas gemendo). Uma estrutura crítica pode virar um perigo ambiental, se isso estiver previsto na situação. Não faça de toda perda de VE um desabamento automático.</p>
+  <h3>Construções desabando</h3>
+  <p>Quando acontece um desabamento, use uma <b>ficha de perigo</b> do Livro IV.</p>
+  <div class="tabela"><table><tr><th>Gravidade narrativa</th><th>Dano sugerido</th></tr><tr><td>Pequenos destroços</td><td>1d6</td></tr><tr><td>Objeto pesado</td><td>2d6</td></tr><tr><td>Desabamento localizado</td><td>3d6</td></tr><tr><td>Grande desabamento</td><td>4d6</td></tr><tr><td>Colapso excepcional</td><td>6d6</td></tr></table></div>
+  <p>Conforme a ficha, o acontecimento também aplica condições existentes, como <b>Caído</b> ou <b>Preso</b>. Antes da cena, decida e anote:</p>
+  <ul class="lista"><li>Os <b>sinais perceptíveis</b> do perigo.</li><li>A <b>região</b> narrativa afetada.</li><li>As <b>oportunidades de reação</b>.</li><li>A <b>DT de resistência</b>.</li><li>O <b>dano</b> e as condições.</li><li>Se os <b>companheiros</b> podem ajudar.</li><li>As <b>consequências</b> para o cenário.</li></ul>
+  <p>Um desabamento que atinge várias pessoas é <b>um perigo de área</b>, não dezenas de fontes de dano independentes. Uma rolagem de resistência para cada criatura atingida, um dano só.</p>
+  <h3>Objetos caindo</h3>
+  <p>Para acontecimentos menores (armário, estante, pedra, parte do cenário caindo sobre alguém):</p>
+  <div class="tabela"><table><tr><th>Intensidade</th><th>Dano abstrato</th></tr><tr><td>Insignificante</td><td>Nenhum</td></tr><tr><td>Leve</td><td>1d4</td></tr><tr><td>Moderada</td><td>1d6</td></tr><tr><td>Alta</td><td>2d6</td></tr><tr><td>Severa</td><td>3d6</td></tr><tr><td>Excepcional</td><td>4d6 ou ficha especial</td></tr></table></div>
+  <p>Esses acontecimentos usam as regras de <b>resistência</b> do perigo correspondente. A gravidade depende da <b>situação ficcional</b>, não de massa ou velocidade reais. Um vaso que cai da prateleira é leve; uma viga do telhado é severa.</p>
+  <h3>Interação com o cenário</h3>
+  <p>Situações sem técnica específica:</p>
+  <div class="tabela"><table><tr><th>Interação</th><th>Resolução possível</th></tr><tr><td>Levantar objeto</td><td>Atletismo + Força</td></tr><tr><td>Carregar objeto volumoso</td><td>Capacidade de carga (Livro III)</td></tr><tr><td>Escalar estrutura</td><td>Atletismo + atributo apropriado</td></tr><tr><td>Abrir passagem obstruída</td><td>Teste apropriado ou técnica; ou dano estrutural</td></tr><tr><td>Reparar construção</td><td>Conhecimento Ninja ou conhecimento profissional</td></tr><tr><td>Identificar instabilidade</td><td>Investigação + Intelecto</td></tr><tr><td>Ajudar personagem preso</td><td>Teste apropriado ou jutsu</td></tr><tr><td>Atravessar cenário instável</td><td>Desafio ambiental</td></tr><tr><td>Construir abrigo</td><td>Teste ou progresso narrativo</td></tr></table></div>
+  <p>Não exija rolagem quando a <b>capacidade do personagem já garante a ação</b>. Quem consegue subir paredes não rola para subir uma parede comum.</p>
+</section>
+<section class="pagina" id="perigos">
+  <div class="cab"><span class="hanko" lang="ja">険</span><div><h2>Perigos ambientais e sobrevivência</h2><p>Afogamento, venenos, clima e terreno</p></div></div>
+  <p>O Livro IV define as <b>intensidades</b>, o <b>contador de exposição</b> e o <b>orçamento de perigos</b>. Este capítulo os usa em situações completas. Dano, dificuldade de percepção e dificuldade de resistência são <b>independentes</b>, como lá.</p>
+  <h3>Regras universais de perigo</h3>
+  <div class="tabela"><table><tr><th>Intensidade</th><th>Rank</th><th>Dano de referência</th></tr><tr><td>Insignificante</td><td>E</td><td>Nenhum ou efeito leve</td></tr><tr><td>Baixa</td><td>D</td><td>1d6</td></tr><tr><td>Moderada</td><td>C</td><td>2d6</td></tr><tr><td>Alta</td><td>B</td><td>3d6</td></tr><tr><td>Severa</td><td>A</td><td>4d6</td></tr><tr><td>Extrema</td><td>S</td><td>6d6</td></tr></table></div>
+  <p>Cada exemplo ambiental a seguir traz os <b>sinais narrativos</b>, os <b>testes</b>, as <b>consequências</b>, a <b>duração</b> e as <b>formas de resolução</b>.</p>
+  <h3>Afogamento e falta de ar</h3>
+    <figure class="diag"><svg viewBox="0 0 600 210" role="img" aria-label="Fôlego por dado de Vigor"><g font-family="Georgia,serif"><text x="150" y="40" text-anchor="end" font-size="13.5" fill="#1b1714">Vigor d4</text><rect x="162" y="24" width="108" height="22" rx="3" fill="#2d6390" opacity="0.59"/><text x="278" y="40" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">2 rodadas</text><text x="150" y="74" text-anchor="end" font-size="13.5" fill="#1b1714">Vigor d6</text><rect x="162" y="58" width="162" height="22" rx="3" fill="#2d6390" opacity="0.66"/><text x="332" y="74" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">3 rodadas</text><text x="150" y="108" text-anchor="end" font-size="13.5" fill="#1b1714">Vigor d8</text><rect x="162" y="92" width="217" height="22" rx="3" fill="#2d6390" opacity="0.74"/><text x="387" y="108" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">4 rodadas</text><text x="150" y="142" text-anchor="end" font-size="13.5" fill="#1b1714">Vigor d10</text><rect x="162" y="126" width="271" height="22" rx="3" fill="#2d6390" opacity="0.81"/><text x="441" y="142" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">5 rodadas</text><text x="150" y="176" text-anchor="end" font-size="13.5" fill="#1b1714">Vigor d12</text><rect x="162" y="160" width="325" height="22" rx="3" fill="#2d6390" opacity="0.88"/><text x="495" y="176" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">6 rodadas</text><path d="M162 14V202" stroke="#1b1714" stroke-width="1.5"/></g></svg><figcaption>Fôlego igual ao bônus de Vigor.</figcaption></figure>
+  <p><b>Proposta.</b> O personagem tem uma <b>reserva de fôlego</b> igual ao <b>bônus do dado de Vigor</b>.</p>
+  <div class="tabela"><table><tr><th>Vigor</th><th>Fôlego (rodadas)</th></tr><tr><td>d4</td><td>2</td></tr><tr><td>d6</td><td>3</td></tr><tr><td>d8</td><td>4</td></tr><tr><td>d10</td><td>5</td></tr><tr><td>d12</td><td>6</td></tr></table></div>
+  <p>Cada rodada sem acesso ao ar consome <b>1</b> de fôlego. Ao zerar a reserva, o personagem começa a acumular <b>exposição</b>: +1 por rodada, no contador do Livro IV, com intensidade <b>Alta (B)</b>.</p>
+  <div class="tabela"><table><tr><th>Exposição</th><th>Consequência</th></tr><tr><td>1</td><td>Sinal de desgaste, sem efeito mecânico</td></tr><tr><td>2</td><td>Desvantagem em testes de corpo e na ação de prender fôlego</td></tr><tr><td>3</td><td>3d6 de dano, uma vez</td></tr><tr><td>4</td><td>Atordoado (Fortitude contra a DT do perigo)</td></tr><tr><td>5</td><td>Estado crítico: perde metade da vida atual e fica Inconsciente; passa a valer a regra de quem cai e está <b>sem socorro</b> do Manual</td></tr></table></div>
+  <p><b>Exemplo.</b> Um personagem com Vigor d8 tem 4 de fôlego. Rodadas 1 a 4: ele aguenta, sem teste. Rodada 5: exposição 1. Rodada 6: exposição 2, desvantagem. Rodada 7: 3d6 de dano. Rodada 8: Atordoado, com teste de Fortitude. Rodada 9: estado crítico. Um companheiro pode <b>tirar o personagem da água</b> em qualquer momento; o contador então desce 1 por turno fora do perigo, como no Livro IV, e o dano já sofrido continua.</p>
+  <p>Jutsus e capacidades que permitem respirar em ambientes especiais <b>modificam</b> a regra conforme o que dizem. Os números são <b>unidades de jogo</b>, sem relação com tempos reais de apneia.</p>
+  <h3>Venenos</h3>
+  <p>Não existe sistema novo: use as três categorias do Manual.</p>
+  <div class="tabela"><table><tr><th>Veneno</th><th>Perda de PV</th><th>DT de Medicina</th><th>Persistência</th></tr><tr><td>Fraco</td><td>1</td><td>8</td><td>Passa sozinho depois de 1 hora</td></tr><tr><td>Forte</td><td>2</td><td>11</td><td>Passa sozinho depois de 1 dia</td></tr><tr><td>Letal</td><td>4</td><td>14</td><td>Marca 1 Ferimento Grave a cada hora até ser tratado</td></tr></table></div>
+  <p>Em combate, a perda acontece <b>no fim da rodada</b>; fora de combate, <b>a cada dez minutos</b> do tempo da cena. Curar exige uma ação e o teste de Medicina.</p>
+  <p><b>Como usar em histórias:</b> o veneno de um animal (cobra, aranha), de uma maldição, de uma planta fictícia, de um jutsu ou de uma armadilha usa a mesma tabela. Escolha a categoria pela <b>gravidade da história</b>, não pela origem.</p>
+  <p><b>Criação de venenos especiais</b></p>
+  <p>Defina <b>nome, categoria, condição adicional, duração, resistência, tratamento e interação com chakra</b>. Use só <b>condições mecânicas de RPG</b> (por exemplo: a cada rodada, Fortitude; falha, Lento). Não use substâncias reais, receitas ou doses. Venenos especiais respeitam os orçamentos de efeito do Livro II e os limites de condições. Não conte o mesmo dano duas vezes (como veneno <b>e</b> como exposição).</p>
+  <h3>Incêndios e calor</h3>
+  <div class="tabela"><table><tr><th>Situação</th><th>Mecânica</th></tr><tr><td>Exposição momentânea</td><td>Dano de perigo</td></tr><tr><td>Ambiente em chamas</td><td>Exposição contínua</td></tr><tr><td>Incêndio de grandes proporções</td><td>Minigame ambiental</td></tr></table></div>
+  <p>Você pode acrescentar <b>visibilidade reduzida</b>, <b>regiões inacessíveis por um tempo</b> e <b>objetivos de proteção</b> (salvar pessoas, a biblioteca, o pergaminho). Não aplique ao mesmo tempo dano, condição Em chamas e exposição quando os três representam o <b>mesmo</b> efeito.</p>
+  <h3>Frio extremo e nevascas</h3>
+  <p>Use o contador de exposição do Livro IV.</p>
+  <div class="tabela"><table><tr><th>Intensidade</th><th>Consequência sugerida</th></tr><tr><td>Leve</td><td>Desconforto narrativo</td></tr><tr><td>Moderada</td><td>Desvantagem em atividades afetadas</td></tr><tr><td>Alta</td><td>Exposição e condições</td></tr><tr><td>Severa</td><td>Dano periódico previsto na ficha</td></tr><tr><td>Extrema</td><td>Desafio prolongado de sobrevivência</td></tr></table></div>
+  <p>Equipamentos, abrigo e capacidades de chakra apropriadas dão seus benefícios normais.</p>
+  <h3>Fome, sede e privação de descanso</h3>
+  <p>Crie contadores <b>só quando forem relevantes</b> para a campanha.</p>
+  <div class="tabela"><table><tr><th>Estado</th><th>Consequência mecânica sugerida</th></tr><tr><td>Alimentado e descansado</td><td>Nenhuma</td></tr><tr><td>Necessidade leve</td><td>Sinal narrativo</td></tr><tr><td>Necessidade moderada</td><td>Desvantagem em testes relacionados</td></tr><tr><td>Necessidade grave</td><td>Exaustão, conforme o Manual</td></tr><tr><td>Estado crítico</td><td>Perigo contínuo definido antes</td></tr></table></div>
+  <p>Não conte cada refeição e cada hora de sono. A proposta é representar missões de sobrevivência, viagens difíceis e situações extremas <b>sem transformar o RPG em um simulador fisiológico</b>.</p>
+  <h3>Tempestades e fenômenos climáticos</h3>
+  <p>Crie uma <b>ficha ambiental</b> para cada fenômeno.</p>
+  <div class="tabela"><table><tr><th>Fenômeno</th><th>Efeitos mecânicos possíveis</th></tr><tr><td>Chuva intensa</td><td>Visibilidade reduzida, alteração de terreno</td></tr><tr><td>Tempestade de areia</td><td>Desvantagem em percepção visual, exposição</td></tr><tr><td>Nevasca</td><td>Frio, dificuldade de movimento</td></tr><tr><td>Tempestade elétrica</td><td>Perigos anunciados e condições ambientais</td></tr><tr><td>Vendaval</td><td>Deslocamento e instabilidade</td></tr><tr><td>Inundação</td><td>Alteração de zonas e desafio aquático</td></tr><tr><td>Neblina densa</td><td>Limitação sensorial</td></tr><tr><td>Seca</td><td>Escassez de recursos narrativos</td></tr><tr><td>Onda de calor</td><td>Exposição e desgaste</td></tr><tr><td>Tempestade de chakra</td><td>Interferência sobrenatural definida na ficha</td></tr></table></div>
+  <p><b>Exemplo: tempestade de areia</b></p>
+  <div class="tabela"><table><tr><th>Ficha ambiental</th><th>Intensidade C</th></tr><tr><td>Visibilidade</td><td>Reduzida</td></tr><tr><td>DT de orientação</td><td>11</td></tr><tr><td>DT de resistência</td><td>8</td></tr><tr><td>Exposição</td><td>0 a 5</td></tr><tr><td>Efeito</td><td>Desvantagem nos testes que dependem de visão desobstruída</td></tr><tr><td>Resolução</td><td>Testes de orientação e de resistência definidos pelo mestre; falhas relevantes aumentam a exposição</td></tr><tr><td>Encerramento</td><td>Chegar a uma região protegida, superar o desafio ou esperar o fim do fenômeno</td></tr><tr><td>Interações</td><td>Sentidos especiais, equipamentos e jutsus apropriados reduzem ou ignoram efeitos específicos</td></tr></table></div>
+  <p>O mestre pode transformar uma tempestade em uma <b>descrição simples</b>, em um <b>perigo individual</b> ou em um <b>minigame completo</b> (travessia sob tempestade, capítulo 44).</p>
+  <h3>Terrenos especiais</h3>
+  <div class="tabela"><table><tr><th>Terreno</th><th>Efeito sugerido</th></tr><tr><td>Lama</td><td>Movimento prejudicado</td></tr><tr><td>Gelo</td><td>Testes de equilíbrio quando relevantes</td></tr><tr><td>Água</td><td>Movimento aquático</td></tr><tr><td>Areia profunda</td><td>Desgaste em deslocamentos longos</td></tr><tr><td>Floresta densa</td><td>Visibilidade limitada</td></tr><tr><td>Montanhas</td><td>Desafios de deslocamento</td></tr><tr><td>Pântano</td><td>Obstáculos e exposição</td></tr><tr><td>Escuridão</td><td>Desvantagem quando depende da visão</td></tr><tr><td>Região instável</td><td>Perigos anunciados</td></tr><tr><td>Região de chakra</td><td>Efeito sobrenatural específico</td></tr></table></div>
+  <p>Os efeitos devem <b>respeitar as capacidades de mobilidade</b> que já existem. Ninjas que andam sobre a água, sobem superfícies ou voam não perdem essas vantagens só porque o mestre preparou um desafio. Se ele quer desafiar a capacidade, usa uma <b>característica do desafio</b> (a água está em chamas), não ignora a regra.</p>
+</section>
+<section class="pagina" id="minigames">
+  <div class="cab"><span class="hanko" lang="ja">遊</span><div><h2>Como criar minigames</h2><p>Tutorial, dez modelos e calculadora</p></div></div>
+  <p>O Livro IV entrega o sistema modular (componentes, estruturas, ações, dificuldades, três relógios, ficha universal). Este capítulo ensina a <b>construir</b> um desafio do início ao fim, dá dez modelos completos e traz uma calculadora para dimensionar.</p>
+  <h3>Ensinando o mestre a construir seus desafios</h3>
+  <p>Sete etapas, nesta ordem.</p>
+  <div class="tabela"><table><tr><th>Etapa</th><th>O que fazer</th></tr><tr><td>1. Escolher o objetivo</td><td>O que os participantes precisam alcançar</td></tr><tr><td>2. Escolher a estrutura</td><td>Progresso, risco, tempo, etapas, competição, recursos limitados, escolhas simultâneas, ou uma combinação</td></tr><tr><td>3. Criar ações</td><td>O que os personagens podem fazer, com que teste, custo e consequência</td></tr><tr><td>4. Dimensionar a dificuldade</td><td>Considerar os dados reais, os participantes, as oportunidades e o progresso esperado</td></tr><tr><td>5. Incorporar habilidades</td><td>Como jutsus, Kekkei Genkai, equipamentos, especializações e aliados interferem</td></tr><tr><td>6. Definir resultados</td><td>Sucesso, sucesso parcial, falha e consequências <b>antes</b> de começar</td></tr><tr><td>7. Narrar e executar</td><td>Apresentar a situação, explicar as regras conhecidas, receber as decisões, atualizar os componentes</td></tr></table></div>
+  <p>Duas regras de ofício: <b>nunca crie um minigame para algo que uma rolagem resolve</b> (o capítulo 3), e <b>nunca deixe o jogo parar por uma falha</b>: a falha custa tempo, recurso ou acesso, nunca o fim da história.</p>
+  <h3>Dez sugestões de minigames</h3>
+  <p>São demonstrações completas e personalizáveis, <b>não</b> minigames obrigatórios do sistema. Os números são configurações ilustrativas e precisam ser dimensionados para as fichas reais dos participantes (use o capítulo 45). Nos exemplos, &quot;Risco&quot; é o mesmo componente que algumas situações chamam de &quot;instabilidade&quot;.</p>
+  <p><b>01. Travessia durante uma tempestade</b></p>
+  <p>Exploração e sobrevivência.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor sugerido</th></tr><tr><td>Progresso</td><td>6</td></tr><tr><td>Risco</td><td>4</td></tr><tr><td>Rodadas</td><td>4</td></tr><tr><td>Participantes</td><td>2 a 4</td></tr></table></div>
+  <p><b>Ações:</b> orientar a equipe, avançar, proteger companheiros, usar capacidades especiais. <b>Testes:</b> Conhecimento Ninja, Atletismo, Investigação ou outras pertinentes. <b>Resultado:</b> alcançar o destino, encontrar uma alternativa ou sofrer a exposição.</p>
+  <p><b>02. Treino de um novo jutsu</b></p>
+  <p>Aprendizado e desenvolvimento.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Configuração</th></tr><tr><td>Estrutura</td><td>Etapas sequenciais</td></tr><tr><td>Progresso</td><td>Conforme o Livro II</td></tr><tr><td>Recursos</td><td>Tentativas de interlúdio</td></tr><tr><td>Risco</td><td>Falhas e desgaste previsto</td></tr></table></div>
+  <p><b>Ações:</b> estudar, praticar, aperfeiçoar, pedir orientação. Você cria as etapas pela natureza da técnica. Este minigame <b>não dá tentativas extras</b> de treino: ele representa mecanicamente o aprendizado que já existe.</p>
+  <p><b>03. Investigação de um desaparecimento</b></p>
+  <p>Mistério e interpretação.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor sugerido</th></tr><tr><td>Descobertas</td><td>5</td></tr><tr><td>Tempo</td><td>5 rodadas narrativas</td></tr><tr><td>Estrutura</td><td>Informação oculta</td></tr></table></div>
+  <p><b>Ações:</b> examinar locais, conversar com NPCs, comparar informações, usar técnicas sensoriais. Informações <b>fundamentais</b> nunca somem por causa de uma falha: falhar custa tempo, recursos ou acesso a detalhes adicionais.</p>
+  <p><b>04. Exame Chunin</b></p>
+  <p>Competição e trabalho em equipe.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Configuração</th></tr><tr><td>Etapas</td><td>3</td></tr><tr><td>Pontuação</td><td>Individual e coletiva</td></tr><tr><td>Eventos</td><td>Tabela personalizada</td></tr><tr><td>Encerramento</td><td>Classificação</td></tr></table></div>
+  <p><b>Ações:</b> resolver problemas, cooperar, participar de provas, usar especializações. As provas podem ser intelectuais, marciais, sociais e ambientais. A promoção considera <b>desempenho, julgamento e responsabilidade</b>, não só vitórias em combate.</p>
+  <p><b>05. Estabilização de um fenômeno de chakra</b></p>
+  <p>Controle de Chakra e cooperação.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor sugerido</th></tr><tr><td>Progresso</td><td>8</td></tr><tr><td>Instabilidade</td><td>5</td></tr><tr><td>Rodadas</td><td>5</td></tr></table></div>
+  <p><b>Ações:</b> analisar, estabilizar, proteger, recuperar a concentração, auxiliar. Cada personagem contribui com capacidades diferentes. Falhas <b>aumentam a instabilidade</b>. Defina antes as consequências sobrenaturais.</p>
+  <p><b>06. Resgate em uma construção instável</b></p>
+  <p>Objetivos simultâneos e pressão ambiental.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor sugerido</th></tr><tr><td>Progresso do resgate</td><td>6</td></tr><tr><td>Instabilidade</td><td>4</td></tr><tr><td>Rodadas</td><td>4</td></tr></table></div>
+  <p><b>Ações:</b> localizar pessoas, auxiliar feridos, usar jutsus de suporte, reduzir os efeitos do perigo. O grupo reparte as oportunidades entre o objetivo e a proteção dos participantes. Resolva as consequências com as <b>fichas ambientais e a vida estrutural</b> deste livro.</p>
+  <p><b>07. Disputa diplomática entre clãs</b></p>
+  <p>Interpretação e negociação.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Configuração</th></tr><tr><td>Estrutura</td><td>Objetivos e disposição</td></tr><tr><td>Participantes</td><td>Representantes dos clãs</td></tr><tr><td>Rodadas</td><td>4 a 6</td></tr><tr><td>Resultados</td><td>Acordo, compromisso ou impasse</td></tr></table></div>
+  <p><b>Ações:</b> apresentar argumentos, investigar interesses, propor concessões, usar informações descobertas. Testes sociais mudam a <b>disposição</b> dos NPCs, mas não os obrigam a abandonar suas convicções.</p>
+  <p><b>08. Chefes: contenção de transformação</b></p>
+  <p>Minigame simultâneo ao combate.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor sugerido</th></tr><tr><td>Progresso de contenção</td><td>6</td></tr><tr><td>Instabilidade</td><td>4</td></tr><tr><td>Prazo</td><td>3 rodadas</td></tr></table></div>
+  <p><b>Ações:</b> analisar a transformação, fazer uma contribuição de selamento, proteger companheiros ou interferir com capacidades relevantes. Cada contribuição usa <b>ações normais de combate</b>. O sucesso impede ou modifica uma fase prevista do chefe; a falha deixa a transformação acontecer. Conte o <b>custo de oportunidade</b> do Livro IV: quem contém não ataca.</p>
+  <p><b>09. Superação de um Genjutsu complexo</b></p>
+  <p>Informação oculta e desafio mental.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor sugerido</th></tr><tr><td>Descobertas</td><td>4</td></tr><tr><td>Progresso</td><td>5</td></tr><tr><td>Risco</td><td>4</td></tr></table></div>
+  <p><b>Ações:</b> observar inconsistências, usar capacidades mentais, procurar informações, aplicar técnicas de dissipação. O Genjutsu <b>respeita a ficha original</b>: o minigame não pode tornar uma ilusão impossível de dissipar. Reserve este modelo para ilusões ou fenômenos complexos.</p>
+  <p><b>10. Desenvolvimento de um projeto ninja</b></p>
+  <p>Pesquisa, fabricação e criatividade.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Configuração</th></tr><tr><td>Estrutura</td><td>Etapas e progresso</td></tr><tr><td>Progresso</td><td>8</td></tr><tr><td>Recursos</td><td>Materiais e oportunidades</td></tr><tr><td>Tempo</td><td>Interlúdios</td></tr></table></div>
+  <p><b>Ações:</b> pesquisar, fazer protótipos, testar, aperfeiçoar, pedir ajuda especializada. Pode ser um equipamento, um projeto científico, uma técnica ou uma construção. O resultado final respeita os orçamentos dos <b>Livros II e III</b>.</p>
+  <p><b>Como adaptar um modelo:</b> troque os testes pelas perícias do seu grupo, troque o cenário e <b>refaça o dimensionamento</b> do capítulo 45. Os números do modelo não são a fonte da verdade, as fichas dos seus jogadores são.</p>
+  <h3>Calculadora de dificuldade de minigames</h3>
+    <div class="nota calc"><b>Dimensionador de minigames.</b>
+  <p>Participantes <input id="cm-n" type="number" min="1" max="12" value="3" style="width:3.5em"> · Dado da perícia <select id="cm-d"><option>4</option><option>6</option><option selected>8</option><option>10</option><option>12</option></select> · Bônus de atributo <input id="cm-b" type="number" min="0" max="8" value="4" style="width:3.5em"> · DT <input id="cm-dt" type="number" min="1" max="30" value="11" style="width:3.5em"> · Rodadas <input id="cm-r" type="number" min="1" max="20" value="4" style="width:3.5em"> · Progresso necessário <input id="cm-p" type="number" min="1" max="30" value="6" style="width:3.5em"></p>
+  <p>Chance por teste: <b id="cm-o1">25,0%</b> · Oportunidades: <b id="cm-o2">12</b> · Progresso esperado: <b id="cm-o3">3,00</b> · Chance de concluir: <b id="cm-o4">5,4%</b> · Esperado ÷ necessário: <b id="cm-o5">0,50</b></p>
+  <p><b>Dificuldade estimada:</b> <b id="cm-o6">Muito difícil</b></p></div>
+  <p>Esta é a mesma matemática do Livro IV, com o modelo simplificado: <b>cada sucesso rende um ponto de progresso</b>.</p>
+  <p><b>Passo a passo, à mão:</b></p>
+  <ul class="lista"><li><b>Chance por teste (p):</b> a chance de que o dado do jogador, mais o bônus, alcance a DT. Em um dado de N faces: p = (N − (DT − bônus) + 1) ÷ N, limitada entre 0 e 1.</li><li><b>Oportunidades totais:</b> participantes × rodadas.</li><li><b>Progresso esperado (E):</b> oportunidades × p.</li><li><b>Razão:</b> E ÷ progresso necessário. <b>1,5 ou mais</b>, Fácil. <b>De 1 a menos de 1,5</b>, Normal. <b>De 0,75 a menos de 1</b>, Difícil. <b>Abaixo de 0,75</b>, Muito difícil.</li><li><b>Chance de concluir:</b> a probabilidade de, em todas as oportunidades, haver pelo menos o progresso necessário de sucessos (distribuição binomial).</li></ul>
+  <p><b>Exemplo.</b> 3 participantes, d8 + 4, DT 11, 4 rodadas, progresso 6. Preciso de pelo menos 7 no d8 (7 + 4 = 11), então p = (8 − 7 + 1) ÷ 8 = <b>25%</b>. Oportunidades: 3 × 4 = <b>12</b>. E = 12 × 0,25 = <b>3</b>. Razão = 3 ÷ 6 = 0,5, <b>Muito difícil</b>. A chance de concluir é <b>5,4%</b>.</p>
+  <p>A calculadora abaixo faz isso para você. Ela considera testes independentes, uma oportunidade por participante a cada rodada, sem vantagem, sucessos excepcionais, eventos ou encerramento antecipado por risco. A classificação é uma estimativa, não substitui a leitura da situação. Se o resultado for Muito difícil e você queria Normal, <b>reduza o progresso, aumente as rodadas ou baixe a DT</b>.</p>
+</section>
+<section class="pagina" id="admin">
+  <div class="cab"><span class="hanko" lang="ja">治</span><div><h2>Administração e continuidade</h2><p>Vilas, promoções, morte e registros</p></div></div>
+  <p>Campanhas longas pedem ferramentas para administrar uma vila, promover personagens, lidar com derrotas e lembrar o que aconteceu. Este capítulo dá todas elas em versão <b>leve</b>: você escolhe o nível de detalhe.</p>
+  <h3>Criando e administrando uma vila durante a campanha</h3>
+    <figure class="diag"><svg viewBox="0 0 600 92" role="img" aria-label="Vinheta decorativa em tinta: torre, balanca, pergaminho"><g font-family="Georgia,serif"><g transform="translate(120,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 54V26l8-10 8 10v28ZM14 26h32M18 20h24M26 54v-10h8v10"/></g></g><g transform="translate(270,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8v44M16 52h28M10 18h40"/><path d="M10 18 4 34h12ZM50 18 44 34h12Z"/></g></g><g transform="translate(420,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="36" height="36" rx="2" fill="#ece6d8"/><path d="M12 12c-6 0-6 8 0 8M48 40c6 0 6 8 0 8M20 24h20M20 32h20M20 40h12"/></g><circle cx="30" cy="30" r="0"/></g><path d="M40 82c120-7 200 5 520-2" stroke="#1b1714" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/></g></svg><figcaption>Uma vila se administra em escalas de 0 a 5.</figcaption></figure>
+  <p>O jogador pode querer fundar uma vila, criar um clã ou virar Kage. A vila tem doze <b>áreas</b>, cada uma em uma escala de 0 a 5.</p>
+  <div class="tabela"><table><tr><th>Área</th><th>Desenvolvimento</th></tr><tr><td>População</td><td>Crescimento da comunidade</td></tr><tr><td>Economia</td><td>Receitas e despesas</td></tr><tr><td>Infraestrutura</td><td>Construções e serviços</td></tr><tr><td>Academia</td><td>Formação de novos ninjas</td></tr><tr><td>Medicina</td><td>Hospitais e profissionais</td></tr><tr><td>Pesquisa</td><td>Desenvolvimento técnico</td></tr><tr><td>Diplomacia</td><td>Relações com outras comunidades</td></tr><tr><td>Clãs</td><td>Influência e representação</td></tr><tr><td>Missões</td><td>Contratos e distribuição de trabalho</td></tr><tr><td>Estabilidade</td><td>Satisfação e conflitos internos</td></tr><tr><td>Cultura</td><td>Tradições e identidade</td></tr><tr><td>Liderança</td><td>Decisões e responsabilidades</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Nível</th><th>Significado</th></tr><tr><td>0</td><td>Não existe</td></tr><tr><td>1</td><td>Precário</td></tr><tr><td>2</td><td>Básico</td></tr><tr><td>3</td><td>Estabelecido</td></tr><tr><td>4</td><td>Forte</td></tr><tr><td>5</td><td>Excepcional</td></tr></table></div>
+  <p><b>Proposta de investimento.</b> A vila gera, a cada interlúdio, <b>Pontos de Investimento (PI)</b> iguais ao nível de <b>Economia</b>. Subir uma área para o nível <b>n</b> custa <b>n PI</b> (de 2 para 3 custa 3 PI). Guarde o que sobrar.</p>
+  <p><b>Crises.</b> Quando <b>Estabilidade</b> ficar em 1 ou menos, abra um <b>relógio de crise</b> de 6 casas (capítulo 16). Quando uma área cai a 0, os serviços dela deixam de existir até o seu reerguimento.</p>
+  <p>Não crie um segundo jogo de gestão: se os jogadores não estão interessados, use as áreas só como <b>memória</b> do estado da vila. O dinheiro da vila é <b>separado</b> do patrimônio pessoal do líder: o líder pode emprestar, mas não é a mesma conta.</p>
+  <h3>Exames e promoções</h3>
+  <p>Ensine o mestre a organizar:</p>
+  <ul class="lista"><li><b>Graduação da Academia</b></li><li><b>Exame Chunin</b> (minigame 04, capítulo 44)</li><li><b>Nomeação de Jounin</b></li><li><b>Seleção para organizações especiais</b></li><li><b>Sucessão de Kage</b></li><li><b>Reconhecimento de especialistas</b></li></ul>
+  <p>Promoções consideram <b>maturidade, competência, responsabilidade</b> e os critérios da instituição. <b>Não dependem só do nível</b> do personagem: um Genin forte pode não ter a confiança do conselho, e um Chunin discreto pode ser o melhor candidato a líder de equipe.</p>
+  <h3>Morte, consequências e continuidade</h3>
+  <p>Derrota <b>não é</b> morte automática. Um personagem derrotado pode ser estabilizado, resgatado, capturado ou sofrer consequências duradouras conforme as circunstâncias e as regras existentes (Ferimentos Graves do Manual).</p>
+  <p>O mestre não deve nem tratar toda derrota como morte, nem <b>ignorar os Ferimentos Graves</b> para proteger um personagem importante. Se um protagonista <b>morre</b>, continue a campanha assim:</p>
+  <div class="tabela"><table><tr><th>Possibilidade</th><th>Continuidade</th></tr><tr><td>Novo personagem</td><td>Entra no grupo existente</td></tr><tr><td>Companheiro permanente</td><td>Assume o papel de protagonista, se o jogador escolher</td></tr><tr><td>Nova geração</td><td>A história segue depois de um salto de tempo</td></tr><tr><td>Outro núcleo</td><td>A campanha acompanha personagens de outra região</td></tr><tr><td>Encerramento</td><td>A história termina de maneira apropriada</td></tr></table></div>
+  <p>Converse com o jogador antes de decidir. Um bom final para um personagem é parte da campanha, não uma perda dela.</p>
+  <h3>Registro de campanha</h3>
+  <p>Mantenha um caderno (ou um documento) com estas folhas.</p>
+  <div class="tabela"><table><tr><th>Registro</th><th>Conteúdo</th></tr><tr><td>Sessão</td><td>Acontecimentos e decisões</td></tr><tr><td>Cronologia</td><td>Datas e passagem de tempo</td></tr><tr><td>NPC</td><td>Personalidade, ficha e desenvolvimento</td></tr><tr><td>Vila</td><td>Estado, instituições e mudanças</td></tr><tr><td>Clã</td><td>Relações, membros e história</td></tr><tr><td>Organização</td><td>Objetivos e progresso</td></tr><tr><td>Missão</td><td>Resultado, recompensa e repercussão</td></tr><tr><td>Aliados</td><td>Evolução, treino e patrimônio</td></tr><tr><td>Inimigos</td><td>Desenvolvimento e confrontos anteriores</td></tr><tr><td>Segredos</td><td>O que é conhecido e o que não é</td></tr><tr><td>Regras da casa</td><td>Alterações autorizadas</td></tr><tr><td>Pendências</td><td>Acontecimentos ainda não resolvidos</td></tr></table></div>
+  <p><b>Hábito que salva campanhas:</b> ao fim de cada sessão, escreva <b>cinco linhas</b> (o que aconteceu, o que mudou, o que ficou pendente, quem sabe de quê, o que vem a seguir). Antes de cada sessão, releia as <b>pendências</b> e a última sessão. Em campanhas longas, isso evita contradições e mostra aos jogadores que suas escolhas ficaram registradas.</p>
+</section>
+<section class="pagina" id="exemplo">
+  <div class="cab"><span class="hanko" lang="ja">例</span><div><h2>Campanha de exemplo</h2><p>Um mundo e uma aventura completa</p></div></div>
+  <p>Compreender todas as regras isoladamente não ensina a conduzir uma sessão. Este capítulo mostra um mundo pequeno, construído com as ferramentas deste livro, e uma primeira aventura completa, com falas, fichas, dificuldades e uma transcrição comentada.</p>
+  <h3>Um mundo original demonstrativo</h3>
+    <figure class="diag"><svg viewBox="0 0 600 92" role="img" aria-label="Vinheta decorativa em tinta: ponte, torre, kunai"><g font-family="Georgia,serif"><g transform="translate(120,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 38h52M4 44h52M10 38v14M50 38v14M16 38v6M24 38v6M32 38v6M40 38v6M4 24c10 14 42 14 52 0" /></g></g><g transform="translate(270,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 54V26l8-10 8 10v28ZM14 26h32M18 20h24M26 54v-10h8v10"/></g></g><g transform="translate(420,10) scale(0.95)"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 6 38 24 30 44 22 24Z" fill="#1b1714"/><path d="M30 44V52"/><circle cx="30" cy="55" r="3"/></g></g><path d="M40 82c120-7 200 5 520-2" stroke="#1b1714" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/></g></svg><figcaption>País das Correntes.</figcaption></figure>
+  <p><b>País:</b> País das Correntes. <b>Vila:</b> Vila Oculta das Marés. <b>Geografia:</b> região costeira cercada por ilhas, rios e pequenas comunidades comerciais. <b>Especialidades:</b> técnicas aquáticas, medicina e selamento. <b>Porte:</b> vila regional (cerca de 8.000 habitantes). <b>Governo:</b> um conselho de famílias, com um Kage que cuida do lado ninja.</p>
+  <div class="tabela"><table><tr><th>Clã</th><th>Identidade</th></tr><tr><td>Mizuhara</td><td>Tradição de Ninjutsu aquático</td></tr><tr><td>Hoshinami</td><td>Linhagem sensorial original</td></tr><tr><td>Kurogane</td><td>Artesãos e especialistas em Kenjutsu</td></tr><tr><td>Amakiri</td><td>Médicos e pesquisadores</td></tr><tr><td>Shiranome</td><td>Família política, sem Kekkei Genkai</td></tr></table></div>
+  <p>A vila tem Academia, hospital, centro de missões, conselho, distritos familiares e comércio independente.</p>
+  <p><b>Uma linha por clã</b> (para a primeira sessão): os <b>Mizuhara</b> acham que a vila deve se abrir ao comércio marítimo; os <b>Hoshinami</b>, um clã pequeno e sensorial, guardam os selos antigos dos faróis; os <b>Kurogane</b> forjam as lâminas e não confiam no conselho; os <b>Amakiri</b> mantêm o hospital e neutralizam brigas; os <b>Shiranome</b> governam o conselho e querem estabilidade a qualquer custo.</p>
+  <p><b>Situação inicial</b></p>
+  <p>A vila enfrenta uma disputa política sobre a relação com as comunidades vizinhas. Fenômenos de chakra começaram a aparecer nas ilhas, e organizações diferentes têm explicações conflitantes. Os protagonistas são uma <b>equipe recém-formada</b>. A campanha pode seguir investigações, missões tradicionais, relações ou exploração.</p>
+  <p><b>Relógio inicial (6 casas):</b> &quot;As ilhas se desligam da vila&quot;. 0, rotas de pesca normais; 1, um farol apaga; 2, barcos desaparecem; 3, o conselho divide a culpa entre os clãs; 4, os Mizuhara fecham seu porto; 5, a vila fecha o mar; 6, as ilhas pedem proteção a outro país.</p>
+  <h3>Primeira aventura completa: A Luz de Shioiwa</h3>
+  <p><b>Rank C.</b> Para três personagens de nível 1 (Grau 1). Duração: uma a duas sessões.</p>
+  <p><b>Contexto e objetivo</b></p>
+  <p>O farol da ilha de Shioiwa apagou há três noites. Dois barcos de pesca não voltaram. <b>Contratante:</b> Saeko Shiranome, conselheira. <b>Objetivo declarado:</b> descobrir por que o farol apagou e trazer de volta quem estiver vivo. <b>Prazo:</b> dois dias, antes da próxima maré grande. <b>Pagamento:</b> 600 ryō para a equipe.</p>
+  <p><b>O que realmente aconteceu:</b> um contrabandista, o Capitão Daigo, usa o farol como depósito. Ele desligou o selo da luz (um selo Hoshinami) para não ser visto, e o selo, danificado, começou a vazar chakra, que dá medo a quem se aproxima. Os pescadores desaparecidos foram <b>trancados</b> no porão do farol para não contar nada.</p>
+  <p><b>NPCs</b></p>
+  <div class="tabela"><table><tr><th>NPC</th><th>Papel</th><th>Fala característica</th><th>Quer</th><th>Segredo</th></tr><tr><td>Saeko Shiranome</td><td>Conselheira, contratante</td><td>&quot;A vila precisa de calma.&quot;</td><td>Resolver sem escândalo</td><td>Seu primo investe no contrabando</td></tr><tr><td>Tamo</td><td>Velho pescador</td><td>&quot;Eu conheço essa maré desde menino.&quot;</td><td>Os filhos de volta</td><td>Ele viu um barco sem bandeira</td></tr><tr><td>Mirei Amakiri</td><td>Aprendiz de médica na ilha</td><td>&quot;Eu só sei que está errado.&quot;</td><td>Ajudar quem sofre</td><td>Tratou um bandido ferido</td></tr><tr><td>Capitão Daigo</td><td>Antagonista</td><td>&quot;Dinheiro paga o mar.&quot;</td><td>Terminar o carregamento</td><td>Foi aprendiz dos Kurogane</td></tr></table></div>
+  <p><b>Locais</b></p>
+  <ul class="lista"><li><b>Porto de Shioiwa.</b> Barcos puxados na areia, redes secas. Três moradores assustados.</li><li><b>Trilha da encosta.</b> Pedras molhadas, uma linha de cordas velhas.</li><li><b>O farol.</b> Cinco andares, escada interna, porão com porta reforçada. O topo está escuro e frio.</li></ul>
+  <p><b>Cena 1: o porto (testes)</b></p>
+  <ul class="lista"><li><b>Conversar com Tamo:</b> Persuasão ou apenas conversa. Se mostram respeito, ele fala do barco sem bandeira (sem teste). Se pressionam, <b>Persuasão DT 8</b>.</li><li><b>Examinar o cais:</b> <b>Investigação DT 8</b>: marcas de caixas arrastadas até a trilha. <b>DT 11</b>: uma tábua com cheiro de óleo de armas.</li><li><b>Notar o frio do farol:</b> <b>Percepção DT 8</b>.</li></ul>
+  <p><b>Cena 2: a travessia (minigame)</b></p>
+  <p>Uma tempestade vem da ilha. Use o <b>modelo 01</b> do capítulo 44, <b>ajustado</b>: Progresso <b>4</b>, Risco 4, Rodadas 4, três participantes. O capítulo 45 calcula: com dado d6, bônus +3 e DT 8, p = 33%; 12 oportunidades; E = 4,0; razão 1,0 (<b>Normal</b>); chance de concluir cerca de <b>61%</b>. (Com o Progresso 6 do modelo seria Muito difícil para três Genin, e por isso mudou.) Ações: orientar (Conhecimento Ninja), remar (Atletismo), proteger o barco. <b>Sucesso:</b> chegam ao cais seco. <b>Parcial:</b> chegam, mas com o barco avariado. <b>Falha:</b> chegam atrasados, e Daigo percebe.</p>
+  <p><b>Cena 3: o perigo ambiental, a escada</b></p>
+  <p>A escada do farol está podre. <b>Detecção:</b> Percepção ou Investigação <b>DT 11</b> (escondido). Se ninguém avisa, um degrau cede. Use <b>Objeto pesado</b> (2d6), <b>intensidade C</b>, resistência <b>Reflexos DT 8</b>, e os degraus (Plataforma, VE 20, RE 2) podem ser <b>reforçados</b> por um teste de Conhecimento Ninja DT 8. Quem falha cai um andar e fica <b>Caído</b>.</p>
+  <p><b>Cena 4: o combate</b></p>
+  <p><b>Adversários:</b> o <b>Capitão Daigo</b> e um <b>Esquadrão de bandidos</b>.</p>
+  <p><b>Capitão Daigo</b> (ficha do Mercenário veterano do Livro IV)</p>
+  <ul class="lista"><li><b>Classificação:</b> Samurai, nível 4 (Grau 1), Veterano; função Defensor / Agressor.</li><li><b>Atributos</b> (Fo, Ag, Vi, Es, In): d8, d6, d8, d4, d4.</li><li><b>Treino:</b> Kenjutsu d8, Atletismo d6; o resto em d4.</li><li><b>Iniciativa:</b> d6. <b>Vida:</b> 30. <b>Chakra:</b> reserva 6. <b>Defesas</b> (Reflexos, Fortitude, Vontade, Percepção): 7, 8, 6, 6.</li><li><b>Ataque:</b> Kenjutsu d8 + 4; espada reta d8 + 4 de dano. <b>Reação:</b> aparar (Kenjutsu).</li><li><b>Equipamento:</b> espada reta, armadura leve (redução 1). <b>Traços:</b> os do Mercenário veterano (3 PT).</li><li><b>Comportamento:</b> luta por contrato e <b>negocia se o pagamento for maior</b>; foge pelo barco se perder metade da vida. <b>PA:</b> 1,5. Ajustado pelo nível (+3, <b>× 1,3</b>) = <b>1,95</b>.</li></ul>
+  <p><b>Esquadrão de bandidos</b> (unidade coletiva, Livro IV): 4 segmentos de 8 de vida (32), defesas 7 / 7 / 6 / 6, <b>uma</b> resolução de ataque por rodada (Bukijutsu d6 + 3, bastão d6 + 3), efeitos por perda de segmento da tabela de hordas, <b>PA 1,2</b>.</p>
+  <p><b>Dimensionamento (Livro IV):</b> três combatentes, dificuldade Normal = 3 PA. Encontro: 1,95 + 1,2 = <b>3,15</b> (Normal). Para uma primeira luta mais leve, <b>divida em duas ondas</b>: o esquadrão sozinho (1,2, Fácil) e o Capitão sozinho (1,95, Fácil = 2,25). Aliados opcionais para campanha solo: <b>Mirei</b> (apoio sem combate, 0,25) e <b>Tamo</b> (Soldado, 0,5), que somam ao PA do grupo.</p>
+  <p><b>Caminhos alternativos</b></p>
+  <ul class="lista"><li><b>Negociar com Daigo:</b> Persuasão DT 11 (ele é mercenário) em troca de liberar os pescadores. Não resolve o selo.</li><li><b>Furtividade</b> pelo porão: DT 11, para libertar os pescadores antes do combate.</li><li><b>Reparar o selo</b>: um Hoshinami (ou alguém com Fūinjutsu) estabiliza com o <b>minigame 05</b> simplificado (Progresso 4, Instabilidade 4).</li></ul>
+  <p><b>Recompensas e consequências</b></p>
+  <ul class="lista"><li><b>Pagamento:</b> 600 ryō. <b>Informação:</b> o contrabando passa pela vila. <b>Relação:</b> Tamo e Mirei viram contatos. <b>Reputação:</b> os pescadores falam bem da equipe.</li><li><b>Se Daigo escapa:</b> ele reaparece como <b>inimigo recorrente</b> em outro arco.</li><li><b>Se a conselheira for confrontada:</b> ela nega, mas o relógio &quot;As ilhas se desligam&quot; <b>avança 1 casa</b> porque o conselho se divide.</li></ul>
+  <p><b>Interlúdio posterior</b></p>
+  <p>Entre a missão e a próxima: treino (2 tentativas, Livro II), compras, uma cena com Mirei no hospital (Amakiri), e o <b>relógio</b> avança conforme o resultado. <b>Continuações possíveis:</b> quem forneceu o contrabando; por que o selo Hoshinami estava no farol; a briga entre os Mizuhara e o conselho.</p>
+  <p><b>Transcrição comentada (cena 1)</b></p>
+  <p><b>Mestre:</b> O porto de Shioiwa cheira a sal e madeira molhada. Três moradores observam vocês de longe, sem se aproximar.</p>
+  <p><b>Comentário:</b> o mestre não descreveu mais do que o necessário e deu o que fazer (três pessoas).</p>
+  <p><b>Jogador:</b> Vou até o velho que está consertando uma rede.</p>
+  <p><b>Mestre:</b> Ele levanta os olhos. &quot;Vocês são os ninjas do conselho. Chegam tarde.&quot; Ele continua com a rede.</p>
+  <p><b>Jogador:</b> Digo que viemos ajudar e pergunto o que ele viu.</p>
+  <p><b>Mestre:</b> &quot;Um barco sem bandeira, na noite que a luz apagou. Foi para o lado leste.&quot; Ele aponta a trilha.</p>
+  <p><b>Comentário:</b> o jogador foi cortês, então o mestre <b>deu a informação sem rolar</b>. Rolar aqui só criaria a chance de falhar em algo que o personagem já merecia.</p>
+  <p><b>Jogador:</b> Examino o cais atrás de marcas.</p>
+  <p><b>Mestre:</b> Investigação + Intelecto, DT 8. Seu dado é d6, bônus +3.</p>
+  <p><b>Jogador:</b> Tirei 3. Total 6.</p>
+  <p><b>Mestre:</b> Você vê marcas no chão, mas a maré apagou a maioria. Mas um dos moradores, que viu você rolar, grita: &quot;Procurem na trilha!&quot;</p>
+  <p><b>Comentário:</b> a falha <b>não empacou a cena</b>. O mestre deu uma saída pelo mundo (um NPC) e a história seguiu. Em vez de &quot;nada&quot;, &quot;outro caminho&quot;.</p>
+</section>
+<section class="pagina" id="apendices">
+  <div class="cab"><span class="hanko" lang="ja">附</span><div><h2>Apêndices e consulta rápida</h2><p>Tabelas e consulta rápida</p></div></div>
+  <p>Fichas, geradores e tabelas para ter à mão durante a sessão.</p>
+  <h3>A. Escala de dificuldade (DT)</h3>
+  <div class="tabela"><table><tr><th>DT</th><th>Dificuldade</th></tr><tr><td>5</td><td>Muito fácil</td></tr><tr><td>8</td><td>Fácil</td></tr><tr><td>11</td><td>Moderada</td></tr><tr><td>14</td><td>Difícil</td></tr><tr><td>17</td><td>Extrema</td></tr></table></div>
+  <h3>B. Quando pedir teste</h3>
+  <div class="tabela"><table><tr><th>Situação</th><th>Resolução</th></tr><tr><td>Simples e possível</td><td>Sucesso automático</td></tr><tr><td>Impossível agora</td><td>Explique</td></tr><tr><td>Incerta, com consequências</td><td>Teste</td></tr><tr><td>Contra outro personagem</td><td>Defesa</td></tr><tr><td>Complexa e prolongada</td><td>Sequência ou minigame</td></tr><tr><td>Coberta por jutsu</td><td>Ficha da técnica</td></tr></table></div>
+  <h3>C. Ciclo de narração</h3>
+  <div class="tabela"><table><tr><th>Passo</th><th>Quem</th></tr><tr><td>Situação</td><td>Mestre</td></tr><tr><td>Declaração</td><td>Jogador</td></tr><tr><td>Resolução</td><td>Mestre</td></tr><tr><td>Consequência</td><td>Mestre</td></tr></table></div>
+  <h3>D. Dano e vida estrutural, de bolso</h3>
+  <div class="tabela"><table><tr><th>Categoria</th><th>VE</th><th>RE</th></tr><tr><td>Extremamente frágil</td><td>1 a 2</td><td>0</td></tr><tr><td>Frágil</td><td>3 a 5</td><td>0</td></tr><tr><td>Comum</td><td>6 a 12</td><td>0 a 1</td></tr><tr><td>Resistente</td><td>13 a 25</td><td>1 a 2</td></tr><tr><td>Reforçado</td><td>26 a 40</td><td>2 a 3</td></tr><tr><td>Fortificado</td><td>41 a 60</td><td>3 a 5</td></tr></table></div>
+  <p>Dano estrutural = dano menos RE, mínimo 0.</p>
+  <h3>E. Fôlego</h3>
+  <div class="tabela"><table><tr><th>Vigor</th><th>d4</th><th>d6</th><th>d8</th><th>d10</th><th>d12</th></tr><tr><td>Rodadas</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></table></div>
+  <p>Zerou o fôlego: +1 exposição por rodada, intensidade B.</p>
+  <h3>F. Venenos</h3>
+  <div class="tabela"><table><tr><th>Veneno</th><th>PV</th><th>DT Medicina</th></tr><tr><td>Fraco</td><td>1</td><td>8</td></tr><tr><td>Forte</td><td>2</td><td>11</td></tr><tr><td>Letal</td><td>4</td><td>14</td></tr></table></div>
+  <h3>G. Perigos por intensidade</h3>
+  <div class="tabela"><table><tr><th>Rank</th><th>Dano</th></tr><tr><td>E</td><td>nenhum ou leve</td></tr><tr><td>D</td><td>1d6</td></tr><tr><td>C</td><td>2d6</td></tr><tr><td>B</td><td>3d6</td></tr><tr><td>A</td><td>4d6</td></tr><tr><td>S</td><td>6d6</td></tr></table></div>
+  <h3>H. Oráculo (d6)</h3>
+  <div class="tabela"><table><tr><th>d6</th><th>Resposta</th></tr><tr><td>1</td><td>Não, e surge uma complicação</td></tr><tr><td>2</td><td>Não</td></tr><tr><td>3</td><td>Não, mas existe uma alternativa</td></tr><tr><td>4</td><td>Sim, mas existe uma condição</td></tr><tr><td>5</td><td>Sim</td></tr><tr><td>6</td><td>Sim, e surge uma oportunidade</td></tr></table></div>
+  <h3>I. Dimensionar um minigame</h3>
+  <p>Chance por teste = (faces − (DT − bônus) + 1) ÷ faces. Oportunidades = participantes × rodadas. Progresso esperado = oportunidades × chance. <b>Razão</b> = esperado ÷ necessário: 1,5 ou mais, Fácil; de 1 a menos de 1,5, Normal; de 0,75 a menos de 1, Difícil; abaixo de 0,75, Muito difícil.</p>
+  <h3>J. Ficha em branco de relógio</h3>
+  <div class="tabela"><table><tr><th>Campo</th><th>Anotar</th></tr><tr><td>Nome</td><td></td></tr><tr><td>Casas</td><td></td></tr><tr><td>O que avança</td><td></td></tr><tr><td>O que recua</td><td></td></tr><tr><td>Situação de cada casa</td><td></td></tr><tr><td>Consequência da última casa</td><td></td></tr></table></div>
+  <h3>K. Checklist da primeira sessão</h3>
+  <div class="tabela"><table><tr><th>Item</th><th>Pronto?</th></tr><tr><td>Vila inicial</td><td></td></tr><tr><td>Três NPCs</td><td></td></tr><tr><td>Fichas lidas</td><td></td></tr><tr><td>Acontecimento inicial</td><td></td></tr><tr><td>Missão ou objetivo</td><td></td></tr><tr><td>Encontro de combate (Livro IV)</td><td></td></tr><tr><td>Desafio sem combate</td><td></td></tr><tr><td>Consequências definidas</td><td></td></tr><tr><td>Espaço para o inesperado</td><td></td></tr></table></div>
+</section>
+<footer class="capa contra5" aria-label="Contracapa">
+  
+  <div class="rodape-capa"><span>Ninja Era · Livro V</span><span class="hanko" lang="ja" aria-hidden="true">導</span></div>
+</footer>
+</div>
+<button class="imprimir" type="button" onclick="print()" aria-label="Imprimir o manual" title="Imprimir" lang="ja">印</button>
+<a class="topo" href="#sumario" aria-label="Voltar ao sumário" lang="ja">巻</a>
+<script>
+// Quebra cada seção em folhas A4 de tamanho fixo: o que não cabe passa para a folha seguinte.
+(function(){
+  const livro=document.querySelector('.livro');
+  const cheio=c=>c.scrollHeight>c.clientHeight+1;
+  let num=1;
+  function folha(orig,ref){
+    const s=document.createElement('section');
+    s.className=orig.className;
+    const c=document.createElement('div');c.className='corpo';
+    const f=document.createElement('footer');f.className='folio';f.textContent=++num;
+    s.append(c,f);livro.insertBefore(s,ref);
+    return c;
+  }
+  // Tira linhas/itens do fim até caber; devolve o resto num bloco novo, ou null se nada couber.
+  function dividir(no,corpo){
+    const wrap=no.classList.contains('tabela')?no:null;
+    const el=wrap?wrap.querySelector('table'):no;
+    if(!el||!/^(TABLE|UL|OL)$/.test(el.tagName))return null;
+    const tabela=el.tagName==='TABLE';
+    const itens=tabela?[...el.rows]:[...el.children];
+    const cab=tabela&&[...itens[0].cells].every(x=>x.tagName==='TH')?1:0;
+    // em tabelas com rowspan só dá para cortar onde nenhuma célula atravessa
+    const cobre=[];let ate=-1;
+    itens.forEach((r,i)=>{cobre[i]=ate>=i;if(tabela)for(const x of r.cells)ate=Math.max(ate,i+x.rowSpan-1)});
+    const pai=itens[itens.length-1].parentNode;
+    let k=itens.length;const fora=[];
+    // nunca deixa uma linha sozinha de nenhum lado do corte
+    while(k>cab+2&&(cheio(corpo)||cobre[k]||fora.length<2)){k--;fora.unshift(itens[k]);itens[k].remove()}
+    if(cheio(corpo)||cobre[k]||fora.length<2){pai.append(...fora);return null}
+    const novo=el.cloneNode(false);
+    if(tabela){const tb=document.createElement('tbody');if(cab)tb.append(itens[0].cloneNode(true));tb.append(...fora);novo.append(tb)}
+    else{novo.append(...fora);if(el.tagName==='OL')novo.start=(el.start||1)+k}
+    if(!wrap)return novo;
+    const w=wrap.cloneNode(false);w.append(novo);return w;
+  }
+  const livre=c=>c.getBoundingClientRect().bottom-c.lastElementChild.getBoundingClientRect().bottom;
+  function paginar(){
+    let corpo=null,kAnt='';
+    for(const orig of [...livro.querySelectorAll(':scope>section.pagina')]){
+      const k=orig.querySelector('.hanko').textContent;
+      const cab=orig.querySelector('.cab');
+      if(cab&&orig.id)cab.id=orig.id;
+      // o capítulo começa na mesma folha se ela ainda tiver 40% livres (o sumário fica sozinho)
+      if(!corpo||orig.classList.contains('sumario')||corpo.closest('.sumario')||livre(corpo)<corpo.clientHeight*.4){
+        if(corpo)vinheta(corpo,kAnt);
+        corpo=folha(orig,orig);
+      }
+      kAnt=k;
+      for(let no of [...orig.children]){
+        while(no){
+          corpo.append(no);
+          if(!cheio(corpo)){no=null;break}
+          const resto=dividir(no,corpo);
+          if(resto){corpo=folha(orig,orig);no=resto;continue}
+          if(corpo.children.length===1){corpo.closest('.pagina').classList.add('estoura');no=null;break} // bloco maior que a folha: a folha cresce, nada é cortado
+          no.remove();
+          // títulos do fim da folha (de capítulo ou de seção) vão junto com o que vem depois deles
+          const leva=[];
+          while(corpo.children.length>leva.length+1){const t=corpo.children[corpo.children.length-1-leva.length];
+            if(t.tagName==='H3'||t.classList.contains('cab'))leva.unshift(t);else break}
+          corpo=folha(orig,orig);
+          corpo.append(...leva);
+        }
+      }
+      orig.remove();
+    }
+    vinheta(corpo,kAnt);
+  }
+  // Espaço sobrando no fim do capítulo vira um ensō com o kanji do capítulo.
+  function vinheta(corpo,k){
+    const l=livre(corpo)-30;
+    if(l<170)return;
+    const d=document.createElement('div');d.className='fim';d.setAttribute('aria-hidden','true');
+    d.style.height=l+'px';d.style.setProperty('--t',Math.min(l,360)+'px');
+    d.innerHTML='<svg viewBox="0 0 200 200"><path d="M148 42A72 72 0 1 0 170 92" fill="none" stroke="#1b1714" stroke-width="13" stroke-linecap="round" opacity=".78"/><path d="M60 40A72 72 0 0 0 40 150" fill="none" stroke="#1b1714" stroke-width="4" stroke-linecap="round" opacity=".35"/><text x="100" y="'+(k.length>1?122:118)+'" text-anchor="middle" font-family="Yu Mincho,MS Mincho,serif" font-weight="700" font-size="'+(k.length>1?46:58)+'" fill="#a8231c">'+k+'</text></svg>';
+    corpo.append(d);
+  }
+  function encaixar(){livro.style.zoom=Math.min(1,(document.documentElement.clientWidth-8)/livro.querySelector('.capa').offsetWidth)}
+  addEventListener('load',()=>{(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{paginar();encaixar();
+    if(location.hash){const a=document.getElementById(location.hash.slice(1));if(a)a.scrollIntoView()}})});
+  addEventListener('resize',encaixar);
+})();
+</script>
+</body>
+</html>

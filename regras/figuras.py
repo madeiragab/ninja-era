@@ -32,6 +32,22 @@ L4={('0-npcs','## 1. As seis classificações'):fig('livro4','npcs','Uma multid�
 ('6-perigos','## 1. Tipos'):fig('livro4','perigos','Um ninja salta sobre uma ponte de cordas desabando num desfiladeiro, com etiquetas explosivas ao redor','O terreno também ataca.',ic=['ponte', 'etiqueta', 'kunai']),
 ('7-minigames','## 1. Componentes'):fig('livro4','minigames','Dois ninjas ajoelhados diante de uma mesa baixa com pergaminhos, peças e uma ampulheta, vistos de cima','Um desafio montado peça por peça.',ic=['dado', 'ampulheta', 'pergaminho']),
 ('7-minigames','## 2. Estruturas'):D.progresso_risco('Barra de progresso e barra de risco lado a lado','As duas barras: avançar rápido ou reduzir risco.')}
+CALC='''  <div class="nota calc"><b>Dimensionador de minigames.</b>
+  <p>Participantes <input id="cm-n" type="number" min="1" max="12" value="3" style="width:3.5em"> · Dado da perícia <select id="cm-d"><option>4</option><option>6</option><option selected>8</option><option>10</option><option>12</option></select> · Bônus de atributo <input id="cm-b" type="number" min="0" max="8" value="4" style="width:3.5em"> · DT <input id="cm-dt" type="number" min="1" max="30" value="11" style="width:3.5em"> · Rodadas <input id="cm-r" type="number" min="1" max="20" value="4" style="width:3.5em"> · Progresso necessário <input id="cm-p" type="number" min="1" max="30" value="6" style="width:3.5em"></p>
+  <p>Chance por teste: <b id="cm-o1">25,0%</b> · Oportunidades: <b id="cm-o2">12</b> · Progresso esperado: <b id="cm-o3">3,00</b> · Chance de concluir: <b id="cm-o4">5,4%</b> · Esperado ÷ necessário: <b id="cm-o5">0,50</b></p>
+  <p><b>Dificuldade estimada:</b> <b id="cm-o6">Muito difícil</b></p></div>'''
+L5={('0-mestrar','## 2. Os princípios da narração'):D.ciclo('O ciclo de jogo em quatro passos','Situação, declaração, resolução, consequência.'),
+('0-mestrar','## 4. Estabelecendo dificuldades'):D.barras_h([('5, muito fácil',5,'DT 5'),('8, fácil',8,'DT 8'),('11, moderada',11,'DT 11'),('14, difícil',14,'DT 14'),('17, extrema',17,'DT 17')],'Escala de dificuldades do Manual','A escala não muda com o poder do personagem.',esc=19),
+('1-mundo','## 8. Construção do mapa mundial'):D.vinheta(['torre','ponte','pergaminho'],'Do mundo à vila, só até onde a campanha precisa.'),
+('1-mundo','## 10. Criação de vilas ninjas'):D.vinheta(['torre','mascara','kunai','colete'],'Uma vila é onde os personagens voltam.'),
+('2-mundo-vivo','## 16. Relógios de acontecimentos'):D.relogio(6,3,'Um relógio de seis casas com três preenchidas','Um relógio de 6 casas, na casa 3.'),
+('3-campanhas','## 21. Gerador de missões'):D.vinheta(['dado','pergaminho','mascara'],'Três dados, uma missão.'),
+('4-solo','## 25. Companheiros com vida própria'):D.vinheta(['fogueira','mascara','pergaminho'],'Cada companheiro tem a sua própria vida.'),
+('5-estruturas','## 28. Vida estrutural'):D.barras_h([('Cadeira',4,'VE 4'),('Porta externa',14,'VE 14'),('Árvore grande',30,'VE 30'),('Parede comum',20,'VE 20'),('Parede fortificada',60,'VE 60')],'Vida estrutural de objetos e paredes','VE de alguns objetos da tabela.',esc=70),
+('6-perigos','## 36. Afogamento e falta de ar'):D.barras_h([('Vigor d4',2,'2 rodadas'),('Vigor d6',3,'3 rodadas'),('Vigor d8',4,'4 rodadas'),('Vigor d10',5,'5 rodadas'),('Vigor d12',6,'6 rodadas')],'Fôlego por dado de Vigor','Fôlego igual ao bônus de Vigor.',esc=7),
+('7-minigames','## 45. Calculadora de dificuldade de minigames'):CALC,
+('8-administracao','## 46. Criando e administrando uma vila durante a campanha'):D.vinheta(['torre','balanca','pergaminho'],'Uma vila se administra em escalas de 0 a 5.'),
+('9-exemplo','## 50. Um mundo original demonstrativo'):D.vinheta(['ponte','torre','kunai'],'País das Correntes.')}
 def inject(t,f,tabela):
     for (ff,h),html in tabela.items():
         if ff==f and html:

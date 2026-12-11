@@ -76,3 +76,23 @@ def grau_escada(aria,cap=''):
         b+=f'<rect x="{x}" y="{base-h}" width="44" height="{h}" rx="3" fill="{VM if v>1 else (INK if v==1 else AZ)}" opacity="{0.9 if v>=1 else 0.6}"/>'+t(x+22,base-h-6,l,11.5,INK,'middle',700)+t(x+22,base+16,g,12.5)
     b+=f'<path d="M24 {base}H580" stroke="{INK}" stroke-width="1.5"/>'
     return _fig(198,aria,b,cap)
+
+def ciclo(aria,cap=''):
+    passos=[('1','Situação','mestre'),('2','Declaração','jogador'),('3','Resolução','mestre'),('4','Consequência','mestre')]
+    b=''
+    for i,(n,nome,q) in enumerate(passos):
+        x=30+i*140
+        b+=f'<rect x="{x}" y="40" width="120" height="70" rx="6" fill="{AZ if q=="jogador" else "#ece6d8"}" fill-opacity="{0.22 if q=="jogador" else 1}" stroke="{INK}" stroke-width="2"/>'+t(x+60,66,n,20,VM,'middle',700)+t(x+60,88,nome,14,INK,'middle',700)+t(x+60,103,q,11.5,TX,'middle',400,True)
+        if i<3: b+=f'<path d="M{x+122} 75H{x+138}" stroke="{INK}" stroke-width="2.5" marker-end="url(#ar)"/>'
+    b+=f'<defs><marker id="ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="{INK}"/></marker></defs>'
+    b+=f'<path d="M530 116c0 28-80 34-230 34S70 144 90 116" fill="none" stroke="{VM}" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>'+t(300,146,'o ciclo recomeça',12.5,VM,'middle',400,True)
+    return _fig(160,aria,b,cap)
+def relogio(n,cheias,aria,cap=''):
+    import math
+    cx,cy,r=300,70,52;b=''
+    for i in range(n):
+        a0=-math.pi/2+i*2*math.pi/n;a1=-math.pi/2+(i+1)*2*math.pi/n
+        x0,y0=cx+r*math.cos(a0),cy+r*math.sin(a0);x1,y1=cx+r*math.cos(a1),cy+r*math.sin(a1)
+        b+=f'<path d="M{cx} {cy}L{x0:.1f} {y0:.1f}A{r} {r} 0 0 1 {x1:.1f} {y1:.1f}Z" fill="{VM if i<cheias else "#ece6d8"}" fill-opacity="{0.85 if i<cheias else 1}" stroke="{INK}" stroke-width="2.2"/>'
+    b+=t(cx,cy+r+22,f'{cheias}/{n}',15,INK,'middle',700)
+    return _fig(150,aria,b,cap)
