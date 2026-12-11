@@ -40,6 +40,7 @@ h1 .era{color:var(--ouro)}
 .livro.cheia img{inset:0;left:0;top:0;bottom:auto;width:100%;height:100%;object-fit:cover;object-position:center bottom;border-radius:inherit}
 .livro.cheia .num,.livro.cheia .nome,.livro.cheia .etq,.livro.cheia .fio{z-index:2}
 .livro.cheia::before{z-index:3}
+.livro.pronta .num,.livro.pronta .nome,.livro.pronta .etq,.livro.pronta .fio,.livro.pronta::before{display:none}
 .livro .breve{position:absolute;left:16%;bottom:24%;font:700 clamp(54px,8vw,78px)/1 var(--mincho);color:var(--letra,#1b1714);opacity:.16}
 .livro.ativo{box-shadow:0 30px 60px #000d,0 0 0 2px var(--ouro),0 0 50px #c9a55a40}
 .livro:focus-visible{outline:3px solid var(--ouro);outline-offset:6px}
@@ -341,15 +342,15 @@ h1 .l{display:inline-block;animation:letra .7s cubic-bezier(.2,.8,.2,1) both}
 
 <script>
 const livros = [
-  {num:"I", nome:"Manual do Ninja", kanji:"忍者の手引き", letra:"#ffffff", cor:"#d9c49a url(imagens/papel.webp) center/cover", img:"imagens/capa.webp", cheia:1, url:"manual-do-ninja.html",
+  {num:"I", nome:"Manual do Ninja", kanji:"忍者の手引き", letra:"#ffffff", cor:"#d9c49a url(imagens/papel.webp) center/cover", img:"imagens/cards/1.webp", cheia:1, pronta:1, url:"manual-do-ninja.html",
    desc:"As regras básicas: criação de personagem, chakra, forçar além do limite, combate, os cinco elementos, patentes, itens de recuperação e comida."},
-  {num:"II", nome:"Jutsus", kanji:"術の書", cor:"#3055a4", letra:"#efe2c4", img:"imagens/livro2/capa.webp", cheia:1, url:"livro-de-jutsus.html",
+  {num:"II", nome:"Jutsus", kanji:"術の書", cor:"#3055a4", letra:"#efe2c4", img:"imagens/cards/2.webp", cheia:1, pronta:1, url:"livro-de-jutsus.html",
    desc:"Quase 1.500 jutsus separados por tipo, elemento, categoria e rank, cada um com ficha completa: custo, alvos, teste e como evitar. Inclui regras para montar clãs e kekkei genkai (Sharingan, Byakugan e Gelo de exemplo)."},
-  {num:"III", nome:"Arsenal e Equipamento", kanji:"忍具の書", cor:"#6b6f73", letra:"#efe2c4", img:"imagens/livro3/capa.webp", cheia:1, url:"livro-arsenal.html",
+  {num:"III", nome:"Arsenal e Equipamento", kanji:"忍具の書", cor:"#6b6f73", letra:"#efe2c4", img:"imagens/cards/3.webp", cheia:1, pronta:1, url:"livro-arsenal.html",
    desc:"Inventário com locais e espaços, armas e armaduras montadas por tabelas, melhorias, criação de equipamento, selos, marionetes, ryō e relíquias lendárias."},
-  {num:"IV", nome:"Inimigos, Aliados e Desafios", kanji:"敵と友の書", cor:"#6e1d1a", letra:"#efe2c4", img:"imagens/livro4/capa.webp", cheia:1, url:"livro-inimigos.html",
+  {num:"IV", nome:"Inimigos, Aliados e Desafios", kanji:"敵と友の書", cor:"#6e1d1a", letra:"#efe2c4", img:"imagens/cards/4.webp", cheia:1, pronta:1, url:"livro-inimigos.html",
    desc:"A ferramenta do mestre: criação de NPCs, encontros e hordas, chefes multifásicos, aliados permanentes para campanhas solo, perigos e um construtor de minigames."},
-  {num:"V", nome:"Manual do Mestre", kanji:"導きの書", cor:"#1f4a43", letra:"#efe2c4", img:"imagens/livro5/capa.webp", cheia:1, url:"livro-mestre.html",
+  {num:"V", nome:"Manual do Mestre", kanji:"導きの書", cor:"#1f4a43", letra:"#efe2c4", img:"imagens/cards/5.webp", cheia:1, pronta:1, url:"livro-mestre.html",
    desc:"Aprender a mestrar do zero: criar mundos, vilas e clãs, campanhas e missões, campanhas solo, objetos e cenários destrutíveis, perigos ambientais, tutorial de minigames e uma aventura completa."},
   {num:"✦", nome:"Livro Extra", kanji:"秘伝", cor:"#8a6a2a", letra:"#ffffff", img:"imagens/extra/capa.webp", cheia:1,
    desc:"Bijuus e jinchuriki, invocações e modo sábio."}
@@ -363,11 +364,12 @@ const els = livros.map((l, i) => {
   b.style.setProperty("--cor", l.cor);
   if (l.letra) b.style.setProperty("--letra", l.letra);
   if (l.cheia) b.classList.add("cheia");
+  if (l.pronta) b.classList.add("pronta");
   b.setAttribute("aria-label", `Livro ${l.num}: ${l.nome}`);
   b.innerHTML = `<span class="fio" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     <span class="num" aria-hidden="true">${l.num}</span>
     <span class="etq" lang="ja" aria-hidden="true">${l.kanji}</span>
-    ${l.img ? `<img src="${l.img}" alt="" width="640" height="951">` : `<span class="breve" lang="ja" aria-hidden="true">近</span>`}
+    ${l.img ? `<img src="${l.img}" alt="" width="953" height="1348">` : `<span class="breve" lang="ja" aria-hidden="true">近</span>`}
     <span class="nome" aria-hidden="true">${l.nome}</span>`;
   b.addEventListener("click", () => i === atual && l.url ? location.href = l.url : ir(i));
   estante.appendChild(b);
