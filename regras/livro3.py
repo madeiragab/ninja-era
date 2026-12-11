@@ -78,13 +78,14 @@ assert not re.search(r'd(1[3-9]|[2-9]\d)\b',arm),'dado acima de d12'
 inv=src['1-inventario'];assert '3/3 espaços' in inv
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
-.capa.ferro{background:#4a4d50;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
+.capa.ferro{background:#6b6f73;box-shadow:0 18px 40px #0009,inset 0 0 70px #0c0d0eaa}
 .capa.ferro::before{z-index:3;width:10%;background:linear-gradient(90deg,#000b,#0000 85%);border-right:1px solid #ffffff2a}
 .capa.ferro::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px #ffffff26,inset 0 0 55px #000b,inset 0 -14px 30px #0008}
 .capa.ferro .costura{z-index:4}.capa.ferro .costura i{background:#cfc9bd;box-shadow:inset 0 1px 2px #000}
 .capa.ferro .costura::before,.capa.ferro .costura::after,.capa.ferro .costura b{background:#cfc9bd88}
 .capa.ferro .titulo small{color:#d8d4cc}.capa.ferro .titulo h1{color:#efe2c4;text-shadow:0 2px 10px #000a}
 .capa.ferro .rodape-capa{color:#d8d4cc}.capa.ferro .hanko{color:#efe2c4;border-color:#c9a55a}
+.capa .painel{position:absolute;inset:0;overflow:hidden}.capa .painel img.solta{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .capa.ferro .grande{position:absolute;left:14%;right:8%;top:30%;bottom:12%;display:grid;place-items:center;font-size:clamp(140px,38vw,330px);line-height:1;color:#efe2c426;font-family:serif;writing-mode:vertical-rl;letter-spacing:.1em}
 .capa.ferro .etiqueta{background:#efe2c4;color:#1b1714}
 .capa.contra3{background:#2e3033;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px #000b}
@@ -99,7 +100,7 @@ capa='''
   <div class="costura" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="titulo"><small>Ninja Era · Livro III</small><h1>Arsenal e<br>Equipamento</h1></div>
   <div class="etiqueta" lang="ja" aria-hidden="true">忍具の書</div>
-  <div class="grande" lang="ja" aria-hidden="true">忍具</div>
+  <div class="painel"><img class="solta" src="imagens/livro3/capa.webp" width="800" height="1200" alt="Duas kunai cruzadas em X, em tinta preta"></div>
   <div class="rodape-capa"><span>inventário · armas · melhorias</span><span class="hanko" lang="ja" aria-hidden="true">具</span></div>
 </header>
 '''
