@@ -51,11 +51,12 @@ CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração
 ('Autodomínio, relacionamento e domínio','dominio','心','Desafio do Eu, aproximação, subjugação e cooperação','b',[20,21,22,23,24,25]),
 ('RAB e transformações','rab','変','Reserva, limites de acesso, potencialização e Níveis','b',[26,27,28,29,30,31,32,33,34]),
 ('Técnicas, consulta e registro (Bijū)','consulta2','録','Treinamento, peculiaridades, técnicas, tabelas e registro','b',[35,36,37,38,39,40])]
+import visual6 as V
 secs=[];src={}
 for titulo,sid,k,sub,w,ns in CAP:
     md=f'# {titulo}\n\n'+'\n'.join(SS[w][n].strip()+'\n' for n in ns)
     src[sid]=md
-    secs.append(md2html(md,sid,k,sub))
+    secs.append(V.finish(md2html(V.prep(md,sid),sid,k,sub),sid))
 # verificações dos números do capítulo
 Vg={'d4':4,'d6':6,'d8':8,'d10':10,'d12':12}
 assert all(min(Vg[a],Vg[b])==v for a,b,v in (('d4','d12',4),('d8','d10',8),('d12','d12',12),('d6','d4',4)))
@@ -79,10 +80,10 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.5, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.6, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
-head=head.replace('</head>',CSSL+'</head>')
+head=head.replace('</head>',CSSL+V.CSSV+'</head>')
 _E=lambda n:os.path.exists(os.path.join(HERE,'..','imagens','extra',n))
 _PAINEL='<div class="painel"><img class="solta" src="imagens/extra/capa.webp" width="1024" height="1536" alt="Uma marca da maldição desenhada em tinta preta"></div>' if _E('capa.webp') else ''
 capa='''
@@ -110,5 +111,6 @@ contra='''
   <div class="rodape-capa"><span>Ninja Era · Livro Extra</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
 </footer>
 '''.replace('{_IMG}',_IMG)
+_a="t.classList.contains('cab'))leva";assert _a in script;script=script.replace(_a,"t.classList.contains('cab')||t.tagName==='ASIDE')leva")
 open(dest,'w',encoding='utf-8').write(head+capa+sum_+'\n'.join(secs)+contra+script)
 print('ok',len(secs))

@@ -13,14 +13,14 @@ def barras_h(itens,aria,cap='',cor=AZ,esc=None,rot_dir=None):
         y=24+i*34;w=max(6,int(380*v/m))
         b+=t(150,y+16,r,13.5,INK,'end')+f'<rect x="162" y="{y}" width="{w}" height="22" rx="3" fill="{cor}" opacity="{0.45+0.5*v/m:.2f}"/>'+t(162+w+8,y+16,lv,13,INK,'start',700)
     return _fig(h,aria,b+f'<path d="M162 14V{h-8}" stroke="{INK}" stroke-width="1.5"/>',cap)
-def fases(partes,total,titulo,aria,cap=''):
+def fases(partes,total,titulo,aria,cap='',rot='vida total do encontro'):
     """barra única dividida em fases: partes=[(nome,pv)]"""
     x=30;W=540;b=t(300,22,titulo,14,INK,'middle',700);cores=[AZ,'#4a7aa6',VM,'#7a2e2a']
     for i,(n,pv) in enumerate(partes):
         w=int(W*pv/total)
         b+=f'<rect x="{x}" y="40" width="{w-3}" height="46" rx="4" fill="{cores[i%4]}" opacity="0.88"/>'+t(x+(w-3)//2,68,str(pv),19,'#f6efdc','middle',700)+t(x+(w-3)//2,108,n,12.5)
         x+=w
-    b+=t(300,134,f'vida total do encontro: {total}',13,TX,'middle',400,True)
+    b+=t(300,134,f'{rot}: {total}',13,TX,'middle',400,True)
     return _fig(150,aria,b,cap)
 def progresso_risco(aria,cap=''):
     b=t(300,22,'Progresso contra risco',14,INK,'middle',700)
