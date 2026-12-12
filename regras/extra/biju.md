@@ -549,6 +549,33 @@ A extração da Bijū remove os benefícios exclusivamente concedidos por ela.
 
 Técnicas dependentes desses benefícios permanecem conhecidas, mas indisponíveis para execução.
 
+### 5.2. Aquisição elemental
+
+Após a subjugação ou a cooperação completa, os elementos e as Kekkei Genkai concedidos pela Bijū passam a integrar normalmente a ficha do personagem.
+
+- Os elementos da Bijū são automaticamente dominados.
+- A Kekkei Genkai é adquirida sem consumir PL, mesmo que o personagem já possua outra.
+- Podem ser utilizados na forma humana, sem transformação.
+- Jutsus convencionais utilizam chakra pessoal, sem consumir RAB.
+- O personagem pode criar, aprender e desenvolver técnicas utilizando essas novas naturezas.
+- Pode integrar essas naturezas às próprias técnicas, respeitando as regras de criação e modificação por PP.
+- Não recebe automaticamente os jutsus da Bijū.
+
+**Exemplo — Son Gokū.** Um personagem que já possui Hyōton (Gelo) e domina Son Gokū recebe Katon (Fogo), Doton (Terra) e Yōton (Lava). Passa a possuir duas Kekkei Genkai simultaneamente e pode desenvolver técnicas de Lava normalmente, inclusive na forma humana.
+
+| Característica | Jutsu convencional | Jutsu de manifestação |
+|---|---|---|
+| Recurso | Chakra pessoal | RAB |
+| Exige transformação | Não | Sim |
+| Criação por PP | Sim | Sim |
+| Elementos permitidos | Todos os dominados | Primário e naturezas da Bijū |
+| Kekkei Genkai da Bijū | Permitida | Permitida |
+| Potencialização por RAB | Sim | Não |
+
+A Kekkei Genkai concedida funciona como qualquer outra Kekkei Genkai do sistema. A única particularidade é sua origem e a perda de acesso caso a Bijū seja extraída.
+
+Dominar uma Bijū não desbloqueia apenas transformações: também amplia permanentemente as possibilidades de construção do personagem enquanto ele permanecer Jinchūriki.
+
 ## 6. Derrota de uma Bijū
 
 ### 6.1. Estado derrotado
