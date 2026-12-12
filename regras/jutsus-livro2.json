@@ -1495,7 +1495,8 @@
    "O usuário acelera as próprias células e regenera feridas graves e até partes perdidas.",
    "Recupera 4d6 de vida e remove envenenado e em chamas.",
    "Pode ser usado como última chance: se o usuário cair a 0 de vida, pode gastar a Reação para usá-lo, pagando com Forçar se faltar chakra.",
-   "Cada uso no mesmo dia reduz em 2 a vida máxima até um descanso longo (as células se gastam)."
+   "Cada uso no mesmo dia reduz em 2 a vida máxima até um descanso longo (as células se gastam).",
+   "Refaz partes perdidas há até 1 dia e remove 1 Ferimento Grave, como nas regras globais."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -14337,9 +14338,10 @@
   "sair": "Só sai com um selamento de rank S que desfaça este",
   "duracao": "permanente",
   "regras": [
-   "Exige um ritual longo, fora de combate, e o ser já contido ou desacordado.",
+   "Exige um ritual de 1 hora, fora de combate, e o ser já contido ou desacordado.",
    "A fórmula é gravada num objeto ou num corpo vivo; o ser vai para dentro dele.",
-   "Se o recipiente for uma pessoa, um pouco do chakra do ser vaza para ela com o tempo."
+   "Se o recipiente for uma pessoa, ela ganha +1 de chakra de reserva máxima por interlúdio, até +4, enquanto o selo durar.",
+   "Para selar uma Bijū, siga o procedimento de selamento do Livro Extra."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -15472,7 +15474,8 @@
    "Cooperação: exige 3 ninjas médicos em volta do ferido, mantendo o jutsu juntos por 2 rodadas.",
    "No fim, o ferido recupera 4d6 + o maior bônus de Ninjutsu entre os médicos e sai de qualquer risco de morte.",
    "Recupera ferimentos que nada mais cura (membro decepado recente, órgão rompido).",
-   "Se algum médico for interrompido, o jutsu falha e o chakra se perde."
+   "Se algum médico for interrompido, o jutsu falha e o chakra se perde.",
+   "Remove 1 Ferimento Grave e refaz o membro ou órgão, se perdido há até 1 dia."
   ],
   "controle": "Água",
   "cooperacao": 3,
@@ -22011,12 +22014,12 @@
   "acerto": "—",
   "esquivou": "—",
   "sair": "—",
-  "duracao": "instantâneo",
+  "duracao": "2 rodadas (o usuário não faz outra coisa)",
   "regras": [
    "Com selos e um mantra, o usuário absorve um selo poderoso feito por outro ninja.",
-   "Exige um selo de nível Kage e uma fonte de chakra imensa (uma das grandes reservas da obra).",
-   "Com o selo absorvido, o usuário pode quebrá-lo e tomar o que ele guardava, ou usar a força dele para uma viagem no tempo (só na história, a critério do mestre).",
-   "Feito em mais de uma rodada: se o usuário for interrompido, perde o custo."
+   "Exige um selo de nível Kage e mais 12 de chakra vindos de uma fonte externa (selo de armazenamento ou reserva de Bijū), além do custo.",
+   "Com o selo absorvido, o usuário o quebra e toma o que ele guardava: o efeito do selo termina e o que ele continha é solto, nas regras do selo.",
+   "Leva 2 rodadas: selos e mantra na primeira, absorção na segunda. Se o usuário for interrompido na primeira, perde o custo."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -25091,7 +25094,8 @@
   "regras": [
    "Exige o Domínio da Veia do Dragão ativo: sem a fonte exclusiva de chakra, o jutsu não existe.",
    "Recupera 6d6 de vida e encerra envenenado e em chamas; refaz membros perdidos.",
-   "Técnica especial de linhagem: depende da Veia do Dragão e não faz parte do catálogo universal; só quem tem a fonte aprende."
+   "Técnica especial de linhagem: depende da Veia do Dragão e não faz parte do catálogo universal; só quem tem a fonte aprende.",
+   "Refaz o membro sem limite de tempo e remove 1 Ferimento Grave."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -26787,7 +26791,8 @@
   "regras": [
    "Os selos são feitos logo antes ou logo depois de levar um golpe: use como Reação a um acerto.",
    "Recupera 4d6 de vida e refaz partes perdidas, sem deixar cicatriz.",
-   "Não funciona se o golpe deixou o usuário a 0 de vida."
+   "Não funciona se o golpe deixou o usuário a 0 de vida.",
+   "Refaz partes perdidas há até 1 dia e remove 1 Ferimento Grave."
   ],
   "controle": "Água",
   "cooperacao": 1,

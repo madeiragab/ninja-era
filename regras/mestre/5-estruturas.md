@@ -46,6 +46,10 @@ Objetos têm **VE (Vida Estrutural)**, separada dos PV de criaturas vivas. Cada 
 
 Construções grandes se dividem em **regiões narrativas** (uma parede, um andar, um vão de ponte). Não dê vida a cada tijolo.
 
+### 28.3. Jutsus que destroem estruturas
+
+Um jutsu que diz destruir cobertura, muros ou árvores destrói tudo o que tem **VE até 15** na área. Acima disso, desconte da VE o dano do jutsu menos a RE. Chegou a zero, a região se destrói.
+
 ## 29. Criando objetos que não estão na tabela
 
 Escolha uma **categoria de durabilidade** e use o valor de referência.

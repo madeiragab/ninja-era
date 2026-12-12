@@ -504,7 +504,7 @@ Gyūki ignora essa penalidade.
 
 **Proteção corporal.** Redução fixa de 3 pontos de dano físico.
 
-**Percepção de emoções negativas.** Detecta automaticamente criaturas conscientes com intenção hostil até Longe. Contra ocultações, realiza Investigação + INT com vantagem contra a dificuldade correspondente. Não permite ler pensamentos ou memórias.
+**Percepção de emoções negativas.** Detecta automaticamente a presença e a faixa ocupada por criaturas conscientes com intenção hostil até Longe, sem dar a posição exata dentro da faixa. Contra ocultações, realiza Investigação + INT com vantagem contra a dificuldade correspondente. Não permite ler pensamentos ou memórias.
 
 **Rajada de chakra concentrado**
 
@@ -861,16 +861,16 @@ Pode deixar de resistir a um vazamento iniciado por um gatilho válido.
 
 ### 12.1. Gatilhos
 
-| Gatilho | DT |
-|---|---|
-| Abalo emocional moderado | 8 |
-| Humilhação ou derrota significativa | 11 |
-| Aliado recebe Ferimento Grave | 14 |
-| PV chegam a 25% do máximo ou menos | 14 |
-| Risco iminente de morte | 17 |
-| Morte de aliado próximo | 17 |
-| Morte de amigo próximo | 20 |
-| Morte de pessoa extremamente importante | 23 |
+| Gatilho | Critério | DT |
+|---|---|---|
+| Provocação | Teste de Influência bem-sucedido contra a Vontade do Jinchūriki | 8 |
+| Derrota significativa | Falha definitiva em objetivo principal da missão | 11 |
+| Aliado recebe Ferimento Grave | O aliado recebe um Ferimento Grave | 14 |
+| Vida baixa | PV iguais ou inferiores a 25% do máximo | 14 |
+| Risco iminente de morte | Dois Ferimentos Graves ou efeito pendente capaz de reduzir a zero PV | 17 |
+| Morte de aliado próximo | Vínculo de aliado registrado | 17 |
+| Morte de amigo próximo | Vínculo de amigo registrado | 20 |
+| Morte de pessoa extremamente importante | Vínculo registrado como o mais importante | 23 |
 
 Risco iminente de morte ocorre quando o personagem possui dois Ferimentos Graves ou enfrenta um efeito pendente capaz de reduzi-lo a zero PV.
 

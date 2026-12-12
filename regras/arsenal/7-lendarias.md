@@ -39,6 +39,8 @@ Cada habilidade vem numa linha com tudo o que se precisa na mesa. **Ataque** é 
 | Dança do tubarão | Ação | 6 | corpo a corpo, até 2 alvos | ataque em cada | dano da arma em cada alvo; um só drena 1d4 | uma vez por cena |
 | Dono único | passiva | 0 | o portador | Controle de Chakra contra 14 (quem não é o dono) | quem falha leva 1d4 ao tocar e não a empunha | a espada escolhe o dono |
 
+**Vínculo do dono.** Quem porta a Samehada por um interlúdio inteiro e passa em Controle de Chakra + Espírito contra 14 vira o dono (registre na ficha). Só o dono a empunha sem o teste de Dono único. Trocar de dono exige que o anterior esteja morto, inconsciente ou ceda por vontade própria.
+
 Fome: sem drenar chakra por uma cena, o portador tem desvantagem na primeira jogada da cena seguinte. As técnicas ligadas a ela que não estão no catálogo universal são fichas da Samehada: o mestre as monta como jutsus de Água de rank até B, exigindo a espada.
 
 ### Kubikiribōchō (a Decapitadora)

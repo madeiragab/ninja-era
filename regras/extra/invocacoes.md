@@ -849,11 +849,11 @@ As criaturas utilizam os Pontos de Traço do Livro IV.
 | Visão noturna | Ignora penalidades de baixa luminosidade |
 | Escalada natural | Escala sem teste utilizando seu Movimento |
 | Natação | Movimento aquático sem penalidade |
-| Comunicação animal | Comunica-se com criaturas de uma espécie escolhida |
-| Escavação | Pode atravessar terra convencional utilizando Movimento |
+| Comunicação animal | Comunica-se até Perto com criaturas de uma espécie escolhida, sem controle mental |
+| Escavação | Atravessa uma faixa por Movimento, somente em terra e areia; não atravessa barreiras estruturais (VE do Livro V) |
 | Respiração aquática | Não acumula exposição por afogamento |
 | Alcance natural | Um ataque natural escolhido passa de Corpo a corpo para Perto |
-| Resistência ambiental | Ignora penalidades de um ambiente específico |
+| Resistência ambiental | Ignora um perigo ambiental específico, escolhido na tabela de perigos do Livro V |
 | Transporte adaptado | Aumenta em dois espaços sua capacidade convencional de transporte |
 | Corpo flexível | Vantagem para escapar de prisões físicas |
 
@@ -861,12 +861,12 @@ As criaturas utilizam os Pontos de Traço do Livro IV.
 
 | Traço | Efeito |
 |---|---|
-| Voo | Permite deslocamento aéreo |
+| Voo | Deslocamento aéreo pelas regras do traço Voo do Livro IV (velocidade normal; fora do alcance de corpo a corpo de quem não voa, salvo saltos) |
 | Proteção natural I | Redução fixa de 1 contra dano físico |
 | Resistência elemental | Redução de 2 contra um elemento escolhido |
 | Movimento extraordinário | Um Movimento adicional por turno |
 | Regeneração leve | Recupera 2 PV no início do turno, até cinco vezes por confronto |
-| Sensor de chakra | Pode detectar fontes de chakra não visíveis até Perto com Investigação + Intelecto, DT 11 |
+| Sensor de chakra | Ação Bônus: detecta fontes de chakra não visíveis até Perto com Investigação + Intelecto, DT 11; contra chakra ocultado, a resistência da ocultação define a DT |
 | Camuflagem | Vantagem em Furtividade enquanto permanecer imóvel |
 | Montaria especializada | O passageiro acompanha os Movimentos da criatura sem gastar seu próprio Movimento |
 
@@ -877,7 +877,7 @@ As criaturas utilizam os Pontos de Traço do Livro IV.
 | Reação adicional | Uma segunda Reação por rodada, exclusivamente para Esquivar ou Aparar |
 | Regeneração moderada | Recupera 4 PV no início do turno, até quatro vezes por confronto |
 | Imunidade a condição | Imune a uma condição rara de corpo ou mente aprovada pelo mestre, mas não a controle grave em geral |
-| Sentido extraordinário | Sensor de chakra com alcance Longe, DT 11 contra fontes não ocultadas |
+| Sentido extraordinário | Funciona como o Sensor de chakra (Ação Bônus, mesmos testes), com alcance Longe |
 
 Reação adicional, Regeneração Moderada e Imunidade a condição exigem Categoria V ou superior.
 
@@ -903,6 +903,8 @@ Regenerações naturais não removem Ferimentos Graves.
 Uma criatura não pode possuir mais de uma modalidade de regeneração.
 
 Reações adicionais não permitem executar jutsus extras.
+
+Toda capacidade criada precisa ter os parâmetros preenchidos antes do uso (Manual, "Todo efeito tem regra").
 
 Traços não podem conceder turnos adicionais ou chakra infinito.
 
@@ -1520,6 +1522,7 @@ Dano causado diretamente à criatura continua descontado de seus PV.
 | Custo | 4 chakra |
 | Uso | Ação |
 | Teste | Investigação + Intelecto |
+| Alcance | Até Longe, a partir da posição da criatura |
 | Efeito | Vantagem para localizar criaturas ou objetos visíveis dentro da área observada |
 
 Exige estar voando.
