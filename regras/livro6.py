@@ -37,8 +37,8 @@ def md2html(md,sid,kanji,sub):
 def _sec(f):
     parts=re.split(r'(?m)^(?=## \d+\. )',open(os.path.join(HERE,'extra',f),encoding='utf-8').read())[1:]
     return {int(re.match(r'## (\d+)\.',x).group(1)):x for x in parts}
-SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md')}
-assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,41))
+SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md'),'i':_sec('invocacoes.md')}
+assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,41)) and sorted(SS['i'])==list(range(1,31))
 CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração','s',[1]),
 ('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu','s',[2,3]),
 ('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios','s',[4,5,6]),
@@ -50,7 +50,14 @@ CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração
 ('Descontrole e encerramento','contencao','抑','Comportamento, intervenção, desfecho e libertação','b',[17,18,19]),
 ('Autodomínio, relacionamento e domínio','dominio','心','Desafio do Eu, aproximação, subjugação e cooperação','b',[20,21,22,23,24,25]),
 ('RAB e transformações','rab','変','Reserva, limites de acesso, potencialização e Níveis','b',[26,27,28,29,30,31,32,33,34]),
-('Técnicas, consulta e registro (Bijū)','consulta2','録','Treinamento, peculiaridades, técnicas, tabelas e registro','b',[35,36,37,38,39,40])]
+('Técnicas, consulta e registro (Bijū)','consulta2','録','Treinamento, peculiaridades, técnicas, tabelas e registro','b',[35,36,37,38,39,40]),
+('Contratos e Kuchiyose','contratos','契','Regras gerais, contratos e a técnica de invocação','i',[1,2,3]),
+('Categorias, ações e chakra','categorias','類','Seis categorias, economia de ações, limites e reserva própria','i',[4,5,6]),
+('Vínculo e cooperação','vinculo','絆','Duração, derrota, relacionamento, obediência e aproximação','i',[7,8,9,10,11]),
+('Criador de invocações','criador','造','Invocação Reversa, orçamento, funções, traços e técnicas','i',[12,13,14,15,16,17,18,19]),
+('Capacidades, montaria e evolução','capacidades','技','Modelos de técnicas, transporte e marcos de evolução','i',[20,21,22,23,24]),
+('Famílias e exemplos','familias','族','Dez famílias, fichas completas e contratos originais','i',[25,26,27]),
+('Interações, consulta e ficha (Invocações)','consulta3','録','Outros sistemas, tabelas e ficha de invocação','i',[28,29,30])]
 import visual6 as V
 secs=[];src={}
 for titulo,sid,k,sub,w,ns in CAP:
@@ -64,6 +71,11 @@ assert 'Clones máximos' in src['sabio'] and '14 sucessos' in src['sabio'] and 3
 assert src['marca'].count('PMa')>10
 assert 2*1+12==14 and 2*12+12==36 and (14+36)//2==25 and [1+i for i in range(9)]==list(range(1,10)) and 4+4+4+4+8+8==32 and sum(range(1,10))==45
 assert 'Kurama' in src['biju'] and '12 + 2d12 meses' in src['selamento'] and 'Libertação completa' in src['contencao']
+_PV={'I':(8,6,7,2,2,3),'II':(16,12,13,4,4,5),'III':(28,21,23,8,8,10),'IV':(42,32,34,12,12,15),'V':(62,47,50,18,18,23),'VI':(90,68,72,24,24,30)}
+import math
+for _c,(b,ap,su,cb,ca,cs) in _PV.items():
+    assert math.ceil(b*.75)==ap and math.ceil(b*.8)==su and cb==ca and math.ceil(cb*1.25)==cs,_c
+assert 'Domínio da técnica' in src['contratos'] and 'Categoria' in src['categorias']
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}
 .capa .titulo{top:auto;bottom:11%;left:12%;right:30%}
@@ -80,7 +92,7 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.7, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.8, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
 head=head.replace('</head>',CSSL+V.CSSV+'</head>')
@@ -92,7 +104,7 @@ capa='''
   <div class="titulo"><small>Ninja Era · Extra</small><h1>Livro<br>Extra</h1></div>
   <div class="etiqueta" lang="ja" aria-hidden="true">秘伝</div>
   {_PAINEL}
-  <div class="rodape-capa"><span>senjutsu · marca da maldição · bijū</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
+  <div class="rodape-capa"><span>senjutsu · bijū · invocações</span><span class="hanko" lang="ja" aria-hidden="true">秘</span></div>
 </header>
 '''.replace('{_PAINEL}',_PAINEL)
 sumario='\n'.join(f'    <li><a href="#{sid}"><span>{k}</span>{html.escape(t)}</a></li>' for t,sid,k,sub,w,ns in CAP)

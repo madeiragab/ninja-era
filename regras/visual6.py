@@ -46,6 +46,13 @@ def jornada():
     b+=ar('M126 110H148')+ar('M268 100L308 62')+ar('M268 120L308 160')+ar('M460 50L520 80')+ar('M460 170L520 140')
     b+=t(385,100,'ou',13,VM,'middle',700)+t(385,213,'Nível 3 só após o treinamento',10.5,TX,'middle',400,True)
     return _fig(222,'Caminho do Jinchūriki: do selamento à transformação completa',b,'Dois caminhos levam à mesma reserva de chakra e às mesmas formas.')
+def relacao_inv():
+    seg=[(1,'Inimizade','−5'),(2,'Hostilidade','−4 a −3'),(2,'Desconfiança','−2 a −1'),(1,'Neutro','0'),(2,'Respeito','+1 a +2'),(2,'Confiança','+3 a +4'),(1,'Lealdade','+5')]
+    cols=['#7a1914','#a8231c','#c4564c','#b8b0a0','#7ea1bd','#2d6390','#1a3f5e'];x=24;u=552/11;b=''
+    for i,((w,nm,r),c) in enumerate(zip(seg,cols)):
+        ww=w*u;b+=f'<rect x="{x:.1f}" y="30" width="{ww-2:.1f}" height="34" rx="3" fill="{c}"/>'+t(x+ww/2-1,52,r,11.5,'#fff','middle',700)+t(x+ww/2-1,82+(14 if i%2 else 0),nm,10.5,INK)
+        x+=ww
+    return _fig(120,'Escala de relacionamento com uma invocação, de −5 a +5',b,'O relacionamento é individual e vai de −5 a +5.')
 BIJU=[('Shukaku (1)',180,52),('Matatabi (2)',165,56),('Isobu (3)',220,60),('Son Gokū (4)',210,64),('Kokuō (5)',195,68),('Saiken (6)',215,72),('Chōmei (7)',185,76),('Gyūki (8)',240,80),('Kurama (9)',250,84)]
 FIG={
 'energia':{1:[D.barras_h([('Vigor d4',2,'2 EN'),('Vigor d6',3,'3 EN'),('Vigor d8',4,'4 EN'),('Vigor d10',5,'5 EN'),('Vigor d12',6,'6 EN')],'Energia Natural absorvida por rodada de concentração, conforme o Vigor natural','EN absorvida por rodada de concentração.',esc=8)]},
@@ -55,9 +62,20 @@ FIG={
 'selamento':{7:[D.fases([('Preparar o selo',2),('Transferir chakra',3),('Estabilizar',3)],8,'Selamento em três etapas','Progresso necessário em cada etapa do selamento','Risco limite: 4. Falhas totais definem a qualidade do selo.',rot='progresso total')],9:[D.fases([('Desfazer o selo',3),('Separar o chakra',4),('Concluir',3)],10,'Extração em três etapas','Progresso necessário em cada etapa da extração','Risco limite: 4. Tempo: 15 rodadas.',rot='progresso total')]},
 'jinchuriki':{12:[D.barras_h([('Abalo moderado',8,'DT 8'),('Humilhação',11,'DT 11'),('Aliado ferido grave',14,'DT 14'),('PV a 25% ou menos',14,'DT 14'),('Risco de morte',17,'DT 17'),('Morte de aliado',17,'DT 17'),('Morte de amigo',20,'DT 20'),('Morte: pessoa-chave',23,'DT 23')],'Dificuldade da contenção para cada gatilho de vazamento','Quanto mais grave o gatilho, mais alta a DT.',cor=VM,esc=26)],13:[patamares()]},
 'dominio':{20:[jornada()],21:[relacao()]},
+'categorias':{4:[D.barras_h([('I · Menor',2,'2 chakra'),('II · Básica',4,'4 chakra'),('III · Intermediária',6,'6 chakra'),('IV · Superior',10,'10 chakra'),('V · Elite',16,'16 chakra'),('VI · Lendária',24,'24 chakra')],'Custo de invocação por categoria','Custo de chakra para invocar cada categoria.',esc=28)]},
+'vinculo':{9:[relacao_inv()],10:[D.barras_h([('−4 a −3',17,'DT 17'),('−2 a −1',14,'DT 14'),('0',11,'DT 11'),('+1 a +2',8,'DT 8'),('+3 a +5',5,'DT 5 (ordens de risco)')],'DT do teste de cooperação por relacionamento','Quanto melhor o relacionamento, mais baixa a DT. Em −5, a criatura recusa.',cor=VM,esc=20)]},
+'criador':{14:[D.barras_duplas([('I',8,2),('II',16,4),('III',28,8),('IV',42,12),('V',62,18),('VI',90,24)],'PV e chakra base por categoria de invocação',('PV base','Chakra base'),'PV e chakra base por categoria (função Combate).',esc=100)]},
+'capacidades':{24:[D.barras_h([('I → II',3,'3 marcos'),('II → III',4,'4 marcos'),('III → IV',5,'5 marcos'),('IV → V',6,'6 marcos'),('V → VI',8,'8 marcos')],'Marcos necessários para evoluir de categoria','No máximo um marco por criatura a cada interlúdio.',esc=9)]},
 'rab':{27:[D.barras_h([('Humana',10,'10'),('Nível 1',24,'24'),('Nível 2 Básico',35,'35'),('Nível 2 Avançado',47,'47'),('Nível 3',58,'58')],'RAB acessível por forma, para um Jinchūriki de Kurama','Exemplo: RAB acessível de um Jinchūriki de Kurama (máximo 58).',esc=64)]},
 }
 RES={
+'contratos':('etiqueta',['O <b>contrato</b> é dado pelo mestre; não vem de Grau, patente nem de aprender o Kuchiyose.','O <b>Kuchiyose</b> é Rank C, aprendido uma vez, sem Grau mínimo.','O custo em chakra depende da <b>criatura</b>; o Domínio da técnica reduz até 2.']),
+'categorias':('dado',['Seis categorias, de <b>I (2 chakra)</b> a <b>VI (24 chakra)</b>.','No máximo <b>2 invocações</b> ao mesmo tempo; V e VI ocupam os dois espaços.','A criatura tem <b>reserva própria</b> de chakra e não pode Forçar Chakra.']),
+'vinculo':('balanca',['A criatura <b>não é controlada</b>: um teste de cooperação (Influência + Espírito) decide se aceita o objetivo.','O relacionamento é individual, de −5 a +5; ganhos de até 2 por interlúdio.','Sem manutenção por rodada: a invocação dura até a cena acabar, a dispensa ou a derrota.']),
+'criador':('dado',['O mestre monta a criatura por <b>categoria, função e orçamento</b>.','Funções: Apoio, Suporte e Combate; elas mudam PV e chakra.','Traços usam Pontos de Traço (Livro IV); técnicas seguem os PP do Livro II.']),
+'capacidades':('katana',['Modelos prontos de técnicas de Apoio, Suporte e Combate.','Regras de <b>transporte e montaria</b> por tamanho da criatura.','Criaturas evoluem por <b>marcos próprios</b>, independentes do invocador.']),
+'familias':('pergaminho',['Dez famílias: sapos, serpentes, lesmas, cães, macacos, falcões, tartarugas, aranhas, salamandras e doninhas.','Três fichas completas servem de modelo.','O mestre pode criar famílias originais.']),
+'consulta3':('balanca',['Interações com clones, Senjutsu, Marca, Jinchūriki e invocações coletivas, mais tabelas e a ficha.']),
 'energia':('fogueira',['A <b>Energia Natural (EN)</b> é uma reserva própria, separada do chakra.','O máximo é o <b>menor</b> entre o Vigor e o Chakra naturais.','Recupera-se por concentração; com a Marca ativa, não há recuperação.']),
 'transformacoes':('dado',['Quatro formas: <b>Marca I, Marca II, Sábio Imperfeito, Sábio Perfeito</b>.','Cada uma dá passos de atributo e cobra manutenção em EN.','A <b>potencialização</b> gasta EN para dar Potência, Precisão, Alcance, Proteção ou Duração.']),
 'sabio':('pergaminho',['Aprender exige <b>14 sucessos</b> em 4 etapas, e a falha pode causar Petrificação.','Dois estágios: Imperfeito (manutenção 3 EN) e Perfeito (2 EN).','O personagem pode criar <b>poderes sábios</b> e <b>Clones Sábios</b>.']),

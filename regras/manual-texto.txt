@@ -1,0 +1,1125 @@
+
+Manual do Ninja · Ninja Era
+Ninja Era · Livro I
+Manual do Ninja
+忍者の手引き
+Regras básicas
+忍
+目次
+Sumário
+O que está escrito neste pergaminho
+序
+Antes de tudo
+一
+Como se joga
+二
+Atributos e defesas
+三
+Disciplinas e perícias
+四
+Criação de personagem
+五
+O chakra
+六
+Além do limite
+七
+Combate
+八
+Os elementos, o Yin e o Yang
+九
+Níveis e Graus
+十
+O dia a dia do Genin
+十一
+Patentes
+十二
+Itens de recuperação e apoio
+十三
+Comida e interlúdio
+巻
+Consulta rápida
+序
+Antes de tudo
+Para quem abre este manual pela primeira vez
+Ninja Era
+ é um RPG de mesa no mundo ninja. Os jogadores são shinobi que saem da Academia como Genin e podem chegar ao nível de Kage. O Mestre narra o mundo e os inimigos.
+Este é o 
+Livro I
+. Ele traz o que toda a mesa precisa saber: criar um personagem, rolar os dados, usar e forçar o chakra, lutar, e as regras básicas dos elementos.
+Todo personagem começa assim: um Genin recém-saído da Academia.
+Os outros livros
+Livro
+O que traz
+Jutsus e Kekkei Genkai
+Criação de jutsus, graus de domínio, kekkei genkai e clãs, ninjutsu médico, fūinjutsu, portões e Yin/Yang avançado
+Arsenal e Equipamento
+Armas ninja, selos explosivos e equipamento de combate
+Inimigos
+Ninjas inimigos e criaturas
+Mestre
+Conduzir o jogo, vilas, missões de rank D a S, os perigos do mundo
+Livro extra
+Bijuus e jinchuriki, invocações, modo sábio
+O que você precisa
+Dados de 4, 6, 8, 10 e 12 lados (d4, d6, d8, d10, d12). Dois de cada ajudam.
+Uma ficha por jogador, lápis e borracha.
+Versão 0.1.
+ As regras estão fechadas, mas vários números (defesas, dificuldades, vida) ainda serão calibrados com simulação e teste de mesa.
+Projeto de fã, sem fins lucrativos. 
+Naruto
+ e os elementos próprios dessa franquia pertencem a Masashi Kishimoto e aos seus titulares e licenciados, incluindo Shueisha e Studio Pierrot. Este projeto não é afiliado, aprovado ou patrocinado por eles.
+一章
+Como se joga
+Dados que sobem de passo
+Os passos de dado
+Tudo o que o personagem sabe fazer é um dado. Quanto melhor, maior o dado. Subir de d4 para d6 é subir 
+um passo
+.
+d4
+d6
+d8
+d10
+d12
++2
++3
++4
++5
++6
+Cada passo é um dado maior. Embaixo, o bônus de cada um.
+O teste
+Quando o resultado de uma ação é incerto, o jogador rola o dado da disciplina ou perícia e soma o bônus do atributo ligado a ela.
+dado da perícia + bônus do atributo ≥ defesa ou dificuldade
+O 
+bônus
+ de qualquer dado é a metade do seu máximo, como na escada acima.
+Quem age rola, quem defende fica parado.
+ Um ataque rola contra a defesa do alvo, que é um número fixo.
+Dificuldades
+5
+Fácil
+8
+Média
+11
+Difícil
+14
+Muito difícil
+17
+Quase impossível
+Vantagem e desvantagem
+É a regra que mais aparece no jogo. Com 
+vantagem
+, role dois dados do mesmo passo e fique com o maior. Com 
+desvantagem
+, fique com o menor.
+Exemplo.
+ Taijutsu d8 com Agilidade d6 (+3) contra Reflexos 7: acerta com 4 ou mais no d8, 62% das vezes. Com vantagem, rola 2d8 e fica com o maior: 86%.
+二章
+Atributos e defesas
+Metade corpo, metade mente
+Os cinco atributos
+体 
+Corpo
+心 
+Mente
+Força
+Agilidade
+Vigor
+potência física
+velocidade, precisão, reflexo
+resistência, energia física
+Intelecto
+Espírito
+raciocínio, análise, conhecimento
+firmeza, emoção, energia espiritual
+Chakra
+a média dos passos de Vigor e Espírito
+O dado de Chakra
+O chakra nasce metade do corpo e metade da mente. Por isso o dado de Chakra não se compra: ele é a 
+média dos passos de Vigor e Espírito
+, arredondada para baixo.
+Vigor
+Espírito
+Chakra
+d8
+d4
+d6
+d8
+d6
+d6 (meio passo arredonda para baixo)
+d10
+d10
+d10
+Quem treina só o corpo ou só a mente tem pouco chakra. Para ter muito, é preciso treinar os dois.
+As defesas
+Defesas e passivas não rolam: são números fixos, calculados do atributo.
+defesa = 4 + bônus do atributo
+速
+Reflexos
+Agilidade
+Golpes, armas, jutsus que se esquivam
+耐
+Fortitude
+Vigor
+Veneno, dano bruto, cansaço
+志
+Vontade
+Espírito
+Genjutsu, medo, dor
+眼
+Percepção
+Intelecto
+Emboscadas, ilusões, ninjas escondidos, mentiras
+三章
+Disciplinas e perícias
+O que se treina
+Disciplinas e perícias também são dados. Sem treino, valem 
+d4
+.
+As cinco disciplinas
+Cada disciplina é dona de um tipo de dano ou efeito. Jutsus desse tipo dependem dela e somam o bônus dela.
+Disciplina
+Bônus de
+É dona de
+Ataque básico
+Taijutsu
+Força ou Agilidade
+Dano físico
+Golpe desarmado: dano = dado de Taijutsu + bônus de Força ou Agilidade
+Kenjutsu
+Força ou Agilidade
+Espadas e lâminas na mão
+Dano = dado da arma + bônus de Kenjutsu
+Bukijutsu
+Agilidade
+Kunai, shuriken, fios, armadilhas, selos explosivos
+Dano = dado da arma + bônus de Bukijutsu
+Ninjutsu
+Chakra
+Elementos e chakra moldado
+Não tem: tudo é jutsu
+Genjutsu
+Espírito
+A mente
+Não causa dano: define a força e a duração das ilusões
+O 
+Taijutsu
+ é a luta do sistema. Um jutsu que dá dano físico fica melhor nas mãos de quem tem Taijutsu alto: pode ganhar pontos ou passos de dano. O 
+Ninjutsu
+ soma o bônus do dado de Chakra, então quem não treina corpo e mente também perde aqui.
+As oito perícias
+Perícia
+Bônus de
+Cobre
+Atletismo
+Força ou Agilidade
+Escalar, saltar, nadar, carregar, equilíbrio, acrobacia, esquivar
+Furtividade
+Agilidade
+Esconder-se, mover-se sem ser notado
+Controle de Chakra
+Espírito
+Andar na água e nas árvores, dosar chakra
+Investigação
+Intelecto
+Pistas, rastros, deduzir, analisar um jutsu
+Conhecimento Ninja
+Intelecto
+Vilas, clãs, jutsus conhecidos, história
+Medicina
+Intelecto
+Primeiros socorros, venenos, ervas, estabilizar
+Enganação
+Espírito
+Mentir, blefar, disfarçar-se
+Influência
+Espírito
+Convencer, negociar, intimidar
+Jutsus não são perícias
+Ninguém rola Enganação para fazer um Henge. O jutsu é o jutsu. Mas um jutsu de utilidade pode dar 
++1 passo
+ numa perícia ligada a ele: quem sabe o Henge ganha +1 passo em Enganação para se disfarçar, e quem sabe o Shunshin ganha +1 passo para esquivar e se reposicionar.
+四章
+Criação de personagem
+Um Genin recém-saído da Academia
+Todo personagem começa no 
+nível 1
+, como Genin.
+Atributos.
+ Os cinco começam em d4. Distribua 
+5 passos
+. Nenhum passa de d8.
+Chakra.
+ Calcule: média de Vigor e Espírito, arredondada para baixo.
+Disciplinas e perícias.
+ As treze começam em d4. Distribua 
+8 passos
+. Nenhuma passa de d8.
+Elemento.
+ Escolha o elemento de 
+aptidão
+, com o qual você nasceu. Se quiser começar com ele já 
+dominado
+, pague 1 passo de atributo ou 2 passos de disciplina e perícia.
+Defesas.
+ 4 + bônus do atributo, para Reflexos, Fortitude, Vontade e Percepção.
+Vida.
+ 10 + o máximo do dado de Vigor.
+Especialista ou generalista?
+ Com 8 passos em 13 dados, você melhora umas seis coisas e deixa o resto no d4. Duas coisas no d8 fazem um especialista; tudo em d6 faz um generalista. Os dois funcionam.
+Exemplo: Ren, Genin de nível 1
+Ren é rápido, frio e aposta no ninjutsu de fogo.
+Força
+Agilidade
+Vigor
+Intelecto
+Espírito
+Chakra
+d4
+d8
+d6
+d6
+d6
+d6
+Treino (8 passos):
+ Ninjutsu d8, Taijutsu d6, Bukijutsu d6, Atletismo d6, Investigação d6, Furtividade d6, Controle de Chakra d6. O resto fica em d4.
+Elemento:
+ aptidão em Fogo, ainda não dominado.
+Defesas:
+ Reflexos 8 · Fortitude 7 · Vontade 7 · Percepção 7. 
+Vida:
+ 16. 
+Chakra no início do dia:
+ 6.
+五章
+O chakra
+O que paga os jutsus
+O chakra é um número que sobe e desce durante o dia. Os jutsus custam chakra; o custo de cada um, e quanto ele cai com o domínio, estão no livro 
+Jutsus e Kekkei Genkai
+.
+Metade corpo, metade mente.
+Na luta
+Primeira luta do dia, descansado:
+ o personagem começa com o máximo do dado de Chakra. Com d6, começa com 6.
+Subida:
+ no começo de cada turno, o chakra sobe de acordo com o Grau (Grau 1: +1; Grau 5: +5).
+Carregar:
+ o personagem pode gastar a ação do turno carregando chakra. Rola dois dados de Chakra: fora de perigo, fica com o maior; em perigo direto, com o menor. Soma o resultado.
+Teto:
+ na luta, o chakra nunca passa do máximo do dado de Chakra. Só itens e jutsus específicos furam esse teto, como as pílulas de soldado.
+8
+início
+3
+jutsu −5
+4
+sobe +1
+8
++1, carrega +3
+2
+jutsu −6
+3
+sobe +1
+teto: o máximo do d8
+Uma luta de um Genin com Chakra d8, turno a turno.
+Carregar no meio da pancadaria rende pouco. Vale a pena o time cobrir quem está carregando.
+Entre uma luta e outra
+A 
+metade
+ é a metade do chakra com que o personagem começou a última luta.
+Terminou a luta com…
+Chakra para a próxima
+a metade ou menos
+Rola dois dados de Chakra e fica com o menor
+mais da metade
+Rola um dado de Chakra e soma a metade
+O resultado nunca passa do máximo do dado. Só itens e jutsus específicos passam desse teto, como as pílulas de soldado.
+O desperdício do inexperiente
+A rolagem entre lutas pode deixar o personagem com menos chakra do que ele tinha. É o chakra que o ninja jovem desperdiça sem perceber.
+Nível
+Se rolar menos do que tinha
+Ex.: tinha 8, rolou 4
+1–4
+Fica com o valor rolado
+4
+5–8
+Perde metade da diferença, arredondada para baixo
+6
+9+
+Fica com o que tinha (o desperdício passa a depender de cada jutsu)
+8
+Quem engata várias lutas sem descansar começa cada uma mais baixo. Um descanso longo devolve o máximo.
+Fora da luta: o treino da árvore
+Fora da luta, o chakra não sobe sozinho: o personagem usa o que tem, e o que gastar faz falta na próxima luta. O primeiro uso que todo Genin aprende não é um jutsu, é uma técnica: 
+subir na árvore sem as mãos
+, prendendo chakra na sola dos pés.
+Treinar:
+ no interlúdio, cada tentativa é um teste de Controle de Chakra + bônus de Espírito, dificuldade 8. Com 
+3 sucessos
+, aprendeu.
+Falhar:
+ o personagem escorrega, perde 1d4 de vida e só tenta de novo no próximo interlúdio.
+Andar na água
+ é o segundo treino: dificuldade 11, e só para quem já domina a árvore.
+Quem aprendeu ganha duas coisas:
+Grudar:
+ andar e ficar parado em árvores, paredes e tetos, sem gastar chakra.
+Impulso:
+ jogar chakra nos pés para correr e saltar além do normal. Fora da luta, 
+1 de chakra
+ dá vantagem num teste de Atletismo de salto ou corrida; viajar correndo pelas árvores 
+dobra a velocidade
+ do grupo e custa 1 de chakra por hora.
+Na luta,
+ subir numa árvore ou parede e dar um Impulso são 
+ações bônus
+ (veja o capítulo sete).
+Sobre a água
+Quem domina a água fica em pé sobre ela. Fora da luta, atravessar rio, lago ou mar custa 
+1 de chakra por hora
+. Na luta, ficar na água não custa nada: o perigo é gastar o chakra todo em jutsus.
+Afundar:
+ se o chakra chega a 0, o personagem afunda na hora.
+Nadando:
+ move só metade, não faz selos de mão e arremessa com desvantagem. A cada rodada, um teste de Atletismo, dificuldade 8; se falhar, engole água e perde 1d4 de vida.
+Voltar para cima:
+ uma ação bônus, com pelo menos 1 de chakra (de uma pílula ou forçando).
+Controle: o que os treinos destravam
+A árvore e a água ensinam a segurar o chakra com a vontade. Muitos jutsus pedem isso, e cada um traz uma marca de 
+Controle
+. Sem o treino da marca, o jutsu não pode ser aprendido.
+Marca
+Pede
+Que jutsu
+Exemplos
+—
+nada
+O chakra só passa pelos selos e pela forma
+Jutsus da Academia, Kage Bunshin
+木
+ Árvore
+treino da árvore
+Molda o chakra direto, com a vontade
+Shunshin, chakra na lâmina, bisturi de chakra, cura básica
+水
+ Água
+treino da água
+Mantém o chakra fluindo enquanto dura, ou custa 5 ou mais
+Invocação, cura avançada, grandes jutsus de elemento
+六章
+Além do limite
+Forçar, e o preço de forçar
+Nada proíbe um ninja de usar um jutsu sem chakra suficiente. Ele pode 
+forçar
+: o que falta, o 
+excesso
+, sai da vida.
+O chakra acabou. O jutsu ainda pode sair.
+A escalada
+Cada vez que força no mesmo dia, fica pior. A contagem só zera com um descanso longo.
+1ª vez
+2ª vez
+3ª vez
+4ª em diante
+excesso × 1
+sai normal
+excesso × 2
+−1 passo
+excesso × 3
+−2 passos
+× 4, × 5… até o d4
+Vida paga por vez em que força no mesmo dia, e o que acontece com o jutsu.
+O teste de Vigor
+A cada vez que força, role o dado de Vigor contra o excesso:
+Igual ou maior:
+ vale só a tabela.
+Menor:
+ o jutsu perde mais 1 passo nessa vez.
+Tirou 1:
+ o jutsu falha, o custo é pago, e o personagem cai inconsciente. Não está morrendo.
+Ninguém morre de repente por forçar. A morte só chega se a vida acabar de tanto pagar, e isso a mesa vê vindo.
+Consequências
+Exaustão:
+ sempre que força, o personagem fica exausto, com desvantagem nos testes de corpo por um dia para cada vez que forçou naquele dia (veja o capítulo dez).
+Lesão no sistema de chakra:
+ acontece quando o personagem tira 1 no Vigor, ou quando força um excesso maior que o máximo do seu dado de Vigor. A gravidade é a vez em que ele forçou no dia, +1 se o excesso passou do máximo do Vigor.
+Gravidade
+Lesão
+Efeito
+Duração e cura
+1
+Fluxo instável
+Chakra −1 passo
+1 dia
+2
+Canais inflamados
+Chakra −1 passo; desvantagem ao carregar
+1 semana, ou ninja médico
+3
+Pontos de chakra rompidos
+Chakra −2 passos; jutsus custam +1
+1 mês, ou ninja médico experiente
+4
+Rede de chakra danificada
+Chakra −2 passos
+Permanente até o tratamento de um mestre médico
+5+
+Sistema destruído
+Não molda mais chakra: só taijutsu e armas
+Permanente
+Abaixo do d4.
+ Se uma lesão empurrar o dado de Chakra abaixo do d4, o personagem fica sem chakra enquanto ela durar.
+七章
+Combate
+Rodada a rodada
+Cada rodada: uma ação, uma ação bônus, um movimento, uma reação.
+Iniciativa
+No começo da luta, cada um rola o dado de Agilidade. O maior age primeiro; no empate, a maior Percepção. Rola-se uma vez por luta.
+O turno
+No começo do turno, o chakra sobe conforme o Grau. Depois o personagem tem:
+行
+1 ação
+Atacar, usar um jutsu, carregar chakra, ajudar, usar um item
+速
+1 ação bônus
+Só para o que diz “ação bônus”, como o Impulso
+移
+1 movimento
+Mudar de distância
+応
+1 reação
+Por rodada: esquivar ou aparar, no turno de qualquer um
+Distância
+Três faixas. Um movimento muda uma faixa.
+corpo a corpo
+perto
+longe
+Ações bônus
+Quem não fez o treino da árvore (capítulo cinco) quase nunca usa a ação bônus. Quem fez, tem duas:
+Impulso
+ (1 de chakra): um movimento extra no turno, ou seja, mais uma faixa.
+Subir
+ numa árvore ou parede, sem custo. Lá de cima, ataques de arremesso contra quem está embaixo têm 
+vantagem
+.
+Reações
+Esquivar:
+ role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra.
+Aparar
+ (corpo a corpo e arremesso): o golpe entra, mas o dano cai pelo bônus de Taijutsu ou de Kenjutsu.
+Acerto em cheio
+Quem passa a defesa por 
+5 ou mais
+ soma 
++1 dado de dano
+.
+Vantagem no combate
+Contra um alvo caído, preso ou surpreendido.
+Dois contra um no corpo a corpo.
+Quem é emboscado não tem reação na primeira rodada.
+Vida, queda e morte
+Vida
+ no nível 1: 10 + o máximo do dado de Vigor. A cada nível depois: + bônus de Vigor.
+0 de vida:
+ o personagem cai inconsciente.
+Sem socorro:
+ no fim de cada rodada, role o dado de Vigor. Tirou 1, marca um 
+Ferimento Grave
+.
+Golpe em quem está caído:
+ 1 Ferimento Grave automático.
+3 Ferimentos Graves:
+ morte.
+Estabilizar:
+ uma ação de Medicina, dificuldade 8. Estabilizado, para de rolar.
+八章
+Os elementos, o Yin e o Yang
+A natureza do chakra
+O ciclo
+火
+Fogo
+風
+Vento
+雷
+Raio
+土
+Terra
+水
+Água
+Cada elemento vence o seguinte. Um jutsu contra o elemento que ele vence ganha 
++1 passo no dado de dano
+, e num choque de jutsus quem está em vantagem de elemento rola com 
+vantagem
+.
+Aptidão e domínio
+Todo personagem nasce com 
+aptidão
+ em um elemento. Para usar jutsus de um elemento, é preciso 
+dominá-lo
+. O tempo e o custo do treino estão no livro 
+Jutsus e Kekkei Genkai
+.
+Nem todo ninja tem talento para todo elemento. Ao começar o treino de um elemento, role 
+uma vez na vida
+ para saber se um dia vai dominá-lo. A chance cai seguindo o ciclo a partir da aptidão:
+Aptidão
+100%
+não rola
+1º seguinte
+75%
+d4: 2 ou mais
+2º seguinte
+50%
+d4: 3 ou mais
+3º seguinte
+25%
+d4: 4
+4º seguinte
+6%
+2d4: os dois 4
+Com aptidão em Fogo: Vento 75%, Raio 50%, Terra 25%, Água 6%. O último é sempre o elemento que vence o seu. Falhou, aquele elemento nunca será dominado. Dominar os cinco acontece com cerca de 0,6% dos ninjas.
+Cada elemento vence o seguinte.
+Yin e Yang básicos
+O 
+Yang
+ é a energia do corpo; o 
+Yin
+, a do espírito. Os jutsus básicos de Yin e Yang, como o clone das sombras e o genjutsu de Academia, não exigem domínio: basta aprender o jutsu. O Yin e o Yang avançados estão no livro 
+Jutsus e Kekkei Genkai
+.
+九章
+Níveis e Graus
+Do Genin ao Kage
+São 
+20 níveis
+, agrupados em 
+5 Graus
+. O Grau dita quanto chakra sobe por rodada e até que dado se pode treinar.
+Subir de nível
+Não há pontos de experiência. A mesa sobe de nível quando o Mestre decide, em geral ao fim de uma missão importante ou de um arco.
+O que se ganha a cada nível
++1 passo
+ numa disciplina ou perícia, sempre.
++1 passo de atributo
+ nos níveis 4, 8, 12, 16 e 20.
+Vida
+ recalculada: 10 + máximo do Vigor + (nível − 1) × bônus de Vigor. Se o Vigor subir, a vida dos níveis anteriores sobe junto.
+O 
+dado de Chakra
+ se recalcula sozinho quando Vigor ou Espírito mudam.
+Nenhum dado passa do 
+teto do Grau
+.
+Grau
+Níveis
+Chakra por rodada
+Teto de dado
+Desperdício
+Rank de jutsu
+1
+1–4
++1
+d8
+Total
+E e D
+2
+5–8
++2
+d10
+Metade
+C
+3
+9–12
++3
+d12
+Só o do jutsu
+B
+4
+13–16
++4
+d12
+Só o do jutsu
+A
+5
+17–20
++5
+d12
+Só o do jutsu
+S
+Na carreira inteira
+ são 10 passos de atributo e 27 de disciplina e perícia. Dá para levar dois atributos ao d12 e um terceiro ao d10, e umas seis disciplinas e perícias ao d12, nunca tudo: no nível 20 o ninja ainda tem pontos fracos.
+Jutsus acima do seu rank
+O 
+rank de jutsu
+ da tabela é o natural do Grau. Dá para aprender acima dele: qualquer um tenta até o 
+rank A
+; o 
+rank S
+, só a partir do Grau 4. Cada rank acima do natural é 
+1 de distância
+, e tudo pesa por distância.
+Aprender:
+ o treino normal pede 3 sucessos com dificuldade 8. Acima do rank, 
++3 sucessos e +2 de dificuldade
+ por distância, uma tentativa por interlúdio. Cada falha custa 
+1d4 de vida por distância
+: o chakra escapa do controle.
+Usar:
+ custa 
++2 de chakra
+ por distância e pede um teste de Controle de Chakra, dificuldade 8 + 2 por distância. Falhou, o chakra é gasto e o jutsu não sai. Tirou 1, sai pela culatra: o próprio ninja sofre o efeito ou o dano.
+Quando passa:
+ ao chegar no Grau do rank, o jutsu vira normal, sem treinar de novo.
+Exemplo:
+ um Genin de nível 2 aprendendo um jutsu rank C está a 1 de distância. Precisa de 6 sucessos com dificuldade 10, e cada uso custa +2 de chakra e um teste de dificuldade 10. As marcas de Controle valem mesmo assim: Invocação pede o treino da água, além da distância.
+Nível não é patente
+A 
+patente
+ (Genin, Chunin, Jounin…) é dada pela vila e não acompanha o nível sozinha. Ela define o que o ninja pode requisitar de equipamento. Um Genin de nível alto continua sem acesso ao equipamento de Jounin até ser promovido. As patentes, como se chega a cada uma e o que cada uma requisita estão no 
+capítulo onze
+.
+十章
+O dia a dia do Genin
+Descanso, cura, armas e os jutsus da Academia
+Descanso
+Entre lutas
+, sem dormir: o chakra segue a regra do capítulo cinco. A vida não volta.
+Descanso longo
+ (uma noite de sono, cerca de 8 horas): o chakra volta ao máximo do dado, a contagem de forçar zera e o personagem recupera 
+metade da vida máxima
+.
+Exaustão
+Quem forçou fica exausto por 
+um dia para cada vez que forçou
+ naquele dia. Forçou três vezes, são três dias com desvantagem nos testes de corpo. Cada descanso longo conta um dia.
+Ferimentos Graves
+Cada Ferimento Grave some depois de 
+uma semana
+ de repouso, ou de um dia com os cuidados de um ninja médico. Enquanto houver algum, o personagem não recupera vida acima da metade.
+Armas básicas
+Todo Genin sai da Academia com 
+5 kunai, 10 shuriken
+ e uma arma à escolha da tabela. O resto do arsenal está no livro 
+Arsenal e Equipamento
+.
+Arma
+Disciplina
+Dano
+Alcance
+Punhos e pés
+Taijutsu
+dado de Taijutsu
+corpo a corpo
+Kunai
+Bukijutsu
+d4
+corpo a corpo ou perto
+Shuriken
+Bukijutsu
+d4
+perto
+Fūma shuriken
+Bukijutsu
+d8
+perto ou longe
+Tantō
+Kenjutsu
+d6
+corpo a corpo
+Katana
+Kenjutsu
+d8
+corpo a corpo
+Os três jutsus da Academia
+Todo Genin aprendeu estes três para se formar. São Yin e Yang básicos, rank E e sem marca de Controle: não exigem domínio de elemento nem treino.
+Jutsu
+Custo
+Uso
+Efeito
+Henge
+ (transformação)
+1
+Ação
+Assume a aparência de outra pessoa ou objeto do mesmo tamanho até se distrair ou ser atingido. Dá +1 passo em Enganação para se disfarçar.
+Bunshin
+ (clone ilusório)
+1
+Ação
+Cria cópias sem corpo. O próximo ataque contra o personagem, até o começo do turno seguinte dele, tem desvantagem.
+Kawarimi
+ (substituição)
+2
+Reação
+Troca de lugar com um objeto próximo. Um ataque que acertaria erra, e o personagem reaparece perto. Sem teste só na primeira vez de cada luta; depois, teste de Controle de Chakra + Espírito (dificuldade 8, +3 por uso anterior).
+十一
+Patentes
+O que a vila confia a cada ninja
+A 
+patente
+ é dada pela vila. Ela não acompanha o nível sozinha: um Genin de nível alto continua Genin até ser promovido. A patente define a confiança da vila, as missões que o ninja recebe e o que ele pode 
+requisitar
+ do estoque antes de partir.
+Quem promove é a vila, não o nível.
+Genin
+O ninja recém-formado. Sai da Academia depois de provar que domina os três jutsus básicos, e vai para um time de três sob um Jounin. Recebe missões de rank D e C.
+Como se vira:
+ formando-se na Academia. Todo personagem começa aqui.
+Chunin
+O ninja que sabe liderar. Comanda pequenos grupos, recebe missões de rank C e B e pode ser enviado sem um Jounin.
+Como se vira:
+ passando no 
+Exame Chunin
+, aberto a Genins indicados pelo seu Jounin. O exame não mede só força: um Genin que perde a luta mas mostra julgamento pode ser promovido, e um que vence mal pode não ser. Costuma acontecer a partir do nível 3.
+Jounin
+O ninja de elite. Lidera times, treina Genins e recebe missões de rank B e A.
+Como se vira:
+ por 
+nomeação do Kage
+, depois de uma folha de missões de rank B e A cumpridas e da recomendação de outros Jounin. Costuma acontecer a partir do nível 9.
+ANBU e Guarda do Kage
+Os que trabalham nas sombras da vila e os que protegem o Kage com o corpo. Usam máscara, respondem só ao Kage e recebem missões de rank A e S que não aparecem em nenhum registro.
+Como se vira:
+ por 
+convite direto do Kage
+. Exige habilidade de Jounin e lealdade provada. Quem aceita troca o nome por um codinome enquanto servir.
+Kage e Kage das Sombras
+O 
+Kage
+ é o líder da vila e o ninja mais forte dela. O 
+Kage das Sombras
+ é quem comanda o que o Kage não pode assumir em público: uma organização oculta dentro da vila, com recursos e segredos próprios.
+Como se vira:
+ o Kage é escolhido pelo conselho da vila e aprovado pelo senhor feudal do país, em geral um ninja do Grau 5. O Kage das Sombras não é escolhido: ele toma o lugar, ou o herda de quem tinha.
+Requisição
+Kage
+ · 8 itens
+ANBU · Guarda
+ · 6 itens
+Jounin
+ · 5 itens
+Chunin
+ · 4 itens
+Genin
+ · 3 itens
+Antes de cada missão, cada ninja requisita itens do estoque da vila. A patente diz 
+quantos
+ e 
+de qual patente
+ podem ser. Itens de patentes abaixo sempre estão liberados.
+Patente
+Itens por missão
+Itens até a patente
+Genin
+3
+Genin
+Chunin
+4
+Chunin
+Jounin
+5
+Jounin
+ANBU e Guarda do Kage
+6
+ANBU
+Kage e Kage das Sombras
+8
+Kage
+Um item usado não volta. Um item de patente acima só chega às mãos de alguém por uma autorização especial, um presente ou um saque, e o Mestre decide.
+十二
+Itens de recuperação e apoio
+Remédios, pílulas, selos e ferramentas
+Armas estão no livro 
+Arsenal e Equipamento
+, e invocações no livro extra. Aqui estão os itens que curam, repõem chakra, tratam venenos e lesões e ajudam o time.
+Passar do teto.
+ Os itens que dizem "passa do teto" podem deixar o chakra acima do máximo do dado. O que passou some no fim da luta.
+O estoque da vila: requisitado antes de cada missão.
+Venenos
+Um personagem 
+envenenado
+ perde vida no fim de cada rodada em combate, ou a cada 10 minutos fora dele, até ser curado.
+Veneno
+Perde por rodada
+Medicina para curar (uma ação)
+Se não for curado
+Fraco
+1
+8
+Passa sozinho depois de 1 hora
+Forte
+2
+11
+Passa sozinho depois de 1 dia
+Letal
+4
+14
+Marca 1 Ferimento Grave a cada hora
+Itens de Genin
+Item
+Uso
+Efeito
+Bandagem
+Ação
+Recupera d4 de vida (d6 fora de combate).
+Pomada de ervas
+1 minuto
+Recupera d6 de vida. Só fora de combate.
+Kit de primeiros socorros
+5 usos
++1 passo em Medicina para estabilizar ou curar veneno.
+Pílula de soldado
+Ação
++d6 de chakra, passa do teto. No fim da luta, 1 dia de exaustão.
+Antídoto comum
+Ação
+Cura veneno fraco. Contra veneno forte, o torna fraco.
+Sal aromático
+Ação
+Acorda um aliado inconsciente que já foi estabilizado. Ele levanta com 1 de vida.
+Chá revigorante
+Ação
+Ignora a desvantagem da exaustão até o fim da cena. Não cura.
+Bomba de fumaça
+Ação
+Cobre uma faixa de fumaça por 2 rodadas. Ataques que atravessam têm desvantagem, e Furtividade para sair dela tem vantagem.
+Sinalizador
+Ação
+Um sinal colorido visível de longe. O time combina o significado de cada cor antes da missão.
+Tala de bambu
+10 minutos
+Um Ferimento Grave sara em 3 dias em vez de uma semana.
+Itens de Chunin
+Item
+Uso
+Efeito
+Pomada concentrada
+Ação
+Recupera 2d6 de vida.
+Pílula de sangue
+Ação
+Recupera 2d6 de vida e, até o fim do dia, ignora o limite de metade da vida dos Ferimentos Graves.
+Pílula de soldado refinada
+Ação
++d8 de chakra, passa do teto. Só dá exaustão se for a segunda pílula do dia.
+Antídoto amplo
+Ação
+Cura veneno fraco ou forte. Contra letal, o torna forte.
+Selo de contenção de veneno
+Ação
+Congela qualquer veneno por 1 hora: o alvo não perde vida enquanto isso.
+Incenso de clareza
+Ação
+Aliados na mesma faixa ganham +2 de Vontade contra genjutsu até o fim da cena.
+Kit médico de campo
+10 usos
++1 passo em Medicina. Quem usa conta como ninja médico para curar Ferimentos Graves, que saram em 3 dias.
+Bomba de clarão
+Ação
+Inimigos na faixa escolhida fazem o próximo ataque com desvantagem.
+Corda de fibra de chakra
+Movimento
+Vantagem em Atletismo para escalar e descer. Aguenta três pessoas.
+Tônico de vigília
+Ação
+Aguenta uma noite sem dormir sem nenhuma penalidade. Não conta como descanso.
+Itens de Jounin
+Item
+Uso
+Efeito
+Unguento de regeneração
+Ação
+Recupera 3d8 de vida.
+Pílula de chakra concentrada
+Ação
++d10 de chakra, passa do teto. No fim da luta, 1 dia de exaustão.
+Antiveneno universal
+Ação
+Cura qualquer veneno, inclusive letal.
+Selo de estancamento
+Ação, até perto
+Estabiliza um aliado caído sem teste, mesmo de longe.
+Pílula de calma
+Ação
+Até o fim da cena: imune a medo e +2 de Vontade.
+Bálsamo de canais
+10 minutos
+Cura uma lesão no sistema de chakra de gravidade 1 ou 2.
+Pergaminho de cura selado
+Ação
+Todos os aliados na mesma faixa recuperam 2d8 de vida.
+Tinta de rastreio
+Ação
+Marca um alvo tocado. Por 3 dias, vantagem em Investigação para segui-lo.
+Pílula de foco
+Antes da luta
+Rola a iniciativa com +1 passo de Agilidade.
+Máscara de filtro
+Vestir
+Imune a venenos, fumaças e gases inalados até tirar.
+Itens de ANBU e Guarda do Kage
+Item
+Uso
+Efeito
+Pílula do silêncio
+Ação
+Por 1 hora, o chakra fica imperceptível: vantagem em Furtividade contra ninjas sensores. Não dá para usar jutsus enquanto durar.
+Selo de última linha
+Automático
+Na primeira vez que a vida chegar a 0, o personagem fica com 1 e não cai. Gasta-se ao ativar.
+Pílula de soldado ANBU
+Ação
++d12 de chakra, passa do teto. Sem exaustão, mas o próximo descanso longo devolve só metade do chakra.
+Adrenalina selada
+Ação
+Um aliado caído levanta na hora com d8 de vida. Uma vez por dia por pessoa.
+Bálsamo de canais profundo
+1 hora
+Cura uma lesão no sistema de chakra de gravidade até 3.
+Selo de bloqueio mental
+10 minutos
+Por um dia, +3 de Vontade contra genjutsu e contra jutsus que leem a mente.
+Pílula contra a dor
+Ação
+Até o fim da luta, ignora a exaustão e as lesões de gravidade 1 e 2.
+Soro de interrogatório
+1 minuto
+O alvo tem desvantagem para mentir por 1 hora. Quem tem Vontade 9 ou mais ignora.
+Algemas de supressão
+Ação, num alvo preso
+Enquanto estiverem presas, o alvo não molda chakra.
+Kit de apagamento
+10 minutos
+Apaga rastros de uma cena: quem investigar o lugar tem desvantagem.
+Itens de Kage e Kage das Sombras
+Item
+Uso
+Efeito
+Elixir da vila oculta
+Ação
+Recupera toda a vida.
+Pílula do teto rompido
+Ação
+O chakra vai ao dobro do máximo do dado até o fim da luta. Depois, 3 dias de exaustão.
+Selo de cura em massa
+Ação
+Todos os aliados em qualquer faixa recuperam 4d8 de vida.
+Unguento do mestre médico
+1 dia
+Cura uma lesão no sistema de chakra de gravidade 4.
+Panaceia
+Ação
+Cura qualquer veneno e toda a exaustão.
+Pergaminho de vitalidade
+1 hora
+Remove todos os Ferimentos Graves de uma pessoa.
+Selo de barreira
+Ação
+Até o fim da luta, aliados na mesma faixa ganham +2 de Reflexos.
+Pílula do fluxo contínuo
+Ação
+Até o fim da luta, o chakra sobe +2 a mais por turno.
+Selo do Kage
+Mostrar
+Autoridade do Kage: vantagem em Influência com qualquer ninja da vila e acesso a qualquer arquivo dela.
+Selo do juramento 
+(Kage das Sombras)
+1 hora, num voluntário
+Quem carrega o selo não consegue revelar os segredos da organização, nem sob tortura ou jutsu.
+十三
+Comida e interlúdio
+O que se come na missão e na vila
+O interlúdio
+O 
+interlúdio
+ é o tempo na vila entre uma missão e outra. Nele o ninja descansa, requisita os itens da próxima missão e faz uma 
+refeição de interlúdio
+. Comida não entra na requisição: comidinhas e refeições se compram na vila, e o Mestre pode cobrar quando quiser.
+O que vai na bolsa e o que espera na vila.
+Comidinhas
+Vão na bolsa e servem no meio da missão. Cada personagem leva até 4.
+Comidinha
+Uso
+Efeito
+Bolinho de arroz
+1 minuto
+Recupera 2 de vida.
+Barra de cereal ninja
+Ação
++1 de chakra, sem passar do teto.
+Castanhas torradas
+1 minuto
++2 de chakra, sem passar do teto. Só fora de combate.
+Dango
+1 minuto
+Dividido com o time: todos recuperam 1 de vida.
+Peixe seco
+10 minutos
+Vale uma refeição em campo.
+Chá verde em pó
+1 minuto
++1 passo em Investigação até o fim da cena.
+Ameixa em conserva
+Ação
+Ignora a desvantagem da exaustão por 10 minutos.
+Ração comprimida
+1 minuto
+Substitui as refeições de um dia inteiro. Não tem gosto de nada.
+Refeições de interlúdio
+Comidas na vila antes de partir. O efeito dura até o fim da próxima missão, e só vale 
+uma refeição por vez
+.
+Refeição
+Efeito durante a missão
+Lámen com tudo
++3 de vida máxima.
+Curry bem apimentado
++1 de Fortitude.
+Sushi fresco
++1 de Reflexos.
+Tempurá
++1 de Percepção.
+Chá cerimonial com doces
++1 de Vontade.
+Enguia grelhada
+O teto de chakra sobe +1.
+Sopa de missô com tofu
+O primeiro descanso longo da missão devolve toda a vida.
+Doce de feijão quente
+Começa a missão sem 1 dia de exaustão que tivesse.
+Churrasco com o time
+Só para quem comeu junto: uma vez na missão, cada um pode dar vantagem a um aliado que também estava na mesa.
+Banquete da vila
+Só em festas e vitórias: +3 de vida máxima e +1 em todas as defesas.
+巻
+Consulta rápida
+Para deixar aberto na mesa
+Teste
+dado da perícia + bônus do atributo ≥ defesa ou dificuldade
+Bônus
+d4 +2 · d6 +3 · d8 +4 · d10 +5 · d12 +6
+Defesa
+4 + bônus do atributo
+Dificuldades
+5 · 8 · 11 · 14 · 17
+Vantagem
+2 dados do mesmo passo, fica o maior (desvantagem: o menor)
+Chakra
+média de Vigor e Espírito, para baixo
+Na luta
+começa no máximo do dado; +Grau por turno; carregar = 2 dados; teto = máximo do dado
+Forçar
+excesso sai da vida × vez no dia; −1 passo a partir da 2ª
+Vida
+10 + máximo do Vigor; + bônus de Vigor por nível
+Turno
+1 ação · 1 ação bônus · 1 movimento · 1 reação por rodada
+Em cheio
+passar a defesa por 5+ = +1 dado de dano
+Caído
+Vigor 1 = Ferimento Grave; 3 = morte; Medicina 8 estabiliza
+Requisição
+Genin 3 · Chunin 4 · Jounin 5 · ANBU 6 · Kage 8 itens por missão
+Veneno
+fraco 1 · forte 2 · letal 4 de vida por rodada; Medicina 8 · 11 · 14
+Elementos
+Fogo → Vento → Raio → Terra → Água; +1 passo e vantagem
+印
+巻
