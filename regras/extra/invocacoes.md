@@ -1940,6 +1940,16 @@ Criaturas pertencentes à formação não podem adquirir ações independentes s
 
 Técnicas específicas de invocação coletiva preservam suas particularidades, mas não podem contornar os limites globais de entidades.
 
+### 28.8. Jutsus de contrato do Livro II
+
+Os jutsus da categoria Invocação do Livro II são técnicas do invocador, não da ficha da criatura.
+
+- **Aparece e some:** o custo do jutsu já inclui a chegada. A criatura não conta como invocação nem gasta sua reserva.
+- **Exige a criatura em campo:** ela precisa ter sido chamada pelo Kuchiyose. O invocador paga o jutsu, e a criatura gasta a Ação dela.
+- **Fica em campo:** a criatura conta como invocação até sumir e usa só os números do jutsu.
+
+Várias criaturas pequenas de um mesmo jutsu formam uma formação coletiva (28.7) e contam como uma só invocação.
+
 ## 29. Tabela de consulta rápida
 
 | Categoria | Custo | PV base | Chakra base | PT | Técnicas máximas |

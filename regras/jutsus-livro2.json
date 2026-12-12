@@ -6360,7 +6360,8 @@
    "Exige uma flauta: o usuário toca enquanto mantém, e só pode falar ou fazer selos se parar.",
    "Invoca e comanda os três ogros; cada um faz um ataque corpo a corpo por rodada no turno do usuário: Ninjutsu contra Reflexos, 2d6 + bônus de Ninjutsu, Esquivar ou Aparar.",
    "Se o usuário parar de tocar (for atordoado, perder a flauta ou falar), os ogros param no lugar até a melodia voltar.",
-   "Cada ogro tem vida igual a metade da do usuário."
+   "Cada ogro tem vida igual a metade da do usuário.",
+   "Os três ogros contam como uma só formação (uma invocação) e têm uma Ação por ogro, como descrito."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -22391,7 +22392,7 @@
    "Exige contrato com uma salamandra venenosa e uma foice com corrente.",
    "A salamandra joga o alvo para o alto e cospe névoa de veneno; o usuário passa a foice pela névoa e a puxa cortando.",
    "No ar, o alvo tem desvantagem para Esquivar.",
-   "Se a salamandra não estiver invocada, o usuário paga também o custo de invocá-la na mesma Ação."
+   "Se a salamandra não estiver invocada, o usuário paga também o custo de invocá-la na mesma Ação, pela categoria da criatura."
   ],
   "controle": "Água",
   "cooperacao": 2,
@@ -32924,7 +32925,8 @@
    "Quem usa é uma criatura invocada de contrato macaco; ela vira um bastão para o invocador.",
    "O bastão não quebra e o portador o usa como arma pesada: +1d6 no dano de Bukijutsu.",
    "O bastão pode se esticar: ataques corpo a corpo com ele alcançam a faixa perto.",
-   "A criatura continua consciente: fala com o portador e pode usar sua Reação para Aparar por ele."
+   "A criatura continua consciente: fala com o portador e pode usar sua Reação para Aparar por ele.",
+   "A criatura paga o custo e a manutenção com a própria reserva de chakra; o invocador não gasta chakra."
   ],
   "controle": "Água",
   "cooperacao": 1,

@@ -985,7 +985,7 @@ Nenhuma manifestação involuntária concede cura automática ou PV temporários
 | Defesa | Reflexos |
 | Dano | 4d8 + bônus de Ninjutsu |
 
-A Bijūdama completa é exclusiva das Bijū livres e da transformação controlada de Nível 3.
+O dano é de 4d8, como a Bijūdama do Nível 2 Avançado. A Bijūdama completa é exclusiva das Bijū livres e da transformação controlada de Nível 3.
 
 ## 15. Chakra de manifestação involuntária
 
@@ -1807,6 +1807,8 @@ As estruturas ósseas concedem acesso ao ataque natural avançado.
 
 A Bijūdama completa permanece indisponível.
 
+Esta é a versão reduzida: causa 4d8, o mesmo da Bijūdama incompleta involuntária. O dano de 4d10 da Bijū livre só é alcançado no Nível 3.
+
 ## 33. Nível 3 — Transformação completa
 
 ### 33.1. Características
@@ -1856,6 +1858,8 @@ Técnicas que exijam equipamentos indisponíveis não podem ser utilizadas.
 | Alcance | Longe |
 | Área | Uma faixa |
 | Dano | 4d10 + bônus de Ninjutsu |
+
+No Nível 3 a Bijūdama incompleta alcança o dano da Bijū livre (4d10). A completa vem em seguida, com 6d12.
 
 ### 33.4. Bijūdama completa
 
