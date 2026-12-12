@@ -69,6 +69,7 @@ FIG={
 'rab':{27:[D.barras_h([('Humana',10,'10'),('Nível 1',24,'24'),('Nível 2 Básico',35,'35'),('Nível 2 Avançado',47,'47'),('Nível 3',58,'58')],'RAB acessível por forma, para um Jinchūriki de Kurama','Exemplo: RAB acessível de um Jinchūriki de Kurama (máximo 58).',esc=64)]},
 }
 RES={
+'npcs':('mascara',['NPC e chefe <b>não usam</b> EN, PMa, RAB nem minigames: cada sistema vira um <b>pacote de PT</b>.','Marca, Modo Sábio e Jinchūriki são <b>formas</b> (troca de passos, redução, duração); cada forma extra soma +0,5 PA.','Contrato de invocação custa 1 PT: a criatura é um NPC da categoria equivalente, chamada com a Ação e uma carga.']),
 'contratos':('etiqueta',['O <b>contrato</b> é dado pelo mestre; não vem de Grau, patente nem de aprender o Kuchiyose.','O <b>Kuchiyose</b> é Rank C, aprendido uma vez, sem Grau mínimo.','O custo em chakra depende da <b>criatura</b>; o Domínio da técnica reduz até 2.']),
 'categorias':('dado',['Seis categorias, de <b>I (2 chakra)</b> a <b>VI (24 chakra)</b>.','No máximo <b>2 invocações</b> ao mesmo tempo; V e VI ocupam os dois espaços.','A criatura tem <b>reserva própria</b> de chakra e não pode Forçar Chakra.']),
 'vinculo':('balanca',['A criatura <b>não é controlada</b>: um teste de cooperação (Influência + Espírito) decide se aceita o objetivo.','O relacionamento é individual, de −5 a +5; ganhos de até 2 por interlúdio.','Sem manutenção por rodada: a invocação dura até a cena acabar, a dispensa ou a derrota.']),

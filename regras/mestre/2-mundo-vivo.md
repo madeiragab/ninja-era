@@ -95,7 +95,7 @@ Registre datas, aniversários, festivais, estações, períodos de treino, exame
 
 Campanhas que acompanham o **crescimento** dos personagens (da Academia ao topo) pedem saltos de meses e anos. Nesses saltos:
 
-- **Aliados e inimigos recorrentes evoluem** pelas regras do Livro IV (progressão e atualização de retorno).
+- **Aliados e inimigos recorrentes evoluem** pelas regras do Livro IV (progressão e atualização de retorno). Marca, Modo Sábio, Jinchūriki e invocações de NPCs usam os pacotes compactos do Livro Extra.
 - **Ferimentos, treino, gastos e acontecimentos** são contabilizados de forma coerente: um Ferimento Grave some em uma semana de repouso, a exaustão em dias, o dinheiro gasto é descontado.
 - **Os relógios avançam** o que for compatível com o intervalo.
 - **Avise os jogadores** do que aconteceu enquanto estavam "fora": um resumo de três linhas evita surpresas.

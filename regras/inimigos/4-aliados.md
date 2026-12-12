@@ -12,7 +12,7 @@ Em campanha solo o aliado não é invocação descartável, bônus passivo nem N
 | Mentor | experiente, participação circunstancial |
 | Especialista contratado | ajuda em atividades |
 | Animal companheiro | evolução e características naturais |
-| Invocação vinculada | segue as regras de invocação |
+| Invocação vinculada | segue as regras de invocação do Livro Extra |
 | Marionete companheira | evolui por equipamento e melhorias |
 | Criatura consciente | ficha própria da espécie |
 | Apoio sem combate | ajuda fora de luta |

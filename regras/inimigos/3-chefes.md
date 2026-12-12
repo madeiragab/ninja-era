@@ -52,7 +52,7 @@ Cada fase tem orçamento próprio para atributos modificados, disciplinas, técn
 
 ## 5. Exemplo: Marca da Maldição
 
-Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador, três fases. Vida de um Comum com Vigor d8: 10 + 8 + 9 × 2 = 36. Orçamento 250% = **90 de vida total**, dividida em 22 + 31 + 37 (arredondando para baixo e pondo o resto na última fase).
+Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador, três fases. É um portador da **Marca da Maldição**: o Estágio 1 e o Estágio 2 são a Marca I e a Marca II do Livro Extra, montadas pelo pacote compacto de NPCs (capítulo "NPCs e chefes" do Extra). Não há EN, Pontos de Marca nem minigame: a Marca é a forma da fase. Vida de um Comum com Vigor d8: 10 + 8 + 9 × 2 = 36. Orçamento 250% = **90 de vida total**, dividida em 22 + 31 + 37 (arredondando para baixo e pondo o resto na última fase).
 
 | Característica | Forma normal | Estágio 1 | Estágio 2 |
 |---|---|---|---|
@@ -67,13 +67,13 @@ Chefe de arco, **Grau 3, nível 10**, Shinobi, funções Agressor e Controlador,
 | Dano de ataque natural | conforme o jutsu | garras d6 + 6 (bônus de Taijutsu d12) | garras d6 + 6 |
 | Reação | 1 | 1 | 1 (esquivar ou aparar) |
 
-**Técnicas e requisitos.** Forma normal: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore) como característica, Zōwan no Jutsu (C, custo 4, marca Água) e Yoroigui (B, custo 6, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água, Controle de Chakra d8; nenhum pede elemento dominado. Reserva máxima 8, então Yoroigui cabe com folga. Estágio 1: ataque natural de garras de Taijutsu e a Marca vira Controle grave (Paralisado, resistência de Vontade). Estágio 2: o corpo todo é arma (mesmo ataque natural) e uma aura impõe Vontade 8 contra medo a quem começa o turno ao alcance.
+**Técnicas e requisitos.** Forma normal: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore) como característica, Zōwan no Jutsu (C, custo 4, marca Água) e Yoroigui (B, custo 6, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água, Controle de Chakra d8; nenhum pede elemento dominado. Reserva máxima 8, então Yoroigui cabe com folga. Estágio 1: ataque natural de garras de Taijutsu e o Toque da Maldição vira Controle grave (Paralisado, resistência de Vontade). Estágio 2: o corpo todo é arma (mesmo ataque natural) e uma aura impõe Vontade 8 contra medo a quem começa o turno ao alcance.
 
 **Traços (6 PT, o mínimo de Chefe de arco).** Transformação corporal (3), Proteção corporal natural 1 (2, só no Estágio 2) e Sentido natural especializado: **percepção da maldição**, isto é, vantagem em Percepção para notar quem está marcado por jutsu ou selo de maldição (1). **PA final: 7** (Chefe de arco 6 + 2 formas extras × 0,5; os PT e os Pontos de Chefe da categoria já estão no 6).
 
-**Habilidades da Marca (estrutura de técnica do Livro II).**
+**Habilidades da Marca (estrutura de técnica do Livro II).** O chefe entra no Estágio 1 sozinho se o chakra chega a zero (ativação involuntária do Extra); o Estágio 2 termina com Refluxo e Cansado, mas aqui é a fase final.
 
-- **Marca da Maldição** (Estágio 1; Controle): Ação, custo 3 de chakra, alcance perto, um alvo; o alvo faz **resistência ativa de Vontade** (Espírito + Controle de Chakra, dado + bônus) contra **11**; falhando, fica **Paralisado por 1 rodada**; sucesso, nada. Uma vez por rodada, só o chefe usa.
+- **Toque da Maldição** (Estágio 1; Controle): Ação, custo 3 de chakra, alcance perto, um alvo; o alvo faz **resistência ativa de Vontade** (Espírito + Controle de Chakra, dado + bônus) contra **11**; falhando, fica **Paralisado por 1 rodada**; sucesso, nada. Uma vez por rodada, só o chefe usa.
 - **Maré da Maldição** (habilidade anunciada, Estágio 2; 2 Pontos de Chefe): sinal: a marca escurece. Preparação de **uma rodada** inteira (o chefe só se move). Na rodada seguinte, no começo do turno do chefe, todos a **perto** fazem **resistência ativa de Fortitude** (dado de Vigor + bônus de Vigor) contra **11**; quem falha sofre **2d6** de dano de maldição. Instantânea. **Interrompível** por qualquer golpe que cause 10 ou mais de dano no chefe durante a preparação.
 - **Aura de medo** (Estágio 2; passiva): quem começa o turno a perto faz resistência de Vontade contra 8; falhando, tem desvantagem no ataque até o fim do turno.
 

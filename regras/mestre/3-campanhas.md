@@ -119,7 +119,7 @@ Para o mestre iniciante, a preparação mínima é esta lista curta:
 3. Ler as fichas dos personagens.
 4. Estabelecer um acontecimento inicial (o que acontece no minuto zero).
 5. Criar uma missão ou objetivo.
-6. Preparar um encontro de combate, pelo Livro IV.
+6. Preparar um encontro de combate, pelo Livro IV (poderes especiais de NPCs: pacotes do Livro Extra).
 7. Preparar um desafio que **não** dependa de combate.
 8. Definir possíveis consequências.
 9. Deixar espaço para decisões inesperadas.

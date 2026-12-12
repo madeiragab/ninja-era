@@ -50,6 +50,8 @@ Tamanho, espécie e patente **não** dão poder: uma criatura gigantesca pode se
 | Híbrido | Mistura de características de vários tipos |
 | Entidade lendária | Capacidades extraordinárias e únicas |
 
+NPCs com Marca da Maldição, Modo Sábio, besta selada (Jinchūriki) ou Contrato de invocação usam os **pacotes compactos do Livro Extra** (capítulo "NPCs e chefes"): cada sistema vira um traço de PT, sem EN, RAB nem minigames.
+
 O tipo **não** concede imunidade nem bônus sozinho: cada característica aparece escrita na ficha. Um construto pode ser imune a veneno e não a Genjutsu, selamento ou manipulação de chakra.
 
 ## 3. Categorias e Pontos de Ameaça
