@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="Livro Extra v1.1, publicado junto com os Livros I a V do mesmo commit (base 8dcccd5)">
+<meta name="build" content="Livro Extra v1.2, publicado junto com os Livros I a V do mesmo commit (base f7e868a)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Livro Extra · Ninja Era</title>
 <meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">
@@ -187,6 +187,8 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
     <li><a href="#dominio"><span>心</span>Autodomínio, relacionamento e domínio</a></li>
     <li><a href="#rab"><span>変</span>RAB e transformações</a></li>
     <li><a href="#consulta2"><span>録</span>Técnicas, consulta e registro (Bijū)</a></li>
+    <li><a href="#regen"><span>癒</span>Regeneração e danos das formas</a></li>
+    <li><a href="#novabiju"><span>創</span>Origem e criador de Bijū</a></li>
     <li><a href="#contratos"><span>契</span>Contratos e Kuchiyose</a></li>
     <li><a href="#categorias"><span>類</span>Categorias, ações e chakra</a></li>
     <li><a href="#vinculo"><span>絆</span>Vínculo e cooperação</a></li>
@@ -876,7 +878,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>14.3. Capacidades durante o vazamento</b></p>
   <div class="tabela"><table><tr><th>Patamar</th><th>Benefício</th></tr><tr><td>I — Parcial</td><td>Redução fixa de dano 2</td></tr><tr><td>I — Intermediário</td><td>Um Movimento adicional</td></tr><tr><td>I — Avançado</td><td>Ataques físicos corpo a corpo alcançam Perto</td></tr><tr><td>II — Parcial</td><td>Redução fixa aumenta para 4</td></tr><tr><td>II — Intermediário</td><td>Bijūdama incompleta</td></tr><tr><td>II — Avançado</td><td>Mantém os benefícios anteriores</td></tr></table></div>
   <p>Os benefícios são cumulativos, exceto quando expressamente substituídos.</p>
-  <p>Nenhuma manifestação involuntária concede cura automática ou PV temporários.</p>
+  <p>Nenhuma manifestação involuntária concede PV temporários. A regeneração por turno do Estágio I está na seção 41.</p>
   <p><b>14.4. Bijūdama incompleta involuntária</b></p>
   <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Disponibilidade</td><td>II — Intermediário ou superior</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 chakra da manifestação</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra natural</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d8 + bônus de Ninjutsu</td></tr></table></div>
   <p>O dano é de 4d8, como a Bijūdama do Nível 2 Avançado. A Bijūdama completa é exclusiva das Bijū livres e da transformação controlada de Nível 3.</p>
@@ -944,7 +946,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Ao recuar de II — Parcial para I — Avançado, encerre completamente a manifestação.</p>
   <div class="tabela"><table><tr><th>Consequência</th><th>Efeito</th></tr><tr><td>PV atuais</td><td>Mínimo entre os PV atuais e 5</td></tr><tr><td>Chakra pessoal</td><td>Zero</td></tr><tr><td>Chakra involuntário</td><td>Perdido</td></tr><tr><td>Ferimento Grave</td><td>+1</td></tr><tr><td>Exaustão</td><td>+3 dias</td></tr><tr><td>Amplificações</td><td>Removidas</td></tr><tr><td>Consciência</td><td>Restaurada, caso esteja vivo e com PV positivos</td></tr><tr><td>Controle</td><td>Retorna ao jogador</td></tr></table></div>
   <p>O Ferimento Grave adicional representa mecanicamente a destruição da pele do hospedeiro.</p>
-  <p>Não existe recuperação automática de PV.</p>
+  <p>Não existe recuperação automática de PV no Estágio II (seção 41).</p>
   <p>Caso o personagem acumule três Ferimentos Graves, morre.</p>
   <p><b>19.4. Libertação completa</b></p>
   <p>Avançar além de II — Avançado provoca:</p>
@@ -1394,6 +1396,116 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>Perdeu o controle:</b> Sim / Não.</p>
   <p><b>Ferimentos Graves:</b></p>
   <p><b>Dias de Exaustão:</b></p>
+</section>
+<section class="pagina" id="regen">
+  <div class="cab"><span class="hanko" lang="ja">癒</span><div><h2>Regeneração e danos das formas</h2><p>Regeneração por turno e o que as transformações controladas não ferem</p></div></div>
+    <aside class="resumo"><svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8v44M16 52h28M10 18h40"/><path d="M10 18 4 34h12ZM50 18 44 34h12Z"/></g></svg><div><b>Em resumo</b><ul><li>A regeneração por turno vai de <b>1 PV</b> (vazamento inicial) a <b>4 PV</b> (Estágio I Avançado e Nível 1).</li><li>No <b>Estágio II</b> e nos Níveis 2 e 3 não há regeneração, mas só o Estágio II involuntário fere o corpo.</li><li>Nunca remove Ferimento Grave nem refaz membro.</li></ul></div></aside>
+  <h3>41. Regeneração do Jinchūriki</h3>
+  <p>Durante manifestações involuntárias, o chakra da Bijū acelera a recuperação física do hospedeiro até o Estágio I. A partir do Estágio II, essa regeneração deixa de funcionar.</p>
+  <p><b>41.1. Manifestações involuntárias</b></p>
+  <div class="tabela"><table><tr><th>Manifestação</th><th>Regeneração por turno</th></tr><tr><td>Forma humana</td><td>Nenhuma</td></tr><tr><td>Vazamento inicial</td><td>1 PV</td></tr><tr><td>Estágio I — Parcial</td><td>2 PV</td></tr><tr><td>Estágio I — Intermediário</td><td>3 PV</td></tr><tr><td>Estágio I — Avançado</td><td>4 PV</td></tr><tr><td>Estágio II — Parcial, Intermediário e Avançado</td><td>Nenhuma</td></tr></table></div>
+  <p><b>41.2. Transformações controladas</b></p>
+  <div class="tabela"><table><tr><th>Transformação</th><th>Regeneração por turno</th></tr><tr><td>Forma humana</td><td>Nenhuma</td></tr><tr><td>Nível 1</td><td>4 PV</td></tr><tr><td>Nível 2 Básico, Nível 2 Avançado e Nível 3</td><td>Nenhuma</td></tr></table></div>
+  <p><b>41.3. Funcionamento</b></p>
+  <ul class="lista"><li>A regeneração ocorre no início do turno do personagem.</li><li>Em transformações controladas, ocorre após o pagamento da manutenção.</li><li>Não possui custo adicional de chakra ou RAB.</li><li>Não funciona com zero PV e não ultrapassa os PV máximos.</li><li>Não remove Ferimentos Graves e não restaura membros perdidos.</li><li>Não acumula recuperação para turnos posteriores.</li><li>Encerrar uma transformação não concede recuperação de PV.</li><li>Retornar à forma humana após o Estágio II não restaura a pele destruída nem remove os ferimentos do descontrole.</li></ul>
+  <p>Capacidades individuais de regeneração, como a de Kurama, têm regras próprias e não podem ser usadas durante manifestações involuntárias de Estágio II.</p>
+  <h3>42. Danos das transformações</h3>
+  <p>Diferencie manifestações involuntárias de transformações controladas.</p>
+  <div class="tabela"><table><tr><th>Consequência</th><th>Involuntária II</th><th>Controlada II ou III</th></tr><tr><td>Destruição da pele</td><td>Sim</td><td>Não</td></tr><tr><td>Ferimento Grave automático</td><td>Sim</td><td>Não</td></tr><tr><td>Exaustão após encerramento</td><td>Sim</td><td>Não</td></tr><tr><td>Redução de PV para até 5</td><td>Sim</td><td>Não</td></tr><tr><td>Chakra pessoal reduzido a zero</td><td>Sim</td><td>Não</td></tr><tr><td>Perda de consciência</td><td>Sim</td><td>Não</td></tr><tr><td>Perda de controle</td><td>Sim</td><td>Não</td></tr><tr><td>Risco de libertação involuntária</td><td>Sim</td><td>Não</td></tr></table></div>
+  <p>Após a subjugação ou a cooperação completa, o Jinchūriki não sofre danos corporais por usar as transformações controladas (Nível 2 Básico, Nível 2 Avançado e Nível 3).</p>
+  <p>A ausência de regeneração nesses níveis não é dano contínuo: a transformação só não concede recuperação automática de PV.</p>
+  <p>Ao encerrar uma transformação controlada, o personagem conserva PV, chakra pessoal, condições e Ferimentos Graves efetivamente recebidos no confronto.</p>
+  <p>Quem perde o acesso à cooperação e não tem subjugação concluída volta às regras de manifestações involuntárias.</p>
+</section>
+<section class="pagina" id="novabiju">
+  <div class="cab"><span class="hanko" lang="ja">創</span><div><h2>Origem e criador de Bijū</h2><p>Árvore Divina, caudas, atributos, peculiaridades, técnicas e exemplo</p></div></div>
+    <aside class="resumo"><svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true"><g fill="none" stroke="#1b1714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 4 54 20v22L30 56 6 42V20Z" fill="#ece6d8"/><path d="M6 20 30 34 54 20M30 34v22"/></g></svg><div><b>Em resumo</b><ul><li>O mestre cria Bijū com <b>caudas</b> (1 a 9), atributos, <b>PT</b> de peculiaridades e um repertório de técnicas.</li><li>O hospedeiro recebe só <b>6 PT</b> de benefícios, mais elementos e Kekkei Genkai.</li><li>O Jūbi não é jogável.</li></ul></div></aside>
+  <h3>43. Origem das Bijū</h3>
+  <p><b>43.1. A Árvore Divina</b></p>
+  <p>A Árvore Divina absorve grandes quantidades de chakra e as concentra num fruto de chakra, de energia extraordinária, capaz de dar poderes muito acima dos de qualquer ninja. Ela está ligada ao Jūbi, a Besta de Dez Caudas.</p>
+  <p><b>43.2. As nove Bijū</b></p>
+  <p>Na história original, Kaguya Ōtsutsuki comeu o fruto, fundiu-se à árvore e deu origem ao Jūbi enfrentado por Hagoromo e Hamura. Hagoromo tornou-se seu Jinchūriki e, com a Técnica da Criação de Todas as Coisas, dividiu o chakra em nove entidades independentes.</p>
+  <p>Cada uma recebeu corpo próprio, consciência individual, personalidade, reserva própria de chakra, quantidade de caudas e capacidades particulares. Não são criaturas subordinadas: são seres vivos com vínculos e objetivos próprios.</p>
+  <p><b>43.3. Novas Bijū na campanha</b></p>
+  <p>O mestre pode dar outra origem às Bijū da campanha ou criar novas a partir de outra fonte equivalente: a divisão do chakra de outro Jūbi, outra Árvore Divina, a separação do chakra de uma entidade ancestral, uma técnica excepcional de criação de vida Yin-Yang ou uma história em que as nove originais têm outras formas.</p>
+  <p>Criar Bijū é ferramenta de construção de mundo do mestre. Não é um jutsu e não se aprende com PP.</p>
+  <p>O Jūbi é uma entidade histórica e cosmológica: este livro não traz sua ficha jogável, contrato, transformação controlada nem regras para ser seu Jinchūriki.</p>
+  <h3>44. Criador de Bijū</h3>
+  <p>O mestre cria Bijū próprias com as tabelas desta seção e das seguintes. Toda Bijū personalizada usa as regras universais de selamento, extração, renascimento, manifestações, contenção, relacionamento, subjugação, cooperação e transformações controladas.</p>
+  <p><b>44.1. Etapas</b></p>
+  <p>1. Nome, aparência e espécie.</p>
+  <p>2. Quantidade de caudas (1 a 9).</p>
+  <p>3. PV e chakra.</p>
+  <p>4. Atributos.</p>
+  <p>5. Disciplinas e perícias.</p>
+  <p>6. Defesas.</p>
+  <p>7. Elementos e eventual Kekkei Genkai.</p>
+  <p>8. Peculiaridades.</p>
+  <p>9. Técnicas exclusivas.</p>
+  <p>10. Sequência de amplificação do Jinchūriki.</p>
+  <p>11. Poderes concedidos ao Jinchūriki.</p>
+  <p>12. Ameaça final (PA).</p>
+  <p><b>44.2. Caudas e recursos</b></p>
+  <div class="tabela"><table><tr><th>Caudas</th><th>PV de referência</th><th>Chakra livre</th><th>PA inicial</th><th>RAB</th><th>Bônus passivo</th></tr><tr><td>1</td><td>180</td><td>52</td><td>12</td><td>42</td><td>+1</td></tr><tr><td>2</td><td>165</td><td>56</td><td>12</td><td>44</td><td>+2</td></tr><tr><td>3</td><td>220</td><td>60</td><td>13</td><td>46</td><td>+3</td></tr><tr><td>4</td><td>210</td><td>64</td><td>13</td><td>48</td><td>+4</td></tr><tr><td>5</td><td>195</td><td>68</td><td>13</td><td>50</td><td>+5</td></tr><tr><td>6</td><td>215</td><td>72</td><td>14</td><td>52</td><td>+6</td></tr><tr><td>7</td><td>185</td><td>76</td><td>14</td><td>54</td><td>+7</td></tr><tr><td>8</td><td>240</td><td>80</td><td>15</td><td>56</td><td>+8</td></tr><tr><td>9</td><td>250</td><td>84</td><td>16</td><td>58</td><td>+9</td></tr></table></div>
+  <p class="formula"><b>Chakra da Bijū livre = 48 + 4 × caudas. RAB = 40 + 2 × caudas. Bônus passivo de chakra pessoal = caudas.</b></p>
+  <p>Os PV são referência das nove originais: uma Bijū personalizada pode ter outra distribuição, e as caudas não decidem resistência, velocidade ou inteligência (uma de três caudas pode ter mais PV que uma de sete). O PA é inicial e deve ser recalculado pelas capacidades adquiridas e pelas regras do Livro IV.</p>
+  <p>O acesso à RAB por forma segue a seção 27.</p>
+  <p><b>44.3. Especialização corporal</b></p>
+  <p>Escolha uma.</p>
+  <div class="tabela"><table><tr><th>Especialização</th><th>PV</th><th>Benefício</th></tr><tr><td>Equilibrada</td><td>Nenhum ajuste</td><td>+1 PT</td></tr><tr><td>Ofensiva</td><td>−15</td><td>+1d6 de dano em um ataque natural por rodada</td></tr><tr><td>Defensiva</td><td>+30</td><td>Redução física 2</td></tr><tr><td>Veloz</td><td>−20</td><td>Um Movimento adicional por turno</td></tr><tr><td>Elemental</td><td>−10</td><td>+2 no orçamento de técnicas exclusivas</td></tr><tr><td>Sensorial</td><td>−15</td><td>+2 nos testes de detecção</td></tr><tr><td>Regenerativa</td><td>−20</td><td>Recupera 3 PV por turno, até cinco vezes por confronto</td></tr></table></div>
+  <p>Os benefícios pertencem à ficha da Bijū livre e não passam ao hospedeiro. A Regenerativa não remove Ferimentos Graves, não funciona com zero PV e não passa dos PV máximos. A Defensiva não se acumula com traços de proteção natural equivalentes.</p>
+  <p><b>44.4. Atributos, treinamentos e defesas</b></p>
+  <p>Toda Bijū é Grau 5, Lendária e Colossal.</p>
+  <div class="tabela"><table><tr><th>Caudas</th><th>Passos de atributo</th><th>Passos de treinamento</th></tr><tr><td>1–2</td><td>16</td><td>30</td></tr><tr><td>3–5</td><td>17</td><td>32</td></tr><tr><td>6–7</td><td>18</td><td>34</td></tr><tr><td>8</td><td>19</td><td>36</td></tr><tr><td>9</td><td>20</td><td>38</td></tr></table></div>
+  <p>Todos os atributos, disciplinas e perícias começam em d4 e vão até d12. Cada passo sobe um dado (d6 = 1 passo, d8 = 2, d10 = 3, d12 = 4); bônus de d4 a d12: +2, +3, +4, +5, +6. Distribua os passos de atributo entre Força, Agilidade, Vigor, Intelecto e Espírito. O dado de Chakra segue a fórmula convencional. Treinamentos não usados ficam em d4.</p>
+  <div class="tabela"><table><tr><th>Defesa</th><th>Cálculo</th></tr><tr><td>Reflexos</td><td>4 + bônus de Agilidade</td></tr><tr><td>Fortitude</td><td>4 + bônus de Vigor</td></tr><tr><td>Vontade</td><td>4 + bônus de Espírito</td></tr><tr><td>Percepção</td><td>4 + bônus de Intelecto</td></tr></table></div>
+  <p><b>44.5. Capacidades universais</b></p>
+  <p>Gratuitas e fora do orçamento de técnicas: ataque corporal, golpe de cauda, rajada de chakra, Bijūdama incompleta e completa, recuperação de 5 chakra por rodada, imunidades universais e reserva base de 4 Pontos de Chefe (ajustes do Livro IV).</p>
+  <h3>45. Elementos e Kekkei Genkai da Bijū</h3>
+  <div class="tabela"><table><tr><th>Configuração</th><th>Elementos</th><th>Kekkei Genkai</th><th>PT adicionais</th></tr><tr><td>Não elemental</td><td>Nenhum</td><td>Nenhuma</td><td>+3</td></tr><tr><td>Elemental simples</td><td>1</td><td>Nenhuma</td><td>+2</td></tr><tr><td>Elemental dupla</td><td>2</td><td>Nenhuma</td><td>+1</td></tr><tr><td>Kekkei Genkai elemental</td><td>2</td><td>1</td><td>Nenhum</td></tr></table></div>
+  <p>Os elementos escolhidos são dominados pela Bijū. A Kekkei Genkai elemental respeita as combinações do Livro II; o mestre pode criar uma original seguindo as regras de criação de Kekkei Genkai. Dōjutsu, Kekkei Mōra e poderes dos Seis Caminhos não vêm automaticamente.</p>
+  <p><b>45.1. Transferência ao Jinchūriki</b></p>
+  <p>Após a subjugação ou a cooperação completa, o hospedeiro recebe os elementos e a Kekkei Genkai da Bijū como capacidades convencionais: na forma humana, em jutsus comuns, na criação e modificação de técnicas por PP, em técnicas de manifestação e combinados com outras naturezas permitidas. Não consomem PL nem exigem transformação ou RAB para jutsus convencionais. O hospedeiro não aprende as técnicas exclusivas da Bijū.</p>
+  <h3>46. Peculiaridades da Bijū livre</h3>
+  <p>Representam características biológicas, sensoriais ou sobrenaturais da criatura.</p>
+  <p><b>46.1. Orçamento</b></p>
+  <div class="tabela"><table><tr><th>Caudas</th><th>PT</th></tr><tr><td>1–3</td><td>6</td></tr><tr><td>4–6</td><td>7</td></tr><tr><td>7–9</td><td>8</td></tr></table></div>
+  <p>Some os PT da configuração elemental e da especialização. Valem os traços convencionais do Livro IV, com seus custos.</p>
+  <p><b>46.2. Peculiaridades exclusivas</b></p>
+  <div class="tabela"><table><tr><th>Peculiaridade</th><th>Custo</th><th>Efeito na Bijū livre</th></tr><tr><td>Estruturas extensíveis</td><td>1 PT</td><td>+1 faixa de alcance em manobras físicas, máximo Perto</td></tr><tr><td>Especialização em imobilização</td><td>1 PT</td><td>+2 nos testes de agarrar</td></tr><tr><td>Faro extraordinário</td><td>1 PT</td><td>Vantagem em rastreamento por cheiro</td></tr><tr><td>Resistência ao próprio elemento</td><td>1 PT</td><td>Redução 3 contra dano do elemento escolhido</td></tr><tr><td>Afinidade de selamento</td><td>2 PT</td><td>+2 na execução de Fūinjutsu</td></tr><tr><td>Percepção emocional</td><td>2 PT</td><td>Detecta presença e faixa de criaturas conscientemente hostis até Longe</td></tr><tr><td>Proteção corporal</td><td>2 PT</td><td>Redução fixa 2 contra dano físico</td></tr><tr><td>Voo</td><td>2 PT</td><td>Regras de voo do Livro IV</td></tr><tr><td>Pressurização</td><td>2 PT</td><td>Ação Bônus e 3 chakra: +1 passo na próxima execução de Taijutsu e +1d8 de dano, até o fim do turno</td></tr><tr><td>Corrosão de chakra</td><td>2 PT</td><td>Ao acertar técnica corrosiva, gasta 2 chakra para reduzir proteção de equipamento em 2 por duas rodadas</td></tr><tr><td>Regeneração extraordinária</td><td>3 PT</td><td>Recupera 4 PV no início do turno, até cinco vezes por confronto</td></tr><tr><td>Reserva excepcional</td><td>3 PT</td><td>+6 chakra máximo na ficha livre</td></tr><tr><td>Recuperação acelerada</td><td>3 PT</td><td>Recuperação de chakra de 5 para 7 por rodada</td></tr></table></div>
+  <p>A Reserva excepcional não altera a RAB nem o bônus passivo do Jinchūriki. Efeitos iguais não se acumulam. A Corrosão não reduz a proteção abaixo de zero nem acumula aplicações. A Pressurização beneficia um ataque por turno. A percepção emocional não revela pensamentos, memórias nem a identidade de criaturas não reconhecidas.</p>
+  <p><b>46.3. Peculiaridades originais</b></p>
+  <p>Toda peculiaridade criada registra: custo em PT, ativação, custo de chakra, alcance, efeito numérico ou condição, duração, limite de uso e defesa ou resistência. Descrições como &quot;regeneração acelerada&quot; ou &quot;força extraordinária&quot; não dão benefício sem esses parâmetros (Manual, &quot;Todo efeito tem regra&quot;).</p>
+  <h3>47. Técnicas exclusivas da Bijū</h3>
+  <div class="tabela"><table><tr><th>Caudas</th><th>Técnicas máximas</th><th>Orçamento de repertório</th></tr><tr><td>1–3</td><td>4</td><td>12</td></tr><tr><td>4–6</td><td>5</td><td>16</td></tr><tr><td>7–9</td><td>6</td><td>20</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Rank</th><th>Pontos de repertório</th></tr><tr><td>E e D</td><td>1</td></tr><tr><td>C</td><td>2</td></tr><tr><td>B</td><td>3</td></tr><tr><td>A</td><td>4</td></tr><tr><td>S</td><td>5</td></tr></table></div>
+  <p>O repertório limita quantas técnicas a Bijū conhece, não as capacidades universais. Cada técnica é construída com os PP e parâmetros do Livro II e pode usar elementos dominados, Kekkei Genkai, estruturas corporais, chakra bruto e peculiaridades.</p>
+  <h3>48. Amplificação e poderes do Jinchūriki</h3>
+  <p><b>48.1. Sequência de nove passos</b></p>
+  <p>O mestre define, para cada Bijū, nove passos de atributo:</p>
+  <ul class="lista"><li>Quatro atributos recebem dois passos e um atributo recebe um.</li><li>Nenhum atributo aparece mais de duas vezes.</li><li>Os três primeiros passos beneficiam três atributos diferentes.</li><li>A ordem é fixa depois de criada.</li></ul>
+  <p>Exemplo defensivo: VIG, FOR, ESP, VIG, FOR, INT, ESP, AGI, INT. As transformações usam os primeiros passos da sequência (seção 29.2). Nenhuma Bijū progride mais que as outras.</p>
+  <p><b>48.2. Orçamento do hospedeiro</b></p>
+  <p>As peculiaridades da Bijū livre não passam integralmente ao hospedeiro. Toda Bijū personalizada tem <b>6 Pontos de Peculiaridade</b> para o que concede ao Jinchūriki após a dominação, independente das caudas. Elementos e Kekkei Genkai não consomem esses pontos.</p>
+  <div class="tabela"><table><tr><th>Benefício</th><th>Custo</th></tr><tr><td>+2 em uma perícia específica enquanto transformado</td><td>1</td></tr><tr><td>+2 em uma manobra física específica enquanto transformado</td><td>1</td></tr><tr><td>Movimento aquático sem penalidades enquanto transformado</td><td>1</td></tr><tr><td>Imunidade ao afogamento enquanto transformado</td><td>1</td></tr><tr><td>Redução adicional de 2 contra um elemento</td><td>1</td></tr><tr><td>Alcance ampliado de uma manobra física, máximo Perto</td><td>1</td></tr><tr><td>Sentido especial até Perto na forma humana e Longe transformado</td><td>2</td></tr><tr><td>Redução física adicional 2 enquanto transformado</td><td>2</td></tr><tr><td>Redução física adicional 3 enquanto transformado</td><td>3</td></tr><tr><td>Voo a partir do Nível 2 Básico</td><td>3</td></tr><tr><td>Movimento adicional condicionado a uma capacidade específica no Nível 3</td><td>2</td></tr><tr><td>Regeneração ativa: 10% dos PV por 4 RAB, uma vez por confronto</td><td>3</td></tr><tr><td>Pressurização física: 3 RAB, uma vez por turno</td><td>3</td></tr><tr><td>Corrosão de equipamento: 2 RAB, durante duas rodadas</td><td>2</td></tr><tr><td>+2 na execução de uma especialização de jutsus</td><td>2</td></tr></table></div>
+  <p>A Pressurização física usa Ação Bônus e dá +1 passo na próxima execução ofensiva de Taijutsu e +1d8 de dano até o fim do turno. A Regeneração ativa usa Ação Bônus, não remove Ferimentos Graves e não passa dos PV máximos. Nenhuma peculiaridade ativa funciona em manifestação involuntária. Cada peculiaridade deve corresponder ao que a Bijū é: não se transfere o que ela não tem.</p>
+  <p><b>48.3. Limitações</b></p>
+  <p>Peculiaridades não podem: dar ações principais adicionais, restaurar RAB, remover a manutenção das formas, dar imunidade genérica a dano, alterar os limites universais de manifestação, eliminar o autodomínio, misturar transformações ou dar a Bijūdama completa antes do Nível 3.</p>
+  <p>As nove originais mantêm suas peculiaridades publicadas (seção 36). Os orçamentos desta parte são referência para novas Bijū e ainda precisam ser testados contra os limites de PP e PA dos outros livros.</p>
+  <h3>49. Exemplo: Kōga, Fera de Quatro Caudas</h3>
+  <p>Lobo colossal com cristais pelo corpo. Especialização Defensiva, elemento Terra, com formação e manipulação de cristais (sem classificação automática como Kekkei Genkai).</p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Valor</th></tr><tr><td>Caudas / PV / Chakra</td><td>4 / 240 (210 + 30) / 64</td></tr><tr><td>RAB / bônus passivo</td><td>48 / +4</td></tr><tr><td>Grau / categoria / tamanho</td><td>5 / Lendária / Colossal</td></tr><tr><td>PA inicial</td><td>13</td></tr><tr><td>Atributos (17 passos)</td><td>FOR d12, AGI d10, VIG d12, INT d8, ESP d12; Chakra d12</td></tr><tr><td>Defesas</td><td>Reflexos 9, Fortitude 10, Vontade 10, Percepção 8</td></tr><tr><td>Treinamentos (32 passos)</td><td>Taijutsu d12, Ninjutsu d12, Genjutsu d8, Atletismo d12, Controle de Chakra d12, Investigação d10, Conhecimento Ninja d10, Influência d10, Furtividade d10, Enganação d8</td></tr></table></div>
+  <p><b>Peculiaridades (9 PT = 7 das caudas + 2 da config. elemental simples):</b> Proteção Natural II (4), Estruturas extensíveis (1), Resistência ao próprio elemento (1), Especialização em imobilização (1), Afinidade de selamento (2). A proteção da especialização Defensiva não se acumula com a Proteção Natural II.</p>
+  <div class="tabela"><table><tr><th>Técnica</th><th>Rank</th><th>Chakra</th><th>Efeito</th></tr><tr><td>Projétil cristalino</td><td>B</td><td>6</td><td>3d6 + Ninjutsu, alcance Longe</td></tr><tr><td>Prisão cristalina</td><td>B</td><td>6</td><td>Preso por duas rodadas; resistência DT 14</td></tr><tr><td>Barreira cristalina</td><td>C</td><td>4</td><td>Redução 4 contra a próxima resolução de dano</td></tr><tr><td>Lâminas cristalinas</td><td>A</td><td>8</td><td>4d6 + Ninjutsu, até dois alvos em Perto</td></tr></table></div>
+  <p>Repertório usado: 12 de 16. Todas usam uma Ação. Projétil e Lâminas usam Ninjutsu + Espírito contra Reflexos. A Prisão usa Ninjutsu + Espírito contra Reflexos; o alvo escapa com uma Ação e Atletismo + Força. A Barreira protege um alvo em Perto até o início do próximo turno de Kōga e termina na primeira aplicação. Os modelos devem ser validados pelo orçamento de PP do Livro II.</p>
+  <p><b>Poderes do hospedeiro (6 PT):</b> redução física adicional 2 transformado (2), +2 em agarrar transformado (1), +2 em Fūinjutsu (2), alcance de agarrões ampliado para Perto (1). O hospedeiro recebe domínio de Terra e as técnicas de cristal que o mestre autorizar.</p>
+  <p><b>Sequência:</b> VIG, FOR, ESP, VIG, FOR, INT, ESP, AGI, INT. <b>Relacionamento inicial:</b> −10, qualquer que seja a origem do hospedeiro.</p>
+  <h3>50. Ficha de criação de Bijū</h3>
+  <p><b>Identificação:</b> nome, título, origem, aparência, caudas, especialização. Grau 5, Lendária, Colossal.</p>
+  <p><b>Recursos:</b> PV máximos, chakra máximo, dado de Chakra, recuperação de chakra, Pontos de Chefe, PA final.</p>
+  <p><b>Atributos:</b> FOR, AGI, VIG, INT, ESP e passos usados. <b>Defesas:</b> Reflexos, Fortitude, Vontade, Percepção. <b>Treinamentos:</b> disciplinas, perícias e passos usados.</p>
+  <p><b>Capacidades:</b> elementos, Kekkei Genkai, peculiaridades (PT disponíveis e usados), técnicas universais, técnicas exclusivas e repertório usado.</p>
+  <p><b>Benefícios do Jinchūriki:</b> bônus passivo de chakra, RAB máxima, elementos e Kekkei Genkai concedidos, peculiaridades concedidas e PT usados (de 6), sequência de nove passos. <b>Relacionamento inicial:</b> −10.</p>
 </section>
 <section class="pagina" id="contratos">
   <div class="cab"><span class="hanko" lang="ja">契</span><div><h2>Contratos e Kuchiyose</h2><p>Regras gerais, contratos e a técnica de invocação</p></div></div>

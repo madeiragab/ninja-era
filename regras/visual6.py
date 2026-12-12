@@ -88,6 +88,8 @@ RES={
 'contencao':('balanca',['No Estágio II, o <b>mestre</b> controla o corpo e rola 1d6 por turno.','Recuperar o controle deixa o personagem com <b>no máximo 5 PV</b>, um Ferimento Grave e 3 dias de Exaustão.','Passar do último patamar é a <b>libertação</b>: o hospedeiro morre.']),
 'dominio':('ampulheta',['Todo Jinchūriki começa com relacionamento <b>−10</b>.','O <b>autodomínio</b> é obrigatório para os dois caminhos.','<b>Cooperação</b> exige +10; <b>subjugação</b> exige vencer a disputa interna.']),
 'rab':('dado',['A <b>RAB</b> é a reserva da Bijū, de 42 a 58 pontos (40 + 2 por cauda).','O acesso depende da forma: 10 na humana e 100% no Nível 3.','As formas custam 2, 4, 6 e 8 RAB de manutenção; o Nível 3 sem treino custa 10.']),
+'regen':('balanca',['A regeneração por turno vai de <b>1 PV</b> (vazamento inicial) a <b>4 PV</b> (Estágio I Avançado e Nível 1).','No <b>Estágio II</b> e nos Níveis 2 e 3 não há regeneração, mas só o Estágio II involuntário fere o corpo.','Nunca remove Ferimento Grave nem refaz membro.']),
+'novabiju':('dado',['O mestre cria Bijū com <b>caudas</b> (1 a 9), atributos, <b>PT</b> de peculiaridades e um repertório de técnicas.','O hospedeiro recebe só <b>6 PT</b> de benefícios, mais elementos e Kekkei Genkai.','O Jūbi não é jogável.']),
 'consulta2':('pergaminho',['Treinamento do Nível 3, peculiaridades de cada Bijū, criação de técnicas e tabelas de consulta.']),
 }
 def icone(n): return f'<svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true">{ICONES[n]}</svg>'
