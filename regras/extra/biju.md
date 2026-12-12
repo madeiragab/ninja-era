@@ -52,6 +52,10 @@ Não podem ser acumulados entre rodadas.
 
 Uma Bijū pode utilizar no máximo uma técnica adicional por rodada por meio de Pontos de Chefe.
 
+Os quatro pontos por rodada constituem a reserva base, antes dos ajustes convencionais do Livro IV (quantidade de combatentes e teto compartilhado entre múltiplos chefes).
+
+A disputa interna da subjugação é uma exceção e não usa Pontos de Chefe.
+
 ## 2. Fichas das nove Bijū
 
 ### 2.1. Recursos
@@ -1476,9 +1480,9 @@ A capacidade total da RAB não é reduzida.
 
 ### 25.4. Interrupção de Genjutsu
 
-Uma vez por confronto, o Jinchūriki em cooperação completa pode gastar 3 RAB para repetir um teste de resistência contra Genjutsu.
+Uma vez por confronto, o Jinchūriki em cooperação completa pode gastar 3 RAB para fazer uma tentativa imediata de Kai.
 
-Utilize o novo resultado.
+A tentativa utiliza a resistência indicada na ficha do Genjutsu.
 
 Não consome Reação.
 
@@ -1716,6 +1720,22 @@ Enquanto possuir acesso às capacidades de dominação ou cooperação, não rea
 
 A suspensão de uma cooperação, sem subjugação alternativa, restaura a vulnerabilidade aos gatilhos.
 
+### 29.7. Recuperação de chakra
+
+As transformações controladas são modos sustentados: apenas uma pode estar ativa por vez.
+
+Enquanto uma transformação controlada permanece ativa, a recuperação passiva de chakra pessoal fica bloqueada. O carregamento ativo de chakra continua disponível.
+
+### 29.8. Grau e equipamentos
+
+As transformações podem ultrapassar temporariamente o teto de dado do Grau do personagem, respeitando o limite de d12 e de bônus +8.
+
+Os ataques naturais e as técnicas universais exigem apenas a forma mínima indicada, e não o Grau convencional.
+
+Isso não concede acesso a jutsus convencionais acima das capacidades do personagem: eles continuam exigindo o Grau normal.
+
+Nos Níveis 1 e 2, o tamanho permanece o original e as armaduras compatíveis com o corpo continuam utilizáveis, somando-se às reduções da forma. No Nível 3, aplicam-se as regras de equipamento da seção 33.1.
+
 ## 30. Nível 1 — Manto de chakra
 
 | Propriedade | Valor |
@@ -1898,7 +1918,7 @@ Esses ataques substituem o ataque básico quando utilizados, não concedendo ata
 | Teste | Ninjutsu + Espírito |
 | Defesa | Vontade |
 | Alvos | Todas as criaturas na faixa selecionada |
-| Efeito | Amedrontado por uma rodada |
+| Efeito | Amedrontado |
 | Limite | Uma vez por rodada |
 
 **Braço de Chakra**
@@ -1956,7 +1976,16 @@ Esses ataques substituem o ataque básico quando utilizados, não concedendo ata
 
 A Bijūdama incompleta e a Bijūdama completa seguem as seções 32.2 e 33.3 a 33.4.
 
-### 34.3. Regras gerais
+### 34.3. Condição Amedrontado
+
+| Propriedade | Efeito |
+|---|---|
+| Efeito | Desvantagem em ataques contra a fonte do medo e impossibilidade de se aproximar voluntariamente dela |
+| Duração | Até o final do próximo turno do afetado |
+| Acúmulo | Não |
+| Classificação | Controle leve |
+
+### 34.4. Regras gerais
 
 - As técnicas universais independem da natureza elemental.
 - São desbloqueadas automaticamente com a transformação correspondente.
@@ -1965,6 +1994,7 @@ A Bijūdama incompleta e a Bijūdama completa seguem as seções 32.2 e 33.3 a 3
 - Não concedem ações extras.
 - Respeitam as regras de resistência, proteção e tamanho.
 - As formas superiores preservam as técnicas das anteriores.
+- Os requisitos dessas técnicas são os níveis da transformação, e não o Grau convencional (seção 29.8).
 
 | Categoria | Aquisição |
 |---|---|
@@ -1999,7 +2029,7 @@ Cada falha acrescenta uma Falha.
 
 O Progresso permanece registrado entre interlúdios.
 
-Ao atingir três Falhas, o ciclo de treinamento termina. Uma nova tentativa de treinamento inicia com Progresso e Falhas em zero.
+Ao atingir três Falhas, o ciclo atual termina: as Falhas voltam a zero e o Progresso já conquistado é preservado.
 
 Não perde transformações previamente adquiridas.
 
