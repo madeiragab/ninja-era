@@ -1798,20 +1798,7 @@ Técnicas que exijam equipamentos indisponíveis não podem ser utilizadas.
 | Alcance | Perto |
 | Dano | 4d10 + FOR |
 
-### 33.3. Golpe de cauda
-
-| Propriedade | Valor |
-|---|---|
-| Uso | Ação |
-| Custo | Nenhum adicional |
-| Execução | Taijutsu + FOR |
-| Defesa | Reflexos |
-| Alcance | Perto |
-| Alvos | Até 3 na mesma faixa |
-| Dano | 3d10 + FOR |
-| Limite | Uma vez por rodada |
-
-### 33.4. Bijūdama incompleta
+### 33.3. Bijūdama incompleta
 
 | Propriedade | Valor |
 |---|---|
@@ -1823,7 +1810,7 @@ Técnicas que exijam equipamentos indisponíveis não podem ser utilizadas.
 | Área | Uma faixa |
 | Dano | 4d10 + bônus de Ninjutsu |
 
-### 33.5. Bijūdama completa
+### 33.4. Bijūdama completa
 
 | Propriedade | Valor |
 |---|---|
@@ -1843,18 +1830,133 @@ A manutenção do Nível 3 continua sendo obrigatória.
 
 Caso perca a forma antes do disparo, a preparação é cancelada sem restituição da RAB.
 
-## 34. Treinamento da transformação completa
+## 34. Ataques naturais e técnicas universais
+
+Todas as formas controladas permitem utilizar Taijutsu, ataques físicos convencionais e manobras.
+
+As técnicas desta seção são concedidas automaticamente pela transformação, sem aprendizado e sem investimento em PP.
+
+### 34.1. Ataques naturais
+
+| Forma | Dano | Alcance |
+|---|---|---|
+| Nível 1 | 2d8 + FOR | Corpo a corpo |
+| Nível 2 — Básico | 2d10 + FOR | Perto |
+| Nível 2 — Avançado | 3d10 + FOR | Perto |
+| Nível 3 | 4d10 + FOR | Perto |
+
+Todos utilizam uma Ação, Taijutsu + FOR contra Reflexos e não possuem custo adicional de RAB.
+
+Esses ataques substituem o ataque básico quando utilizados, não concedendo ataques adicionais.
+
+### 34.2. Técnicas universais
+
+| Técnica | Forma mínima | Custo |
+|---|---|---|
+| Pressão de Chakra | Nível 1 | 2 RAB |
+| Braço de Chakra | Nível 1 | 2 RAB |
+| Rugido da Bijū | Nível 2 Básico | 3 RAB |
+| Golpe de Cauda | Nível 2 Básico | 3 RAB |
+| Explosão de Chakra | Nível 2 Avançado | 5 RAB |
+| Bijūdama incompleta | Nível 2 Avançado | 8 RAB |
+| Bijūdama completa | Nível 3 | 16 RAB |
+
+**Pressão de Chakra**
+
+| Propriedade | Valor |
+|---|---|
+| Uso | Ação Bônus |
+| Custo | 2 RAB |
+| Alcance | Perto |
+| Teste | Ninjutsu + Espírito |
+| Defesa | Vontade |
+| Alvos | Todas as criaturas na faixa selecionada |
+| Efeito | Amedrontado por uma rodada |
+| Limite | Uma vez por rodada |
+
+**Braço de Chakra**
+
+| Propriedade | Valor |
+|---|---|
+| Uso | Ação |
+| Custo | 2 RAB |
+| Alcance | Longe |
+| Teste | Taijutsu + FOR |
+| Defesa | Reflexos |
+| Dano | 2d8 + FOR |
+| Alternativa ao dano | Aplicar Preso |
+| Duração da condição | Uma rodada |
+
+**Rugido da Bijū**
+
+| Propriedade | Valor |
+|---|---|
+| Uso | Ação |
+| Custo | 3 RAB |
+| Alcance | Perto |
+| Área | Uma faixa |
+| Teste | Ninjutsu + Chakra |
+| Defesa | Fortitude |
+| Dano | 2d8 + bônus de Ninjutsu |
+| Efeito | Desloca os alvos atingidos em uma faixa |
+
+**Golpe de Cauda**
+
+| Propriedade | Valor |
+|---|---|
+| Uso | Ação |
+| Custo | 3 RAB |
+| Alcance | Perto |
+| Alvos | Até 3 |
+| Teste | Taijutsu + FOR |
+| Defesa | Reflexos |
+| Dano no Nível 2 Básico | 2d10 + FOR |
+| Dano no Nível 2 Avançado | 3d10 + FOR |
+| Dano no Nível 3 | 4d10 + FOR |
+
+**Explosão de Chakra**
+
+| Propriedade | Valor |
+|---|---|
+| Uso | Ação |
+| Custo | 5 RAB |
+| Alcance | Perto |
+| Área | Todas as criaturas na faixa Perto do usuário |
+| Teste | Ninjutsu + Chakra |
+| Defesa | Reflexos |
+| Dano | 3d8 + bônus de Ninjutsu |
+| Efeito adicional | Caído |
+
+A Bijūdama incompleta e a Bijūdama completa seguem as seções 32.2 e 33.3 a 33.4.
+
+### 34.3. Regras gerais
+
+- As técnicas universais independem da natureza elemental.
+- São desbloqueadas automaticamente com a transformação correspondente.
+- Não consomem PP.
+- Não podem receber potencialização adicional por RAB.
+- Não concedem ações extras.
+- Respeitam as regras de resistência, proteção e tamanho.
+- As formas superiores preservam as técnicas das anteriores.
+
+| Categoria | Aquisição |
+|---|---|
+| Técnicas universais | Desbloqueadas pela transformação |
+| Peculiaridades da Bijū | Desbloqueadas pela dominação |
+| Técnicas personalizadas | Criadas por PP e aprendidas |
+
+## 35. Treinamento da transformação completa
 
 O Jinchūriki que subjugou sua Bijū precisa concluir este treinamento antes de desbloquear o Nível 3.
 
 O Jinchūriki cooperativo pode utilizar o Nível 3 antes do treinamento, pagando manutenção adicional.
 
-### 34.1. Requisitos
+### 35.1. Requisitos
 
 - Nível 2 Avançado desbloqueado.
 - Subjugação ou cooperação completa.
 
-### 34.2. Minigame
+### 35.2. Minigame
 
 | Componente | Valor |
 |---|---|
@@ -1874,7 +1976,7 @@ Ao atingir três Falhas, o ciclo de treinamento termina. Uma nova tentativa de t
 
 Não perde transformações previamente adquiridas.
 
-### 34.3. Resultado
+### 35.3. Resultado
 
 **Subjugação:** desbloqueia o Nível 3.
 
@@ -1884,13 +1986,13 @@ O treinamento é permanente.
 
 Não precisa ser repetido após cada transformação.
 
-## 35. Peculiaridades dos Jinchūriki
+## 36. Peculiaridades dos Jinchūriki
 
 Os benefícios desta seção são desbloqueados somente após subjugação ou cooperação completa.
 
 Capacidades identificadas como transformadas exigem Nível 1 ou superior, salvo requisito específico.
 
-### 35.1. Shukaku
+### 36.1. Shukaku
 
 | Característica | Efeito |
 |---|---|
@@ -1901,7 +2003,7 @@ Capacidades identificadas como transformadas exigem Nível 1 ou superior, salvo 
 | Proteção arenosa | +2 de redução contra dano físico enquanto transformado |
 | Técnicas permitidas | Terra, Vento, Magnetismo, Areia e elemento primário |
 
-### 35.2. Matatabi
+### 36.2. Matatabi
 
 | Característica | Efeito |
 |---|---|
@@ -1914,7 +2016,7 @@ Capacidades identificadas como transformadas exigem Nível 1 ou superior, salvo 
 
 Combustão não se acumula com outra potencialização de dano na mesma técnica.
 
-### 35.3. Isobu
+### 36.3. Isobu
 
 | Característica | Efeito |
 |---|---|
@@ -1925,7 +2027,7 @@ Combustão não se acumula com outra potencialização de dano na mesma técnica
 | Respiração aquática | Não acumula exposição por afogamento enquanto transformado |
 | Técnicas permitidas | Água, Coral e elemento primário |
 
-### 35.4. Son Gokū
+### 36.4. Son Gokū
 
 | Característica | Efeito |
 |---|---|
@@ -1935,7 +2037,7 @@ Combustão não se acumula com outra potencialização de dano na mesma técnica
 | Resistência vulcânica | +3 de redução contra Fogo e Lava enquanto transformado |
 | Técnicas permitidas | Fogo, Terra, Lava e elemento primário |
 
-### 35.5. Kokuō
+### 36.5. Kokuō
 
 | Característica | Efeito |
 |---|---|
@@ -1949,7 +2051,7 @@ Combustão não se acumula com outra potencialização de dano na mesma técnica
 
 Pressurização respeita os limites globais de amplificação e não se acumula com outra potencialização equivalente.
 
-### 35.6. Saiken
+### 36.6. Saiken
 
 | Característica | Efeito |
 |---|---|
@@ -1963,7 +2065,7 @@ Pressurização respeita os limites globais de amplificação e não se acumula 
 
 A redução de proteção não pode atingir valor negativo.
 
-### 35.7. Chōmei
+### 36.7. Chōmei
 
 | Característica | Efeito |
 |---|---|
@@ -1975,7 +2077,7 @@ A redução de proteção não pode atingir valor negativo.
 
 As técnicas de escamas podem aplicar Cego conforme os custos de construção convencionais.
 
-### 35.8. Gyūki
+### 36.8. Gyūki
 
 | Característica | Efeito |
 |---|---|
@@ -1988,7 +2090,7 @@ As técnicas de escamas podem aplicar Cego conforme os custos de construção co
 
 Tentáculos não concedem ações, reações ou ataques independentes.
 
-### 35.9. Kurama
+### 36.9. Kurama
 
 | Característica | Efeito |
 |---|---|
@@ -2008,11 +2110,11 @@ Arredonde a recuperação para cima.
 
 A percepção de emoções negativas não constitui leitura de pensamentos.
 
-## 36. Criação de técnicas de manifestação
+## 37. Criação de técnicas de manifestação
 
 Após dominar a Bijū ou obter cooperação completa, o Jinchūriki pode criar técnicas exclusivas para suas transformações.
 
-### 36.1. Construção
+### 37.1. Construção
 
 Utilize as regras convencionais de criação de jutsus por PP.
 
@@ -2020,7 +2122,7 @@ O jogador precisa aprender cada técnica pelas regras normais.
 
 As técnicas não são adquiridas automaticamente pelo desbloqueio da transformação.
 
-### 36.2. Naturezas permitidas
+### 37.2. Naturezas permitidas
 
 Uma técnica de manifestação pode utilizar exclusivamente:
 
@@ -2033,7 +2135,7 @@ Outros elementos dominados pelo personagem não podem ser empregados na criaçã
 
 Uma Kekkei Genkai pessoal diferente da concedida pela Bijū não satisfaz automaticamente esse requisito.
 
-### 36.3. Rank e transformação mínima
+### 37.3. Rank e transformação mínima
 
 | Rank | Transformação mínima |
 |---|---|
@@ -2046,7 +2148,7 @@ Uma Kekkei Genkai pessoal diferente da concedida pela Bijū não satisfaz automa
 
 Todos os requisitos convencionais de Grau, atributos, disciplinas e aprendizado continuam obrigatórios.
 
-### 36.4. Recursos
+### 37.4. Recursos
 
 As técnicas de manifestação utilizam RAB em substituição ao custo convencional de chakra.
 
@@ -2056,7 +2158,7 @@ A execução exige acesso suficiente à RAB dentro do limite da forma atual.
 
 Não podem receber potencialização adicional por RAB.
 
-### 36.5. Exceções
+### 37.5. Exceções
 
 Bijūdama e ataques naturais concedidos diretamente pelas transformações não consomem PP e não precisam ser aprendidos separadamente.
 
@@ -2064,7 +2166,7 @@ São desbloqueados exclusivamente pelas respectivas formas.
 
 Seus valores não constituem referências de construção convencional.
 
-### 36.6. Registro de técnica
+### 37.6. Registro de técnica
 
 **Nome:**
 
@@ -2096,7 +2198,7 @@ Seus valores não constituem referências de construção convencional.
 
 **Limitações:**
 
-## 37. Compatibilidade com Senjutsu e Marca da Maldição
+## 38. Compatibilidade com Senjutsu e Marca da Maldição
 
 Transformações de Bijū não podem permanecer simultaneamente ativas com Modo Sábio ou Marca da Maldição.
 
@@ -2119,7 +2221,7 @@ A Marca I continua incapaz de potencializar jutsus utilizando EN.
 
 Seu acesso à potencialização por RAB constitui uma capacidade independente, adquirida mediante dominação da Bijū.
 
-### 37.1. Encerramento de modos
+### 38.1. Encerramento de modos
 
 Uma manifestação involuntária de Estágio I encerra outras transformações incompatíveis.
 
@@ -2127,7 +2229,7 @@ As penalidades de encerramento são aplicadas normalmente.
 
 A ativação voluntária de uma transformação controlada exige o encerramento prévio de outros modos.
 
-### 37.2. Marca involuntária
+### 38.2. Marca involuntária
 
 A ativação involuntária da Marca fica temporariamente suspensa enquanto uma manifestação de Bijū estiver ativa.
 
@@ -2135,9 +2237,9 @@ Ao encerrar a manifestação, verifique o chakra pessoal.
 
 Caso esteja em zero, aplique imediatamente as regras de ativação involuntária da Marca.
 
-## 38. Consulta rápida
+## 39. Consulta rápida
 
-### 38.1. Subjugação e cooperação
+### 39.1. Subjugação e cooperação
 
 | Característica | Subjugação | Cooperação |
 |---|---|---|
@@ -2153,7 +2255,7 @@ Caso esteja em zero, aplique imediatamente as regras de ativação involuntária
 | Elementos e Kekkei Genkai | Desbloqueados | Desbloqueados |
 | RAB | Desbloqueada | Desbloqueada |
 
-### 38.2. Transformações
+### 39.2. Transformações
 
 | Forma | Passos | Redução | Manutenção | Acesso RAB | Rank máximo de manifestação |
 |---|---|---|---|---|---|
@@ -2163,7 +2265,7 @@ Caso esteja em zero, aplique imediatamente as regras de ativação involuntária
 | II Avançado | 8 | 5 | 6 | 80% | A |
 | Nível 3 | 9 | 6 | 8 ou 10 | 100% | S |
 
-### 38.3. Duração máxima das formas
+### 39.3. Duração máxima das formas
 
 Considerando RAB inicialmente completa, sem potencializações, técnicas ou outros consumos.
 
@@ -2183,7 +2285,7 @@ Os valores representam turnos com manutenção integralmente paga.
 
 Potencializações, técnicas e peculiaridades reduzem a duração disponível.
 
-## 39. Registro do Jinchūriki
+## 40. Registro do Jinchūriki
 
 ### Identificação
 

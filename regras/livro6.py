@@ -38,7 +38,7 @@ def _sec(f):
     parts=re.split(r'(?m)^(?=## \d+\. )',open(os.path.join(HERE,'extra',f),encoding='utf-8').read())[1:]
     return {int(re.match(r'## (\d+)\.',x).group(1)):x for x in parts}
 SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md')}
-assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,40))
+assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,41))
 CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração','s',[1]),
 ('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu','s',[2,3]),
 ('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios','s',[4,5,6]),
@@ -49,8 +49,8 @@ CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração
 ('Jinchūriki e vazamento','jinchuriki','人','Benefícios, gatilhos, patamares e chakra liberado','b',[11,12,13,14,15,16]),
 ('Descontrole e encerramento','contencao','抑','Comportamento, intervenção, desfecho e libertação','b',[17,18,19]),
 ('Autodomínio, relacionamento e domínio','dominio','心','Desafio do Eu, aproximação, subjugação e cooperação','b',[20,21,22,23,24,25]),
-('RAB e transformações','rab','変','Reserva, limites de acesso, potencialização e Níveis','b',[26,27,28,29,30,31,32,33]),
-('Técnicas, consulta e registro (Bijū)','consulta2','録','Treinamento, peculiaridades, técnicas, tabelas e registro','b',[34,35,36,37,38,39])]
+('RAB e transformações','rab','変','Reserva, limites de acesso, potencialização e Níveis','b',[26,27,28,29,30,31,32,33,34]),
+('Técnicas, consulta e registro (Bijū)','consulta2','録','Treinamento, peculiaridades, técnicas, tabelas e registro','b',[35,36,37,38,39,40])]
 secs=[];src={}
 for titulo,sid,k,sub,w,ns in CAP:
     md=f'# {titulo}\n\n'+'\n'.join(SS[w][n].strip()+'\n' for n in ns)
@@ -79,7 +79,7 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.3, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v0.4, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
 head=head.replace('</head>',CSSL+'</head>')
