@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="Livro Extra v0.2, publicado junto com os Livros I a V do mesmo commit (base fe434d8)">
+<meta name="build" content="Livro Extra v0.3, publicado junto com os Livros I a V do mesmo commit (base 3b0de4e)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Livro Extra · Ninja Era</title>
 <meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">
@@ -174,8 +174,10 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <li><a href="#biju"><span>尾</span>Bijū: regras e fichas</a></li>
     <li><a href="#selamento"><span>封</span>Derrota, selamento e extração</a></li>
     <li><a href="#jinchuriki"><span>人</span>Jinchūriki e vazamento</a></li>
-    <li><a href="#contencao"><span>抑</span>Contenção e desfecho</a></li>
-    <li><a href="#consulta2"><span>録</span>Consulta e registro (Bijū)</a></li>
+    <li><a href="#contencao"><span>抑</span>Descontrole e encerramento</a></li>
+    <li><a href="#dominio"><span>心</span>Autodomínio, relacionamento e domínio</a></li>
+    <li><a href="#rab"><span>変</span>RAB e transformações</a></li>
+    <li><a href="#consulta2"><span>録</span>Técnicas, consulta e registro (Bijū)</a></li>
   </ol>
 </section>
 <section class="pagina" id="energia">
@@ -550,552 +552,765 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
 </section>
 <section class="pagina" id="biju">
   <div class="cab"><span class="hanko" lang="ja">尾</span><div><h2>Bijū: regras e fichas</h2><p>Estados, nove fichas, capacidades e elementos</p></div></div>
-  <h3>1. Regras gerais das Bijū</h3>
-  <p>As Bijū são classificadas como criaturas excepcionais de categoria Lendária e tamanho Colossal.</p>
-  <p>Cada Bijū possui:</p>
-  <ul class="lista"><li>Ficha própria.</li><li>Reserva independente de chakra.</li><li>Atributos e disciplinas.</li><li>Capacidades exclusivas.</li><li>Elementos dominados.</li><li>Kekkei Genkai, quando aplicável.</li><li>Bônus passivo concedido ao hospedeiro.</li><li>Distribuição própria de amplificações durante manifestações.</li></ul>
-  <p>Uma Bijū pode apresentar quatro estados.</p>
-  <div class="tabela"><table><tr><th>Estado</th><th>Efeito</th></tr><tr><td>Livre</td><td>Utiliza integralmente sua ficha.</td></tr><tr><td>Derrotada</td><td>Possui 0 PV e pode ser selada.</td></tr><tr><td>Selada</td><td>Permanece aprisionada em um hospedeiro.</td></tr><tr><td>Dissipada</td><td>Não possui corpo físico até completar seu renascimento.</td></tr></table></div>
-  <p>Uma mesma Bijū não pode estar simultaneamente selada em dois hospedeiros.</p>
-  <p>Um personagem não pode possuir mais de uma Bijū selada.</p>
-  <p><b>1.1. Regras excepcionais</b></p>
-  <p>As Bijū utilizam os dados, atributos, disciplinas, defesas e ações convencionais do sistema.</p>
-  <p>Entretanto, seus PV e reservas de chakra são definidos diretamente em suas fichas, sem utilizar a fórmula convencional de personagens jogadores.</p>
-  <p>Todas possuem Grau 5.</p>
-  <p>Cada Bijū recupera 5 pontos de chakra no início de seu turno, respeitando sua reserva máxima e as regras de técnicas sustentadas.</p>
-  <p>As Bijū não podem Forçar Chakra utilizando PV.</p>
+  <h3>1. Regras gerais</h3>
+  <p><b>1.1. Estados de uma Bijū</b></p>
+  <div class="tabela"><table><tr><th>Estado</th><th>Efeito</th></tr><tr><td>Livre</td><td>Utiliza integralmente sua ficha individual.</td></tr><tr><td>Derrotada</td><td>Possui 0 PV e está disponível para selamento.</td></tr><tr><td>Selada</td><td>Encontra-se aprisionada em um hospedeiro.</td></tr><tr><td>Dissipada</td><td>Não possui corpo físico até concluir seu renascimento.</td></tr></table></div>
+  <p>Uma Bijū não pode estar simultaneamente selada em dois hospedeiros.</p>
+  <p>Um personagem não pode possuir mais de uma Bijū.</p>
   <p><b>1.2. Características compartilhadas</b></p>
-  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Categoria</td><td>Lendária</td></tr><tr><td>Tipo</td><td>Criatura excepcional</td></tr><tr><td>Tamanho</td><td>Colossal</td></tr><tr><td>Pontos de Chefe</td><td>4 por rodada</td></tr><tr><td>Ações</td><td>1 Ação, 1 Ação Bônus, 1 Movimento e 1 Reação</td></tr><tr><td>Imunidade biológica</td><td>Venenos, doenças e afogamento</td></tr><tr><td>Necessidades biológicas</td><td>Não precisa comer, beber ou respirar</td></tr><tr><td>Genjutsu</td><td>Suscetível normalmente</td></tr><tr><td>Fūinjutsu</td><td>Suscetível normalmente</td></tr><tr><td>Condições</td><td>Aplicadas normalmente, respeitando tamanho e resistências</td></tr></table></div>
-  <p>O tamanho não concede imunidade automática a manobras ou condições.</p>
-  <p>Cada Bijū possui uma única reserva de PV. Seus membros e caudas não possuem turnos, ações ou reservas independentes.</p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Valor</th></tr><tr><td>Grau</td><td>5</td></tr><tr><td>Categoria</td><td>Lendária</td></tr><tr><td>Tamanho</td><td>Colossal</td></tr><tr><td>Pontos de Chefe</td><td>4 por rodada</td></tr><tr><td>Ações</td><td>Economia convencional</td></tr><tr><td>Recuperação de chakra</td><td>5 por rodada</td></tr><tr><td>Imunidades</td><td>Venenos, doenças e afogamento</td></tr><tr><td>Genjutsu</td><td>Suscetível</td></tr><tr><td>Fūinjutsu</td><td>Suscetível</td></tr></table></div>
+  <p>Os PV máximos e reservas de chakra das Bijū são definidos diretamente em suas fichas.</p>
+  <p>As Bijū não podem utilizar PV para Forçar Chakra.</p>
+  <p>Técnicas sustentadas seguem as regras convencionais de recuperação de chakra.</p>
+  <p>Membros, caudas e demais estruturas corporais não possuem reservas independentes de PV ou ações adicionais.</p>
   <p><b>1.3. Pontos de Chefe</b></p>
-  <div class="tabela"><table><tr><th>Capacidade</th><th>Custo</th></tr><tr><td>Movimento adicional</td><td>1 PdC</td></tr><tr><td>Interação adicional com cenário</td><td>1 PdC</td></tr><tr><td>Alterar comportamento</td><td>1 PdC</td></tr><tr><td>Defesa especial</td><td>2 PdC</td></tr><tr><td>Habilidade especial anunciada</td><td>2 PdC</td></tr><tr><td>Técnica adicional</td><td>3 PdC</td></tr></table></div>
-  <p>Os Pontos de Chefe não substituem custos de chakra.</p>
-  <p>Não são acumulados entre rodadas.</p>
-  <p>Uma Bijū pode utilizar no máximo uma técnica adicional por rodada.</p>
+  <div class="tabela"><table><tr><th>Capacidade</th><th>Custo</th></tr><tr><td>Movimento adicional</td><td>1 PdC</td></tr><tr><td>Interação adicional</td><td>1 PdC</td></tr><tr><td>Alterar comportamento</td><td>1 PdC</td></tr><tr><td>Defesa especial</td><td>2 PdC</td></tr><tr><td>Habilidade especial anunciada</td><td>2 PdC</td></tr><tr><td>Técnica adicional</td><td>3 PdC</td></tr></table></div>
+  <p>Os Pontos de Chefe não substituem chakra.</p>
+  <p>Não podem ser acumulados entre rodadas.</p>
+  <p>Uma Bijū pode utilizar no máximo uma técnica adicional por rodada por meio de Pontos de Chefe.</p>
   <h3>2. Fichas das nove Bijū</h3>
   <p><b>2.1. Recursos</b></p>
-  <div class="tabela"><table><tr><th>Bijū</th><th>Caudas</th><th>PV máximos</th><th>Chakra máximo</th><th>PA de referência</th></tr><tr><td>Shukaku</td><td>1</td><td>180</td><td>52</td><td>12</td></tr><tr><td>Matatabi</td><td>2</td><td>165</td><td>56</td><td>12</td></tr><tr><td>Isobu</td><td>3</td><td>220</td><td>60</td><td>13</td></tr><tr><td>Son Gokū</td><td>4</td><td>210</td><td>64</td><td>13</td></tr><tr><td>Kokuō</td><td>5</td><td>195</td><td>68</td><td>13</td></tr><tr><td>Saiken</td><td>6</td><td>215</td><td>72</td><td>14</td></tr><tr><td>Chōmei</td><td>7</td><td>185</td><td>76</td><td>14</td></tr><tr><td>Gyūki</td><td>8</td><td>240</td><td>80</td><td>15</td></tr><tr><td>Kurama</td><td>9</td><td>250</td><td>84</td><td>16</td></tr></table></div>
-  <p>Os valores de PA são referências específicas destas criaturas excepcionais.</p>
-  <p>A quantidade de caudas determina a progressão da reserva máxima de chakra, mas não determina isoladamente PV, atributos, resistências ou capacidades ofensivas.</p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Caudas</th><th>PV</th><th>Chakra</th><th>PA</th></tr><tr><td>Shukaku</td><td>1</td><td>180</td><td>52</td><td>12</td></tr><tr><td>Matatabi</td><td>2</td><td>165</td><td>56</td><td>12</td></tr><tr><td>Isobu</td><td>3</td><td>220</td><td>60</td><td>13</td></tr><tr><td>Son Gokū</td><td>4</td><td>210</td><td>64</td><td>13</td></tr><tr><td>Kokuō</td><td>5</td><td>195</td><td>68</td><td>13</td></tr><tr><td>Saiken</td><td>6</td><td>215</td><td>72</td><td>14</td></tr><tr><td>Chōmei</td><td>7</td><td>185</td><td>76</td><td>14</td></tr><tr><td>Gyūki</td><td>8</td><td>240</td><td>80</td><td>15</td></tr><tr><td>Kurama</td><td>9</td><td>250</td><td>84</td><td>16</td></tr></table></div>
   <p><b>2.2. Atributos</b></p>
-  <div class="tabela"><table><tr><th>Bijū</th><th>Força</th><th>Agilidade</th><th>Vigor</th><th>Intelecto</th><th>Espírito</th><th>Dado de Chakra</th></tr><tr><td>Shukaku</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td></tr><tr><td>Matatabi</td><td>d10</td><td>d12</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td></tr><tr><td>Isobu</td><td>d10</td><td>d6</td><td>d12</td><td>d8</td><td>d12</td><td>d12</td></tr><tr><td>Son Gokū</td><td>d12</td><td>d10</td><td>d12</td><td>d8</td><td>d12</td><td>d12</td></tr><tr><td>Kokuō</td><td>d12</td><td>d12</td><td>d10</td><td>d8</td><td>d10</td><td>d10</td></tr><tr><td>Saiken</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td></tr><tr><td>Chōmei</td><td>d10</td><td>d12</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td></tr><tr><td>Gyūki</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td></tr><tr><td>Kurama</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Bijū</th><th>FOR</th><th>AGI</th><th>VIG</th><th>INT</th><th>ESP</th><th>Chakra</th></tr><tr><td>Shukaku</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td></tr><tr><td>Matatabi</td><td>d10</td><td>d12</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td></tr><tr><td>Isobu</td><td>d10</td><td>d6</td><td>d12</td><td>d8</td><td>d12</td><td>d12</td></tr><tr><td>Son Gokū</td><td>d12</td><td>d10</td><td>d12</td><td>d8</td><td>d12</td><td>d12</td></tr><tr><td>Kokuō</td><td>d12</td><td>d12</td><td>d10</td><td>d8</td><td>d10</td><td>d10</td></tr><tr><td>Saiken</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td></tr><tr><td>Chōmei</td><td>d10</td><td>d12</td><td>d10</td><td>d8</td><td>d12</td><td>d10</td></tr><tr><td>Gyūki</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td></tr><tr><td>Kurama</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td><td>d12</td></tr></table></div>
   <p><b>2.3. Defesas</b></p>
   <div class="tabela"><table><tr><th>Bijū</th><th>Reflexos</th><th>Fortitude</th><th>Vontade</th><th>Percepção</th></tr><tr><td>Shukaku</td><td>8</td><td>10</td><td>10</td><td>9</td></tr><tr><td>Matatabi</td><td>10</td><td>9</td><td>10</td><td>8</td></tr><tr><td>Isobu</td><td>7</td><td>10</td><td>10</td><td>8</td></tr><tr><td>Son Gokū</td><td>9</td><td>10</td><td>10</td><td>8</td></tr><tr><td>Kokuō</td><td>10</td><td>9</td><td>9</td><td>8</td></tr><tr><td>Saiken</td><td>8</td><td>10</td><td>10</td><td>9</td></tr><tr><td>Chōmei</td><td>10</td><td>9</td><td>10</td><td>8</td></tr><tr><td>Gyūki</td><td>9</td><td>10</td><td>10</td><td>10</td></tr><tr><td>Kurama</td><td>10</td><td>10</td><td>10</td><td>10</td></tr></table></div>
-  <p>Proteções corporais são calculadas separadamente das defesas.</p>
   <p><b>2.4. Disciplinas</b></p>
   <div class="tabela"><table><tr><th>Bijū</th><th>Taijutsu</th><th>Ninjutsu</th><th>Genjutsu</th></tr><tr><td>Shukaku</td><td>d10</td><td>d12</td><td>d6</td></tr><tr><td>Matatabi</td><td>d12</td><td>d12</td><td>d4</td></tr><tr><td>Isobu</td><td>d10</td><td>d12</td><td>d8</td></tr><tr><td>Son Gokū</td><td>d12</td><td>d12</td><td>d4</td></tr><tr><td>Kokuō</td><td>d12</td><td>d10</td><td>d4</td></tr><tr><td>Saiken</td><td>d10</td><td>d12</td><td>d6</td></tr><tr><td>Chōmei</td><td>d10</td><td>d12</td><td>d6</td></tr><tr><td>Gyūki</td><td>d12</td><td>d12</td><td>d8</td></tr><tr><td>Kurama</td><td>d12</td><td>d12</td><td>d8</td></tr></table></div>
   <p>Todas possuem Kenjutsu d4 e Bukijutsu d4.</p>
   <p><b>2.5. Perícias</b></p>
   <div class="tabela"><table><tr><th>Bijū</th><th>Atletismo</th><th>Furtividade</th><th>Controle de Chakra</th><th>Investigação</th><th>Conhecimento Ninja</th></tr><tr><td>Shukaku</td><td>d10</td><td>d6</td><td>d12</td><td>d10</td><td>d10</td></tr><tr><td>Matatabi</td><td>d12</td><td>d10</td><td>d12</td><td>d8</td><td>d8</td></tr><tr><td>Isobu</td><td>d10</td><td>d8</td><td>d12</td><td>d8</td><td>d8</td></tr><tr><td>Son Gokū</td><td>d12</td><td>d6</td><td>d12</td><td>d8</td><td>d10</td></tr><tr><td>Kokuō</td><td>d12</td><td>d6</td><td>d10</td><td>d8</td><td>d8</td></tr><tr><td>Saiken</td><td>d8</td><td>d6</td><td>d12</td><td>d10</td><td>d10</td></tr><tr><td>Chōmei</td><td>d12</td><td>d10</td><td>d12</td><td>d8</td><td>d8</td></tr><tr><td>Gyūki</td><td>d12</td><td>d8</td><td>d12</td><td>d12</td><td>d12</td></tr><tr><td>Kurama</td><td>d12</td><td>d10</td><td>d12</td><td>d12</td><td>d12</td></tr></table></div>
   <p>Todas possuem Medicina d4, Enganação d8 e Influência d10.</p>
-  <h3>3. Capacidades compartilhadas das Bijū</h3>
-  <p>As capacidades desta seção estão disponíveis para todas as Bijū livres.</p>
+  <p>Perícias não especificadas utilizam d4.</p>
+  <h3>3. Capacidades compartilhadas das Bijū livres</h3>
   <p><b>3.1. Ataque corporal</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Tipo</td><td>Taijutsu</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Corpo a corpo</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Taijutsu + bônus de Força ou Agilidade</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>Dado de Taijutsu + bônus de Força ou Agilidade</td></tr></table></div>
-  <p>O ataque utiliza o atributo escolhido tanto na execução quanto no dano.</p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Corpo a corpo</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Taijutsu + FOR ou AGI</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>Dado de Taijutsu + bônus do atributo utilizado</td></tr></table></div>
   <p><b>3.2. Golpe de cauda</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Tipo</td><td>Taijutsu</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>Até 3 na mesma faixa</td></tr><tr><td>Teste</td><td>Taijutsu + bônus de Força</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>2d10 + bônus de Força</td></tr></table></div>
-  <p>Role uma execução e compare o resultado individualmente com as defesas dos alvos.</p>
-  <p>Role o dano uma única vez.</p>
-  <p>Não pode ser utilizado mais de uma vez por rodada.</p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>Até 3 na mesma faixa</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>2d10 + FOR</td></tr><tr><td>Limite</td><td>Uma vez por rodada</td></tr></table></div>
+  <p>Realize uma única execução e uma única rolagem de dano, comparando o resultado com as defesas individuais.</p>
   <p><b>3.3. Rajada de chakra</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Rank</td><td>B</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Ninjutsu</td></tr></table></div>
-  <p>Dano de chakra sem natureza elemental.</p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Rank</td><td>B</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Ninjutsu</td></tr></table></div>
   <p><b>3.4. Bijūdama incompleta</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Rank</td><td>A</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d10 + bônus de Ninjutsu</td></tr><tr><td>Preparação</td><td>Nenhuma</td></tr><tr><td>Limite</td><td>Uma utilização por rodada</td></tr></table></div>
-  <p>Atinge todas as criaturas presentes na área selecionada, incluindo aliados.</p>
-  <p>Pode participar de choques de jutsus.</p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Rank</td><td>A</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d10 + bônus de Ninjutsu</td></tr><tr><td>Limite</td><td>Uma vez por rodada</td></tr></table></div>
+  <p>Atinge todas as criaturas presentes na área selecionada.</p>
   <p><b>3.5. Bijūdama completa</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Rank</td><td>S</td></tr><tr><td>Uso</td><td>Ação de preparação e Ação de disparo</td></tr><tr><td>Custo</td><td>16 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>6d12 + bônus de Ninjutsu</td></tr><tr><td>Limite</td><td>Uma preparação simultânea</td></tr></table></div>
-  <p>O custo é pago no início da preparação.</p>
-  <p>A técnica somente pode ser disparada a partir do próximo turno da Bijū.</p>
-  <p>Durante a preparação, a Bijū pode realizar Movimento e Reação, mas não pode utilizar outras técnicas ou ações ofensivas.</p>
-  <p>Caso fique incapacitada antes do disparo, a preparação é perdida sem restituição do chakra.</p>
-  <p>O dano também é aplicado aos objetos destrutíveis atingidos, utilizando as regras do Livro V.</p>
-  <p>A Bijūdama completa é uma capacidade excepcional de Bijū, não um modelo convencional de criação de jutsus para personagens jogadores.</p>
-  <h3>4. Capacidades individuais</h3>
-  <p>Todas as capacidades abaixo pertencem à ficha da Bijū livre. Elas não são automaticamente concedidas ao hospedeiro.</p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Rank</td><td>S</td></tr><tr><td>Uso</td><td>Ação de preparação e Ação de disparo</td></tr><tr><td>Custo</td><td>16 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>6d12 + bônus de Ninjutsu</td></tr></table></div>
+  <p>O custo é pago durante a preparação.</p>
+  <p>O disparo somente pode ocorrer a partir do próximo turno.</p>
+  <p>Durante a preparação, não pode realizar outras ações ofensivas.</p>
+  <p>Movimento e Reação permanecem disponíveis.</p>
+  <p>Incapacitação ou interrupção da preparação cancela a técnica sem restituir seu custo.</p>
+  <p>Pode participar de choques de jutsus.</p>
+  <p>Os valores das técnicas compartilhadas das Bijū livres não constituem referências de construção convencional de jutsus por PP.</p>
+  <h3>4. Capacidades individuais das Bijū livres</h3>
   <p><b>4.1. Shukaku — Uma Cauda</b></p>
-  <p><b>Elementos dominados:</b> Vento e Terra.</p>
+  <p><b>Elementos:</b> Terra e Vento.</p>
   <p><b>Kekkei Genkai:</b> Jiton — Liberação de Magnetismo.</p>
-  <p><b>Proteção de areia.</b> Redução fixa de 4 pontos de dano físico por resolução.</p>
-  <p><b>Prisão de areia.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Efeito</td><td>Preso por até 2 rodadas</td></tr></table></div>
-  <p>O alvo pode utilizar uma Ação para escapar com Atletismo + bônus de Força contra DT 14.</p>
-  <p>Não acumula duração.</p>
-  <p><b>Tempestade de areia.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>6 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Ninjutsu</td></tr><tr><td>Efeito adicional</td><td>Área obscurecida por 2 rodadas</td></tr></table></div>
-  <p>Ataques que atravessem a área sofrem desvantagem.</p>
-  <p>Shukaku não sofre essa penalidade.</p>
+  <p><b>Proteção de areia.</b> Redução fixa de 4 pontos de dano físico.</p>
+  <p><b>Prisão de areia</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Efeito</td><td>Preso por até 2 rodadas</td></tr><tr><td>Resistência</td><td>Ação e Atletismo + FOR, DT 14</td></tr></table></div>
+  <p><b>Tempestade de areia</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>6 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Ninjutsu</td></tr><tr><td>Duração</td><td>2 rodadas</td></tr></table></div>
+  <p>Ataques dependentes de visão que atravessem a área sofrem desvantagem.</p>
+  <p>Shukaku ignora essa penalidade.</p>
   <p><b>4.2. Matatabi — Duas Caudas</b></p>
-  <p><b>Elemento dominado:</b> Fogo.</p>
-  <p><b>Capacidade exclusiva:</b> Chamas Azuis.</p>
-  <p><b>Mobilidade felina.</b> Recebe um Movimento adicional por turno.</p>
-  <p><b>Resistência ígnea.</b> Redução fixa de 4 pontos de dano de Fogo.</p>
-  <p><b>Chamas Azuis.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>6 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d10 + bônus de Ninjutsu</td></tr><tr><td>Efeito adicional</td><td>1d6 de dano de Fogo no fim do próximo turno do alvo atingido</td></tr></table></div>
-  <p>O dano adicional não se acumula com outra aplicação de Chamas Azuis.</p>
+  <p><b>Elemento:</b> Fogo.</p>
+  <p><b>Capacidade especial:</b> Chamas Azuis.</p>
+  <p><b>Mobilidade felina.</b> Um Movimento adicional por turno.</p>
+  <p><b>Resistência ígnea.</b> Redução fixa de 4 contra dano de Fogo.</p>
+  <p><b>Chamas Azuis</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>6 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d10 + bônus de Ninjutsu</td></tr><tr><td>Efeito adicional</td><td>1d6 de dano de Fogo no final do próximo turno do alvo</td></tr></table></div>
+  <p>O dano adicional não se acumula com novas aplicações da mesma técnica.</p>
   <p><b>4.3. Isobu — Três Caudas</b></p>
-  <p><b>Elemento dominado:</b> Água.</p>
-  <p><b>Capacidade exclusiva:</b> Formação de Coral.</p>
+  <p><b>Elemento:</b> Água.</p>
+  <p><b>Capacidade especial:</b> Formação de Coral.</p>
   <p><b>Carapaça.</b> Redução fixa de 5 pontos de dano físico.</p>
-  <p><b>Adaptação aquática.</b> Não sofre penalidades de movimentação aquática.</p>
-  <p><b>Formação de coral.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Corpo a corpo</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Fortitude</td></tr><tr><td>Dano</td><td>2d8 + bônus de Ninjutsu</td></tr><tr><td>Efeito</td><td>Preso por até 2 rodadas</td></tr></table></div>
-  <p>Escapar exige uma Ação e Atletismo + bônus de Força contra DT 14.</p>
-  <p><b>Impacto de carapaça.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Taijutsu + bônus de Força</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d10 + bônus de Força</td></tr></table></div>
-  <p>Caso supere a defesa por 5 ou mais, o alvo também fica Caído.</p>
+  <p><b>Adaptação aquática.</b> Movimentação aquática sem penalidades.</p>
+  <p><b>Formação de coral</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Corpo a corpo</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Fortitude</td></tr><tr><td>Dano</td><td>2d8 + bônus de Ninjutsu</td></tr><tr><td>Efeito</td><td>Preso por até 2 rodadas</td></tr><tr><td>Resistência</td><td>Ação e Atletismo + FOR, DT 14</td></tr></table></div>
+  <p><b>Impacto de carapaça</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d10 + FOR</td></tr></table></div>
+  <p>Superar a defesa por 5 ou mais também aplica Caído.</p>
   <p><b>4.4. Son Gokū — Quatro Caudas</b></p>
-  <p><b>Elementos dominados:</b> Fogo e Terra.</p>
+  <p><b>Elementos:</b> Fogo e Terra.</p>
   <p><b>Kekkei Genkai:</b> Yōton — Liberação de Lava.</p>
-  <p><b>Força vulcânica.</b> Recebe vantagem em testes de Atletismo para Derrubar, Empurrar e escapar de imobilizações físicas.</p>
-  <p><b>Resistência vulcânica.</b> Redução fixa de 4 pontos de dano de Fogo ou Lava.</p>
-  <p><b>Liberação de lava.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>7 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d8 + bônus de Ninjutsu</td></tr><tr><td>Duração da área</td><td>2 rodadas</td></tr></table></div>
-  <p>A área permanece como terreno perigoso.</p>
-  <p>Criaturas que entrarem nela ou terminarem seu turno dentro dela sofrem 1d8 de dano de Lava, no máximo uma vez por rodada.</p>
-  <p>Son Gokū não recebe dano da área criada por essa capacidade.</p>
+  <p><b>Força vulcânica.</b> Vantagem em testes de Atletismo para Derrubar, Empurrar e escapar de imobilizações físicas.</p>
+  <p><b>Resistência vulcânica.</b> Redução fixa de 4 contra Fogo e Lava.</p>
+  <p><b>Liberação de lava</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>7 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d8 + bônus de Ninjutsu</td></tr><tr><td>Duração da área</td><td>2 rodadas</td></tr></table></div>
+  <p>Criaturas que entrarem ou encerrarem o turno na área sofrem 1d8 de dano de Lava, limitado a uma aplicação por rodada.</p>
+  <p>Son Gokū ignora o dano persistente da própria técnica.</p>
   <p><b>4.5. Kokuō — Cinco Caudas</b></p>
-  <p><b>Elementos dominados:</b> Água e Fogo.</p>
+  <p><b>Elementos:</b> Água e Fogo.</p>
   <p><b>Kekkei Genkai:</b> Futton — Liberação de Ebulição.</p>
-  <p><b>Propulsão corporal.</b> Recebe um Movimento adicional por turno.</p>
-  <p><b>Pressurização de chakra.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação Bônus</td></tr><tr><td>Custo</td><td>4 chakra</td></tr><tr><td>Duração</td><td>Até o fim do turno</td></tr><tr><td>Efeito</td><td>+2 no próximo teste ofensivo de Taijutsu e +1d8 no dano correspondente</td></tr></table></div>
-  <p>Somente um ataque pode receber o benefício.</p>
-  <p><b>Investida de vapor.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>3 chakra</td></tr><tr><td>Alcance inicial</td><td>Perto</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Taijutsu + bônus de Força</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d10 + bônus de Força</td></tr></table></div>
-  <p>Kokuō termina o ataque corpo a corpo com o alvo.</p>
-  <p>A execução bem-sucedida desloca o alvo em uma faixa, quando seu tamanho permitir.</p>
+  <p><b>Propulsão corporal.</b> Um Movimento adicional por turno.</p>
+  <p><b>Pressurização de chakra</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação Bônus</td></tr><tr><td>Custo</td><td>4 chakra</td></tr><tr><td>Efeito</td><td>+2 na próxima execução ofensiva de Taijutsu e +1d8 de dano</td></tr><tr><td>Duração</td><td>Até o fim do turno</td></tr><tr><td>Limite</td><td>Um ataque</td></tr></table></div>
+  <p><b>Investida de vapor</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>3 chakra</td></tr><tr><td>Alcance inicial</td><td>Perto</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d10 + FOR</td></tr></table></div>
+  <p>Kokuō termina a execução corpo a corpo com o alvo.</p>
+  <p>Um acerto desloca o alvo em uma faixa, respeitando as regras de tamanho.</p>
   <p><b>4.6. Saiken — Seis Caudas</b></p>
-  <p><b>Elemento dominado:</b> Água.</p>
-  <p><b>Capacidades exclusivas:</b> Corrosão e Bolhas de Chakra.</p>
-  <p><b>Corpo viscoso.</b> Recebe vantagem nos testes para escapar da condição Preso.</p>
+  <p><b>Elemento:</b> Água.</p>
+  <p><b>Capacidades especiais:</b> Corrosão e Bolhas de Chakra.</p>
+  <p><b>Corpo viscoso.</b> Vantagem para escapar da condição Preso.</p>
   <p><b>Resistência corrosiva.</b> Imunidade ao dano corrosivo.</p>
-  <p><b>Secreção corrosiva.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>6 chakra</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Fortitude</td></tr><tr><td>Dano</td><td>3d10 + bônus de Ninjutsu</td></tr></table></div>
-  <p>Alvos atingidos têm sua redução de dano proveniente de equipamento reduzida em 2 até o final do próximo turno de Saiken, mínimo zero.</p>
-  <p>O efeito não se acumula e não danifica permanentemente equipamentos.</p>
-  <p><b>Bolhas explosivas.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>Até 3 na mesma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Ninjutsu</td></tr></table></div>
+  <p><b>Secreção corrosiva</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>6 chakra</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Fortitude</td></tr><tr><td>Dano</td><td>3d10 + bônus de Ninjutsu</td></tr></table></div>
+  <p>Reduz em 2 a proteção proveniente de equipamentos dos alvos atingidos até o final do próximo turno de Saiken.</p>
+  <p>O efeito não se acumula e não reduz a proteção abaixo de zero.</p>
+  <p><b>Bolhas explosivas</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>Até 3 na mesma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Ninjutsu</td></tr></table></div>
   <p><b>4.7. Chōmei — Sete Caudas</b></p>
-  <p><b>Capacidades exclusivas:</b> Voo e Escamas de Chakra.</p>
-  <p><b>Voo.</b> Pode utilizar seu Movimento normal para deslocamento aéreo.</p>
-  <p><b>Mobilidade aérea.</b> Recebe um Movimento adicional por turno enquanto estiver voando.</p>
-  <p><b>Nuvem de escamas.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Fortitude</td></tr><tr><td>Dano</td><td>Nenhum</td></tr><tr><td>Efeito</td><td>Cego até o final do próximo turno do alvo</td></tr></table></div>
+  <p><b>Capacidades especiais:</b> Voo e Escamas de Chakra.</p>
+  <p><b>Voo.</b> Utiliza o Movimento convencional para deslocamento aéreo.</p>
+  <p><b>Mobilidade aérea.</b> Um Movimento adicional por turno enquanto estiver voando.</p>
+  <p><b>Nuvem de escamas</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>5 chakra</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Fortitude</td></tr><tr><td>Dano</td><td>Nenhum</td></tr><tr><td>Efeito</td><td>Cego até o final do próximo turno do alvo</td></tr></table></div>
   <p>Chōmei é imune às próprias escamas.</p>
-  <p><b>Investida aérea.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Requisito</td><td>Estar voando</td></tr><tr><td>Alcance inicial</td><td>Perto</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Taijutsu + bônus de Agilidade</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + bônus de Agilidade</td></tr></table></div>
-  <p>Chōmei termina a execução corpo a corpo com o alvo.</p>
+  <p><b>Investida aérea</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Requisito</td><td>Estar voando</td></tr><tr><td>Alcance inicial</td><td>Perto</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Taijutsu + AGI</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>3d8 + AGI</td></tr></table></div>
+  <p>Termina a execução corpo a corpo com o alvo.</p>
   <p><b>4.8. Gyūki — Oito Caudas</b></p>
-  <p><b>Capacidade exclusiva:</b> Produção de Tinta.</p>
+  <p><b>Capacidades especiais:</b> Tinta e Tentáculos.</p>
   <p><b>Proteção corporal.</b> Redução fixa de 3 pontos de dano físico.</p>
-  <p><b>Tentáculos.</b> Ataques corporais básicos podem atingir alvos na faixa Perto.</p>
-  <p><b>Imobilização por tentáculos.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>Até 2</td></tr><tr><td>Teste</td><td>Taijutsu + bônus de Força</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Efeito</td><td>Preso</td></tr></table></div>
-  <p>Cada alvo pode utilizar uma Ação para escapar com Atletismo + bônus de Força contra DT 14.</p>
-  <p>Gyūki precisa gastar sua Ação nos turnos seguintes para manter a imobilização. Caso não o faça, os alvos são liberados.</p>
-  <p><b>Nuvem de tinta.</b></p>
+  <p><b>Tentáculos.</b> Ataques corporais alcançam Perto.</p>
+  <p><b>Imobilização por tentáculos</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>Até 2</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Efeito</td><td>Preso</td></tr><tr><td>Resistência</td><td>Ação e Atletismo + FOR, DT 14</td></tr></table></div>
+  <p>Manter os alvos presos exige uma Ação a cada turno subsequente.</p>
+  <p><b>Nuvem de tinta</b></p>
   <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>4 chakra</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Duração</td><td>2 rodadas</td></tr></table></div>
   <p>Ataques dependentes de visão que atravessem a área sofrem desvantagem.</p>
-  <p>Gyūki não sofre essa penalidade.</p>
+  <p>Gyūki ignora essa penalidade.</p>
   <p><b>4.9. Kurama — Nove Caudas</b></p>
-  <p><b>Capacidade exclusiva:</b> Percepção de Emoções Negativas.</p>
+  <p><b>Elementos:</b> Fogo e Vento.</p>
+  <p><b>Capacidade especial:</b> Percepção de Emoções Negativas.</p>
   <p><b>Proteção corporal.</b> Redução fixa de 3 pontos de dano físico.</p>
-  <p><b>Percepção de emoções negativas.</b> Detecta automaticamente criaturas conscientes com intenção hostil até a faixa Longe.</p>
-  <p>Contra ocultações de chakra ou presença, realiza Investigação + bônus de Intelecto com vantagem contra a dificuldade da ocultação.</p>
-  <p>Não permite ler pensamentos, memórias ou detectar automaticamente criaturas sem intenção hostil.</p>
-  <p><b>Rajada de chakra concentrado.</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>7 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d10 + bônus de Ninjutsu</td></tr></table></div>
-  <p><b>Recuperação excepcional de chakra.</b> Recupera 7 pontos de chakra no início de seu turno, substituindo a recuperação convencional de 5 das demais Bijū.</p>
-  <p>A recuperação continua respeitando sua capacidade máxima e as restrições de técnicas sustentadas.</p>
-  <h3>5. Elementos e Kekkei Genkai concedidos</h3>
-  <p>Selar uma Bijū não concede imediatamente seus elementos, Kekkei Genkai ou capacidades exclusivas.</p>
-  <p>Esses benefícios permanecem bloqueados até o hospedeiro dominar a Bijū pelas regras apresentadas posteriormente.</p>
-  <div class="tabela"><table><tr><th>Bijū</th><th>Elementos desbloqueados após domínio</th><th>Kekkei Genkai ou capacidade desbloqueada</th></tr><tr><td>Shukaku</td><td>Vento e Terra</td><td>Jiton — Magnetismo</td></tr><tr><td>Matatabi</td><td>Fogo</td><td>Chamas Azuis</td></tr><tr><td>Isobu</td><td>Água</td><td>Formação de Coral</td></tr><tr><td>Son Gokū</td><td>Fogo e Terra</td><td>Yōton — Lava</td></tr><tr><td>Kokuō</td><td>Água e Fogo</td><td>Futton — Ebulição</td></tr><tr><td>Saiken</td><td>Água</td><td>Corrosão e Bolhas</td></tr><tr><td>Chōmei</td><td>Nenhum adicional obrigatório</td><td>Escamas de Chakra</td></tr><tr><td>Gyūki</td><td>Nenhum adicional obrigatório</td><td>Produção de Tinta</td></tr><tr><td>Kurama</td><td>Nenhum adicional obrigatório</td><td>Percepção de Emoções Negativas</td></tr></table></div>
-  <p>Capacidades exclusivas sem classificação canônica de Kekkei Genkai são tratadas como capacidades especiais da Bijū.</p>
-  <p><b>5.1. Regras de desbloqueio</b></p>
-  <p>Após o domínio:</p>
-  <ul class="lista"><li>Elementos concedidos tornam-se dominados automaticamente.</li><li>Não é necessário realizar testes de aptidão elemental.</li><li>Uma falha anterior no teste de aptidão não impede o desbloqueio.</li><li>Kekkei Genkai concedidas não consomem PL.</li><li>Não exigem investimento adicional de atributos.</li><li>Podem coexistir com uma Kekkei Genkai anterior.</li><li>Não concedem automaticamente jutsus conhecidos.</li><li>As técnicas correspondentes precisam ser aprendidas normalmente.</li></ul>
-  <p>Os valores de dano e área das capacidades de uma Bijū livre não são transferidos ao personagem jogador.</p>
-  <p>Técnicas aprendidas pelo hospedeiro utilizam os limites convencionais de construção de jutsus do Livro II.</p>
-  <p><b>5.2. Perda dos benefícios</b></p>
-  <p>A extração ou libertação da Bijū remove os elementos, Kekkei Genkai e capacidades cuja única fonte seja a Bijū.</p>
-  <p>Elementos dominados anteriormente pelo personagem são preservados.</p>
-  <p>Jutsus dependentes de uma capacidade perdida permanecem registrados como conhecidos, mas não podem ser executados enquanto seus requisitos não forem recuperados.</p>
+  <p><b>Percepção de emoções negativas.</b> Detecta automaticamente criaturas conscientes com intenção hostil até Longe. Contra ocultações, realiza Investigação + INT com vantagem contra a dificuldade correspondente. Não permite ler pensamentos ou memórias.</p>
+  <p><b>Rajada de chakra concentrado</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>7 chakra</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Alvos</td><td>1</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d10 + bônus de Ninjutsu</td></tr></table></div>
+  <p><b>Recuperação excepcional.</b> Recupera 7 chakra por rodada, substituindo a recuperação convencional de 5.</p>
+  <h3>5. Elementos e Kekkei Genkai</h3>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Elementos concedidos</th><th>Kekkei Genkai ou capacidade especial</th></tr><tr><td>Shukaku</td><td>Terra e Vento</td><td>Jiton, Areia</td></tr><tr><td>Matatabi</td><td>Fogo</td><td>Chamas Azuis</td></tr><tr><td>Isobu</td><td>Água</td><td>Formação de Coral</td></tr><tr><td>Son Gokū</td><td>Fogo e Terra</td><td>Yōton</td></tr><tr><td>Kokuō</td><td>Água e Fogo</td><td>Futton</td></tr><tr><td>Saiken</td><td>Água</td><td>Corrosão e Bolhas</td></tr><tr><td>Chōmei</td><td>Nenhum obrigatório</td><td>Escamas e Voo</td></tr><tr><td>Gyūki</td><td>Nenhum obrigatório</td><td>Tinta e Tentáculos</td></tr><tr><td>Kurama</td><td>Fogo e Vento</td><td>Percepção de Emoções Negativas</td></tr></table></div>
+  <p><b>5.1. Desbloqueio</b></p>
+  <p>Esses benefícios são bloqueados até que o Jinchūriki conclua a subjugação ou a cooperação completa.</p>
+  <p>Após o desbloqueio:</p>
+  <ul class="lista"><li>Os elementos concedidos tornam-se dominados automaticamente.</li><li>Kekkei Genkai concedidas não consomem PL.</li><li>Não exigem investimentos adicionais de atributos.</li><li>Podem coexistir com outras Kekkei Genkai.</li><li>Não concedem jutsus aprendidos automaticamente.</li><li>Técnicas correspondentes devem ser adquiridas pelas regras convencionais.</li></ul>
+  <p>As capacidades especiais não classificadas como Kekkei Genkai não são tratadas como novas naturezas elementais.</p>
+  <p>A extração da Bijū remove os benefícios exclusivamente concedidos por ela.</p>
+  <p>Técnicas dependentes desses benefícios permanecem conhecidas, mas indisponíveis para execução.</p>
 </section>
 <section class="pagina" id="selamento">
   <div class="cab"><span class="hanko" lang="ja">封</span><div><h2>Derrota, selamento e extração</h2><p>Minigames, qualidade do selo e renascimento</p></div></div>
-  <h3>6. Derrotar uma Bijū</h3>
-  <p>Uma Bijū precisa ser derrotada antes de ser selada.</p>
+  <h3>6. Derrota de uma Bijū</h3>
   <p><b>6.1. Estado derrotado</b></p>
-  <p>Ao chegar a 0 PV:</p>
-  <ul class="lista"><li>A Bijū perde suas ações e reações.</li><li>Deixa de recuperar chakra.</li><li>Técnicas sustentadas terminam.</li><li>Não pode ser curada por recuperação passiva.</li><li>Permanece disponível para selamento por 10 rodadas.</li></ul>
-  <p>A Bijū não inicia imediatamente o processo de renascimento.</p>
-  <p>Caso não seja selada, dissipada ou mantida por uma técnica específica de contenção até o final da décima rodada, recupera 25% dos PV máximos, arredondados para cima, e volta ao estado Livre.</p>
+  <p>Ao alcançar zero PV:</p>
+  <ul class="lista"><li>Perde ações e reações.</li><li>Deixa de recuperar chakra.</li><li>Encerra técnicas sustentadas.</li><li>Permanece disponível para selamento por 10 rodadas.</li></ul>
+  <p>Ao final da décima rodada, caso não tenha sido selada, dissipada ou mantida por uma contenção específica, recupera 25% dos PV máximos e retorna ao estado Livre.</p>
+  <p>Arredonde para cima.</p>
   <p><b>6.2. Dissipação</b></p>
-  <p>Uma Bijū derrotada pode receber Ferimentos Graves pelas regras de ataques contra criaturas caídas.</p>
-  <p>Ao acumular três Ferimentos Graves, seu corpo é dissipado.</p>
-  <p>A Bijū deixa de estar disponível para selamento e inicia o processo de renascimento.</p>
+  <p>Uma Bijū derrotada pode receber Ferimentos Graves pelas regras convencionais de criaturas caídas.</p>
+  <p>Ao acumular três Ferimentos Graves, torna-se Dissipada e inicia o período de renascimento.</p>
   <h3>7. Selamento</h3>
   <p><b>7.1. Requisitos</b></p>
-  <p>Para iniciar o selamento:</p>
-  <ul class="lista"><li>A Bijū deve estar derrotada.</li><li>O hospedeiro precisa estar vivo.</li><li>O hospedeiro não pode possuir outra Bijū.</li><li>O responsável pelo selamento precisa possuir Grau 5.</li><li>Deve possuir Controle de Chakra d12.</li><li>Deve conhecer um Fūinjutsu de Rank S especificamente capaz de selar Bijū.</li></ul>
-  <p>Um Fūinjutsu convencional de aprisionamento não satisfaz esse requisito.</p>
-  <p><b>7.2. Minigame de selamento</b></p>
-  <p>O selamento utiliza três componentes:</p>
-  <div class="tabela"><table><tr><th>Componente</th><th>Valor inicial</th></tr><tr><td>Progresso</td><td>0 de 8</td></tr><tr><td>Risco</td><td>0 de 4</td></tr><tr><td>Tempo</td><td>10 rodadas de disponibilidade da Bijū</td></tr></table></div>
-  <p>O selamento utiliza o tempo restante desde que a Bijū foi derrotada.</p>
-  <p>Iniciar o minigame não restaura seu contador de tempo.</p>
-  <p><b>7.3. Etapas</b></p>
-  <div class="tabela"><table><tr><th>Etapa</th><th>Progresso necessário</th></tr><tr><td>Preparação do selo</td><td>2</td></tr><tr><td>Transferência de chakra</td><td>3</td></tr><tr><td>Estabilização do hospedeiro</td><td>3</td></tr><tr><td>Total</td><td>8</td></tr></table></div>
-  <p>As etapas devem ser concluídas em ordem.</p>
-  <p>Progresso excedente não é transferido para a etapa seguinte.</p>
-  <p><b>7.4. Ações disponíveis</b></p>
-  <div class="tabela"><table><tr><th>Ação</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th><th>Falha</th></tr><tr><td>Construir selo</td><td>Ação e 4 chakra</td><td>Controle de Chakra + Espírito</td><td>14</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Transferir chakra</td><td>Ação e 5 chakra</td><td>Controle de Chakra + Espírito</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Estabilizar hospedeiro</td><td>Ação e 3 chakra</td><td>Controle de Chakra + Espírito</td><td>14</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Auxiliar selamento</td><td>Ação e 2 chakra</td><td>Controle de Chakra + Espírito</td><td>11</td><td>+2 no próximo teste principal</td><td>Nenhum</td></tr><tr><td>Corrigir instabilidade</td><td>Ação e 4 chakra</td><td>Controle de Chakra + Espírito</td><td>14</td><td>−1 Risco</td><td>+1 Risco</td></tr><tr><td>Estabilização médica</td><td>Ação</td><td>Medicina + Intelecto</td><td>14</td><td>Remove 1 Risco da etapa final</td><td>Nenhum</td></tr></table></div>
-  <p>Construir selo, Transferir chakra e Estabilizar hospedeiro somente podem ser utilizados em suas respectivas etapas.</p>
-  <p>Somente um responsável pelo selamento pode produzir Progresso por rodada.</p>
-  <p>Até dois personagens podem auxiliar o teste principal, mas o bônus total de auxílio é limitado a +2.</p>
-  <p>Corrigir instabilidade exige conhecer um Fūinjutsu de Rank A ou superior.</p>
-  <p>Estabilização médica pode ser utilizada somente durante a última etapa e exige um ninja médico.</p>
-  <p>Cada ação consome os recursos normalmente, independentemente do resultado.</p>
-  <p><b>7.5. Sucesso</b></p>
-  <p>Ao alcançar 8 pontos de Progresso:</p>
-  <ul class="lista"><li>A Bijū torna-se Selada.</li><li>O hospedeiro torna-se Jinchūriki.</li><li>Recebe o bônus passivo de chakra.</li><li>A qualidade do selo é determinada.</li><li>Elementos e Kekkei Genkai da Bijū permanecem bloqueados.</li><li>O chakra pessoal não é restaurado automaticamente.</li></ul>
-  <p><b>7.6. Falha</b></p>
-  <p>Ao alcançar 4 pontos de Risco:</p>
-  <ul class="lista"><li>O selamento termina imediatamente.</li><li>A Bijū retorna ao estado Livre com 25% dos PV máximos.</li><li>O hospedeiro sofre perda de 50% dos PV máximos naturais, arredondada para cima.</li><li>O hospedeiro recebe um Ferimento Grave.</li><li>Todos os recursos utilizados são perdidos.</li></ul>
-  <p>A perda de PV pode reduzir o hospedeiro a zero.</p>
-  <p><b>7.7. Encerramento por tempo</b></p>
-  <p>Caso o tempo disponível termine antes da conclusão:</p>
-  <ul class="lista"><li>O minigame termina.</li><li>A Bijū recupera 25% dos PV máximos.</li><li>O selo incompleto é desfeito.</li><li>Recursos consumidos não são recuperados.</li><li>O hospedeiro sofre a penalidade de falha somente se a etapa de Transferência de Chakra tiver sido iniciada.</li></ul>
-  <h3>8. Qualidade do selo</h3>
-  <p>A qualidade do selo interfere diretamente na contenção da Bijū.</p>
-  <p><b>8.1. Classificações</b></p>
-  <div class="tabela"><table><tr><th>Qualidade</th><th>Modificador nos testes de contenção</th></tr><tr><td>Instável</td><td>−4</td></tr><tr><td>Fraco</td><td>−2</td></tr><tr><td>Estável</td><td>0</td></tr><tr><td>Reforçado</td><td>+2</td></tr><tr><td>Excepcional</td><td>+4</td></tr></table></div>
-  <p><b>8.2. Determinação inicial</b></p>
-  <p>Registre o total de falhas durante o minigame de selamento, inclusive aquelas cujo Risco foi posteriormente removido.</p>
-  <div class="tabela"><table><tr><th>Resultado do selamento</th><th>Qualidade</th></tr><tr><td>Nenhuma falha</td><td>Excepcional</td></tr><tr><td>1 falha</td><td>Reforçado</td></tr><tr><td>2 falhas</td><td>Estável</td></tr><tr><td>3 falhas</td><td>Fraco</td></tr><tr><td>4 ou mais falhas, sem atingir o limite simultâneo de Risco</td><td>Instável</td></tr></table></div>
-  <p>Remover Risco permite evitar a falha definitiva, mas não apaga falhas do registro de qualidade.</p>
-  <p><b>8.3. Reforço do selo</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Requisito</td><td>Fūinjutsu Rank S de selamento de Bijū</td></tr><tr><td>Duração</td><td>Uma hora</td></tr><tr><td>Custo</td><td>12 chakra</td></tr><tr><td>Teste</td><td>Controle de Chakra + Espírito</td></tr><tr><td>DT</td><td>17</td></tr><tr><td>Sucesso</td><td>Melhora a qualidade em um patamar</td></tr><tr><td>Falha</td><td>Nenhuma alteração</td></tr></table></div>
-  <p>Somente uma tentativa por hospedeiro a cada interlúdio.</p>
-  <p>Não pode ser realizado durante uma manifestação.</p>
-  <p>Não ultrapassa a qualidade Excepcional.</p>
-  <p><b>8.4. Enfraquecimento do selo</b></p>
-  <p>O selo não perde qualidade automaticamente ao sofrer dano físico convencional.</p>
-  <p>Uma técnica que expressamente afete o selamento pode reduzir sua qualidade.</p>
-  <p>Cada redução diminui a qualidade em um patamar.</p>
-  <p>Caso um selo Instável seja novamente enfraquecido, inicia-se imediatamente um vazamento com DT inicial 17.</p>
-  <p>Um selo não pode ser removido integralmente por técnicas convencionais de anulação de jutsus.</p>
-  <p>Sua remoção exige o procedimento de extração.</p>
-  <h3>9. Extração</h3>
-  <p>A extração remove uma Bijū de seu hospedeiro sem exigir sua libertação pelo descontrole.</p>
-  <p><b>9.1. Requisitos</b></p>
-  <ul class="lista"><li>Fūinjutsu Rank S especificamente capaz de extrair Bijū.</li><li>Responsável com Grau 5 e Controle de Chakra d12.</li><li>Hospedeiro voluntário, inconsciente, incapacitado ou imobilizado.</li><li>Hospedeiro fora de uma manifestação ativa.</li></ul>
-  <p>Caso o hospedeiro deixe de satisfazer o requisito de disponibilidade, a extração é interrompida.</p>
-  <p><b>9.2. Minigame de extração</b></p>
-  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso necessário</td><td>10</td></tr><tr><td>Limite de Risco</td><td>4</td></tr><tr><td>Limite de tempo</td><td>15 rodadas</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Requisito</th><th>Valor</th></tr><tr><td>Estado da Bijū</td><td>Derrotada</td></tr><tr><td>Hospedeiro</td><td>Vivo e sem outra Bijū</td></tr><tr><td>Grau do responsável</td><td>5</td></tr><tr><td>Controle de Chakra</td><td>d12</td></tr><tr><td>Técnica</td><td>Fūinjutsu Rank S de selamento de Bijū</td></tr></table></div>
+  <p><b>7.2. Minigame</b></p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso necessário</td><td>8</td></tr><tr><td>Limite de Risco</td><td>4</td></tr><tr><td>Tempo</td><td>Até o encerramento das 10 rodadas de disponibilidade</td></tr></table></div>
   <p><b>Etapas</b></p>
-  <div class="tabela"><table><tr><th>Etapa</th><th>Progresso</th></tr><tr><td>Desfazer o selo</td><td>3</td></tr><tr><td>Separar o chakra da Bijū</td><td>4</td></tr><tr><td>Concluir a extração</td><td>3</td></tr></table></div>
-  <p><b>Ações</b></p>
-  <div class="tabela"><table><tr><th>Ação</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th><th>Falha</th></tr><tr><td>Desfazer selo</td><td>Ação e 4 chakra</td><td>Controle de Chakra + Espírito</td><td>14 + modificador do selo</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Separar chakra</td><td>Ação e 5 chakra</td><td>Controle de Chakra + Espírito</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Concluir extração</td><td>Ação e 5 chakra</td><td>Controle de Chakra + Espírito</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Auxiliar</td><td>Ação e 2 chakra</td><td>Controle de Chakra + Espírito</td><td>11</td><td>+2 no próximo teste principal</td><td>Nenhum</td></tr><tr><td>Estabilizar processo</td><td>Ação e 4 chakra</td><td>Controle de Chakra + Espírito</td><td>14</td><td>−1 Risco</td><td>+1 Risco</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Etapa</th><th>Progresso</th></tr><tr><td>Preparação do selo</td><td>2</td></tr><tr><td>Transferência de chakra</td><td>3</td></tr><tr><td>Estabilização</td><td>3</td></tr></table></div>
   <p>As etapas são sequenciais.</p>
-  <p>O modificador do selo somente altera a DT da primeira etapa.</p>
-  <p>Os limites de auxílio e produção de Progresso seguem o minigame de selamento.</p>
-  <p><b>9.3. Extração bem-sucedida</b></p>
-  <p>Ao alcançar 10 pontos de Progresso:</p>
-  <ul class="lista"><li>A Bijū retorna imediatamente ao estado Livre.</li><li>Surge com 25% dos PV máximos.</li><li>Seu chakra atual corresponde a 25% da reserva máxima.</li><li>Frações são arredondadas para cima.</li><li>O hospedeiro perde todos os benefícios provenientes da Bijū.</li><li>Seu chakra pessoal é reduzido a zero.</li><li>Seus PV são reduzidos a zero.</li><li>Seus Ferimentos Graves tornam-se, no mínimo, dois.</li></ul>
-  <p>Se já possuir três Ferimentos Graves, o hospedeiro morre.</p>
-  <p>Caso contrário, inicia-se o procedimento de sobrevivência à extração.</p>
-  <p><b>9.4. Sobrevivência à extração</b></p>
-  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Tempo disponível</td><td>3 rodadas</td></tr><tr><td>Progresso necessário</td><td>3</td></tr><tr><td>Limite de falhas</td><td>1</td></tr><tr><td>Requisito médico</td><td>Grau 4 e Medicina d12</td></tr></table></div>
-  <p>A cada rodada, um ninja médico precisa utilizar uma Ação, gastar 4 chakra e realizar Medicina + bônus de Intelecto contra DT 17.</p>
-  <p>Durante essas três rodadas, o procedimento substitui as rolagens convencionais de queda.</p>
-  <p>Dano recebido pelo hospedeiro continua provocando Ferimentos Graves normalmente.</p>
-  <p><b>Sucesso:</b> após três sucessos consecutivos, o hospedeiro fica estabilizado com zero PV e dois Ferimentos Graves.</p>
-  <p><b>Falha:</b> recebe o terceiro Ferimento Grave e morre.</p>
-  <p>Caso nenhuma tentativa seja realizada em uma rodada, contabilize uma falha.</p>
-  <p>A estabilização convencional de DT 8 não substitui esse procedimento.</p>
-  <p><b>9.5. Falha ou interrupção</b></p>
-  <p>Caso a extração seja interrompida, exceda seu limite de tempo ou alcance 4 pontos de Risco:</p>
-  <ul class="lista"><li>O hospedeiro permanece Jinchūriki.</li><li>Seu selo perde um patamar de qualidade.</li><li>Se a etapa de Separação de Chakra tiver sido iniciada, sofre um Ferimento Grave.</li><li>Inicia imediatamente um vazamento de chakra com DT 17.</li><li>Recursos utilizados não são recuperados.</li></ul>
+  <p>Progresso excedente não é transferido.</p>
+  <p><b>Ações</b></p>
+  <div class="tabela"><table><tr><th>Ação</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th><th>Falha</th></tr><tr><td>Preparar selo</td><td>Ação + 4 chakra</td><td>Controle de Chakra + ESP</td><td>14</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Transferir chakra</td><td>Ação + 5 chakra</td><td>Controle de Chakra + ESP</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Estabilizar</td><td>Ação + 3 chakra</td><td>Controle de Chakra + ESP</td><td>14</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Auxiliar</td><td>Ação + 2 chakra</td><td>Controle de Chakra + ESP</td><td>11</td><td>+2 no próximo teste principal</td><td>—</td></tr><tr><td>Corrigir instabilidade</td><td>Ação + 4 chakra</td><td>Controle de Chakra + ESP</td><td>14</td><td>−1 Risco</td><td>+1 Risco</td></tr><tr><td>Estabilização médica</td><td>Ação</td><td>Medicina + INT</td><td>14</td><td>−1 Risco</td><td>—</td></tr></table></div>
+  <p>Somente um ponto de Progresso pode ser obtido por rodada.</p>
+  <p>O auxílio total é limitado a +2 por teste.</p>
+  <p>Corrigir instabilidade exige Fūinjutsu Rank A ou superior.</p>
+  <p>Estabilização médica exige um ninja médico e somente pode ser utilizada na última etapa.</p>
+  <p>O Risco não pode ficar abaixo de zero.</p>
+  <p><b>7.3. Resultado</b></p>
+  <p><b>Sucesso:</b></p>
+  <ul class="lista"><li>A Bijū torna-se Selada.</li><li>O hospedeiro torna-se Jinchūriki.</li><li>Recebe o bônus passivo de chakra.</li><li>Recebe relacionamento inicial de −10.</li><li>Determina-se a qualidade do selo.</li></ul>
+  <p><b>Falha:</b></p>
+  <ul class="lista"><li>A Bijū retorna com 25% dos PV máximos.</li><li>O hospedeiro perde 50% dos PV máximos.</li><li>Recebe um Ferimento Grave.</li><li>Recursos utilizados são perdidos.</li></ul>
+  <p><b>Tempo esgotado:</b></p>
+  <p>A Bijū recupera 25% dos PV máximos e o processo termina.</p>
+  <p>A penalidade corporal somente é aplicada caso a transferência de chakra tenha sido iniciada.</p>
+  <h3>8. Qualidade do selo</h3>
+  <div class="tabela"><table><tr><th>Qualidade</th><th>Modificador de contenção</th><th>Falhas totais durante o selamento</th></tr><tr><td>Excepcional</td><td>+4</td><td>0</td></tr><tr><td>Reforçado</td><td>+2</td><td>1</td></tr><tr><td>Estável</td><td>0</td><td>2</td></tr><tr><td>Fraco</td><td>−2</td><td>3</td></tr><tr><td>Instável</td><td>−4</td><td>4 ou mais</td></tr></table></div>
+  <p>As falhas totais permanecem registradas mesmo quando o Risco é reduzido.</p>
+  <p><b>8.1. Reforço</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Requisito</td><td>Fūinjutsu Rank S de selamento de Bijū</td></tr><tr><td>Duração</td><td>Uma hora</td></tr><tr><td>Custo</td><td>12 chakra</td></tr><tr><td>Teste</td><td>Controle de Chakra + ESP</td></tr><tr><td>DT</td><td>17</td></tr><tr><td>Sucesso</td><td>Melhora a qualidade em um patamar</td></tr><tr><td>Falha</td><td>Nenhuma alteração</td></tr><tr><td>Limite</td><td>Uma tentativa por hospedeiro a cada interlúdio</td></tr></table></div>
+  <p>Não pode ser realizado durante manifestações.</p>
+  <p>Não ultrapassa Excepcional.</p>
+  <p><b>8.2. Enfraquecimento</b></p>
+  <p>Técnicas que especificamente afetem o selo podem reduzir sua qualidade.</p>
+  <p>Dano convencional não reduz a qualidade automaticamente.</p>
+  <p>Enfraquecer um selo que já esteja Instável provoca um vazamento com DT 17.</p>
+  <p>Anulação convencional de jutsus não remove integralmente um selo de Bijū.</p>
+  <h3>9. Extração</h3>
+  <p><b>9.1. Requisitos</b></p>
+  <div class="tabela"><table><tr><th>Requisito</th><th>Valor</th></tr><tr><td>Técnica</td><td>Fūinjutsu Rank S de extração</td></tr><tr><td>Grau</td><td>5</td></tr><tr><td>Controle de Chakra</td><td>d12</td></tr><tr><td>Hospedeiro</td><td>Voluntário, inconsciente, incapacitado ou imobilizado</td></tr><tr><td>Manifestação ativa</td><td>Proibida</td></tr></table></div>
+  <p><b>9.2. Minigame</b></p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso</td><td>10</td></tr><tr><td>Limite de Risco</td><td>4</td></tr><tr><td>Tempo</td><td>15 rodadas</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Etapa</th><th>Progresso</th></tr><tr><td>Desfazer selo</td><td>3</td></tr><tr><td>Separar chakra</td><td>4</td></tr><tr><td>Concluir extração</td><td>3</td></tr></table></div>
+  <p><b>Ações</b></p>
+  <div class="tabela"><table><tr><th>Ação</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th><th>Falha</th></tr><tr><td>Desfazer selo</td><td>Ação + 4 chakra</td><td>Controle de Chakra + ESP</td><td>14 + modificador do selo</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Separar chakra</td><td>Ação + 5 chakra</td><td>Controle de Chakra + ESP</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Concluir extração</td><td>Ação + 5 chakra</td><td>Controle de Chakra + ESP</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Auxiliar</td><td>Ação + 2 chakra</td><td>Controle de Chakra + ESP</td><td>11</td><td>+2 no próximo teste</td><td>—</td></tr><tr><td>Estabilizar</td><td>Ação + 4 chakra</td><td>Controle de Chakra + ESP</td><td>14</td><td>−1 Risco</td><td>+1 Risco</td></tr></table></div>
+  <p>Somente um ponto de Progresso pode ser obtido por rodada.</p>
+  <p>Auxílios são limitados a +2.</p>
+  <p><b>9.3. Extração concluída</b></p>
+  <p>A Bijū retorna ao estado Livre com:</p>
+  <ul class="lista"><li>25% dos PV máximos.</li><li>25% da reserva máxima de chakra.</li></ul>
+  <p>O hospedeiro:</p>
+  <ul class="lista"><li>Perde todos os benefícios de Jinchūriki.</li><li>Tem seu chakra pessoal reduzido a zero.</li><li>Tem seus PV reduzidos a zero.</li><li>Passa a possuir, no mínimo, dois Ferimentos Graves.</li></ul>
+  <p>Caso já possua três Ferimentos Graves, morre imediatamente.</p>
+  <p><b>9.4. Sobrevivência</b></p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Prazo</td><td>3 rodadas</td></tr><tr><td>Progresso</td><td>3 sucessos consecutivos</td></tr><tr><td>Limite de falhas</td><td>1</td></tr><tr><td>Grau do médico</td><td>4 ou superior</td></tr><tr><td>Medicina</td><td>d12</td></tr><tr><td>Custo por tentativa</td><td>Ação + 4 chakra</td></tr><tr><td>Teste</td><td>Medicina + INT</td></tr><tr><td>DT</td><td>17</td></tr></table></div>
+  <p>O procedimento substitui temporariamente as rolagens convencionais de queda.</p>
+  <p><b>Sucesso:</b> hospedeiro estabilizado com zero PV e dois Ferimentos Graves.</p>
+  <p><b>Falha ou ausência de tentativa:</b> terceiro Ferimento Grave e morte.</p>
+  <p><b>9.5. Interrupção</b></p>
+  <p>Caso a extração falhe:</p>
+  <ul class="lista"><li>O hospedeiro permanece Jinchūriki.</li><li>O selo perde um patamar de qualidade.</li><li>Recebe um Ferimento Grave caso a separação de chakra tenha sido iniciada.</li><li>Inicia vazamento com DT 17.</li></ul>
   <h3>10. Renascimento</h3>
-  <p>Uma Bijū cujo corpo seja dissipado pode retornar posteriormente.</p>
-  <p>O renascimento não depende de um hospedeiro.</p>
-  <p><b>10.1. Tempo de renascimento</b></p>
-  <p>Quando uma Bijū for dissipada, role:</p>
-  <p><b>Tempo de renascimento = 2d12 + 12 meses.</b></p>
-  <div class="tabela"><table><tr><th>Resultado</th><th>Tempo</th></tr><tr><td>Mínimo</td><td>14 meses</td></tr><tr><td>Máximo</td><td>36 meses</td></tr><tr><td>Média</td><td>25 meses</td></tr></table></div>
-  <p>O tempo não depende da quantidade de caudas.</p>
+  <p><b>10.1. Prazo</b></p>
+  <p><b>Tempo de renascimento = 12 + 2d12 meses.</b></p>
+  <p>O prazo varia entre 14 e 36 meses, independentemente da quantidade de caudas.</p>
   <p><b>10.2. Retorno</b></p>
-  <p>Ao concluir o período de renascimento, a Bijū:</p>
-  <ul class="lista"><li>Retorna ao estado Livre.</li><li>Recupera todos os PV.</li><li>Recupera toda a reserva de chakra.</li><li>Remove condições e Ferimentos Graves anteriores.</li><li>Não mantém selos anteriormente aplicados.</li></ul>
+  <p>Após completar o prazo, a Bijū retorna com todos os PV e chakra recuperados, sem condições, Ferimentos Graves ou selos anteriores.</p>
   <p><b>10.3. Morte do hospedeiro</b></p>
-  <p>Caso um Jinchūriki morra sem que a Bijū tenha sido extraída ou libertada:</p>
-  <ul class="lista"><li>A Bijū torna-se Dissipada.</li><li>Inicia seu período de renascimento.</li><li>Não surge imediatamente no local da morte.</li></ul>
-  <p>Caso a Bijū seja libertada por descontrole completo, não precisa renascer: retorna imediatamente ao estado Livre.</p>
+  <p>Caso o hospedeiro morra antes da extração ou libertação, a Bijū torna-se Dissipada e inicia seu renascimento.</p>
+  <p>A libertação completa pelo descontrole não exige renascimento.</p>
 </section>
 <section class="pagina" id="jinchuriki">
   <div class="cab"><span class="hanko" lang="ja">人</span><div><h2>Jinchūriki e vazamento</h2><p>Benefícios, gatilhos, patamares e chakra liberado</p></div></div>
-  <h3>11. Jinchūriki — Benefícios passivos</h3>
-  <p>Um personagem que recebe uma Bijū torna-se Jinchūriki.</p>
-  <p>Antes de dominar a Bijū, seu único benefício passivo permanente é o aumento da reserva pessoal de chakra.</p>
-  <p><b>11.1. Chakra adicional</b></p>
-  <div class="tabela"><table><tr><th>Bijū</th><th>Chakra pessoal adicional</th></tr><tr><td>Shukaku</td><td>+1</td></tr><tr><td>Matatabi</td><td>+2</td></tr><tr><td>Isobu</td><td>+3</td></tr><tr><td>Son Gokū</td><td>+4</td></tr><tr><td>Kokuō</td><td>+5</td></tr><tr><td>Saiken</td><td>+6</td></tr><tr><td>Chōmei</td><td>+7</td></tr><tr><td>Gyūki</td><td>+8</td></tr><tr><td>Kurama</td><td>+9</td></tr></table></div>
-  <p><b>Reserva pessoal máxima = máximo do dado natural de Chakra + quantidade de caudas da Bijū.</b></p>
-  <p><b>Exemplo.</b> Um personagem com Chakra d8 e Kurama possui uma reserva pessoal máxima de 17 chakra.</p>
-  <p>Seu dado de Chakra continua sendo d8.</p>
-  <p>Seu bônus natural de Chakra continua sendo +4.</p>
-  <p><b>11.2. Funcionamento</b></p>
-  <p>O chakra adicional:</p>
-  <ul class="lista"><li>Integra a reserva pessoal.</li><li>Pode financiar qualquer jutsu convencional.</li><li>É restaurado pelos descansos convencionais.</li><li>Utiliza as regras normais de recuperação e carregamento.</li><li>Não aumenta a recuperação passiva por Grau.</li><li>Não aumenta o dado de Chakra.</li><li>Não altera atributos ou defesas.</li><li>Não aumenta a capacidade máxima de Energia Natural.</li><li>Não concede acesso à reserva independente da Bijū.</li></ul>
-  <p>O teto ampliado substitui o teto convencional nas recuperações pessoais.</p>
-  <p>Os dados utilizados para carregar chakra e recuperar chakra entre confrontos permanecem inalterados.</p>
-  <p><b>11.3. Benefícios bloqueados</b></p>
-  <p>Antes da dominação, o hospedeiro não recebe:</p>
-  <ul class="lista"><li>Elementos da Bijū.</li><li>Kekkei Genkai da Bijū.</li><li>Capacidades exclusivas da Bijū.</li><li>Regeneração adicional.</li><li>Resistências adicionais.</li><li>Jutsus da Bijū.</li><li>Transformações voluntárias.</li><li>Imunidade a Genjutsu.</li><li>Acesso voluntário ao chakra independente da Bijū.</li></ul>
-  <h3>12. Vazamento de chakra</h3>
-  <p>O vazamento é uma manifestação involuntária do chakra da Bijū.</p>
-  <p>O Jinchūriki que ainda não domina sua Bijū não pode iniciar voluntariamente um vazamento.</p>
+  <h3>11. Benefícios passivos do Jinchūriki</h3>
+  <p><b>11.1. Chakra pessoal</b></p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Bônus</th></tr><tr><td>Shukaku</td><td>+1</td></tr><tr><td>Matatabi</td><td>+2</td></tr><tr><td>Isobu</td><td>+3</td></tr><tr><td>Son Gokū</td><td>+4</td></tr><tr><td>Kokuō</td><td>+5</td></tr><tr><td>Saiken</td><td>+6</td></tr><tr><td>Chōmei</td><td>+7</td></tr><tr><td>Gyūki</td><td>+8</td></tr><tr><td>Kurama</td><td>+9</td></tr></table></div>
+  <p><b>Chakra pessoal máximo = máximo do dado natural de Chakra + quantidade de caudas.</b></p>
+  <p>O bônus integra a reserva pessoal e segue as regras convencionais de utilização e recuperação.</p>
+  <p>Não altera:</p>
+  <ul class="lista"><li>Dado de Chakra.</li><li>Bônus natural de Chakra.</li><li>Recuperação passiva por Grau.</li><li>Capacidade de Energia Natural.</li><li>Atributos.</li><li>Defesas.</li></ul>
+  <p>Antes da dominação, esse é o único benefício passivo permanente.</p>
+  <p><b>11.2. Benefícios bloqueados</b></p>
+  <p>O Jinchūriki não dominado não possui acesso voluntário à reserva da Bijū, transformações controladas, elementos, Kekkei Genkai, peculiaridades ou técnicas exclusivas.</p>
+  <h3>12. Vazamento involuntário</h3>
+  <p>O Jinchūriki não pode iniciar voluntariamente um vazamento.</p>
+  <p>Pode deixar de resistir a um vazamento iniciado por um gatilho válido.</p>
   <p><b>12.1. Gatilhos</b></p>
-  <div class="tabela"><table><tr><th>Gatilho</th><th>DT inicial</th></tr><tr><td>Provocação ou abalo emocional moderado</td><td>8</td></tr><tr><td>Humilhação ou derrota significativa</td><td>11</td></tr><tr><td>Aliado recebe Ferimento Grave</td><td>14</td></tr><tr><td>PV pessoais chegam a 25% do máximo ou menos</td><td>14</td></tr><tr><td>Risco iminente de morte</td><td>17</td></tr><tr><td>Morte de amigo próximo</td><td>20</td></tr><tr><td>Morte de pessoa extremamente importante</td><td>23</td></tr></table></div>
-  <p>O limite de 25% utiliza os PV máximos atuais do hospedeiro, arredondado para baixo.</p>
-  <p>O gatilho de risco iminente de morte é aplicado quando o hospedeiro possui dois Ferimentos Graves ou quando um efeito pendente pode reduzi-lo a zero PV.</p>
-  <p>O mesmo acontecimento não provoca dois testes.</p>
-  <p>Caso um acontecimento satisfaça múltiplos gatilhos, utilize somente a maior DT.</p>
-  <p>Permanecer abaixo do limite de PV não provoca testes repetidos.</p>
-  <p>Uma criatura recuperada acima desse limite que volte a cruzá-lo no mesmo confronto também não repete esse gatilho.</p>
-  <p><b>12.2. Registro de vínculos</b></p>
-  <p>Para determinar a gravidade de gatilhos relacionados a outras pessoas, registre previamente os vínculos relevantes do personagem.</p>
-  <div class="tabela"><table><tr><th>Vínculo registrado</th><th>Efeito da morte</th></tr><tr><td>Sem vínculo relevante</td><td>Não provoca gatilho automaticamente</td></tr><tr><td>Aliado próximo</td><td>DT 17</td></tr><tr><td>Amigo próximo</td><td>DT 20</td></tr><tr><td>Pessoa extremamente importante</td><td>DT 23</td></tr></table></div>
-  <p>A classificação de um vínculo não pode ser alterada durante a resolução de sua morte.</p>
-  <p><b>12.3. Início</b></p>
-  <p>Ao ocorrer um gatilho válido:</p>
-  <ul class="lista"><li>Registre a DT do gatilho.</li><li>Inicie o estado Vazamento Inicial.</li><li>Realize imediatamente um teste de contenção.</li><li>Em caso de sucesso, encerre o vazamento.</li><li>Em caso de falha, avance para o Estágio I — Parcial.</li></ul>
-  <p>O jogador pode renunciar voluntariamente ao teste inicial.</p>
-  <p>Renunciar ao teste conta como falha e provoca o avanço correspondente.</p>
-  <p>Se o gatilho ocorrer durante a execução de uma técnica, resolva a técnica antes de realizar o teste.</p>
+  <div class="tabela"><table><tr><th>Gatilho</th><th>DT</th></tr><tr><td>Abalo emocional moderado</td><td>8</td></tr><tr><td>Humilhação ou derrota significativa</td><td>11</td></tr><tr><td>Aliado recebe Ferimento Grave</td><td>14</td></tr><tr><td>PV chegam a 25% do máximo ou menos</td><td>14</td></tr><tr><td>Risco iminente de morte</td><td>17</td></tr><tr><td>Morte de aliado próximo</td><td>17</td></tr><tr><td>Morte de amigo próximo</td><td>20</td></tr><tr><td>Morte de pessoa extremamente importante</td><td>23</td></tr></table></div>
+  <p>Risco iminente de morte ocorre quando o personagem possui dois Ferimentos Graves ou enfrenta um efeito pendente capaz de reduzi-lo a zero PV.</p>
+  <p>Um acontecimento utiliza apenas a maior DT aplicável.</p>
+  <p>Gatilhos relacionados ao percentual de PV são aplicados uma única vez por confronto.</p>
+  <p>Vínculos relevantes devem ser registrados antes da ocorrência do gatilho.</p>
+  <p><b>12.2. Início</b></p>
+  <p>1. Registre a DT do gatilho.</p>
+  <p>2. Inicie o Vazamento Inicial.</p>
+  <p>3. Realize um teste de contenção.</p>
+  <p>4. Sucesso encerra o vazamento.</p>
+  <p>5. Falha inicia o Estágio I — Parcial.</p>
+  <p>O jogador pode renunciar ao teste inicial, provocando avanço automático.</p>
   <h3>13. Patamares universais de manifestação</h3>
-  <p>Todas as Bijū utilizam os mesmos patamares de manifestação.</p>
-  <p>A quantidade física de caudas não altera o número de etapas, dificuldades ou oportunidades de contenção.</p>
-  <div class="tabela"><table><tr><th>Patamar</th><th>Chakra liberado acumulado</th><th>Passos adicionais de atributos</th><th>Controle físico</th></tr><tr><td>Contenção completa</td><td>0</td><td>0</td><td>Jogador</td></tr><tr><td>Vazamento inicial</td><td>0</td><td>0</td><td>Jogador</td></tr><tr><td>I — Parcial</td><td>4</td><td>2</td><td>Jogador</td></tr><tr><td>I — Intermediário</td><td>8</td><td>3</td><td>Jogador</td></tr><tr><td>I — Avançado</td><td>12</td><td>4</td><td>Jogador</td></tr><tr><td>II — Parcial</td><td>16</td><td>5</td><td>Mestre</td></tr><tr><td>II — Intermediário</td><td>24</td><td>7</td><td>Mestre</td></tr><tr><td>II — Avançado</td><td>32</td><td>9</td><td>Mestre</td></tr><tr><td>Libertação completa</td><td>—</td><td>—</td><td>Personagem perdido</td></tr></table></div>
+  <p>Todas as Bijū utilizam a mesma quantidade de patamares, independentemente de suas caudas físicas.</p>
+  <div class="tabela"><table><tr><th>Patamar</th><th>Chakra liberado acumulado</th><th>Passos de atributos</th><th>Controle</th></tr><tr><td>Contenção completa</td><td>0</td><td>0</td><td>Jogador</td></tr><tr><td>Vazamento inicial</td><td>0</td><td>0</td><td>Jogador</td></tr><tr><td>I — Parcial</td><td>4</td><td>2</td><td>Jogador</td></tr><tr><td>I — Intermediário</td><td>8</td><td>3</td><td>Jogador</td></tr><tr><td>I — Avançado</td><td>12</td><td>4</td><td>Jogador</td></tr><tr><td>II — Parcial</td><td>16</td><td>5</td><td>Mestre</td></tr><tr><td>II — Intermediário</td><td>24</td><td>7</td><td>Mestre</td></tr><tr><td>II — Avançado</td><td>32</td><td>9</td><td>Mestre</td></tr><tr><td>Libertação</td><td>—</td><td>—</td><td>Personagem perdido</td></tr></table></div>
   <p><b>13.1. Estágio I</b></p>
-  <p>Durante os três patamares do Estágio I:</p>
-  <ul class="lista"><li>O personagem permanece consciente.</li><li>O jogador controla suas ações.</li><li>Pode utilizar normalmente seus jutsus conhecidos.</li><li>Pode utilizar o chakra liberado pela Bijū.</li><li>Recebe as amplificações correspondentes.</li><li>Precisa continuar realizando testes de contenção.</li><li>Não recebe as Kekkei Genkai ou elementos bloqueados da Bijū.</li></ul>
-  <p>O jogador não pode escolher diretamente um patamar de manifestação.</p>
+  <p>O jogador permanece no controle do personagem.</p>
+  <p>Pode utilizar jutsus conhecidos, chakra pessoal, chakra liberado e capacidades universais do patamar.</p>
+  <p>Não desbloqueia elementos ou Kekkei Genkai da Bijū.</p>
   <p><b>13.2. Estágio II</b></p>
-  <p>Ao alcançar o Estágio II — Parcial:</p>
-  <ul class="lista"><li>O hospedeiro perde a consciência.</li><li>O mestre assume o controle físico do personagem.</li><li>O jogador passa a controlar exclusivamente seus testes de contenção.</li><li>O personagem continua utilizando seu turno original.</li><li>Não recebe uma iniciativa adicional.</li><li>Não distingue aliados de inimigos para determinar suas ações.</li><li>Continua avançando ou recuando conforme o minigame de contenção.</li></ul>
-  <p>A inconsciência causada pelo Estágio II é específica desta manifestação e não impede que a Bijū controle fisicamente o corpo do hospedeiro.</p>
-  <h3>14. Amplificações de atributos</h3>
-  <p>A distribuição das amplificações depende da Bijū selada.</p>
-  <p>Os passos são cumulativos e correspondem ao total do patamar atual.</p>
-  <p><b>14.1. Ordem de distribuição</b></p>
+  <p>Ao entrar no Estágio II:</p>
+  <ul class="lista"><li>O hospedeiro perde a consciência.</li><li>O mestre assume o controle físico.</li><li>O jogador realiza exclusivamente os testes de contenção.</li><li>O personagem preserva sua iniciativa.</li><li>Não recebe Pontos de Chefe.</li><li>Aliados e inimigos podem ser atingidos igualmente.</li></ul>
+  <p>A inconsciência específica do Estágio II não incapacita o corpo controlado pela Bijū.</p>
+  <h3>14. Amplificações universais</h3>
+  <p><b>14.1. Distribuição dos atributos</b></p>
   <p>Cada Bijū possui uma sequência fixa de nove passos.</p>
   <div class="tabela"><table><tr><th>Bijū</th><th>1º</th><th>2º</th><th>3º</th><th>4º</th><th>5º</th><th>6º</th><th>7º</th><th>8º</th><th>9º</th></tr><tr><td>Shukaku</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>ESP</td><td>INT</td><td>FOR</td><td>INT</td><td>AGI</td></tr><tr><td>Matatabi</td><td>AGI</td><td>FOR</td><td>ESP</td><td>AGI</td><td>FOR</td><td>VIG</td><td>ESP</td><td>VIG</td><td>INT</td></tr><tr><td>Isobu</td><td>VIG</td><td>FOR</td><td>ESP</td><td>VIG</td><td>FOR</td><td>ESP</td><td>INT</td><td>AGI</td><td>INT</td></tr><tr><td>Son Gokū</td><td>FOR</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>AGI</td><td>ESP</td><td>AGI</td><td>INT</td></tr><tr><td>Kokuō</td><td>FOR</td><td>AGI</td><td>VIG</td><td>FOR</td><td>AGI</td><td>ESP</td><td>VIG</td><td>ESP</td><td>INT</td></tr><tr><td>Saiken</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>ESP</td><td>INT</td><td>FOR</td><td>AGI</td><td>INT</td></tr><tr><td>Chōmei</td><td>AGI</td><td>ESP</td><td>FOR</td><td>AGI</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>INT</td></tr><tr><td>Gyūki</td><td>FOR</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>ESP</td><td>AGI</td><td>INT</td><td>AGI</td></tr><tr><td>Kurama</td><td>FOR</td><td>ESP</td><td>AGI</td><td>VIG</td><td>FOR</td><td>AGI</td><td>ESP</td><td>VIG</td><td>INT</td></tr></table></div>
-  <p>Para determinar os atributos amplificados, utilize os primeiros passos da sequência até atingir o total concedido pelo patamar.</p>
-  <p><b>Exemplo.</b> Um Jinchūriki de Isobu no Estágio I — Avançado recebe quatro passos: Vigor +2 passos, Força +1 passo e Espírito +1 passo.</p>
+  <p>Utilize os primeiros passos da sequência até alcançar o total concedido pela transformação.</p>
   <p><b>14.2. Limites</b></p>
-  <p>Cada atributo pode receber até dois passos adicionais provenientes da manifestação.</p>
-  <p>O dado não pode ultrapassar d12.</p>
-  <p>Passos excedentes ao d12 aumentam em +1 o bônus correspondente, até o máximo de +8.</p>
-  <p>A amplificação não altera:</p>
-  <ul class="lista"><li>PV máximos.</li><li>Dado natural de Chakra.</li><li>Reserva pessoal máxima de chakra.</li><li>Capacidade de Energia Natural.</li><li>Dados naturais utilizados nos testes de contenção.</li><li>Requisitos de evolução ou aprendizado.</li></ul>
-  <p>Recuar um patamar remove imediatamente os passos excedentes.</p>
-  <h3>15. Capacidades universais da manifestação</h3>
-  <div class="tabela"><table><tr><th>Patamar</th><th>Capacidade desbloqueada</th></tr><tr><td>I — Parcial</td><td>Redução fixa de dano 2</td></tr><tr><td>I — Intermediário</td><td>Um Movimento adicional por turno</td></tr><tr><td>I — Avançado</td><td>Ataques físicos corpo a corpo alcançam Perto</td></tr><tr><td>II — Parcial</td><td>Redução fixa de dano aumenta para 4</td></tr><tr><td>II — Intermediário</td><td>Bijūdama incompleta da manifestação</td></tr><tr><td>II — Avançado</td><td>Bijūdama completa da manifestação</td></tr></table></div>
-  <p>As capacidades são cumulativas.</p>
-  <p>A redução de dano 4 substitui a redução de dano 2.</p>
-  <p>Nenhuma manifestação concede cura automática ou PV temporários.</p>
-  <p><b>15.1. Bijūdama incompleta da manifestação</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Disponibilidade</td><td>II — Intermediário ou superior</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 chakra da Bijū</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus natural de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d8 + bônus de Ninjutsu</td></tr><tr><td>Limite</td><td>Uma utilização por rodada</td></tr></table></div>
-  <p><b>15.2. Bijūdama completa da manifestação</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Disponibilidade</td><td>II — Avançado</td></tr><tr><td>Uso</td><td>Ação de preparação e Ação de disparo</td></tr><tr><td>Custo</td><td>16 chakra da Bijū</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Teste</td><td>Ninjutsu + bônus natural de Chakra</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>5d12 + bônus de Ninjutsu</td></tr></table></div>
-  <p>A preparação segue as regras da Bijūdama completa das Bijū livres.</p>
-  <p>Caso o patamar recue antes do disparo, a preparação é perdida.</p>
-  <p>Essas capacidades pertencem à manifestação descontrolada.</p>
-  <p>Não são aprendidas permanentemente pelo hospedeiro.</p>
-  <h3>16. Chakra liberado pela manifestação</h3>
-  <p>O chakra liberado constitui uma reserva separada do chakra pessoal.</p>
-  <p><b>16.1. Quantidade liberada</b></p>
-  <div class="tabela"><table><tr><th>Patamar</th><th>Liberação adicional</th><th>Total liberado</th></tr><tr><td>I — Parcial</td><td>4</td><td>4</td></tr><tr><td>I — Intermediário</td><td>4</td><td>8</td></tr><tr><td>I — Avançado</td><td>4</td><td>12</td></tr><tr><td>II — Parcial</td><td>4</td><td>16</td></tr><tr><td>II — Intermediário</td><td>8</td><td>24</td></tr><tr><td>II — Avançado</td><td>8</td><td>32</td></tr></table></div>
-  <p>O chakra liberado é acrescentado à reserva de manifestação quando um novo patamar é alcançado pela primeira vez.</p>
-  <p><b>16.2. Registro de recursos</b></p>
-  <p>Durante cada manifestação, registre:</p>
-  <ul class="lista"><li>Chakra pessoal atual.</li><li>Chakra da manifestação atual.</li><li>Maior patamar alcançado.</li><li>Total de chakra já liberado.</li><li>Total de chakra consumido.</li></ul>
-  <p>Cada patamar libera sua parcela somente uma vez por manifestação.</p>
-  <p>Recuar e avançar novamente não libera chakra adicional do mesmo patamar.</p>
-  <p><b>16.3. Recuo</b></p>
-  <p>Ao recuar um patamar, a quantidade de chakra acessível fica limitada ao total permitido pelo novo patamar, descontando todo o chakra da manifestação já consumido.</p>
-  <p>Chakra excedente torna-se temporariamente inacessível.</p>
-  <p>Caso o personagem retorne ao patamar anterior, pode acessar novamente apenas a parcela anteriormente liberada e ainda não consumida.</p>
-  <p><b>Exemplo</b></p>
-  <div class="tabela"><table><tr><th>Acontecimento</th><th>Chakra acessível</th></tr><tr><td>Alcança I — Parcial</td><td>4</td></tr><tr><td>Consome 3</td><td>1</td></tr><tr><td>Avança para I — Intermediário</td><td>5</td></tr><tr><td>Consome 2</td><td>3</td></tr><tr><td>Recua para I — Parcial</td><td>0</td></tr><tr><td>Retorna para I — Intermediário</td><td>3</td></tr><tr><td>Avança para I — Avançado</td><td>7</td></tr></table></div>
-  <p>Nenhuma etapa restaura chakra anteriormente gasto.</p>
-  <p><b>16.4. Utilização</b></p>
-  <p>O chakra da manifestação:</p>
-  <ul class="lista"><li>Pode financiar jutsus conhecidos pelo hospedeiro.</li><li>Pode ser combinado com chakra pessoal para pagar um custo convencional.</li><li>Não é recuperado passivamente.</li><li>Não pode ser carregado por ações convencionais.</li><li>Não pode ser transferido para outros personagens.</li><li>Não pode ser armazenado em equipamentos.</li><li>Não aumenta a capacidade de Energia Natural.</li><li>Não pode financiar a criação de Clones Sábios.</li><li>Desaparece ao encerrar a manifestação.</li></ul>
-  <p>As Bijūdama da manifestação exigem exclusivamente chakra da Bijū.</p>
+  <p>Máximo de dois passos adicionais por atributo.</p>
+  <p>O dado permanece limitado a d12.</p>
+  <p>Cada passo excedente aumenta o bônus do atributo em +1, limitado a +8.</p>
+  <p>As amplificações não recalculam PV máximos, chakra natural, capacidade de EN ou requisitos permanentes.</p>
+  <p><b>14.3. Capacidades durante o vazamento</b></p>
+  <div class="tabela"><table><tr><th>Patamar</th><th>Benefício</th></tr><tr><td>I — Parcial</td><td>Redução fixa de dano 2</td></tr><tr><td>I — Intermediário</td><td>Um Movimento adicional</td></tr><tr><td>I — Avançado</td><td>Ataques físicos corpo a corpo alcançam Perto</td></tr><tr><td>II — Parcial</td><td>Redução fixa aumenta para 4</td></tr><tr><td>II — Intermediário</td><td>Bijūdama incompleta</td></tr><tr><td>II — Avançado</td><td>Mantém os benefícios anteriores</td></tr></table></div>
+  <p>Os benefícios são cumulativos, exceto quando expressamente substituídos.</p>
+  <p>Nenhuma manifestação involuntária concede cura automática ou PV temporários.</p>
+  <p><b>14.4. Bijūdama incompleta involuntária</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Disponibilidade</td><td>II — Intermediário ou superior</td></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 chakra da manifestação</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra natural</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Dano</td><td>4d8 + bônus de Ninjutsu</td></tr></table></div>
+  <p>A Bijūdama completa é exclusiva das Bijū livres e da transformação controlada de Nível 3.</p>
+  <h3>15. Chakra de manifestação involuntária</h3>
+  <p><b>15.1. Reserva</b></p>
+  <div class="tabela"><table><tr><th>Patamar</th><th>Total acumulado</th></tr><tr><td>I — Parcial</td><td>4</td></tr><tr><td>I — Intermediário</td><td>8</td></tr><tr><td>I — Avançado</td><td>12</td></tr><tr><td>II — Parcial</td><td>16</td></tr><tr><td>II — Intermediário</td><td>24</td></tr><tr><td>II — Avançado</td><td>32</td></tr></table></div>
+  <p>Cada patamar libera sua parcela somente uma vez durante a mesma manifestação.</p>
+  <p>Registre o total consumido.</p>
+  <p><b>Chakra acessível = máximo entre zero e o limite do patamar atual menos o total consumido.</b></p>
+  <p>Recuar e avançar novamente não restaura chakra gasto.</p>
+  <p><b>15.2. Utilização</b></p>
+  <p>O chakra involuntário:</p>
+  <ul class="lista"><li>Pode financiar jutsus convencionais conhecidos.</li><li>Pode complementar chakra pessoal.</li><li>Não possui recuperação passiva.</li><li>Não pode ser carregado normalmente.</li><li>Não pode ser transferido.</li><li>Não aumenta a capacidade de EN.</li><li>Não pode financiar Clones Sábios.</li><li>Desaparece ao encerrar a manifestação.</li></ul>
+  <p>As Bijūdama involuntárias exigem exclusivamente chakra da manifestação.</p>
+  <h3>16. Minigame de contenção</h3>
+  <p><b>16.1. Teste</b></p>
+  <p><b>Contenção = dado natural de Espírito + bônus natural de Controle de Chakra + modificador do selo + modificador de relacionamento + auxílio.</b></p>
+  <p>Ao obter o máximo natural no dado de Espírito, acrescente +5 ao resultado.</p>
+  <p>Amplificações da própria manifestação não se aplicam.</p>
+  <p><b>16.2. Frequência</b></p>
+  <p>Um teste é realizado no final de cada turno.</p>
+  <p>Não consome ações.</p>
+  <p>O teste inicial substitui o teste regular caso ambos ocorram na mesma rodada.</p>
+  <p>Fora de combate, utilize intervalos equivalentes a rodadas.</p>
+  <p><b>16.3. Resultados</b></p>
+  <div class="tabela"><table><tr><th>Resultado</th><th>Efeito</th></tr><tr><td>Sucesso</td><td>Recua um patamar</td></tr><tr><td>Falha</td><td>Avança um patamar</td></tr><tr><td>Renúncia voluntária</td><td>Avança um patamar</td></tr></table></div>
+  <p>A renúncia voluntária somente está disponível no Estágio I.</p>
+  <p><b>16.4. Novos gatilhos</b></p>
+  <p>A DT passa a corresponder ao maior gatilho ocorrido durante a manifestação.</p>
+  <p>A DT não diminui até o encerramento.</p>
+  <p>Novos gatilhos não concedem testes adicionais.</p>
 </section>
 <section class="pagina" id="contencao">
-  <div class="cab"><span class="hanko" lang="ja">抑</span><div><h2>Contenção e desfecho</h2><p>Minigame, descontrole, intervenção e libertação</p></div></div>
-  <h3>17. Minigame de contenção</h3>
-  <p>O minigame ocorre simultaneamente ao confronto.</p>
-  <p>Não consome tentativas de treinamento e não utiliza um turno separado.</p>
-  <p><b>17.1. Teste</b></p>
-  <p>Utilize uma resistência ativa de Vontade:</p>
-  <p><b>Dado natural de Espírito + bônus natural de Controle de Chakra + modificador do selo + modificadores de auxílio.</b></p>
-  <p>O teste não utiliza os atributos amplificados pela manifestação.</p>
-  <p>A DT corresponde ao maior gatilho emocional ocorrido durante aquela manifestação.</p>
-  <p><b>17.2. Resultados</b></p>
-  <div class="tabela"><table><tr><th>Resultado</th><th>Consequência</th></tr><tr><td>Sucesso</td><td>Recua um patamar</td></tr><tr><td>Falha</td><td>Avança um patamar</td></tr><tr><td>Renúncia voluntária ao teste</td><td>Avança um patamar</td></tr></table></div>
-  <p>Ao obter o máximo natural no dado de Espírito, acrescente +5 ao resultado exclusivamente para este teste.</p>
-  <p>Esse benefício permite que personagens suficientemente preparados tenham uma possibilidade de superar gatilhos extremos, sem transformar o resultado máximo em sucesso automático.</p>
-  <p><b>17.3. Frequência</b></p>
-  <p>Realize um teste de contenção no final de cada turno do hospedeiro.</p>
-  <p>O teste não consome Ação, Ação Bônus, Movimento ou Reação.</p>
-  <p>O teste inicial do vazamento substitui o primeiro teste regular da rodada.</p>
-  <p>Não é permitido realizar dois testes de contenção regulares na mesma rodada.</p>
-  <p>Fora de combate, cada intervalo equivalente a uma rodada exige um teste.</p>
-  <p><b>17.4. Novos gatilhos</b></p>
-  <p>Caso ocorra um novo gatilho durante uma manifestação:</p>
-  <p><b>Nova DT = maior valor entre a DT atual e a DT do novo gatilho.</b></p>
-  <p>A DT nunca diminui durante a mesma manifestação.</p>
-  <p>Novos gatilhos não concedem testes adicionais.</p>
-  <p><b>17.5. Renúncia ao teste</b></p>
-  <p>Durante o Estágio I, o jogador pode deixar de resistir à manifestação.</p>
-  <p>Renunciar ao teste provoca o avanço automático de um patamar.</p>
-  <p>Não é permitido escolher diretamente um patamar superior.</p>
-  <p>O jogador não pode renunciar ao teste durante o Estágio II.</p>
-  <p>Durante esse estágio, a contenção é obrigatória enquanto o hospedeiro estiver vivo.</p>
-  <h3>18. Comportamento descontrolado</h3>
-  <p>Durante o Estágio II, o mestre determina as ações do corpo utilizando a tabela abaixo.</p>
-  <p>Role 1d6 no início de cada turno.</p>
-  <div class="tabela"><table><tr><th>d6</th><th>Comportamento obrigatório</th></tr><tr><td>1–2</td><td>Ataca a criatura mais próxima.</td></tr><tr><td>3–4</td><td>Ataca a criatura que causou mais dano ao hospedeiro desde o início da manifestação.</td></tr><tr><td>5</td><td>Utiliza uma técnica de área contra a faixa com maior quantidade de criaturas.</td></tr><tr><td>6</td><td>Ataca a criatura com maior reserva atual de chakra entre os alvos detectáveis.</td></tr></table></div>
-  <p><b>18.1. Seleção de alvos</b></p>
-  <p>Aliados, inimigos, invocações e outras criaturas são considerados igualmente.</p>
-  <p>Em caso de empate, determine aleatoriamente o alvo.</p>
-  <p>Caso o alvo selecionado esteja fora de alcance, a manifestação utiliza seu Movimento para se aproximar.</p>
-  <p>Se ainda não puder atacar, utiliza os recursos disponíveis para atingir o alvo, respeitando a economia normal de ações.</p>
-  <p><b>18.2. Seleção de técnicas</b></p>
-  <p>Quando o comportamento indicar uma técnica de área:</p>
-  <ul class="lista"><li>Utilize uma Bijūdama disponível, caso possua chakra suficiente.</li><li>Caso nenhuma Bijūdama esteja disponível, utilize um jutsu de área conhecido pelo hospedeiro.</li><li>Caso nenhum jutsu de área possa ser utilizado, realize um ataque contra uma criatura da faixa selecionada.</li></ul>
-  <p>Não pode utilizar jutsus cujos requisitos o hospedeiro não satisfaça.</p>
+  <div class="cab"><span class="hanko" lang="ja">抑</span><div><h2>Descontrole e encerramento</h2><p>Comportamento, intervenção, desfecho e libertação</p></div></div>
+  <h3>17. Comportamento descontrolado</h3>
+  <p>Durante o Estágio II, role 1d6 no início de cada turno.</p>
+  <div class="tabela"><table><tr><th>d6</th><th>Comportamento</th></tr><tr><td>1–2</td><td>Seleciona a criatura mais próxima</td></tr><tr><td>3–4</td><td>Seleciona a criatura que mais causou dano ao hospedeiro desde o início da manifestação</td></tr><tr><td>5</td><td>Prioriza uma técnica de área</td></tr><tr><td>6</td><td>Seleciona a maior fonte de chakra detectável</td></tr></table></div>
+  <p>Empates são resolvidos aleatoriamente.</p>
+  <p>A manifestação utiliza os ataques e jutsus disponíveis na ficha do hospedeiro.</p>
   <p>Não pode utilizar Kekkei Genkai bloqueadas.</p>
-  <p>Se uma Bijūdama estiver em preparação, o próximo turno prioriza a conclusão do disparo contra o alvo ou área válidos.</p>
-  <p><b>18.3. Ausência de alvos</b></p>
-  <p>Caso não existam criaturas detectáveis ao alcance, a manifestação pode atingir objetos destrutíveis conforme as regras do Livro V.</p>
-  <p>Se não houver alvos válidos, o turno é encerrado normalmente.</p>
-  <p>O minigame de contenção continua.</p>
-  <p><b>18.4. Economia de recursos</b></p>
-  <p>A manifestação utiliza a mesma economia de ações do hospedeiro.</p>
-  <p>Não recebe Pontos de Chefe da ficha da Bijū livre.</p>
-  <p>Prioriza a utilização do chakra da manifestação antes do chakra pessoal.</p>
-  <p>Não pode Forçar Chakra.</p>
-  <h3>19. Intervenção externa</h3>
-  <p>Outros personagens podem auxiliar na contenção da Bijū.</p>
-  <p><b>19.1. Ações de auxílio</b></p>
-  <div class="tabela"><table><tr><th>Intervenção</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th></tr><tr><td>Comunicação de pessoa próxima</td><td>Ação</td><td>Influência + Espírito</td><td>11</td><td>+2 no próximo teste de contenção</td></tr><tr><td>Análise do selo</td><td>Ação</td><td>Investigação + Intelecto</td><td>14</td><td>+2 no próximo teste de supressão</td></tr><tr><td>Supressão temporária</td><td>Ação e custo da técnica</td><td>Controle de Chakra + Espírito</td><td>14</td><td>Impede o próximo avanço</td></tr><tr><td>Contenção por Fūinjutsu</td><td>Ação e custo da técnica</td><td>Controle de Chakra + Espírito</td><td>17</td><td>Recua um patamar</td></tr><tr><td>Imobilização física</td><td>Conforme manobra</td><td>Conforme manobra</td><td>Conforme defesa</td><td>Restringe as ações físicas</td></tr></table></div>
-  <p>A comunicação exige que o personagem possua vínculo próximo previamente registrado com o hospedeiro e esteja até a faixa Perto.</p>
-  <p>O hospedeiro precisa estar em condições de receber a comunicação.</p>
-  <p>Supressão temporária exige um jutsu capaz de suprimir chakra.</p>
-  <p>Contenção por Fūinjutsu exige um jutsu especificamente capaz de conter manifestações de Bijū.</p>
-  <p><b>19.2. Limites</b></p>
-  <ul class="lista"><li>Bônus de comunicação não se acumulam.</li><li>Bônus de análise não se acumulam.</li><li>Uma supressão temporária bem-sucedida impede somente um avanço.</li><li>Uma contenção por Fūinjutsu bem-sucedida pode reduzir a manifestação em um patamar por rodada.</li><li>Múltiplos personagens não podem reduzir vários patamares na mesma rodada por esse procedimento.</li><li>Imobilizar fisicamente o hospedeiro não interrompe o minigame.</li><li>Impedir um avanço não conta como sucesso de contenção.</li><li>Nenhuma intervenção permite controlar voluntariamente a Bijū depois do encerramento.</li></ul>
-  <p>Uma redução por Fūinjutsu pode provocar o encerramento da manifestação ao cruzar seu limite de perda de controle.</p>
-  <h3>20. Encerramento da manifestação</h3>
-  <p><b>20.1. Contenção durante o Estágio I</b></p>
-  <p>Caso o personagem recue do Estágio I — Parcial para Vazamento Inicial, a manifestação é encerrada.</p>
-  <p>O hospedeiro:</p>
-  <ul class="lista"><li>Perde as amplificações.</li><li>Perde as capacidades da manifestação.</li><li>Perde o chakra da manifestação restante.</li><li>Preserva os PV atuais.</li><li>Preserva o chakra pessoal restante.</li></ul>
-  <p>Não sofre automaticamente Ferimentos Graves ou Exaustão por ter utilizado apenas o Estágio I.</p>
-  <p><b>20.2. Inconsciência durante o Estágio I</b></p>
-  <p>Caso o hospedeiro fique inconsciente durante o Estágio I:</p>
-  <ul class="lista"><li>A manifestação termina imediatamente.</li><li>O chakra liberado desaparece.</li><li>Todas as amplificações são removidas.</li><li>Aplicam-se as regras normais de queda e estabilização.</li></ul>
-  <p>A inconsciência não provoca a passagem automática para o Estágio II.</p>
-  <p><b>20.3. Inconsciência durante o Estágio II</b></p>
-  <p>O hospedeiro permanece inconsciente durante todo o Estágio II.</p>
-  <p>Efeitos convencionais destinados a despertar um personagem inconsciente não restauram o controle.</p>
-  <p>O controle somente pode ser recuperado pelo recuo da manifestação ou por uma técnica que expressamente encerre o descontrole.</p>
-  <p><b>20.4. Zero PV durante o Estágio II</b></p>
-  <p>Caso o corpo alcance zero PV:</p>
-  <ul class="lista"><li>Não pode executar ações físicas.</li><li>Continua realizando testes de contenção.</li><li>Permanece sujeito às regras de Ferimentos Graves.</li><li>Não recupera PV automaticamente.</li></ul>
-  <p>O minigame pode continuar enquanto o hospedeiro permanecer vivo.</p>
-  <p>Caso morra antes de concluir a contenção, aplique as regras de morte do hospedeiro.</p>
-  <p><b>20.5. Recuperação após o Estágio II</b></p>
-  <p>Ao recuar do Estágio II — Parcial para o Estágio I — Avançado, a manifestação termina completamente.</p>
-  <p>Não é permitido continuar utilizando o Estágio I após recuperar o controle.</p>
-  <p>Aplique imediatamente todas as consequências abaixo.</p>
-  <div class="tabela"><table><tr><th>Consequência</th><th>Efeito</th></tr><tr><td>Destruição da pele</td><td>Um Ferimento Grave</td></tr><tr><td>Desgaste corporal extremo</td><td>PV atuais limitados a 5</td></tr><tr><td>Chakra pessoal</td><td>Reduzido a zero</td></tr><tr><td>Chakra da manifestação</td><td>Perdido integralmente</td></tr><tr><td>Exaustão</td><td>Acrescenta 3 dias ao contador</td></tr><tr><td>Amplificações</td><td>Removidas</td></tr><tr><td>Capacidades da manifestação</td><td>Removidas</td></tr><tr><td>Controle físico</td><td>Devolvido ao jogador</td></tr></table></div>
-  <p><b>PV após contenção = mínimo entre PV atuais e 5.</b></p>
-  <p>Essa redução ignora resistências e proteções.</p>
-  <p>Não recupera PV caso o personagem esteja abaixo de 5.</p>
-  <p>Se possuir zero PV, permanece caído.</p>
-  <p>O Ferimento Grave é somado aos Ferimentos Graves existentes.</p>
-  <p>Caso alcance o terceiro Ferimento Grave, o personagem morre.</p>
-  <p><b>20.6. Recuperação corporal</b></p>
-  <p>A perda de pele decorrente do Estágio II é representada pelo Ferimento Grave adicional.</p>
-  <p>Utilize os procedimentos convencionais de recuperação de Ferimentos Graves do Livro I.</p>
-  <p>Enquanto possuir o Ferimento Grave, o personagem permanece sujeito ao limite normal de recuperação de PV.</p>
-  <p>Não existe regeneração automática concedida pela Bijū.</p>
-  <h3>21. Libertação completa</h3>
-  <p>Quando uma manifestação avança além do Estágio II — Avançado, ocorre a libertação completa.</p>
-  <p>A libertação é irreversível pelas regras convencionais de contenção.</p>
-  <p><b>21.1. Consequências para o hospedeiro</b></p>
-  <ul class="lista"><li>O personagem morre.</li><li>O jogador perde definitivamente o personagem.</li><li>O selo é destruído.</li><li>Todos os benefícios de Jinchūriki são perdidos.</li><li>Não é permitido realizar outro teste de contenção.</li><li>O procedimento de sobrevivência à extração não se aplica.</li></ul>
-  <p><b>21.2. Consequências para a Bijū</b></p>
-  <p>A Bijū retorna imediatamente ao estado Livre.</p>
-  <p>Utiliza sua ficha completa.</p>
-  <div class="tabela"><table><tr><th>Recurso</th><th>Valor inicial após libertação</th></tr><tr><td>PV</td><td>50% dos PV máximos</td></tr><tr><td>Chakra</td><td>50% da reserva máxima</td></tr><tr><td>Condições</td><td>Nenhuma proveniente do hospedeiro</td></tr><tr><td>Ferimentos Graves</td><td>Zero</td></tr></table></div>
-  <p>Arredonde os recursos para cima.</p>
-  <p>A Bijū assume a posição anteriormente ocupada pelo hospedeiro.</p>
-  <p>Caso a libertação ocorra durante um confronto, utiliza a posição de iniciativa do antigo Jinchūriki, começando suas ações no próximo turno correspondente.</p>
-  <p>Para selá-la novamente, é necessário derrotá-la e realizar um novo procedimento completo de selamento.</p>
-  <h3>22. Interação com outras transformações</h3>
-  <p>O vazamento ocupa o espaço de transformação sustentada do hospedeiro.</p>
-  <p>Ao alcançar o Estágio I — Parcial:</p>
-  <ul class="lista"><li>Outros modos sustentados incompatíveis são encerrados.</li><li>O Modo Sábio é desativado.</li><li>A Marca da Maldição ativa é desativada.</li><li>Consequências de desativação são aplicadas normalmente.</li><li>Energia Natural restante não é convertida em chakra da Bijū.</li></ul>
-  <p>Caso o hospedeiro possua uma Marca da Maldição, sua ativação involuntária fica temporariamente suspensa enquanto a manifestação da Bijū estiver ativa.</p>
-  <p>Quando a manifestação termina, verifique imediatamente se o chakra pessoal está em zero.</p>
-  <p>Caso esteja, aplique as regras de ativação involuntária da Marca.</p>
-  <p>Não existe combinação de transformações antes que uma regra específica de domínio permita essa combinação.</p>
+  <p>Quando uma técnica de área for selecionada, priorize a Bijūdama incompleta, caso disponível.</p>
+  <p>Caso não existam alvos válidos, a manifestação pode interagir com objetos destrutíveis ou encerrar o turno.</p>
+  <p>O minigame de contenção continua independentemente da existência de alvos.</p>
+  <p>A manifestação não pode Forçar Chakra e prioriza sua reserva involuntária antes do chakra pessoal.</p>
+  <h3>18. Intervenção externa</h3>
+  <div class="tabela"><table><tr><th>Intervenção</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th></tr><tr><td>Comunicação de pessoa próxima</td><td>Ação</td><td>Influência + ESP</td><td>11</td><td>+2 na próxima contenção</td></tr><tr><td>Analisar selo</td><td>Ação</td><td>Investigação + INT</td><td>14</td><td>+2 no próximo teste de supressão</td></tr><tr><td>Supressão temporária</td><td>Ação + custo da técnica</td><td>Controle de Chakra + ESP</td><td>14</td><td>Impede o próximo avanço</td></tr><tr><td>Contenção por Fūinjutsu</td><td>Ação + custo da técnica</td><td>Controle de Chakra + ESP</td><td>17</td><td>Recua um patamar</td></tr><tr><td>Imobilização</td><td>Conforme manobra</td><td>Conforme manobra</td><td>Conforme defesa</td><td>Restringe ações físicas</td></tr></table></div>
+  <p>Comunicação exige vínculo previamente registrado e alcance Perto.</p>
+  <p>Durante o Estágio II, a comunicação pode alcançar a disputa mental do hospedeiro, salvo quando uma condição ou efeito impedir a transmissão.</p>
+  <p>Supressão e contenção exigem técnicas especificamente capazes de afetar manifestações de Bijū.</p>
+  <p>Bônus equivalentes não se acumulam.</p>
+  <p>Intervenções externas podem reduzir no máximo um patamar por rodada.</p>
+  <p>Imobilização física não impede o avanço da manifestação.</p>
+  <h3>19. Encerramento involuntário</h3>
+  <p><b>19.1. Estágio I</b></p>
+  <p>Ao recuar de I — Parcial para Vazamento Inicial, encerre a manifestação.</p>
+  <p>Preserve os PV e chakra pessoal restantes.</p>
+  <p>Remova todas as amplificações, capacidades e chakra da manifestação.</p>
+  <p>Inconsciência durante o Estágio I encerra imediatamente a manifestação.</p>
+  <p><b>19.2. Estágio II</b></p>
+  <p>A inconsciência é permanente enquanto o Estágio II estiver ativo.</p>
+  <p>Efeitos convencionais de despertar não restauram o controle.</p>
+  <p>Caso o corpo alcance zero PV, deixa de realizar ações físicas, mas o minigame de contenção continua enquanto o hospedeiro estiver vivo.</p>
+  <p><b>19.3. Recuperação do controle</b></p>
+  <p>Ao recuar de II — Parcial para I — Avançado, encerre completamente a manifestação.</p>
+  <div class="tabela"><table><tr><th>Consequência</th><th>Efeito</th></tr><tr><td>PV atuais</td><td>Mínimo entre os PV atuais e 5</td></tr><tr><td>Chakra pessoal</td><td>Zero</td></tr><tr><td>Chakra involuntário</td><td>Perdido</td></tr><tr><td>Ferimento Grave</td><td>+1</td></tr><tr><td>Exaustão</td><td>+3 dias</td></tr><tr><td>Amplificações</td><td>Removidas</td></tr><tr><td>Consciência</td><td>Restaurada, caso esteja vivo e com PV positivos</td></tr><tr><td>Controle</td><td>Retorna ao jogador</td></tr></table></div>
+  <p>O Ferimento Grave adicional representa mecanicamente a destruição da pele do hospedeiro.</p>
+  <p>Não existe recuperação automática de PV.</p>
+  <p>Caso o personagem acumule três Ferimentos Graves, morre.</p>
+  <p><b>19.4. Libertação completa</b></p>
+  <p>Avançar além de II — Avançado provoca:</p>
+  <ul class="lista"><li>Morte definitiva do hospedeiro.</li><li>Perda do personagem.</li><li>Destruição do selo.</li><li>Encerramento dos testes de contenção.</li><li>Retorno imediato da Bijū ao estado Livre.</li></ul>
+  <p>A Bijū retorna com 50% dos PV máximos e 50% do chakra máximo, arredondados para cima.</p>
+  <p>Não preserva condições ou Ferimentos Graves do hospedeiro.</p>
+</section>
+<section class="pagina" id="dominio">
+  <div class="cab"><span class="hanko" lang="ja">心</span><div><h2>Autodomínio, relacionamento e domínio</h2><p>Desafio do Eu, aproximação, subjugação e cooperação</p></div></div>
+  <h3>20. Autodomínio</h3>
+  <p>O autodomínio é requisito obrigatório para subjugação ou cooperação completa.</p>
+  <p><b>20.1. Requisitos</b></p>
+  <ul class="lista"><li>Ser Jinchūriki.</li><li>Meditar em um local sagrado adequado.</li><li>Iniciar o Desafio do Eu.</li></ul>
+  <p><b>20.2. Desafio do Eu</b></p>
+  <p>O personagem enfrenta uma contraparte com ficha idêntica à sua.</p>
+  <p>A contraparte possui:</p>
+  <ul class="lista"><li>Mesmos atributos.</li><li>Mesmas disciplinas e perícias.</li><li>Mesmos PV e chakra.</li><li>Mesmos equipamentos.</li><li>Mesmos jutsus e poderes.</li><li>Mesmas capacidades especiais.</li></ul>
+  <p>Nenhum dos participantes pode utilizar manifestações, chakra liberado, RAB ou capacidades provenientes da Bijū.</p>
+  <p>O bônus passivo de chakra pessoal do Jinchūriki é preservado em ambas as fichas.</p>
+  <p><b>20.3. Condição de vitória</b></p>
+  <p>Antes do início, o mestre registra a condição mecânica de vitória com base no histórico e nos conflitos internos do personagem.</p>
+  <div class="tabela"><table><tr><th>Modelo</th><th>Condição possível</th></tr><tr><td>Confronto</td><td>Reduzir a contraparte a zero PV</td></tr><tr><td>Resistência</td><td>Sobreviver à quantidade determinada de rodadas</td></tr><tr><td>Progresso</td><td>Concluir uma barra de Progresso antes de atingir o limite de Risco</td></tr><tr><td>Objetivo</td><td>Cumprir uma condição mecânica específica</td></tr></table></div>
+  <p>A condição deve possuir critérios verificáveis.</p>
+  <p>Não pode ser alterada durante o desafio.</p>
+  <p>Derrotar fisicamente a contraparte não concede vitória caso essa não seja a condição estabelecida.</p>
+  <p><b>20.4. Resultado</b></p>
+  <p><b>Sucesso:</b> autodomínio concluído permanentemente.</p>
+  <p><b>Falha:</b> não perde o personagem, mas não pode repetir o desafio durante o mesmo interlúdio.</p>
+  <p>Recursos e ferimentos do desafio interno não são convertidos automaticamente em recuperação ou dano corporal externo.</p>
+  <h3>21. Relacionamento com a Bijū</h3>
+  <p>Todo Jinchūriki começa obrigatoriamente com relacionamento −10.</p>
+  <p>Nenhuma origem, vantagem, qualidade de selo ou histórico anterior permite iniciar com valor superior.</p>
+  <p><b>21.1. Escala</b></p>
+  <div class="tabela"><table><tr><th>Relacionamento</th><th>Classificação</th></tr><tr><td>−10 a −7</td><td>Hostilidade extrema</td></tr><tr><td>−6 a −4</td><td>Hostilidade</td></tr><tr><td>−3 a −1</td><td>Desconfiança</td></tr><tr><td>0</td><td>Neutralidade</td></tr><tr><td>+1 a +3</td><td>Tolerância</td></tr><tr><td>+4 a +6</td><td>Respeito</td></tr><tr><td>+7 a +9</td><td>Confiança</td></tr><tr><td>+10</td><td>Cooperação completa</td></tr></table></div>
+  <p><b>21.2. Alterações</b></p>
+  <div class="tabela"><table><tr><th>Acontecimento</th><th>Alteração</th></tr><tr><td>Concluir minigame de aproximação</td><td>+1</td></tr><tr><td>Concluir objetivo conjunto registrado</td><td>+1</td></tr><tr><td>Cumprir compromisso registrado</td><td>+1</td></tr><tr><td>Renunciar a recompensa mecânica relevante em benefício da Bijū</td><td>+2</td></tr><tr><td>Descumprir compromisso</td><td>−2</td></tr><tr><td>Iniciar tentativa de subjugação forçada</td><td>−3</td></tr><tr><td>Trair acordo registrado</td><td>−3</td></tr></table></div>
+  <p>Objetivos, compromissos e recompensas devem ser registrados antes de sua resolução.</p>
+  <p>O mesmo acontecimento não pode conceder mais de uma recompensa de relacionamento.</p>
+  <p>Ganhos são limitados a dois pontos por interlúdio.</p>
+  <p>Perdas não possuem limite equivalente.</p>
+  <p>O relacionamento permanece entre −10 e +10.</p>
+  <p>Subjugar a Bijū não aumenta seu relacionamento.</p>
+  <h3>22. Minigame de aproximação</h3>
+  <p>Disponível uma vez por interlúdio.</p>
+  <p>Não consome tentativas convencionais de aprendizado de jutsus.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso necessário</td><td>3</td></tr><tr><td>Limite de falhas</td><td>2</td></tr><tr><td>Tentativas máximas</td><td>4</td></tr><tr><td>Recompensa</td><td>+1 relacionamento</td></tr></table></div>
+  <p><b>22.1. Dificuldade</b></p>
+  <div class="tabela"><table><tr><th>Relacionamento</th><th>DT</th></tr><tr><td>−10 a −7</td><td>16</td></tr><tr><td>−6 a −4</td><td>14</td></tr><tr><td>−3 a −1</td><td>12</td></tr><tr><td>0 a +3</td><td>10</td></tr><tr><td>+4 a +6</td><td>12</td></tr><tr><td>+7 a +9</td><td>14</td></tr></table></div>
+  <p>A DT é determinada no início do minigame.</p>
+  <p><b>22.2. Ações</b></p>
+  <div class="tabela"><table><tr><th>Ação</th><th>Teste</th></tr><tr><td>Comunicação</td><td>Influência + ESP</td></tr><tr><td>Compreensão</td><td>Investigação + INT</td></tr><tr><td>Sintonia</td><td>Controle de Chakra + ESP</td></tr></table></div>
+  <p>Cada ação pode ser utilizada uma vez.</p>
+  <p>Uma das três ações pode ser repetida uma vez, totalizando quatro tentativas possíveis.</p>
+  <p>Cada sucesso concede um Progresso.</p>
+  <p>Cada falha acrescenta uma Falha.</p>
+  <p>Alcançar três sucessos encerra o minigame com êxito.</p>
+  <p>Alcançar duas falhas encerra o minigame sem recompensa.</p>
+  <p>Falhar não reduz o relacionamento.</p>
+  <p><b>22.3. Benefícios intermediários</b></p>
+  <div class="tabela"><table><tr><th>Relacionamento</th><th>Benefício</th></tr><tr><td>−10 a −1</td><td>Nenhum</td></tr><tr><td>0 a +3</td><td>+1 em contenção</td></tr><tr><td>+4 a +6</td><td>+2 em contenção</td></tr><tr><td>+7 a +9</td><td>+3 em contenção</td></tr><tr><td>+10</td><td>Cooperação completa, caso possua autodomínio</td></tr></table></div>
+  <p>Os modificadores não são cumulativos.</p>
+  <p>Sem autodomínio, o relacionamento +10 mantém o bônus de +3, mas não desbloqueia a cooperação completa.</p>
+  <h3>23. Subjugação forçada</h3>
+  <p>A subjugação permite aprisionar parte do chakra da Bijū sem sua cooperação.</p>
+  <p><b>23.1. Requisitos</b></p>
+  <ul class="lista"><li>Autodomínio concluído.</li><li>Bijū selada.</li><li>Hospedeiro consciente.</li><li>Iniciar o confronto dentro do próprio selo.</li></ul>
+  <p>Não existe requisito de relacionamento mínimo.</p>
+  <p>Ao iniciar, reduza o relacionamento em três pontos.</p>
+  <p><b>23.2. Restrições</b></p>
+  <p>O confronto é individual.</p>
+  <p>Não pode receber auxílio externo, tratamento externo ou intervenção de outros personagens.</p>
+  <p>Clones produzidos pelas próprias técnicas são permitidos, respeitando os limites convencionais.</p>
+  <p>Invocações e entidades independentes não podem participar.</p>
+  <p>O hospedeiro não possui acesso ao chakra da Bijū durante a disputa.</p>
+  <p>Gatilhos de vazamento não são aplicados.</p>
+  <p><b>23.3. Ficha interna da Bijū</b></p>
+  <p>A Bijū utiliza seus atributos, disciplinas, perícias e defesas individuais.</p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor interno</th></tr><tr><td>PV máximos</td><td>50% dos PV da Bijū livre</td></tr><tr><td>Chakra máximo</td><td>50% do chakra da Bijū livre</td></tr><tr><td>Pontos de Chefe</td><td>Nenhum</td></tr><tr><td>Recuperação de chakra</td><td>3 por rodada</td></tr><tr><td>Bijūdama completa</td><td>Indisponível</td></tr><tr><td>Demais capacidades</td><td>Disponíveis</td></tr></table></div>
+  <p>Arredonde recursos para cima.</p>
+  <p>A ficha interna somente existe durante a disputa mental.</p>
+  <p>Não substitui a ficha da Bijū livre.</p>
+  <h3>24. Disputa de chakra</h3>
+  <p>A disputa possui duas fases sequenciais.</p>
+  <p><b>24.1. Fase I — Quebrar resistência</b></p>
+  <p>O hospedeiro deve reduzir a Bijū a 50% ou menos de seus PV internos máximos.</p>
+  <p>Ao atingir esse limite, inicia-se imediatamente a Fase II.</p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>PV internos</th><th>Limite para Fase II</th></tr><tr><td>Shukaku</td><td>90</td><td>45</td></tr><tr><td>Matatabi</td><td>83</td><td>41</td></tr><tr><td>Isobu</td><td>110</td><td>55</td></tr><tr><td>Son Gokū</td><td>105</td><td>52</td></tr><tr><td>Kokuō</td><td>98</td><td>49</td></tr><tr><td>Saiken</td><td>108</td><td>54</td></tr><tr><td>Chōmei</td><td>93</td><td>46</td></tr><tr><td>Gyūki</td><td>120</td><td>60</td></tr><tr><td>Kurama</td><td>125</td><td>62</td></tr></table></div>
+  <p>A derrota do hospedeiro encerra a disputa imediatamente.</p>
+  <p><b>24.2. Fase II — Aprisionamento</b></p>
+  <p>A Bijū permanece ativa e pode continuar utilizando suas capacidades.</p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso necessário</td><td>4</td></tr><tr><td>Limite de Risco</td><td>3</td></tr><tr><td>Progresso máximo por rodada</td><td>1</td></tr></table></div>
+  <p><b>Ações</b></p>
+  <div class="tabela"><table><tr><th>Ação</th><th>Custo</th><th>Teste</th><th>DT</th><th>Sucesso</th><th>Falha</th></tr><tr><td>Subjugar chakra</td><td>Ação + 5 chakra</td><td>Controle de Chakra + ESP</td><td>17</td><td>+1 Progresso</td><td>+1 Risco</td></tr><tr><td>Romper resistência</td><td>Ação + 4 chakra</td><td>Ninjutsu + Chakra</td><td>Reflexos da Bijū</td><td>+2 no próximo Subjugar</td><td>—</td></tr><tr><td>Reforçar domínio</td><td>Ação + 4 chakra</td><td>Controle de Chakra + ESP</td><td>14</td><td>−1 Risco</td><td>+1 Risco</td></tr><tr><td>Pressão física</td><td>Ação ofensiva normal</td><td>Conforme ataque</td><td>Defesa correspondente</td><td>+1 no próximo Subjugar, caso cause dano</td><td>—</td></tr></table></div>
+  <p>Os bônus de Romper Resistência e Pressão Física não se acumulam.</p>
+  <p>Utilize o maior.</p>
+  <p>O bônus é consumido na próxima tentativa de Subjugar Chakra.</p>
+  <p>Reduzir a Bijū interna a zero PV durante a Fase II impede suas ações, mas não concede Progresso automático.</p>
+  <p>A disputa continua até que o hospedeiro conclua o aprisionamento.</p>
+  <p><b>24.3. Vitória</b></p>
+  <p>Ao atingir quatro pontos de Progresso:</p>
+  <ul class="lista"><li>Desbloqueia a RAB.</li><li>Desbloqueia a potencialização por chakra de Bijū.</li><li>Desbloqueia os elementos e Kekkei Genkai correspondentes.</li><li>Desbloqueia Nível 1.</li><li>Desbloqueia Nível 2 Básico.</li><li>Desbloqueia Nível 2 Avançado.</li><li>Desbloqueia treinamento para o Nível 3.</li></ul>
+  <p>O relacionamento permanece inalterado após a penalidade inicial.</p>
+  <p><b>24.4. Derrota</b></p>
+  <p>Constituem derrota:</p>
+  <ul class="lista"><li>Alcançar zero PV.</li><li>Acumular três pontos de Risco.</li><li>Desistir após iniciar a disputa.</li></ul>
+  <p>A Bijū assume completamente o hospedeiro e é libertada.</p>
+  <p>O personagem é perdido definitivamente.</p>
+  <p>Não existe teste de contenção, intervenção externa ou procedimento médico de sobrevivência.</p>
+  <h3>25. Cooperação completa</h3>
+  <p><b>25.1. Requisitos</b></p>
+  <ul class="lista"><li>Autodomínio concluído.</li><li>Relacionamento +10.</li></ul>
+  <p>Não exige confronto interno contra a Bijū.</p>
+  <p><b>25.2. Benefícios</b></p>
+  <p>Desbloqueia imediatamente:</p>
+  <ul class="lista"><li>RAB.</li><li>Potencialização por chakra da Bijū.</li><li>Elementos e Kekkei Genkai.</li><li>Nível 1.</li><li>Nível 2 Básico.</li><li>Nível 2 Avançado.</li><li>Nível 3.</li></ul>
+  <p><b>25.3. Transformação completa sem treinamento</b></p>
+  <p>O Nível 3 possui manutenção de 10 RAB por turno até que o hospedeiro conclua o treinamento avançado.</p>
+  <p>Após o treinamento, a manutenção passa a 8 RAB por turno.</p>
+  <p>A capacidade total da RAB não é reduzida.</p>
+  <p><b>25.4. Interrupção de Genjutsu</b></p>
+  <p>Uma vez por confronto, o Jinchūriki em cooperação completa pode gastar 3 RAB para repetir um teste de resistência contra Genjutsu.</p>
+  <p>Utilize o novo resultado.</p>
+  <p>Não consome Reação.</p>
+  <p>Respeita o limite de acesso à RAB da forma atual.</p>
+  <p><b>25.5. Suspensão</b></p>
+  <p>Caso o relacionamento caia abaixo de +7, suspenda os benefícios exclusivos da cooperação.</p>
+  <p>A cooperação somente é restaurada ao retornar a +10.</p>
+  <p>Caso o Jinchūriki também tenha subjugado a Bijū, preserva as capacidades conquistadas por subjugação.</p>
+  <p>Caso nunca tenha realizado a subjugação, perde temporariamente acesso voluntário à RAB e às transformações controladas.</p>
+</section>
+<section class="pagina" id="rab">
+  <div class="cab"><span class="hanko" lang="ja">変</span><div><h2>RAB e transformações</h2><p>Reserva, limites de acesso, potencialização e Níveis</p></div></div>
+  <h3>26. Reserva Aprisionada da Bijū — RAB</h3>
+  <p>A RAB é independente do chakra pessoal e da Energia Natural.</p>
+  <p>Apesar da denominação, a mesma reserva é utilizada pelos Jinchūriki que obtêm chakra voluntariamente por cooperação.</p>
+  <p><b>26.1. Capacidade máxima</b></p>
+  <p><b>RAB máxima = 40 + (2 × quantidade de caudas).</b></p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>RAB máxima</th></tr><tr><td>Shukaku</td><td>42</td></tr><tr><td>Matatabi</td><td>44</td></tr><tr><td>Isobu</td><td>46</td></tr><tr><td>Son Gokū</td><td>48</td></tr><tr><td>Kokuō</td><td>50</td></tr><tr><td>Saiken</td><td>52</td></tr><tr><td>Chōmei</td><td>54</td></tr><tr><td>Gyūki</td><td>56</td></tr><tr><td>Kurama</td><td>58</td></tr></table></div>
+  <p><b>26.2. Recuperação</b></p>
+  <div class="tabela"><table><tr><th>Recuperação</th><th>Quantidade</th></tr><tr><td>Durante combate</td><td>Nenhuma</td></tr><tr><td>Carregar chakra pessoal</td><td>Nenhuma</td></tr><tr><td>Descanso curto</td><td>25% da RAB máxima</td></tr><tr><td>Descanso longo</td><td>RAB completa</td></tr></table></div>
+  <p>Arredonde a recuperação do descanso curto para baixo.</p>
+  <p>O personagem deve permanecer sem transformação de Bijū durante o descanso.</p>
+  <p><b>26.3. Aplicações</b></p>
+  <p>A RAB pode financiar:</p>
+  <ul class="lista"><li>Potencializações de jutsus.</li><li>Manutenção de transformações.</li><li>Técnicas de manifestação.</li><li>Capacidades individuais da Bijū.</li><li>Bijūdama incompleta.</li><li>Bijūdama completa.</li><li>Interrupção cooperativa de Genjutsu.</li></ul>
+  <p>A RAB não substitui o chakra pessoal no pagamento convencional de jutsus comuns.</p>
+  <p>Não aumenta o dado de Chakra, PV máximos ou capacidade de EN.</p>
+  <p>Não pode ser transferida para clones ou outras criaturas.</p>
+  <h3>27. Limites de acesso à RAB</h3>
+  <p>A reserva completa somente fica acessível durante o Nível 3.</p>
+  <p><b>27.1. Limite por transformação</b></p>
+  <div class="tabela"><table><tr><th>Forma</th><th>Limite</th></tr><tr><td>Humana</td><td>10 RAB</td></tr><tr><td>Nível 1</td><td>40%</td></tr><tr><td>Nível 2 — Básico</td><td>60%</td></tr><tr><td>Nível 2 — Avançado</td><td>80%</td></tr><tr><td>Nível 3</td><td>100%</td></tr></table></div>
+  <p>Arredonde porcentagens para cima.</p>
+  <p><b>27.2. Tabela de acesso</b></p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Humana</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3</th></tr><tr><td>Shukaku</td><td>10</td><td>17</td><td>26</td><td>34</td><td>42</td></tr><tr><td>Matatabi</td><td>10</td><td>18</td><td>27</td><td>36</td><td>44</td></tr><tr><td>Isobu</td><td>10</td><td>19</td><td>28</td><td>37</td><td>46</td></tr><tr><td>Son Gokū</td><td>10</td><td>20</td><td>29</td><td>39</td><td>48</td></tr><tr><td>Kokuō</td><td>10</td><td>20</td><td>30</td><td>40</td><td>50</td></tr><tr><td>Saiken</td><td>10</td><td>21</td><td>32</td><td>42</td><td>52</td></tr><tr><td>Chōmei</td><td>10</td><td>22</td><td>33</td><td>44</td><td>54</td></tr><tr><td>Gyūki</td><td>10</td><td>23</td><td>34</td><td>45</td><td>56</td></tr><tr><td>Kurama</td><td>10</td><td>24</td><td>35</td><td>47</td><td>58</td></tr></table></div>
+  <p><b>27.3. Consumo acumulado</b></p>
+  <p>Registre toda RAB consumida durante o confronto.</p>
+  <p><b>RAB acessível = máximo entre zero e o menor valor entre:</b></p>
+  <ul class="lista"><li>RAB atual.</li><li>Limite da forma atual menos RAB consumida durante o confronto.</li></ul>
+  <p>Transformar-se não restaura chakra.</p>
+  <p>Mudar de nível não reinicia o consumo acumulado.</p>
+  <p>Retornar à forma humana não concede uma nova reserva de dez pontos.</p>
+  <p>Fora de combate, utilize o consumo acumulado desde o último descanso válido.</p>
+  <p><b>27.4. Exemplo</b></p>
+  <p>Um Jinchūriki de Kurama inicia com 58 RAB.</p>
+  <div class="tabela"><table><tr><th>Acontecimento</th><th>RAB atual</th><th>RAB acessível</th></tr><tr><td>Forma humana, sem consumo</td><td>58</td><td>10</td></tr><tr><td>Consome 6 RAB</td><td>52</td><td>4</td></tr><tr><td>Ativa Nível 1 e paga 2 RAB</td><td>50</td><td>16</td></tr><tr><td>Consome outros 8 RAB</td><td>42</td><td>8</td></tr><tr><td>Ativa Nível 3, pagando manutenção</td><td>34</td><td>34</td></tr><tr><td>Retorna à forma humana</td><td>34</td><td>0</td></tr></table></div>
+  <h3>28. Potencialização por chakra da Bijū</h3>
+  <p>Disponível após subjugação ou cooperação completa.</p>
+  <p>Pode ser utilizada na forma humana ou transformada.</p>
+  <p><b>28.1. Custo</b></p>
+  <div class="tabela"><table><tr><th>Rank</th><th>RAB adicional</th></tr><tr><td>E</td><td>1</td></tr><tr><td>D</td><td>1</td></tr><tr><td>C</td><td>1</td></tr><tr><td>B</td><td>2</td></tr><tr><td>A</td><td>3</td></tr><tr><td>S</td><td>4</td></tr></table></div>
+  <p>O custo convencional de chakra pessoal continua obrigatório.</p>
+  <p><b>28.2. Benefícios</b></p>
+  <p>Escolha um benefício compatível antes da execução.</p>
+  <div class="tabela"><table><tr><th>Benefício</th><th>Efeito</th></tr><tr><td>Potência</td><td>+1d6 de dano</td></tr><tr><td>Precisão</td><td>+1 passo na execução</td></tr><tr><td>Alcance</td><td>+1 faixa de alcance, máximo Longe</td></tr><tr><td>Proteção</td><td>+2 na proteção contra uma resolução</td></tr><tr><td>Duração</td><td>+1 rodada de duração fixa</td></tr></table></div>
+  <p>Aplicam-se as mesmas restrições da potencialização por Senjutsu.</p>
+  <p>Não é permitido potencializar simultaneamente uma técnica com EN e RAB.</p>
+  <p>O custo é consumido mesmo em caso de falha na execução.</p>
+  <p>Não é possível utilizar PV ou chakra pessoal para substituir RAB faltante.</p>
+  <p>Técnicas de manifestação financiadas diretamente com RAB não podem receber potencialização adicional por RAB.</p>
+  <h3>29. Transformações controladas</h3>
+  <p>As transformações controladas utilizam a ficha do próprio personagem.</p>
+  <p>Não utilizam PV, chakra, disciplinas, ações ou Pontos de Chefe da ficha da Bijū livre.</p>
+  <p><b>29.1. Tabela geral</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3</th></tr><tr><td>Forma</td><td>Manto de chakra</td><td>Transformação corporal</td><td>Estruturas ósseas</td><td>Forma completa</td></tr><tr><td>Ativação</td><td>Ação Bônus</td><td>Ação</td><td>Ação</td><td>Ação</td></tr><tr><td>Manutenção</td><td>2 RAB</td><td>4 RAB</td><td>6 RAB</td><td>8 RAB</td></tr><tr><td>Passos de atributos</td><td>4</td><td>6</td><td>8</td><td>9</td></tr><tr><td>Redução de dano</td><td>2</td><td>4</td><td>5</td><td>6</td></tr><tr><td>Movimentos adicionais</td><td>1</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Alcance físico ampliado</td><td>Não</td><td>Perto</td><td>Perto</td><td>Perto</td></tr><tr><td>Bijūdama incompleta</td><td>Não</td><td>Não</td><td>Sim</td><td>Sim</td></tr><tr><td>Bijūdama completa</td><td>Não</td><td>Não</td><td>Não</td><td>Sim</td></tr></table></div>
+  <p>Nível 3 cooperativo sem treinamento utiliza manutenção de 10 RAB.</p>
+  <p><b>29.2. Amplificações</b></p>
+  <p>Utilize a sequência de atributos da Bijū definida na seção 14.</p>
+  <p>Os limites de dois passos por atributo, dado d12 e bônus máximo +8 continuam aplicáveis.</p>
+  <p>Os benefícios apresentados na tabela são totais, não cumulativos entre níveis.</p>
+  <p><b>29.3. Ativação</b></p>
+  <p>O Jinchūriki pode ativar diretamente qualquer nível desbloqueado.</p>
+  <p>A primeira manutenção é paga imediatamente.</p>
+  <p>Nos turnos seguintes, pague a manutenção no início do turno.</p>
+  <p><b>29.4. Mudança de nível</b></p>
+  <p>Subir de nível utiliza a ação de ativação da nova forma.</p>
+  <p>Caso a manutenção anterior já tenha sido paga no mesmo turno, pague somente a diferença.</p>
+  <p>Reduzir o nível utiliza uma Ação Bônus.</p>
+  <p>Não restitui manutenção anteriormente paga.</p>
+  <p><b>29.5. Desativação</b></p>
+  <p>Desativar completamente utiliza uma Ação Livre.</p>
+  <p>Caso não possua RAB acessível suficiente para manter a forma, ela é encerrada automaticamente.</p>
+  <p>Não sofre:</p>
+  <ul class="lista"><li>Refluxo.</li><li>Ferimentos Graves automáticos.</li><li>Redução de PV para 5.</li><li>Exaustão automática.</li><li>Perda de controle.</li></ul>
+  <p><b>29.6. Controle</b></p>
+  <p>Enquanto possuir acesso às capacidades de dominação ou cooperação, não realiza os testes convencionais de vazamento involuntário.</p>
+  <p>A suspensão de uma cooperação, sem subjugação alternativa, restaura a vulnerabilidade aos gatilhos.</p>
+  <h3>30. Nível 1 — Manto de chakra</h3>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>2 RAB</td></tr><tr><td>Passos</td><td>4</td></tr><tr><td>Redução de dano</td><td>2</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank C</td></tr></table></div>
+  <p>Disponível imediatamente após subjugação ou cooperação completa.</p>
+  <p>Permite utilizar as peculiaridades individuais que não exijam níveis superiores.</p>
+  <h3>31. Nível 2 — Básico</h3>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>4 RAB</td></tr><tr><td>Passos</td><td>6</td></tr><tr><td>Redução de dano</td><td>4</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank B</td></tr></table></div>
+  <p>A transformação corporal não altera os PV máximos ou a reserva pessoal de chakra.</p>
+  <p>Não permite utilizar Bijūdama.</p>
+  <h3>32. Nível 2 — Avançado</h3>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>6 RAB</td></tr><tr><td>Passos</td><td>8</td></tr><tr><td>Redução de dano</td><td>5</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank A</td></tr></table></div>
+  <p>As estruturas ósseas concedem acesso ao ataque natural avançado.</p>
+  <p><b>32.1. Ataque natural</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum adicional</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Dano</td><td>3d10 + FOR</td></tr></table></div>
+  <p><b>32.2. Bijūdama incompleta</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 RAB</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra natural</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Dano</td><td>4d8 + bônus de Ninjutsu</td></tr><tr><td>Limite</td><td>Uma vez por rodada</td></tr></table></div>
+  <p>A Bijūdama completa permanece indisponível.</p>
+  <h3>33. Nível 3 — Transformação completa</h3>
+  <p><b>33.1. Características</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>8 RAB</td></tr><tr><td>Manutenção cooperativa sem treinamento</td><td>10 RAB</td></tr><tr><td>Passos</td><td>9</td></tr><tr><td>Redução de dano</td><td>6</td></tr><tr><td>Movimentos adicionais</td><td>2</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Colossal</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank S</td></tr></table></div>
+  <p>O personagem mantém seus próprios PV, chakra pessoal, atributos amplificados, disciplinas, defesas, perícias e economia de ações.</p>
+  <p>Não recebe Pontos de Chefe.</p>
+  <p>Não recebe recursos da ficha da Bijū livre.</p>
+  <p>A alteração de tamanho aplica as regras convencionais de ocupação de espaço, manobras e movimentação.</p>
+  <p>Equipamentos incompatíveis com a forma permanecem indisponíveis até o encerramento.</p>
+  <p>Técnicas que exijam equipamentos indisponíveis não podem ser utilizadas.</p>
+  <p><b>33.2. Ataque natural completo</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum adicional</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Dano</td><td>4d10 + FOR</td></tr></table></div>
+  <p><b>33.3. Golpe de cauda</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum adicional</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Alvos</td><td>Até 3 na mesma faixa</td></tr><tr><td>Dano</td><td>3d10 + FOR</td></tr><tr><td>Limite</td><td>Uma vez por rodada</td></tr></table></div>
+  <p><b>33.4. Bijūdama incompleta</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>8 RAB</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra natural</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Dano</td><td>4d10 + bônus de Ninjutsu</td></tr></table></div>
+  <p><b>33.5. Bijūdama completa</b></p>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação de preparação e Ação de disparo</td></tr><tr><td>Custo</td><td>16 RAB</td></tr><tr><td>Execução</td><td>Ninjutsu + Chakra natural</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Longe</td></tr><tr><td>Área</td><td>Uma faixa</td></tr><tr><td>Dano</td><td>6d12 + bônus de Ninjutsu</td></tr></table></div>
+  <p>Pague o custo durante a preparação.</p>
+  <p>O disparo somente pode ocorrer a partir do próximo turno.</p>
+  <p>A manutenção do Nível 3 continua sendo obrigatória.</p>
+  <p>Caso perca a forma antes do disparo, a preparação é cancelada sem restituição da RAB.</p>
 </section>
 <section class="pagina" id="consulta2">
-  <div class="cab"><span class="hanko" lang="ja">録</span><div><h2>Consulta e registro (Bijū)</h2><p>Tabela rápida e registro do Jinchūriki</p></div></div>
-  <h3>23. Consulta rápida</h3>
-  <div class="tabela"><table><tr><th>Patamar</th><th>Chakra total liberado</th><th>Atributos</th><th>Redução de dano</th><th>Controle</th></tr><tr><td>Vazamento inicial</td><td>0</td><td>0</td><td>0</td><td>Jogador</td></tr><tr><td>I — Parcial</td><td>4</td><td>+2 passos</td><td>2</td><td>Jogador</td></tr><tr><td>I — Intermediário</td><td>8</td><td>+3 passos</td><td>2</td><td>Jogador</td></tr><tr><td>I — Avançado</td><td>12</td><td>+4 passos</td><td>2</td><td>Jogador</td></tr><tr><td>II — Parcial</td><td>16</td><td>+5 passos</td><td>4</td><td>Mestre</td></tr><tr><td>II — Intermediário</td><td>24</td><td>+7 passos</td><td>4</td><td>Mestre</td></tr><tr><td>II — Avançado</td><td>32</td><td>+9 passos</td><td>4</td><td>Mestre</td></tr><tr><td>Libertação</td><td>—</td><td>—</td><td>—</td><td>Personagem perdido</td></tr></table></div>
-  <p><b>Teste de contenção:</b> dado natural de Espírito + bônus natural de Controle de Chakra + modificador do selo + auxílio.</p>
-  <p><b>Sucesso:</b> recua um patamar.</p>
-  <p><b>Falha:</b> avança um patamar.</p>
-  <p><b>Recuperação após Estágio II:</b></p>
-  <ul class="lista"><li>Máximo de 5 PV atuais.</li><li>Zero chakra pessoal.</li><li>Um Ferimento Grave.</li><li>Três dias de Exaustão.</li><li>Encerramento completo da manifestação.</li></ul>
-  <p><b>Libertação:</b> perda definitiva do personagem e retorno imediato da Bijū ao estado Livre.</p>
-  <h3>24. Registro do Jinchūriki</h3>
+  <div class="cab"><span class="hanko" lang="ja">録</span><div><h2>Técnicas, consulta e registro (Bijū)</h2><p>Treinamento, peculiaridades, técnicas, tabelas e registro</p></div></div>
+  <h3>34. Treinamento da transformação completa</h3>
+  <p>O Jinchūriki que subjugou sua Bijū precisa concluir este treinamento antes de desbloquear o Nível 3.</p>
+  <p>O Jinchūriki cooperativo pode utilizar o Nível 3 antes do treinamento, pagando manutenção adicional.</p>
+  <p><b>34.1. Requisitos</b></p>
+  <ul class="lista"><li>Nível 2 Avançado desbloqueado.</li><li>Subjugação ou cooperação completa.</li></ul>
+  <p><b>34.2. Minigame</b></p>
+  <div class="tabela"><table><tr><th>Componente</th><th>Valor</th></tr><tr><td>Progresso necessário</td><td>6</td></tr><tr><td>Limite de falhas</td><td>3</td></tr><tr><td>Teste</td><td>Controle de Chakra + ESP</td></tr><tr><td>DT</td><td>17</td></tr><tr><td>Tentativas</td><td>Uma por interlúdio</td></tr></table></div>
+  <p>Cada sucesso concede um Progresso.</p>
+  <p>Cada falha acrescenta uma Falha.</p>
+  <p>O Progresso permanece registrado entre interlúdios.</p>
+  <p>Ao atingir três Falhas, o ciclo de treinamento termina. Uma nova tentativa de treinamento inicia com Progresso e Falhas em zero.</p>
+  <p>Não perde transformações previamente adquiridas.</p>
+  <p><b>34.3. Resultado</b></p>
+  <p><b>Subjugação:</b> desbloqueia o Nível 3.</p>
+  <p><b>Cooperação:</b> reduz a manutenção do Nível 3 de 10 para 8 RAB.</p>
+  <p>O treinamento é permanente.</p>
+  <p>Não precisa ser repetido após cada transformação.</p>
+  <h3>35. Peculiaridades dos Jinchūriki</h3>
+  <p>Os benefícios desta seção são desbloqueados somente após subjugação ou cooperação completa.</p>
+  <p>Capacidades identificadas como transformadas exigem Nível 1 ou superior, salvo requisito específico.</p>
+  <p><b>35.1. Shukaku</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elementos</td><td>Terra e Vento</td></tr><tr><td>Kekkei Genkai</td><td>Jiton</td></tr><tr><td>Areia</td><td>Desbloqueia técnicas de areia</td></tr><tr><td>Afinidade de selamento</td><td>+2 na execução de Fūinjutsu</td></tr><tr><td>Proteção arenosa</td><td>+2 de redução contra dano físico enquanto transformado</td></tr><tr><td>Técnicas permitidas</td><td>Terra, Vento, Magnetismo, Areia e elemento primário</td></tr></table></div>
+  <p><b>35.2. Matatabi</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elemento</td><td>Fogo</td></tr><tr><td>Capacidade especial</td><td>Chamas Azuis</td></tr><tr><td>Combustão</td><td>Gasta 2 RAB para acrescentar 1d6 ao dano de um jutsu de Chamas Azuis</td></tr><tr><td>Limite de Combustão</td><td>Uma vez por turno</td></tr><tr><td>Agilidade felina</td><td>+2 em Atletismo enquanto transformado</td></tr><tr><td>Técnicas permitidas</td><td>Fogo, Chamas Azuis e elemento primário</td></tr></table></div>
+  <p>Combustão não se acumula com outra potencialização de dano na mesma técnica.</p>
+  <p><b>35.3. Isobu</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elemento</td><td>Água</td></tr><tr><td>Capacidade especial</td><td>Coral</td></tr><tr><td>Carapaça</td><td>+3 de redução contra dano físico enquanto transformado</td></tr><tr><td>Adaptação aquática</td><td>Movimento aquático sem penalidades enquanto transformado</td></tr><tr><td>Respiração aquática</td><td>Não acumula exposição por afogamento enquanto transformado</td></tr><tr><td>Técnicas permitidas</td><td>Água, Coral e elemento primário</td></tr></table></div>
+  <p><b>35.4. Son Gokū</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elementos</td><td>Fogo e Terra</td></tr><tr><td>Kekkei Genkai</td><td>Yōton</td></tr><tr><td>Força vulcânica</td><td>+2 em testes de manobras físicas enquanto transformado</td></tr><tr><td>Resistência vulcânica</td><td>+3 de redução contra Fogo e Lava enquanto transformado</td></tr><tr><td>Técnicas permitidas</td><td>Fogo, Terra, Lava e elemento primário</td></tr></table></div>
+  <p><b>35.5. Kokuō</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elementos</td><td>Água e Fogo</td></tr><tr><td>Kekkei Genkai</td><td>Futton</td></tr><tr><td>Pressurização</td><td>Ação Bônus e 3 RAB</td></tr><tr><td>Benefício</td><td>+1 passo na próxima execução ofensiva de Taijutsu e +1d8 de dano</td></tr><tr><td>Duração</td><td>Até o final do turno</td></tr><tr><td>Limite</td><td>Uma vez por turno, enquanto transformado</td></tr><tr><td>Técnicas permitidas</td><td>Água, Fogo, Ebulição, Vapor e elemento primário</td></tr></table></div>
+  <p>Pressurização respeita os limites globais de amplificação e não se acumula com outra potencialização equivalente.</p>
+  <p><b>35.6. Saiken</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elemento</td><td>Água</td></tr><tr><td>Capacidades</td><td>Corrosão e Bolhas</td></tr><tr><td>Desgaste corrosivo</td><td>Gasta 2 RAB após acertar um jutsu corrosivo para reduzir em 2 a proteção de equipamento do alvo</td></tr><tr><td>Duração</td><td>Duas rodadas</td></tr><tr><td>Acúmulo</td><td>Não</td></tr><tr><td>Resistência</td><td>Imunidade ao próprio dano corrosivo</td></tr><tr><td>Técnicas permitidas</td><td>Água, Corrosão, Bolhas e elemento primário</td></tr></table></div>
+  <p>A redução de proteção não pode atingir valor negativo.</p>
+  <p><b>35.7. Chōmei</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elementos adicionais</td><td>Nenhum obrigatório</td></tr><tr><td>Capacidade especial</td><td>Escamas de Chakra</td></tr><tr><td>Voo</td><td>Disponível a partir do Nível 2 Básico</td></tr><tr><td>Mobilidade aérea</td><td>Um Movimento adicional durante voo no Nível 3</td></tr><tr><td>Técnicas permitidas</td><td>Escamas de Chakra e elemento primário</td></tr></table></div>
+  <p>As técnicas de escamas podem aplicar Cego conforme os custos de construção convencionais.</p>
+  <p><b>35.8. Gyūki</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elementos adicionais</td><td>Nenhum obrigatório</td></tr><tr><td>Capacidade especial</td><td>Tinta</td></tr><tr><td>Tentáculos</td><td>Disponíveis a partir do Nível 2 Básico</td></tr><tr><td>Imobilização</td><td>+2 em manobras de agarrar utilizando tentáculos</td></tr><tr><td>Alcance das manobras</td><td>+1 faixa, máximo Perto</td></tr><tr><td>Técnicas permitidas</td><td>Tinta, Tentáculos e elemento primário</td></tr></table></div>
+  <p>Tentáculos não concedem ações, reações ou ataques independentes.</p>
+  <p><b>35.9. Kurama</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Efeito</th></tr><tr><td>Elementos</td><td>Fogo e Vento</td></tr><tr><td>Capacidade especial</td><td>Percepção de Emoções Negativas</td></tr><tr><td>Percepção humana</td><td>Detecta intenções hostis até Perto</td></tr><tr><td>Percepção transformada</td><td>Detecta intenções hostis até Longe</td></tr><tr><td>Ocultação</td><td>+2 nos testes de detecção de chakra ocultado</td></tr><tr><td>Eficiência</td><td>Primeira potencialização do confronto custa −1 RAB, mínimo 1</td></tr><tr><td>Regeneração</td><td>Ação Bônus e 4 RAB: recupera 10% dos PV máximos</td></tr><tr><td>Limite de regeneração</td><td>Uma vez por confronto, enquanto transformado</td></tr><tr><td>Técnicas permitidas</td><td>Fogo, Vento e elemento primário</td></tr></table></div>
+  <p>Regeneração não remove Ferimentos Graves.</p>
+  <p>Arredonde a recuperação para cima.</p>
+  <p>A percepção de emoções negativas não constitui leitura de pensamentos.</p>
+  <h3>36. Criação de técnicas de manifestação</h3>
+  <p>Após dominar a Bijū ou obter cooperação completa, o Jinchūriki pode criar técnicas exclusivas para suas transformações.</p>
+  <p><b>36.1. Construção</b></p>
+  <p>Utilize as regras convencionais de criação de jutsus por PP.</p>
+  <p>O jogador precisa aprender cada técnica pelas regras normais.</p>
+  <p>As técnicas não são adquiridas automaticamente pelo desbloqueio da transformação.</p>
+  <p><b>36.2. Naturezas permitidas</b></p>
+  <p>Uma técnica de manifestação pode utilizar exclusivamente:</p>
+  <ul class="lista"><li>Elemento primário do personagem.</li><li>Elementos concedidos pela Bijū.</li><li>Kekkei Genkai concedida pela Bijū.</li><li>Peculiaridades específicas desbloqueadas pela Bijū.</li></ul>
+  <p>Outros elementos dominados pelo personagem não podem ser empregados na criação de técnicas de manifestação.</p>
+  <p>Uma Kekkei Genkai pessoal diferente da concedida pela Bijū não satisfaz automaticamente esse requisito.</p>
+  <p><b>36.3. Rank e transformação mínima</b></p>
+  <div class="tabela"><table><tr><th>Rank</th><th>Transformação mínima</th></tr><tr><td>E</td><td>Nível 1</td></tr><tr><td>D</td><td>Nível 1</td></tr><tr><td>C</td><td>Nível 1</td></tr><tr><td>B</td><td>Nível 2 Básico</td></tr><tr><td>A</td><td>Nível 2 Avançado</td></tr><tr><td>S</td><td>Nível 3</td></tr></table></div>
+  <p>Todos os requisitos convencionais de Grau, atributos, disciplinas e aprendizado continuam obrigatórios.</p>
+  <p><b>36.4. Recursos</b></p>
+  <p>As técnicas de manifestação utilizam RAB em substituição ao custo convencional de chakra.</p>
+  <p>Não podem utilizar chakra pessoal para complementar custos de RAB.</p>
+  <p>A execução exige acesso suficiente à RAB dentro do limite da forma atual.</p>
+  <p>Não podem receber potencialização adicional por RAB.</p>
+  <p><b>36.5. Exceções</b></p>
+  <p>Bijūdama e ataques naturais concedidos diretamente pelas transformações não consomem PP e não precisam ser aprendidos separadamente.</p>
+  <p>São desbloqueados exclusivamente pelas respectivas formas.</p>
+  <p>Seus valores não constituem referências de construção convencional.</p>
+  <p><b>36.6. Registro de técnica</b></p>
+  <p><b>Nome:</b></p>
+  <p><b>Rank:</b></p>
+  <p><b>Custo em PP:</b></p>
+  <p><b>Transformação mínima:</b></p>
+  <p><b>Elemento ou peculiaridade utilizada:</b></p>
+  <p><b>Custo em RAB:</b></p>
+  <p><b>Ação:</b></p>
+  <p><b>Execução:</b></p>
+  <p><b>Defesa:</b></p>
+  <p><b>Alcance:</b></p>
+  <p><b>Área ou alvos:</b></p>
+  <p><b>Dano:</b></p>
+  <p><b>Condições:</b></p>
+  <p><b>Duração:</b></p>
+  <p><b>Limitações:</b></p>
+  <h3>37. Compatibilidade com Senjutsu e Marca da Maldição</h3>
+  <p>Transformações de Bijū não podem permanecer simultaneamente ativas com Modo Sábio ou Marca da Maldição.</p>
+  <p>O chakra da Bijū pode ser utilizado para potencialização durante esses modos, respeitando o limite de acesso da forma humana.</p>
+  <div class="tabela"><table><tr><th>Combinação</th><th>Permitida</th></tr><tr><td>Forma humana + potencialização por RAB</td><td>Sim</td></tr><tr><td>Modo Sábio + potencialização por RAB</td><td>Sim</td></tr><tr><td>Marca I + potencialização por RAB</td><td>Sim</td></tr><tr><td>Marca II + potencialização por RAB</td><td>Sim</td></tr><tr><td>Modo Sábio + Nível 1</td><td>Não</td></tr><tr><td>Modo Sábio + Nível 2 Básico</td><td>Não</td></tr><tr><td>Modo Sábio + Nível 2 Avançado</td><td>Não</td></tr><tr><td>Modo Sábio + Nível 3</td><td>Não</td></tr><tr><td>Marca + qualquer transformação de Bijū</td><td>Não</td></tr><tr><td>EN e RAB potencializando o mesmo jutsu</td><td>Não</td></tr></table></div>
+  <p>A Marca I continua incapaz de potencializar jutsus utilizando EN.</p>
+  <p>Seu acesso à potencialização por RAB constitui uma capacidade independente, adquirida mediante dominação da Bijū.</p>
+  <p><b>37.1. Encerramento de modos</b></p>
+  <p>Uma manifestação involuntária de Estágio I encerra outras transformações incompatíveis.</p>
+  <p>As penalidades de encerramento são aplicadas normalmente.</p>
+  <p>A ativação voluntária de uma transformação controlada exige o encerramento prévio de outros modos.</p>
+  <p><b>37.2. Marca involuntária</b></p>
+  <p>A ativação involuntária da Marca fica temporariamente suspensa enquanto uma manifestação de Bijū estiver ativa.</p>
+  <p>Ao encerrar a manifestação, verifique o chakra pessoal.</p>
+  <p>Caso esteja em zero, aplique imediatamente as regras de ativação involuntária da Marca.</p>
+  <h3>38. Consulta rápida</h3>
+  <p><b>38.1. Subjugação e cooperação</b></p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Subjugação</th><th>Cooperação</th></tr><tr><td>Relacionamento mínimo</td><td>Nenhum</td><td>+10</td></tr><tr><td>Autodomínio</td><td>Obrigatório</td><td>Obrigatório</td></tr><tr><td>Confronto interno</td><td>Obrigatório</td><td>Não</td></tr><tr><td>Derrota definitiva</td><td>Possível</td><td>Não pelo procedimento de aproximação</td></tr><tr><td>Níveis 1 e 2</td><td>Imediatos</td><td>Imediatos</td></tr><tr><td>Nível 3</td><td>Exige treinamento</td><td>Imediato</td></tr><tr><td>Manutenção inicial do Nível 3</td><td>8</td><td>10</td></tr><tr><td>Manutenção após treinamento</td><td>8</td><td>8</td></tr><tr><td>Interrupção de Genjutsu</td><td>Não</td><td>Sim</td></tr><tr><td>Elementos e Kekkei Genkai</td><td>Desbloqueados</td><td>Desbloqueados</td></tr><tr><td>RAB</td><td>Desbloqueada</td><td>Desbloqueada</td></tr></table></div>
+  <p><b>38.2. Transformações</b></p>
+  <div class="tabela"><table><tr><th>Forma</th><th>Passos</th><th>Redução</th><th>Manutenção</th><th>Acesso RAB</th><th>Rank máximo de manifestação</th></tr><tr><td>Humana</td><td>0</td><td>0</td><td>0</td><td>10 pontos</td><td>—</td></tr><tr><td>Nível 1</td><td>4</td><td>2</td><td>2</td><td>40%</td><td>C</td></tr><tr><td>II Básico</td><td>6</td><td>4</td><td>4</td><td>60%</td><td>B</td></tr><tr><td>II Avançado</td><td>8</td><td>5</td><td>6</td><td>80%</td><td>A</td></tr><tr><td>Nível 3</td><td>9</td><td>6</td><td>8 ou 10</td><td>100%</td><td>S</td></tr></table></div>
+  <p><b>38.3. Duração máxima das formas</b></p>
+  <p>Considerando RAB inicialmente completa, sem potencializações, técnicas ou outros consumos.</p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3 treinado</th><th>Nível 3 sem treino</th></tr><tr><td>Shukaku</td><td>8</td><td>6</td><td>5</td><td>5</td><td>4</td></tr><tr><td>Matatabi</td><td>9</td><td>6</td><td>6</td><td>5</td><td>4</td></tr><tr><td>Isobu</td><td>9</td><td>7</td><td>6</td><td>5</td><td>4</td></tr><tr><td>Son Gokū</td><td>10</td><td>7</td><td>6</td><td>6</td><td>4</td></tr><tr><td>Kokuō</td><td>10</td><td>7</td><td>6</td><td>6</td><td>5</td></tr><tr><td>Saiken</td><td>10</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td>Chōmei</td><td>11</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td>Gyūki</td><td>11</td><td>8</td><td>7</td><td>7</td><td>5</td></tr><tr><td>Kurama</td><td>12</td><td>8</td><td>7</td><td>7</td><td>5</td></tr></table></div>
+  <p>Os valores representam turnos com manutenção integralmente paga.</p>
+  <p>Potencializações, técnicas e peculiaridades reduzem a duração disponível.</p>
+  <h3>39. Registro do Jinchūriki</h3>
+  <p><b>Identificação</b></p>
   <p><b>Bijū selada:</b></p>
   <p><b>Quantidade de caudas:</b></p>
+  <p><b>Chakra pessoal atual/máximo:</b></p>
+  <p><b>Bônus passivo de chakra:</b></p>
   <p><b>Qualidade do selo:</b></p>
   <p><b>Modificador de contenção:</b></p>
-  <p><b>Chakra natural:</b></p>
-  <p><b>Chakra pessoal atual/máximo:</b></p>
-  <p><b>Bônus passivo da Bijū:</b></p>
-  <p><b>Elementos bloqueados:</b></p>
-  <p><b>Kekkei Genkai ou capacidades bloqueadas:</b></p>
-  <p><b>Patamar atual de manifestação:</b></p>
+  <p><b>Relacionamento</b></p>
+  <p><b>Relacionamento atual:</b> −10 a +10.</p>
+  <p><b>Ganhos no interlúdio:</b></p>
+  <p><b>Compromissos registrados:</b></p>
+  <p><b>Objetivos conjuntos:</b></p>
+  <p><b>Autodomínio concluído:</b> Sim / Não.</p>
+  <p><b>Subjugação concluída:</b> Sim / Não.</p>
+  <p><b>Cooperação completa:</b> Sim / Não.</p>
+  <p><b>Cooperação suspensa:</b> Sim / Não.</p>
+  <p><b>Dominação</b></p>
+  <p><b>Progresso da disputa de chakra:</b></p>
+  <p><b>Risco da disputa:</b></p>
+  <p><b>Progresso do treinamento avançado:</b></p>
+  <p><b>Falhas do treinamento avançado:</b></p>
+  <p><b>Transformações</b></p>
+  <p><b>Nível 1 desbloqueado:</b> Sim / Não.</p>
+  <p><b>Nível 2 Básico desbloqueado:</b> Sim / Não.</p>
+  <p><b>Nível 2 Avançado desbloqueado:</b> Sim / Não.</p>
+  <p><b>Nível 3 desbloqueado:</b> Sim / Não.</p>
+  <p><b>Treinamento completo:</b> Sim / Não.</p>
+  <p><b>Forma ativa:</b></p>
+  <p><b>Manutenção:</b></p>
+  <p><b>Passos de atributos:</b></p>
+  <p><b>Redução de dano:</b></p>
+  <p><b>Recursos</b></p>
+  <p><b>RAB atual/máxima:</b></p>
+  <p><b>RAB consumida no confronto:</b></p>
+  <p><b>Limite da forma atual:</b></p>
+  <p><b>RAB acessível:</b></p>
+  <p><b>Capacidades</b></p>
+  <p><b>Elementos concedidos:</b></p>
+  <p><b>Kekkei Genkai concedida:</b></p>
+  <p><b>Peculiaridades:</b></p>
+  <p><b>Técnicas de manifestação aprendidas:</b></p>
+  <p><b>Utilizações limitadas por confronto:</b></p>
+  <p><b>Manifestação involuntária</b></p>
+  <p><b>Patamar atual:</b></p>
   <p><b>Maior patamar alcançado:</b></p>
-  <p><b>DT atual de contenção:</b></p>
-  <p><b>Total de chakra liberado:</b></p>
-  <p><b>Total de chakra consumido:</b></p>
-  <p><b>Chakra da manifestação disponível:</b></p>
-  <p><b>Passos adicionais de atributos:</b></p>
-  <p><b>Capacidades ativas:</b></p>
-  <p><b>Perdeu o controle durante esta manifestação:</b> Sim / Não.</p>
+  <p><b>DT de contenção:</b></p>
+  <p><b>Chakra liberado acumulado:</b></p>
+  <p><b>Chakra consumido:</b></p>
+  <p><b>Chakra acessível:</b></p>
+  <p><b>Gatilhos utilizados:</b></p>
+  <p><b>Perdeu o controle:</b> Sim / Não.</p>
   <p><b>Ferimentos Graves:</b></p>
   <p><b>Dias de Exaustão:</b></p>
-  <p><b>Gatilhos já utilizados no confronto:</b></p>
-  <p><b>Vínculos relevantes:</b></p>
 </section>
 <footer class="capa contrax" aria-label="Contracapa">
   <img class="fundo" src="imagens/extra/contracapa.webp" width="1024" height="1536" alt="Contracapa em tinta preta" loading="lazy">
