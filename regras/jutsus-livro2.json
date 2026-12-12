@@ -523,7 +523,7 @@
   "duracao": "até o evento marcado",
   "regras": [
    "Um relógio de chakra aparece na palma escolhida e conta o tempo até um evento que o usuário calculou (eclipse, maré, queda de algo).",
-   "Enquanto o relógio corre, o grupo do usuário não é pego de surpresa por esse evento.",
+   "Enquanto o relógio corre, quando o evento ocorre, o grupo tem vantagem na iniciativa e não é surpreendido.",
    "Quem vê o relógio sabe exatamente quanto tempo falta."
   ],
   "controle": "—",
@@ -1460,10 +1460,10 @@
   "acerto": "o alvo fica desordenado: os sinais nervosos se embaralham",
   "esquivou": "o dano cai pelo bônus de Taijutsu ou Kenjutsu de quem apara; sem a condição se o dano zerar; se o dano não zerar, o efeito pega igual",
   "sair": "Fortitude no fim de cada turno contra 14; um ninja médico pode desfazer com uma Ação de toque",
-  "duracao": "até sair",
+  "duracao": "3 rodadas",
   "regras": [
    "O usuário converte chakra em impulsos elétricos e os injeta no sistema nervoso do alvo com um toque.",
-   "Desordenado: toda vez que o alvo usar Ação ou Movimento, rola 1d6; de 1 a 3 o corpo faz outra coisa (o mestre escolhe) e aquilo se perde.",
+   "Desordenado: toda vez que o alvo usar Ação ou Movimento, rola 1d6; de 1 a 3 a ação ou o Movimento se perde e o corpo se move uma faixa na direção que o usuário do jutsu escolher.",
    "Exige controle fino de chakra médico (Controle Árvore e treino em ninjutsu médico).",
    "Não causa dano."
   ],
@@ -2140,7 +2140,9 @@
   "regras": [
    "Selo colado no corpo do alvo.",
    "Se o chakra do alvo chegar a 0, ele não pode Forçar enquanto o selo estiver no corpo.",
-   "O usuário pode estar a qualquer distância enquanto o selo drena."
+   "O usuário pode estar a qualquer distância enquanto o selo drena.",
+   "O selo drena 1 de chakra do alvo por rodada (o usuário não ganha esse chakra).",
+   "Arrancar: uma Ação em corpo a corpo, com Controle de Chakra + Espírito contra 14 (o alvo ou outra pessoa)."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -6452,7 +6454,7 @@
    "A ilusão entra pela fala: o usuário precisa discursar uma rodada inteira antes (a Ação deste turno e a do anterior).",
    "Ordem contra a natureza do alvo (ferir quem ama, se matar) dá nova Vontade com vantagem.",
    "Quem não entende a língua ou não ouve não é afetado.",
-   "Seguidores sob efeito por muito tempo (dias) não podem mais tentar sair sozinhos: só com Kai de outro."
+   "Seguidores sob efeito por 3 dias ou mais não podem mais tentar sair sozinhos: só com Kai de outro."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -6654,7 +6656,7 @@
   "regras": [
    "O alvo vê o seu maior medo, mesmo um que não saiba ter.",
    "Quem tem um medo conhecido pelo usuário sofre o ataque com vantagem.",
-   "Às vezes revela ao usuário qual é o medo do alvo (o mestre decide)."
+   "Se o alvo falhar por 5 ou mais, o mestre revela ao usuário qual é o medo dele."
   ],
   "controle": "—",
   "cooperacao": 1,
@@ -10646,7 +10648,7 @@
   "sair": "—",
   "duracao": "instantâneo",
   "regras": [
-   "Amplia a voz num som agudíssimo, ouvido por toda uma vila.",
+   "Amplia a voz num som agudíssimo, ouvido até a faixa longe.",
    "Serve para alertar, dar ordens ou chamar socorro de longe.",
    "Sensores que dependem do som perdem a próxima tentativa de achar alguém."
   ],
@@ -10764,7 +10766,7 @@
   "duracao": "até ser aberto",
   "regras": [
    "Exige um pergaminho preparado.",
-   "Guarda dentro dele objetos, armas, comida ou até um ser vivo que aceite entrar.",
+   "Guarda dentro dele objetos, armas, comida ou até um ser vivo voluntário de tamanho até Médio, por no máximo 1 hora.",
    "Tirar: uma Ação bônus para abrir o pergaminho e o item sai pronto para uso.",
    "Pode deixar uma condição para abrir sozinho (ser aberto por outra pessoa, ser tocado com sangue etc.).",
    "Um conjunto de objetos pequenos que ocupe até 1 espaço conta como um objeto (Livro III)."
@@ -19765,7 +19767,7 @@
    "Técnica proibida.",
    "O usuário passa a alma para o corpo do alvo; o corpo antigo morre.",
    "Fica com a mente, as memórias e os jutsus próprios, e ganha os atributos físicos do corpo novo; habilidades de sangue do corpo vêm junto, mas exigem treino para usar.",
-   "Rejeição: depois de alguns anos o corpo começa a falhar e precisa ser trocado de novo.",
+   "Rejeição: depois de 3 anos de história o corpo começa a falhar e precisa ser trocado de novo.",
    "Se o teste falhar, o usuário volta ao próprio corpo e fica atordoado até o fim do próximo turno."
   ],
   "controle": "Água",
@@ -32838,7 +32840,7 @@
   "duracao": "instantâneo",
   "regras": [
    "Uma transformação numa figura atraente feita para distrair.",
-   "Só funciona em quem se sinta atraído pela figura; o mestre decide.",
+   "Só funciona em quem se sinta atraído pela figura: o alvo é elegível se a atração estiver registrada na ficha antes da cena; sem registro, ele resiste com Vontade contra 11 e, passando, fica imune ao jutsu na cena.",
    "Quem já viu o jutsu na cena: o usuário tem desvantagem ao tentar de novo nele."
   ],
   "controle": "—",
