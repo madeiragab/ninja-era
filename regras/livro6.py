@@ -95,7 +95,7 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v1.2, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v1.3, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
 head=head.replace('</head>',CSSL+V.CSSV+'</head>')

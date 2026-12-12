@@ -1919,7 +1919,7 @@ Esses ataques substituem o ataque básico quando utilizados, não concedendo ata
 | Uso | Ação Bônus |
 | Custo | 2 RAB |
 | Alcance | Perto |
-| Teste | Ninjutsu + Espírito |
+| Teste | Ninjutsu + Espírito (exceção: é intimidação, não técnica de chakra) |
 | Defesa | Vontade |
 | Alvos | Todas as criaturas na faixa selecionada |
 | Efeito | Amedrontado |
@@ -2161,11 +2161,11 @@ Tentáculos não concedem ações, reações ou ataques independentes.
 | Percepção transformada | Detecta intenções hostis até Longe |
 | Ocultação | +2 nos testes de detecção de chakra ocultado |
 | Eficiência | Primeira potencialização do confronto custa −1 RAB, mínimo 1 |
-| Regeneração | Ação Bônus e 4 RAB: recupera 10% dos PV máximos |
+| Regeneração ativa | Ação Bônus e 4 RAB: recupera 10% dos PV máximos |
 | Limite de regeneração | Uma vez por confronto, enquanto transformado |
 | Técnicas permitidas | Fogo, Vento e elemento primário |
 
-Regeneração não remove Ferimentos Graves.
+A regeneração ativa de Kurama é uma capacidade paga com RAB, não a regeneração automática da seção 41: vale em qualquer nível transformado, mas nunca em manifestação involuntária. Não remove Ferimentos Graves.
 
 Arredonde a recuperação para cima.
 
@@ -2463,7 +2463,7 @@ Durante manifestações involuntárias, o chakra da Bijū acelera a recuperaçã
 | Manifestação | Regeneração por turno |
 |---|---|
 | Forma humana | Nenhuma |
-| Vazamento inicial | 1 PV |
+| Vazamento inicial | 1 PV, recebido na hora em que o vazamento começa, antes do teste de contenção |
 | Estágio I — Parcial | 2 PV |
 | Estágio I — Intermediário | 3 PV |
 | Estágio I — Avançado | 4 PV |
@@ -2479,8 +2479,8 @@ Durante manifestações involuntárias, o chakra da Bijū acelera a recuperaçã
 
 ### 41.3. Funcionamento
 
-- A regeneração ocorre no início do turno do personagem.
-- Em transformações controladas, ocorre após o pagamento da manutenção.
+- A regeneração ocorre no início do turno do personagem. No Vazamento inicial o 1 PV vem na hora em que o vazamento começa, antes do teste de contenção, e depois a regra normal vale.
+- Em transformações controladas, ocorre após o pagamento da manutenção: é exceção à ordem convencional do início do turno (Livro II), para que não haja cura sem a forma sustentada.
 - Não possui custo adicional de chakra ou RAB.
 - Não funciona com zero PV e não ultrapassa os PV máximos.
 - Não remove Ferimentos Graves e não restaura membros perdidos.
@@ -2584,7 +2584,7 @@ Escolha uma.
 | Veloz | −20 | Um Movimento adicional por turno |
 | Elemental | −10 | +2 no orçamento de técnicas exclusivas |
 | Sensorial | −15 | +2 nos testes de detecção |
-| Regenerativa | −20 | Recupera 3 PV por turno, até cinco vezes por confronto |
+| Regenerativa | −10 | Recupera 3 PV por turno, até cinco vezes por confronto |
 
 Os benefícios pertencem à ficha da Bijū livre e não passam ao hospedeiro. A Regenerativa não remove Ferimentos Graves, não funciona com zero PV e não passa dos PV máximos. A Defensiva não se acumula com traços de proteção natural equivalentes.
 
@@ -2750,7 +2750,7 @@ Lobo colossal com cristais pelo corpo. Especialização Defensiva, elemento Terr
 | Barreira cristalina | C | 4 | Redução 4 contra a próxima resolução de dano |
 | Lâminas cristalinas | A | 8 | 4d6 + Ninjutsu, até dois alvos em Perto |
 
-Repertório usado: 12 de 16. Todas usam uma Ação. Projétil e Lâminas usam Ninjutsu + Espírito contra Reflexos. A Prisão usa Ninjutsu + Espírito contra Reflexos; o alvo escapa com uma Ação e Atletismo + Força. A Barreira protege um alvo em Perto até o início do próximo turno de Kōga e termina na primeira aplicação. Os modelos devem ser validados pelo orçamento de PP do Livro II.
+Repertório usado: 12 de 16. Todas usam uma Ação. Projétil e Lâminas usam Ninjutsu + Chakra contra Reflexos. A Prisão usa Ninjutsu + Chakra contra Reflexos; o alvo escapa com uma Ação e Atletismo + Força. A Barreira protege um alvo em Perto até o início do próximo turno de Kōga e termina na primeira aplicação. Os modelos devem ser validados pelo orçamento de PP do Livro II.
 
 **Poderes do hospedeiro (6 PT):** redução física adicional 2 transformado (2), +2 em agarrar transformado (1), +2 em Fūinjutsu (2), alcance de agarrões ampliado para Perto (1). O hospedeiro recebe domínio de Terra e as técnicas de cristal que o mestre autorizar.
 

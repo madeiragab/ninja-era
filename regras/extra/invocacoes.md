@@ -863,9 +863,9 @@ As criaturas utilizam os Pontos de Traço do Livro IV.
 |---|---|
 | Voo | Deslocamento aéreo pelas regras do traço Voo do Livro IV (velocidade normal; fora do alcance de corpo a corpo de quem não voa, salvo saltos) |
 | Proteção natural I | Redução fixa de 1 contra dano físico |
-| Resistência elemental | Redução de 2 contra um elemento escolhido |
+| Resistência elemental | Como no Livro IV: redução 2 contra o elemento escolhido e vantagem na resistência contra as condições dele |
 | Movimento extraordinário | Um Movimento adicional por turno |
-| Regeneração leve | Recupera 2 PV no início do turno, até cinco vezes por confronto |
+| Regeneração leve | Como no Livro IV: 2 PV no início do turno, até cinco vezes por confronto; não funciona contra dano de um elemento escolhido nem em Ferimento Grave |
 | Sensor de chakra | Ação Bônus: detecta fontes de chakra não visíveis até Perto com Investigação + Intelecto, DT 11; contra chakra ocultado, a resistência da ocultação define a DT |
 | Camuflagem | Vantagem em Furtividade enquanto permanecer imóvel |
 | Montaria especializada | O passageiro acompanha os Movimentos da criatura sem gastar seu próprio Movimento |
