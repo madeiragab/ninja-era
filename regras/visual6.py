@@ -90,6 +90,10 @@ RES={
 'rab':('dado',['A <b>RAB</b> é a reserva da Bijū, de 42 a 58 pontos (40 + 2 por cauda).','O acesso depende da forma: 10 na humana e 100% no Nível 3.','As formas custam 2, 4, 6 e 8 RAB de manutenção; o Nível 3 sem treino custa 10.']),
 'regen':('balanca',['A regeneração por turno vai de <b>1 PV</b> (vazamento inicial) a <b>4 PV</b> (Estágio I Avançado e Nível 1).','No <b>Estágio II</b> e nos Níveis 2 e 3 não há regeneração, mas só o Estágio II involuntário fere o corpo.','Nunca remove Ferimento Grave nem refaz membro.']),
 'novabiju':('dado',['O mestre cria Bijū com <b>caudas</b> (1 a 9), atributos, <b>PT</b> de peculiaridades e um repertório de técnicas.','O hospedeiro recebe só <b>6 PT</b> de benefícios, mais elementos e Kekkei Genkai.','O Jūbi não é jogável.']),
+'portoes':('balanca',['Cada portão exige <b>treinamento próprio</b>, em ordem, com requisitos de dados naturais.','Abrir é Ação Bônus e sem chakra; o custo é <b>PV por turno</b> e consequências no fim.','O <b>oitavo portão</b> é irreversível e mata o usuário.']),
+'tecportoes':('mascara',['Técnicas dos portões gastam <b>PV</b>, não chakra, e valem <b>uma por turno</b>.','Lótus, Pavão da Manhã e Tigre Diurno abrem com o portão.','No oitavo: 4 Movimentos, sem cura, 3 turnos e Yagai.']),
+'criaportoes':('dado',['Cada portão mínimo dá um <b>orçamento de PP</b>, um teto de dados e um custo mínimo em PV.','No máximo <b>duas condições</b> por técnica.','Aprender usa minigame de interlúdio.']),
+'conportoes':('pergaminho',['Cinco exemplos, compatibilidade com outros sistemas e ficha de registro.']),
 'consulta2':('pergaminho',['Treinamento do Nível 3, peculiaridades de cada Bijū, criação de técnicas e tabelas de consulta.']),
 }
 def icone(n): return f'<svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true">{ICONES[n]}</svg>'
