@@ -615,7 +615,7 @@ Não permite escolher livremente qualquer localização do mundo.
 
 Não ignora técnicas especificamente capazes de bloquear deslocamentos de Espaço-Tempo.
 
-Não permite transportar acompanhantes sem uma capacidade que expressamente amplie a quantidade de alvos.
+Quando o usuário executa, pode levar junto quem estiver tocando-o, pagando +2 de chakra por pessoa. Uma criatura que executa a técnica não leva acompanhantes sem uma capacidade que expressamente amplie a quantidade de alvos.
 
 ## 13. Criador de invocações
 
@@ -1475,21 +1475,19 @@ Não ignora ocultações sobrenaturais automaticamente.
 
 **Traços sugeridos:** Escalada natural, Movimento extraordinário, Proteção natural e Transformação corporal.
 
-**Técnica característica — Forma de bastão**
+**Técnica característica — Bastão Adamantino** (Henge: Kongōnyoi, Livro II)
 
 | Propriedade | Valor |
 |---|---|
-| Rank | B |
-| Custo | 6 chakra |
+| Rank | C |
+| Custo | 4 chakra, mais 2 por rodada para manter |
 | Uso | Ação |
-| Duração | Até três rodadas |
-| Efeito | Transforma a criatura em equipamento de combate |
+| Duração | Enquanto mantiver |
+| Efeito | A criatura vira um bastão para o invocador |
 
-A forma concede ao portador uma arma de 2d8 de dano base, utilizando Kenjutsu ou a disciplina apropriada à arma, conforme sua ficha.
+O bastão não quebra e dá +1d6 ao dano de Bukijutsu do portador. Pode se esticar: o corpo a corpo com ele alcança a faixa perto.
 
-Enquanto transformada, a criatura não possui ações ofensivas independentes.
-
-O ataque utiliza a Ação do portador.
+A criatura continua consciente e pode usar a Reação dela para Aparar pelo portador. Enquanto transformada, não tem ações ofensivas próprias.
 
 Dano causado diretamente à criatura continua descontado de seus PV.
 
@@ -1912,7 +1910,13 @@ Cada participante:
 
 Os bônus respeitam os limites globais.
 
-### 28.6. Invocações coletivas
+### 28.6. Invocação Amplificada
+
+O Zōfuku Kuchiyose no Jutsu (Livro II, Rank A, 8 chakra) é executado na mesma Ação do Kuchiyose, e o custo da invocação é pago à parte.
+
+Seus ganhos são temporários. Não mudam a categoria, o custo de invocação nem o limite de entidades. As metades de uma criatura que se divide contam como uma só invocação.
+
+### 28.7. Invocações coletivas
 
 Técnicas que materializam grandes quantidades de criaturas pequenas podem utilizar uma formação coletiva.
 

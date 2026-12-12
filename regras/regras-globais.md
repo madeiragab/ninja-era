@@ -12,7 +12,7 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Clone feito na criação de jutsus, mesmo que seja de pedra, água ou outro material, segue as mesmas regras de chakra, experiência e cansaço.
 - Clones de objetos (armas e shuriken multiplicados) não têm experiência, reserva de chakra própria nem devolvem chakra ao se desfazer.
 - No máximo 2 invocações agindo por conta própria ao mesmo tempo. Elas já estão **dentro** do limite geral de entidades, não somadas a ele.
-- Invocações não são clones: têm Ação própria, e os jutsus da criatura gastam o chakra do contrato do invocador, dentro do limite de usos do contrato. Transferir chakra com uma invocação nunca dá ao invocador mais do que ele perdeu.
+- Invocações não são clones: são criaturas com ficha e **reserva de chakra próprias** (Livro Extra), com Ação própria. O invocador paga só o Kuchiyose; as técnicas da criatura gastam o chakra e as utilizações dela. Os jutsus de contrato deste livro (categoria Invocação) são técnicas do invocador: ele paga o custo e a criatura usa a Ação dela. Transferir chakra com uma invocação nunca dá ao invocador mais do que ele perdeu.
 
 ## 2. Substituição e defesas automáticas
 
