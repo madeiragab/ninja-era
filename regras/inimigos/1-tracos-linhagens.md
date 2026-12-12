@@ -43,6 +43,19 @@
 | Imunidade ampla | imune a um **grupo** de condições (todas de movimento, ou todas de mente). Chefe ou acima |
 | Capacidade especial de chakra | uma das opções: reserva de chakra **+1 passo** no dado (até o teto do Grau); ou recuperação de chakra por rodada **+1** além da do Grau; ou um jutsu de custo 0 por rodada do rank D. Escolha só **uma** |
 
+**Pacotes e traços do Livro Extra.** Marca da Maldição, Modo Sábio, besta selada e invocação de NPCs viram traços compactos, sem EN, RAB nem minigames (capítulo "NPCs e chefes" do Extra).
+
+| Pacote | PT | PA extra |
+|---|---:|---|
+| Marca I | 3 (Transformação corporal) | nenhum |
+| Marca II | nenhum | +0,5 por forma extra |
+| Modo Sábio Imperfeito | 3 | nenhum |
+| Modo Sábio Perfeito | 4 | nenhum |
+| Besta selada (Jinchūriki) | 4 | +0,5 por forma extra |
+| Contrato de invocação | 1 | + o PA da criatura (× 0,5 se age só por comando) |
+
+Traços de criatura do Extra, válidos também para NPCs: Sensor de chakra (2 PT), Camuflagem (2 PT), Montaria especializada (2 PT), Sentido extraordinário (3 PT) e, por 1 PT, Escavação, Respiração aquática, Alcance natural, Transporte adaptado e Corpo flexível.
+
 **Regeneração permanente** (sem limite por confronto) é característica **excepcional**: só Chefe de arco ou acima, custa 4 PT além do preço da regeneração e soma **+1 PA** (**exceção** à regra de que regeneração não tem PA próprio; acumula com o +0,25 por PT acima do inicial desse custo). As vezes não usadas não acumulam entre confrontos.
 
 **Aumento de atributos numa transformação:** trocar passos entre atributos é grátis. **Aumentar o total** custa **1 PT por passo de atributo** acrescentado e **1 PT por 2 passos de disciplina ou perícia**, no máximo **+2 passos de atributo e +4 de disciplina por forma**, sempre respeitando o teto de dado do Grau.
@@ -87,7 +100,7 @@ Outro traço pode **neutralizar** a fraqueza (o desconto some): uma criatura de 
 | Mesma categoria | normal |
 | Alvo menor que o atacante em duas categorias ou mais | desvantagem em ataque de área estreita (corpo a corpo) por esquiva em espaço apertado |
 
-O tamanho **não dá imunidade** a condições. Criatura Grande ocupa 2×2 casas de uma faixa, Enorme 3×3, Colossal uma faixa inteira e Titânica várias. Transportar e agarrar usam os espaços do Arsenal: uma criatura Média carrega o que cabe em 3 espaços; Grande, 5; as maiores, só com transporte especial.
+O tamanho **não dá imunidade** a condições. Criatura Grande ocupa 2×2 casas de uma faixa, Enorme 3×3, Colossal uma faixa inteira e Titânica várias. Transportar e agarrar usam os espaços do Arsenal: uma criatura Média carrega o que cabe em 3 espaços; Grande, 5; as maiores, só com transporte especial (as invocações do Livro Extra carregam 8, 12 e 20 espaços, do Enorme ao Titânico).
 
 ### Partes do corpo
 

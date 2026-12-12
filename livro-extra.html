@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="Livro Extra v0.10, publicado junto com os Livros I a V do mesmo commit (base d14e9fb)">
+<meta name="build" content="Livro Extra v0.11, publicado junto com os Livros I a V do mesmo commit (base 92cfb76)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Livro Extra · Ninja Era</title>
 <meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">
@@ -1652,7 +1652,8 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Os PV e o chakra destas criaturas são definidos diretamente por sua categoria e função.</p>
   <p>Não utilize a fórmula convencional de progressão de PV dos personagens jogadores.</p>
   <p><b>14.1. Pontos de Ameaça de referência</b></p>
-  <div class="tabela"><table><tr><th>Categoria de invocação</th><th>Categoria de ameaça aproximada</th><th>PA inicial</th></tr><tr><td>I</td><td>Figurante</td><td>0,25</td></tr><tr><td>II</td><td>Soldado</td><td>0,5</td></tr><tr><td>III</td><td>Comum</td><td>1</td></tr><tr><td>IV</td><td>Veterano</td><td>1,5</td></tr><tr><td>V</td><td>Elite</td><td>2</td></tr><tr><td>VI</td><td>Chefe</td><td>4</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Categoria de invocação</th><th>Categoria de ameaça</th><th>PT do Livro IV</th><th>PT desta tabela</th><th>PA inicial</th></tr><tr><td>I</td><td>Figurante</td><td>0</td><td>1</td><td>0,5</td></tr><tr><td>II</td><td>Soldado</td><td>1</td><td>2</td><td>0,75</td></tr><tr><td>III</td><td>Comum</td><td>2</td><td>3</td><td>1,25</td></tr><tr><td>IV</td><td>Veterano</td><td>3</td><td>4</td><td>1,75</td></tr><tr><td>V</td><td>Elite</td><td>4</td><td>6</td><td>2,5</td></tr><tr><td>VI</td><td>Chefe</td><td>6</td><td>8</td><td>4,5</td></tr></table></div>
+  <p>O PA inicial é o PA da categoria no Livro IV mais 0,25 por PT acima do inicial do Livro IV, como manda o próprio livro.</p>
   <p>Esses valores são referências para encontros e não substituem o cálculo do Livro IV.</p>
   <p>Criaturas com capacidades particularmente fortes devem ter seu PA recalculado.</p>
   <p>A condição de Invocação Lendária não concede automaticamente a classificação de ameaça Lendário.</p>
@@ -1712,10 +1713,10 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>18.2. Traços de 2 PT</b></p>
   <div class="tabela"><table><tr><th>Traço</th><th>Efeito</th></tr><tr><td>Voo</td><td>Permite deslocamento aéreo</td></tr><tr><td>Proteção natural I</td><td>Redução fixa de 1 contra dano físico</td></tr><tr><td>Resistência elemental</td><td>Redução de 2 contra um elemento escolhido</td></tr><tr><td>Movimento extraordinário</td><td>Um Movimento adicional por turno</td></tr><tr><td>Regeneração leve</td><td>Recupera 2 PV no início do turno, até cinco vezes por confronto</td></tr><tr><td>Sensor de chakra</td><td>Pode detectar fontes de chakra não visíveis até Perto com Investigação + Intelecto, DT 11</td></tr><tr><td>Camuflagem</td><td>Vantagem em Furtividade enquanto permanecer imóvel</td></tr><tr><td>Montaria especializada</td><td>O passageiro acompanha os Movimentos da criatura sem gastar seu próprio Movimento</td></tr></table></div>
   <p><b>18.3. Traços de 3 PT</b></p>
-  <div class="tabela"><table><tr><th>Traço</th><th>Efeito</th></tr><tr><td>Reação adicional</td><td>Uma segunda Reação por rodada, exclusivamente para Esquivar ou Aparar</td></tr><tr><td>Regeneração moderada</td><td>Recupera 4 PV no início do turno, até quatro vezes por confronto</td></tr><tr><td>Imunidade específica</td><td>Imunidade a uma condição específica aprovada pelo mestre</td></tr><tr><td>Sentido extraordinário</td><td>Sensor de chakra com alcance Longe, DT 11 contra fontes não ocultadas</td></tr></table></div>
-  <p>Reação adicional, Regeneração Moderada e Imunidade Específica exigem Categoria V ou superior.</p>
+  <div class="tabela"><table><tr><th>Traço</th><th>Efeito</th></tr><tr><td>Reação adicional</td><td>Uma segunda Reação por rodada, exclusivamente para Esquivar ou Aparar</td></tr><tr><td>Regeneração moderada</td><td>Recupera 4 PV no início do turno, até quatro vezes por confronto</td></tr><tr><td>Imunidade a condição</td><td>Imune a uma condição rara de corpo ou mente aprovada pelo mestre, mas não a controle grave em geral</td></tr><tr><td>Sentido extraordinário</td><td>Sensor de chakra com alcance Longe, DT 11 contra fontes não ocultadas</td></tr></table></div>
+  <p>Reação adicional, Regeneração Moderada e Imunidade a condição exigem Categoria V ou superior.</p>
   <p><b>18.4. Traços de 4 PT</b></p>
-  <div class="tabela"><table><tr><th>Traço</th><th>Efeito</th></tr><tr><td>Proteção natural II</td><td>Redução fixa de 2 contra dano físico</td></tr><tr><td>Regeneração intensa</td><td>Recupera 6 PV no início do turno, até três vezes por confronto</td></tr><tr><td>Reserva excepcional</td><td>Aumenta em 25% a reserva máxima de chakra da criatura</td></tr><tr><td>Imunidade ambiental ampla</td><td>Ignora duas condições ambientais escolhidas</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Traço</th><th>Efeito</th></tr><tr><td>Proteção natural II</td><td>Redução fixa de 2 contra dano físico</td></tr><tr><td>Regeneração intensa</td><td>Recupera 6 PV no início do turno, até três vezes por confronto</td></tr><tr><td>Reserva excepcional</td><td>Aumenta em 25% a reserva máxima de chakra da criatura (é a Capacidade especial de chakra do Livro IV, adaptada à reserva direta)</td></tr><tr><td>Imunidade ambiental dupla</td><td>Ignora duas condições ambientais escolhidas</td></tr></table></div>
   <p>Exigem Categoria V ou superior, exceto Regeneração Intensa, que exige Categoria VI.</p>
   <p><b>18.5. Limitações</b></p>
   <p>Proteções naturais não se acumulam com proteção de armadura equivalente. Utilize o maior valor.</p>
@@ -1724,12 +1725,14 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Uma criatura não pode possuir mais de uma modalidade de regeneração.</p>
   <p>Reações adicionais não permitem executar jutsus extras.</p>
   <p>Traços não podem conceder turnos adicionais ou chakra infinito.</p>
+  <p>Os Graus mínimos de regeneração do Livro IV não se aplicam a invocações: valem as categorias da tabela. Sensor de chakra, Sentido extraordinário, Camuflagem, Montaria especializada e os traços de 1 PT sem equivalente no Livro IV também valem para NPCs.</p>
   <p>Traços originais devem ser construídos utilizando o Livro IV como referência, respeitando o orçamento da criatura.</p>
   <h3>19. Técnicas das invocações</h3>
   <p>Cada criatura possui seu próprio repertório de técnicas.</p>
   <p>As técnicas não dependem do Grau do invocador.</p>
   <p><b>19.1. Orçamento de técnicas</b></p>
   <div class="tabela"><table><tr><th>Categoria</th><th>Técnicas máximas</th><th>Orçamento total</th><th>Rank máximo de referência</th></tr><tr><td>I</td><td>1</td><td>1</td><td>D</td></tr><tr><td>II</td><td>2</td><td>3</td><td>C</td></tr><tr><td>III</td><td>3</td><td>6</td><td>B</td></tr><tr><td>IV</td><td>4</td><td>9</td><td>A</td></tr><tr><td>V</td><td>5</td><td>13</td><td>A</td></tr><tr><td>VI</td><td>6</td><td>18</td><td>S</td></tr></table></div>
+  <p>Esta tabela vale para criaturas de contrato de personagem. NPCs do Livro IV usam a tabela de técnicas conhecidas dele.</p>
   <p>O orçamento total desta tabela mede a quantidade e a complexidade das técnicas conhecidas, não substituindo o custo de construção individual em PP.</p>
   <p><b>19.2. Valor de cada técnica</b></p>
   <div class="tabela"><table><tr><th>Rank</th><th>Valor no orçamento</th></tr><tr><td>E</td><td>1</td></tr><tr><td>D</td><td>1</td></tr><tr><td>C</td><td>2</td></tr><tr><td>B</td><td>3</td></tr><tr><td>A</td><td>4</td></tr><tr><td>S</td><td>5</td></tr></table></div>
@@ -1818,7 +1821,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>23.1. Capacidade</b></p>
   <div class="tabela"><table><tr><th>Tamanho da criatura</th><th>Espaços de transporte de referência</th></tr><tr><td>Minúsculo</td><td>0</td></tr><tr><td>Pequeno</td><td>1</td></tr><tr><td>Médio</td><td>3</td></tr><tr><td>Grande</td><td>5</td></tr><tr><td>Enorme</td><td>8</td></tr><tr><td>Colossal</td><td>12</td></tr><tr><td>Titânico</td><td>20</td></tr></table></div>
   <p>Para transporte, uma criatura Média ocupa três espaços; Pequena ocupa um; Grande ocupa cinco.</p>
-  <p>Traços e equipamentos especializados podem modificar a capacidade.</p>
+  <p>Traços e equipamentos especializados podem modificar a capacidade. O Livro IV trata criaturas maiores que Grande como transporte especial: as invocações de contrato são esse caso.</p>
   <p><b>23.2. Montaria em combate</b></p>
   <p>O personagem embarca ou desembarca utilizando seu Movimento, desde que a criatura esteja corpo a corpo e aceite transportá-lo.</p>
   <p>Enquanto estiver montado:</p>

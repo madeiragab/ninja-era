@@ -662,14 +662,16 @@ Não utilize a fórmula convencional de progressão de PV dos personagens jogado
 
 ### 14.1. Pontos de Ameaça de referência
 
-| Categoria de invocação | Categoria de ameaça aproximada | PA inicial |
-|---|---|---:|
-| I | Figurante | 0,25 |
-| II | Soldado | 0,5 |
-| III | Comum | 1 |
-| IV | Veterano | 1,5 |
-| V | Elite | 2 |
-| VI | Chefe | 4 |
+| Categoria de invocação | Categoria de ameaça | PT do Livro IV | PT desta tabela | PA inicial |
+|---|---|---:|---:|---:|
+| I | Figurante | 0 | 1 | 0,5 |
+| II | Soldado | 1 | 2 | 0,75 |
+| III | Comum | 2 | 3 | 1,25 |
+| IV | Veterano | 3 | 4 | 1,75 |
+| V | Elite | 4 | 6 | 2,5 |
+| VI | Chefe | 6 | 8 | 4,5 |
+
+O PA inicial é o PA da categoria no Livro IV mais 0,25 por PT acima do inicial do Livro IV, como manda o próprio livro.
 
 Esses valores são referências para encontros e não substituem o cálculo do Livro IV.
 
@@ -874,10 +876,10 @@ As criaturas utilizam os Pontos de Traço do Livro IV.
 |---|---|
 | Reação adicional | Uma segunda Reação por rodada, exclusivamente para Esquivar ou Aparar |
 | Regeneração moderada | Recupera 4 PV no início do turno, até quatro vezes por confronto |
-| Imunidade específica | Imunidade a uma condição específica aprovada pelo mestre |
+| Imunidade a condição | Imune a uma condição rara de corpo ou mente aprovada pelo mestre, mas não a controle grave em geral |
 | Sentido extraordinário | Sensor de chakra com alcance Longe, DT 11 contra fontes não ocultadas |
 
-Reação adicional, Regeneração Moderada e Imunidade Específica exigem Categoria V ou superior.
+Reação adicional, Regeneração Moderada e Imunidade a condição exigem Categoria V ou superior.
 
 ### 18.4. Traços de 4 PT
 
@@ -885,8 +887,8 @@ Reação adicional, Regeneração Moderada e Imunidade Específica exigem Catego
 |---|---|
 | Proteção natural II | Redução fixa de 2 contra dano físico |
 | Regeneração intensa | Recupera 6 PV no início do turno, até três vezes por confronto |
-| Reserva excepcional | Aumenta em 25% a reserva máxima de chakra da criatura |
-| Imunidade ambiental ampla | Ignora duas condições ambientais escolhidas |
+| Reserva excepcional | Aumenta em 25% a reserva máxima de chakra da criatura (é a Capacidade especial de chakra do Livro IV, adaptada à reserva direta) |
+| Imunidade ambiental dupla | Ignora duas condições ambientais escolhidas |
 
 Exigem Categoria V ou superior, exceto Regeneração Intensa, que exige Categoria VI.
 
@@ -903,6 +905,8 @@ Uma criatura não pode possuir mais de uma modalidade de regeneração.
 Reações adicionais não permitem executar jutsus extras.
 
 Traços não podem conceder turnos adicionais ou chakra infinito.
+
+Os Graus mínimos de regeneração do Livro IV não se aplicam a invocações: valem as categorias da tabela. Sensor de chakra, Sentido extraordinário, Camuflagem, Montaria especializada e os traços de 1 PT sem equivalente no Livro IV também valem para NPCs.
 
 Traços originais devem ser construídos utilizando o Livro IV como referência, respeitando o orçamento da criatura.
 
@@ -922,6 +926,8 @@ As técnicas não dependem do Grau do invocador.
 | IV | 4 | 9 | A |
 | V | 5 | 13 | A |
 | VI | 6 | 18 | S |
+
+Esta tabela vale para criaturas de contrato de personagem. NPCs do Livro IV usam a tabela de técnicas conhecidas dele.
 
 O orçamento total desta tabela mede a quantidade e a complexidade das técnicas conhecidas, não substituindo o custo de construção individual em PP.
 
@@ -1268,7 +1274,7 @@ As técnicas desta seção constituem modelos de construção. Alterações de �
 
 Para transporte, uma criatura Média ocupa três espaços; Pequena ocupa um; Grande ocupa cinco.
 
-Traços e equipamentos especializados podem modificar a capacidade.
+Traços e equipamentos especializados podem modificar a capacidade. O Livro IV trata criaturas maiores que Grande como transporte especial: as invocações de contrato são esse caso.
 
 ### 23.2. Montaria em combate
 

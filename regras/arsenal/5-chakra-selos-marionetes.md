@@ -55,5 +55,5 @@ Uma marionete é uma peça de equipamento controlada pela **Técnica da Marionet
 - **Interrupção:** se o controlador cai inconsciente, perde o alcance ou os fios são cortados, a marionete fica **inerte no lugar** e só volta quando ele a religa (uma Ação).
 - **Módulos não ensinam jutsus:** instalar um módulo não dá o jutsu correspondente; só o que o ninja já sabe.
 - **Reparo:** repor o **estado** (capítulo 4) não recupera a vida estrutural. A vida se recupera por inteiro com um interlúdio de reparo.
-- A marionete **não age sozinha**: usa as ações do ninja. O limite de entidades independentes das regras globais do Livro II vale para marionetes autônomas e construtos, e o limite de marionetes ligadas é o da ficha da Técnica da Marionete.
+- A marionete **não age sozinha**: usa as ações do ninja. O limite de entidades independentes das regras globais do Livro II vale para marionetes autônomas e construtos, que dividem esse limite com clones e invocações (Livro Extra), e o limite de marionetes ligadas é o da ficha da Técnica da Marionete.
 - Marionete pode ser selada (cabe em pergaminho de marionetes, pelos espaços "para carregar").
