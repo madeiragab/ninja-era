@@ -6,7 +6,7 @@ man,dest=sys.argv[1:3]
 M=open(man,encoding='utf-8').read().split('\n')
 head='\n'.join(M[:M.index('<div class="livro">')+1])
 script='\n'.join(M[next(i for i,l in enumerate(M) if l.startswith('</div>') and i>700):])
-CAP=[('0-npcs','npcs','敵','Tipos, categorias, atributos e vida'),('1-tracos-linhagens','tracos','質','Traços, tamanho e linhagens'),('2-encontros','encontros','戦','Ameaça, ondas e hordas'),('3-chefes','chefes','將','Fases, Pontos de Chefe e vínculos'),('4-aliados','aliados','友','Companheiros para campanha solo'),('5-equipe-rivais','equipe','絆','Relações, equipe e rivais'),('6-perigos','perigos','罠','Ambiente e armadilhas'),('7-minigames','minigames','遊','O construtor de desafios'),('8-recompensas-bestiario','bestiario','録','Recompensas, fichas e bestiário')]
+CAP=[('0-npcs','npcs','敵','Tipos, categorias, atributos e vida'),('1-tracos-linhagens','tracos','質','Traços, tamanho e linhagens'),('2-encontros','encontros','戦','Ameaça, ondas e hordas'),('3-chefes','chefes','將','Fases, Pontos de Chefe e vínculos'),('9-poderes','poderes','力','Pacotes de Marca, Modo Sábio, Jinchūriki, invocação e outros poderes'),('4-aliados','aliados','友','Companheiros para campanha solo'),('5-equipe-rivais','equipe','絆','Relações, equipe e rivais'),('6-perigos','perigos','罠','Ambiente e armadilhas'),('7-minigames','minigames','遊','O construtor de desafios'),('8-recompensas-bestiario','bestiario','録','Recompensas, fichas e bestiário')]
 def md2html(md,sid,kanji,sub):
     L=md.split('\n');out=[]
     inl=lambda s:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',html.escape(s))

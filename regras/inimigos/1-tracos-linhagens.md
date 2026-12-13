@@ -43,7 +43,7 @@
 | Imunidade ampla | imune a um **grupo** de condições (todas de movimento, ou todas de mente). Chefe ou acima |
 | Capacidade especial de chakra | uma das opções: reserva de chakra **+1 passo** no dado (até o teto do Grau); ou recuperação de chakra por rodada **+1** além da do Grau; ou um jutsu de custo 0 por rodada do rank D. Escolha só **uma** |
 
-**Pacotes e traços do Livro V.** Marca da Maldição, Modo Sábio, besta selada e invocação de NPCs viram traços compactos, sem EN, RAB nem minigames (capítulo "NPCs e chefes" do Extra).
+**Pacotes e traços de poderes.** Marca da Maldição, Modo Sábio, besta selada e invocação de NPCs viram traços compactos, sem EN, RAB nem minigames (capítulo "NPCs e chefes com poderes").
 
 | Pacote | PT | PA extra |
 |---|---:|---|

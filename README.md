@@ -24,7 +24,7 @@ Dados que sobem de passo (d4 a d12), chakra que cresce na luta e um preço real 
 | II | [Jutsus e Kekkei Genkai](https://madeiragab.github.io/ninja-era/livro-de-jutsus.html) | 1.375 jutsus, manobras, clãs, evolução de linhagens, transplante de dōjutsu, Byakugō e criação de jutsus |
 | III | [Arsenal e Equipamento](https://madeiragab.github.io/ninja-era/livro-arsenal.html) | Armas, armaduras, melhorias, selos, marionetes, ryō e relíquias |
 | IV | [Inimigos, Aliados e Desafios](https://madeiragab.github.io/ninja-era/livro-inimigos.html) | NPCs, encontros, hordas, chefes, perigos e minigames |
-| V | [Manual do Mestre](https://madeiragab.github.io/ninja-era/livro-mestre.html) | Como mestrar, criar o mundo, NPCs e chefes com poderes, missões, campanha solo e aventura pronta |
+| V | [Manual do Mestre](https://madeiragab.github.io/ninja-era/livro-mestre.html) | Como mestrar, criar o mundo, missões, campanha solo e aventura pronta |
 | Extra | [Livro Extra](https://madeiragab.github.io/ninja-era/livro-extra.html) | Senjutsu, Marca da Maldição, Bijū e Jinchūriki, invocações, Oito Portões |
 
 ## Para jogar

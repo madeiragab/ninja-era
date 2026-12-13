@@ -1,16 +1,16 @@
 # NPCs e chefes com poderes
 
-## 17-b. Princípio
+## Princípio
 
 NPCs e chefes **não** usam Energia Natural, Pontos de Marca, Pontos de Sábio, RAB, minigames, treinamento nem relacionamento. Esses sistemas existem para personagens de ficha completa.
 
-Para um NPC, cada sistema vira um **pacote**: um traço de Pontos de Traço (PT, Livro IV) com números fixos. O pacote já diz o que a forma faz, quanto dura e o que custa em PA.
+Para um NPC, cada sistema vira um **pacote**: um traço de Pontos de Traço (PT) com números fixos. O pacote já diz o que a forma faz, quanto dura e o que custa em PA.
 
-Quem usa a ficha completa: o protagonista e o aliado permanente (Livro IV, aliados). Todos os outros usam este capítulo.
+Quem usa a ficha completa: o protagonista e o aliado permanente (capítulo Aliados permanentes). Todos os outros usam este capítulo.
 
-## 17-c. Como montar em quatro passos
+## Como montar em quatro passos
 
-- 1. Monte o NPC normalmente pelo Livro IV: categoria, tipo, atributos, defesas e técnicas.
+- 1. Monte o NPC normalmente: categoria, tipo, atributos, defesas e técnicas.
 - 2. Escolha o pacote e pague seu PT.
 - 3. Anote a forma: troca de passos, redução e duração.
 - 4. Some o PA: cada PT acima do inicial da categoria vale +0,25; cada forma além da primeira vale +0,5.
@@ -19,7 +19,7 @@ Quem usa a ficha completa: o protagonista e o aliado permanente (Livro IV, aliad
 
 **Fim da forma.** A forma acaba quando termina a duração, quando a fase do chefe muda ou quando o NPC cai. Voltar à forma normal não devolve vida nem chakra.
 
-## 17-d. Pacote Marca da Maldição
+## Pacote Marca da Maldição
 
 | Item | Marca I (Estágio 1) | Marca II (Estágio 2) |
 |---|---|---|
@@ -40,7 +40,7 @@ Quem usa a ficha completa: o protagonista e o aliado permanente (Livro IV, aliad
 
 **Alterações corporais.** Garras, aura ou pele endurecida são traços comuns de PT. Não existe Ponto de Marca para NPC.
 
-## 17-e. Pacote Modo Sábio
+## Pacote Modo Sábio
 
 | Item | Sábio Imperfeito | Sábio Perfeito |
 |---|---|---|
@@ -55,7 +55,7 @@ O Modo Sábio não tem Refluxo nem Cansado. Termina quando a duração acaba. El
 
 **Clone Sábio.** Só o Sábio Perfeito pode ter um. Conta como entidade auxiliar (Livro IV): soma o PA dele, multiplicado por 0,5 se agir só por comando.
 
-## 17-f. Pacote Jinchūriki (besta selada)
+## Pacote Jinchūriki (besta selada)
 
 O pacote custa **4 PT** e vale para Elite ou acima. O NPC tem o controle do chakra da Bijū (cooperação). A Bijū livre e o Jinchūriki em vazamento seguem as regras do capítulo Bijū do Livro Extra.
 
@@ -76,7 +76,7 @@ O pacote custa **4 PT** e vale para Elite ou acima. O NPC tem o controle do chak
 
 **Bijūdama.** É habilidade anunciada: **2 Pontos de Chefe**, preparação de uma rodada inteira, alcance longe, uma faixa. A Bijūdama incompleta causa 4d8 (Nível 2 Avançado) ou 4d10 (Nível 3); a completa, só do Nível 3, causa 6d12. Em todas soma-se o bônus de Ninjutsu, como no capítulo Bijū do Livro Extra. O disparo pode ser interrompido por um golpe de 10 ou mais de dano no NPC durante a preparação.
 
-## 17-g. Pacote Invocação
+## Pacote Invocação
 
 O pacote custa **1 PT** e se chama **Contrato**.
 
@@ -98,7 +98,7 @@ O pacote custa **1 PT** e se chama **Contrato**.
 
 **Criaturas maiores.** Uma invocação de Categoria V ou VI deve ter ao menos uma habilidade anunciada, para o jogador ver o perigo vindo.
 
-## 17-h. Chefes: o que cada pacote gasta
+## Chefes: o que cada pacote gasta
 
 Pontos de Chefe (PdC) pagam só capacidades especiais, como no Livro IV. Os pacotes seguem a mesma lógica.
 
@@ -118,7 +118,7 @@ Pontos de Chefe (PdC) pagam só capacidades especiais, como no Livro IV. Os paco
 
 **Chefe sozinho.** Um chefe com forma e invocação ainda tem uma Ação principal por turno. A invocação é uma entidade auxiliar e soma PA, não ações do chefe.
 
-## 17-i. Consulta rápida
+## Consulta rápida
 
 | Pacote | PT | Categoria mínima | Forma | Duração | Limite |
 |---|---:|---|---|---|---|
@@ -138,7 +138,7 @@ Pontos de Chefe (PdC) pagam só capacidades especiais, como no Livro IV. Os paco
 
 Os valores deste capítulo são parâmetros de projeto, como o Livro IV: foram conferidos nas contas, mas ainda não testados na mesa.
 
-## 17-j. Poderes mais novos
+## Poderes mais novos
 
 | Pacote | PT | Mínimo | O que dá |
 |---|---|---|---|
