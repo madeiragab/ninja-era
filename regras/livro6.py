@@ -37,8 +37,8 @@ def md2html(md,sid,kanji,sub):
 def _sec(f):
     parts=re.split(r'(?m)^(?=## \d+\. )',open(os.path.join(HERE,'extra',f),encoding='utf-8').read())[1:]
     return {int(re.match(r'## (\d+)\.',x).group(1)):x for x in parts}
-SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md'),'i':_sec('invocacoes.md'),'n':_sec('npcs.md'),'h':_sec('hachimon.md'),'e':_sec('evolucao.md')}
-assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,51)) and sorted(SS['i'])==list(range(1,31)) and sorted(SS['n'])==list(range(1,9)) and sorted(SS['h'])==list(range(1,29)) and sorted(SS['e'])==list(range(1,9))
+SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md'),'i':_sec('invocacoes.md'),'n':_sec('npcs.md'),'h':_sec('hachimon.md'),'e':_sec('evolucao.md'),'y':_sec('byakugo.md'),'t':_sec('transplante.md')}
+assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,51)) and sorted(SS['i'])==list(range(1,31)) and sorted(SS['n'])==list(range(1,9)) and sorted(SS['h'])==list(range(1,29)) and sorted(SS['e'])==list(range(1,9)) and sorted(SS['y'])==list(range(1,6)) and sorted(SS['t'])==list(range(1,6))
 CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração','s',[1]),
 ('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu','s',[2,3]),
 ('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios','s',[4,5,6]),
@@ -58,6 +58,8 @@ CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração
 ('Oito Portões: criador de técnicas','criaportoes','創','Orçamento, núcleos, dano, alcance, condições e aprendizado','h',[17,18,19,20,21,22,23,24]),
 ('Oito Portões: exemplos e consulta','conportoes','録','Exemplos, proibições, compatibilidade e registro','h',[25,26,27,28]),
 ('Evolução de linhagens','evolucao','眼','Do despertar à forma final, para qualquer Kekkei Genkai','e',[1,2,3,4,5,6,7,8]),
+('Transplante de Dōjutsu','transplante','移','Cirurgia, compatibilidade, rejeição e Mangekyō Eterno','t',[1,2,3,4,5]),
+('Byakugō: Selo da Força de Cem','byakugo','百','Treino, reserva, liberação, regeneração e preço','y',[1,2,3,4,5]),
 ('Contratos e Kuchiyose','contratos','契','Regras gerais, contratos e a técnica de invocação','i',[1,2,3]),
 ('Categorias, ações e chakra','categorias','類','Seis categorias, economia de ações, limites e reserva própria','i',[4,5,6]),
 ('Vínculo e cooperação','vinculo','絆','Duração, derrota, relacionamento, obediência e aproximação','i',[7,8,9,10,11]),
@@ -100,7 +102,7 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v1.6, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v1.7, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
 head=head.replace('</head>',CSSL+V.CSSV+'</head>')

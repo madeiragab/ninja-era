@@ -57,7 +57,7 @@ KKG Maior. Os preços seguem as tabelas do Livro II.
 
 **Limitação do estágio 4:** cada uso de uma técnica da Mangekyō tira 1 de Percepção (máximo −4) até um descanso longo. O estágio 5 remove isso. **Limitação do estágio 6:** o olho não se desliga e denuncia quem o usa. **Suprema:** Chibaku Tensei.
 
-**Gatilhos:** perda de um vínculo (4), transplante dos olhos de um parente com Mangekyō (5), chakra de Indra e de Ashura reunidos (6).
+A cirurgia do estágio 5 está no capítulo Transplante de Dōjutsu. **Gatilhos:** perda de um vínculo (4), transplante dos olhos de um parente com Mangekyō (5), chakra de Indra e de Ashura reunidos (6).
 
 ## 6. Exemplo: Byakugan até o Tenseigan
 

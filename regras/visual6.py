@@ -95,6 +95,8 @@ RES={
 'criaportoes':('dado',['Cada portão mínimo dá um <b>orçamento de PP</b>, um teto de dados e um custo mínimo em PV.','No máximo <b>duas condições</b> por técnica.','Aprender usa minigame de interlúdio.']),
 'conportoes':('pergaminho',['Cinco exemplos, compatibilidade com outros sistemas e ficha de registro.']),
 'evolucao':('ampulheta',['Toda linhagem evolui pelos mesmos <b>seis estágios</b>, em ordem.','Toda forma final soma <b>17 PL</b> de estágios e uma Técnica suprema.','Rinnegan e Tenseigan saem do mesmo orçamento.']),
+'transplante':('balanca',['Cirurgião e paciente fazem <b>um teste cada</b> no interlúdio.','Quem não é da linhagem <b>não desliga</b> o olho.','Olhos de parente levam ao <b>estágio 5</b>.']),
+'byakugo':('dado',['A reserva guarda até <b>32 de chakra</b>, 8 por interlúdio.','Liberado: força, chakra extra e <b>5 PV por turno</b>.','Fechar custa 1 dia de Exaustão.']),
 'consulta2':('pergaminho',['Treinamento do Nível 3, peculiaridades de cada Bijū, criação de técnicas e tabelas de consulta.']),
 }
 def icone(n): return f'<svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true">{ICONES[n]}</svg>'

@@ -1,0 +1,59 @@
+## 1. O Selo da Força de Cem
+
+O Byakugō é um selo na testa onde o ninja guarda chakra aos poucos. Liberado, ele sustenta força, técnica e uma regeneração muito acima do normal. Não é Kekkei Genkai nem jutsu de catálogo: não se compra com PP.
+
+## 2. Aprendizado
+
+| Requisito | Valor |
+|---|---|
+| Grau | 3 |
+| Controle de Chakra | d10 |
+| Medicina | d10 |
+| Ensino | Um mestre que tenha o selo, ou seu pergaminho |
+
+| Treinamento | Valor |
+|---|---|
+| Progresso necessário | 8 |
+| DT | 14 |
+| Testes | Controle de Chakra + Espírito, ou Medicina + Intelecto |
+| Tentativas | Uma por interlúdio |
+| Três falhas | 1 dia de Exaustão, zera as Falhas e mantém o Progresso |
+
+## 3. A reserva do selo
+
+| Propriedade | Valor |
+|---|---|
+| Capacidade | 32 de chakra |
+| Acúmulo | 8 por interlúdio, usando a tentativa de treinamento |
+| Interlúdio em que o selo foi liberado | Não acumula |
+| Teste para acumular | Nenhum |
+
+A reserva é separada do chakra pessoal, não conta no teto do dado, não se recupera com descanso e não paga nada enquanto o selo está fechado. Fechada, não pode ser absorvida.
+
+## 4. Liberação
+
+Ação Bônus, sem teste, com pelo menos 8 na reserva. Dura até o usuário fechar (Ação Livre), a reserva chegar a zero, ou ele ficar inconsciente.
+
+| Enquanto liberado | Regra |
+|---|---|
+| Jutsus | O chakra de jutsus pode sair da reserva |
+| Força | +1d8 de dano em um ataque de Taijutsu por turno |
+| Regeneração | No início do turno, 2 da reserva recuperam 5 PV. Não funciona com zero PV nem remove Ferimento Grave |
+| Absorção | Efeitos que absorvem chakra podem tirar da reserva |
+
+### 4.1. Regeneração de Criação (Sōzō Saisei)
+
+Reação, quando o usuário for cair a zero PV ou receber um Ferimento Grave. Custa 12 da reserva. Ele ignora aquele Ferimento Grave, fica com pelo menos 1 PV e refaz membro ou órgão perdido naquele golpe. É exceção à regra de que cura não remove Ferimento Grave. Uma vez por confronto, e não evita mortes declaradas definitivas, como a do oitavo portão.
+
+## 5. Preço e limites
+
+- Ao fechar o selo, o usuário fica com 1 dia de Exaustão. A reserva que sobrou permanece.
+- Cada Regeneração de Criação deixa 1 **Desgaste celular**: −3 PV máximos. Cada interlúdio de repouso, sem treinar nem acumular, remove 1.
+- O selo ocupa o espaço de transformação sustentada: não combina com Modo Sábio, Marca da Maldição ativa, transformação de Bijū nem Oito Portões.
+- Clones não têm o selo nem usam a reserva.
+
+| Ficha do selo | |
+|---|---|
+| Progresso / Falhas | /8 · /3 |
+| Reserva | /32 |
+| Desgaste celular | |
