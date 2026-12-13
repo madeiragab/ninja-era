@@ -50,7 +50,7 @@ Tamanho, espécie e patente **não** dão poder: uma criatura gigantesca pode se
 | Híbrido | Mistura de características de vários tipos |
 | Entidade lendária | Capacidades extraordinárias e únicas |
 
-NPCs com Marca da Maldição, Modo Sábio, besta selada (Jinchūriki) ou Contrato de invocação usam os **pacotes compactos do Livro Extra** (capítulo "NPCs e chefes"): cada sistema vira um traço de PT, sem EN, RAB nem minigames.
+NPCs com Marca da Maldição, Modo Sábio, besta selada (Jinchūriki) ou Contrato de invocação usam os **pacotes compactos do Livro V** (capítulo "NPCs e chefes com poderes"): cada sistema vira um traço de PT, sem EN, RAB nem minigames.
 
 **Capacidades personalizadas.** Nenhuma pode ser usada com parâmetros em branco (Manual, "Todo efeito tem regra"). A ficha do NPC precisa trazer:
 

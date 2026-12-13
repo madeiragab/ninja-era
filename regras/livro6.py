@@ -37,8 +37,8 @@ def md2html(md,sid,kanji,sub):
 def _sec(f):
     parts=re.split(r'(?m)^(?=## \d+\. )',open(os.path.join(HERE,'extra',f),encoding='utf-8').read())[1:]
     return {int(re.match(r'## (\d+)\.',x).group(1)):x for x in parts}
-SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md'),'i':_sec('invocacoes.md'),'n':_sec('npcs.md'),'h':_sec('hachimon.md')}
-assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,51)) and sorted(SS['i'])==list(range(1,31)) and sorted(SS['n'])==list(range(1,10)) and sorted(SS['h'])==list(range(1,29))
+SS={'s':_sec('senjutsu.md'),'b':_sec('biju.md'),'i':_sec('invocacoes.md'),'h':_sec('hachimon.md')}
+assert sorted(SS['s'])==list(range(1,16)) and sorted(SS['b'])==list(range(1,51)) and sorted(SS['i'])==list(range(1,31)) and sorted(SS['h'])==list(range(1,29))
 CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração','s',[1]),
 ('Transformações e Potencialização','transformacoes','変','Quatro patamares, ativação e Senjutsu','s',[2,3]),
 ('Modo Sábio','sabio','仙','Aprendizado, poderes e Clones Sábios','s',[4,5,6]),
@@ -63,8 +63,7 @@ CAP=[('Energia Natural','energia','気','Capacidade, absorção e concentração
 ('Criador de invocações','criador','造','Invocação Reversa, orçamento, funções, traços e técnicas','i',[12,13,14,15,16,17,18,19]),
 ('Capacidades, montaria e evolução','capacidades','技','Modelos de técnicas, transporte e marcos de evolução','i',[20,21,22,23,24]),
 ('Famílias e exemplos','familias','族','Dez famílias, fichas completas e contratos originais','i',[25,26,27]),
-('Interações, consulta e ficha (Invocações)','consulta3','録','Outros sistemas, tabelas e ficha de invocação','i',[28,29,30]),
-('NPCs e chefes: modo compacto','npcs','敵','Pacotes de Marca, Modo Sábio, Jinchūriki e Invocação para NPCs e chefes','n',[1,2,3,4,5,6,7,8,9])]
+('Interações, consulta e ficha (Invocações)','consulta3','録','Outros sistemas, tabelas e ficha de invocação','i',[28,29,30])]
 import visual6 as V
 secs=[];src={}
 for titulo,sid,k,sub,w,ns in CAP:
@@ -99,7 +98,7 @@ CSSL='''<style>
 .capa.contrax img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.capa.contrax .rodape-capa{color:#3a2f20;z-index:2}.capa.contrax .hanko{color:#3a2f20;border-color:#6b5530}
 </style>'''
 _sha=subprocess.run(['git','rev-parse','--short','HEAD'],capture_output=True,text=True,cwd=HERE).stdout.strip()
-head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v1.15, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
+head=head.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="build" content="Livro Extra v1.16, publicado junto com os Livros I a V do mesmo commit (base '+_sha+')">',1)
 head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">',head)
 head=re.sub(r'<title>[^<]*</title>','<title>Livro Extra · Ninja Era</title>',head)
 head=head.replace('</head>',CSSL+V.CSSV+'</head>')

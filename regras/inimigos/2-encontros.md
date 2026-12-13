@@ -22,7 +22,7 @@ Para adversários do mesmo Grau do grupo, a dificuldade dá **PA por combatente 
 | 5 | 3,75 | 5 | 6,25 | 7,5 |
 | 6 | 4,5 | 6 | 7,5 | 9 |
 
-**Aliados** entram na conta pelo que de fato fazem (seção 1-c), não pelo formato da ficha.
+**Aliados** entram na conta pelo que de fato fazem (em **Aliados**, abaixo), não pelo formato da ficha.
 
 ### Campanha solo e grupos pequenos
 
@@ -33,7 +33,7 @@ As mesmas contas valem para qualquer tamanho de grupo: o protagonista mais os co
 - **Sozinho de verdade** (sem party), não passe de **Normal**.
 - **Chefe** (4 PA) só cabe em grupo de 3 como Extrema ou de 4 como Normal.
 
-## 1-b. Capacidade efetiva do grupo
+## Capacidade efetiva do grupo
 
 Os valores de PA acima valem para um grupo **descansado**. Ao **planejar**, multiplique o PA da dificuldade pelo estado em que o grupo chega (o mestre não enfraquece inimigos durante a luta):
 
@@ -44,7 +44,7 @@ Os valores de PA acima valem para um grupo **descansado**. Ao **planejar**, mult
 | Cansado | 30% a 59% | × 0,75 |
 | Exausto | menos de 30% | × 0,6 |
 
-## 1-c. Aliados
+## Aliados
 
 **Aliado ou NPC que luta ao lado do grupo conta pelas capacidades efetivas, não pelo formato da ficha.** Um método só:
 

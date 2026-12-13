@@ -243,7 +243,7 @@ Não há versão oficial de cada atividade: combine as estruturas.
 | Genjutsu | informação, resistência e escolhas |
 | Relações | decisões narrativas e confiança |
 
-## 9-b. Dimensionar e conduzir o minigame
+## Dimensionar e conduzir o minigame
 
 ### Fórmula de dimensionamento
 
