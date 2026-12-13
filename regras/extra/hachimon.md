@@ -397,6 +397,7 @@ Não exigem aprendizado separado ou investimento de PP.
 - Não recebem redução de custo por Domínio.
 - Não recebem o dano adicional genérico dos portões.
 - Não recebem potencialização por EN ou RAB.
+- Podem gerar Ímpeto, mas não gastá-lo.
 - Não podem ser utilizadas como complementos para ampliar o dano de outra técnica.
 - Cada personagem pode usar no máximo uma técnica exclusiva de portão entre o início de um turno próprio e o início do seguinte, seja como Ação ou como Reação, incluindo as personalizadas.
 

@@ -2485,10 +2485,23 @@ Durante manifestações involuntárias, o chakra da Bijū acelera a recuperaçã
 - Não funciona com zero PV e não ultrapassa os PV máximos.
 - Não remove Ferimentos Graves e não restaura membros perdidos.
 - Não acumula recuperação para turnos posteriores.
+- Só funciona durante um confronto: transformar-se fora de combate não cura.
 - Encerrar uma transformação não concede recuperação de PV.
 - Retornar à forma humana após o Estágio II não restaura a pele destruída nem remove os ferimentos do descontrole.
 
 Capacidades individuais de regeneração, como a de Kurama, têm regras próprias e não podem ser usadas durante manifestações involuntárias de Estágio II.
+
+### 41.4. Cooperação suspensa
+
+| Capacidade | Enquanto suspensa |
+|---|---|
+| Elementos já dominados e técnicas aprendidas | Permanecem |
+| Natureza da Kekkei Genkai recebida | Permanece enquanto a Bijū estiver selada |
+| Peculiaridades que dependem da Bijū, RAB e transformações | Suspensas |
+
+### 41.5. Antes da disputa
+
+Antes de começar a disputa de subjugação, o mestre informa a DT, o limite de Risco e que a falha pode terminar em morte definitiva.
 
 ## 42. Danos das transformações
 

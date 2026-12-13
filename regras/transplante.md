@@ -52,3 +52,14 @@ Quem já está no estágio 4 e recebe os dois olhos de um **parente** também no
 Retirar o olho de alguém vivo e sem consentimento é crime em qualquer vila; as consequências são do mestre.
 
 Os valores deste capítulo e do Byakugō ainda não foram testados em mesa.
+
+## 6. Depois da cirurgia
+
+| Situação | Regra |
+|---|---|
+| O olho é removido | Perde os Poderes dele |
+| Perde um de dois olhos | Fica com até 3 PL dos Poderes do olho que restou |
+| Novo olho da mesma linhagem | Faz a cirurgia, sem pagar de novo o custo de passos |
+| Cura médica de olho perdido | Restaura um olho comum, sem dōjutsu, e não zera desgaste ocular |
+| Olho cego pelo desgaste | Perde as técnicas daquele olho |
+| Poderes suspensos por falta de chakra | Voltam no início do turno em que o usuário tiver 1 de chakra ou mais |

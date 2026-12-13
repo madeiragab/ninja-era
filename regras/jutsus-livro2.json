@@ -13194,7 +13194,8 @@
    "Um acerto não desfaz uma metade: ela só cai quando a vida chega a zero; se uma cai, a outra segue.",
    "Juntar: as duas em corpo a corpo gastam uma Ação; vida e chakra se somam de volta.",
    "Enquanto divididas, cada metade tem desvantagem em testes de Fortitude.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
+   "Reservas especiais, selos e usos únicos não duplicam (Regras, \"Corpos divididos e cópias\")."
   ],
   "controle": "Água",
   "cooperacao": 1,
@@ -13313,7 +13314,8 @@
    "Para cada um que arrancou uma etiqueta, surge uma cópia dele com as mesmas disciplinas, jutsus, vida e chakra atuais.",
    "A cópia luta só contra o original dela.",
    "Ponto fraco: a cópia é idêntica, mas não aprende; um jutsu que o original nunca usou antes contra ela tem vantagem.",
-   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário."
+   "Só o usuário sobe chakra por rodada: os clones não carregam chakra nem criam outros clones além do limite do usuário.",
+   "A cópia não leva Bijū, reservas especiais, Byakugō, portões, relíquias nem contratos."
   ],
   "controle": "Água",
   "cooperacao": 1,

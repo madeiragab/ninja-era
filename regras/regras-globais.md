@@ -130,7 +130,7 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 
 - **Domínio.** Cada jutsu que o ninja sabe tem Domínio 0 (aprendido), 1 ou 2. Para subir, gaste uma tentativa de treino do interlúdio com o jutsu e passe num teste de Controle de Chakra + Espírito, dificuldade pela tabela: E 5, D 8, C 11, B 13, A 15, S 16. Domínio 1: custo −1 de chakra. Domínio 2 (só do Grau 3 em diante): custo −2 no total. O custo nunca cai abaixo de 1. **Técnica marcial (sem chakra):** o teste é da disciplina (Taijutsu e Kenjutsu + Força ou Agilidade, Bukijutsu + Agilidade), com as mesmas dificuldades. Domínio 1 reduz o **esforço** em 1 de vida e Domínio 2 (Grau 3 ou mais) em 2 no total; o esforço de rank C ou mais **nunca** cai abaixo de 1. O limite de 50% do teto de descontos vale só para custo de **chakra**; o esforço marcial usa o próprio mínimo de 1 de vida. Rank E e D (sem esforço) recebem em troca **+1** (Domínio 1) ou **+2** (Domínio 2) no teste de ataque da técnica, sem acumular com outro bônus de Domínio.
 - **Teto de descontos.** Domínio, Faísca e linhagem somados nunca baixam o custo para menos de 50% do original (arredondado para cima).
-- **Treino por interlúdio.** Cada personagem tem 2 tentativas por interlúdio (3 do Grau 3 em diante), gastas entre aprender um jutsu, treinar Controle de Chakra, dominar um jutsu, dominar um elemento, uma etapa de criação e treinar com clones. É um orçamento só para tudo isso. Mudar o nome da atividade não devolve tentativa. O treino com clones soma só 1 tentativa extra (seção 7).
+- **Treino por interlúdio.** Cada personagem tem 2 tentativas por interlúdio (3 do Grau 3 em diante), gastas entre aprender um jutsu, treinar Controle de Chakra, dominar um jutsu, dominar um elemento, uma etapa de criação e treinar com clones. Também gastam 1 tentativa: cada portão treinado, Senjutsu, o treino de transformação de Bijū, a aproximação de relacionamento (uma por criatura), aprender o Byakugō ou acumular nele, adaptar um estágio de linhagem e repousar para remover Desgaste celular. Transplante ocupa o interlúdio inteiro do paciente e 1 tentativa do cirurgião. Tratar ferimentos e mandar reparar equipamento tomam tempo, não tentativa. É um orçamento só para tudo isso. Mudar o nome da atividade não devolve tentativa. O treino com clones soma só 1 tentativa extra (seção 7).
 - **Jutsus iniciais.** Quem sai da Academia sabe os 3 da Academia, mais 2 jutsus de rank D à escolha (do elemento que domina ou sem elemento) e a Técnica de clã, se tiver clã. O independente sabe os 3 e escolhe 3 jutsus de rank D em vez de 2.
 - **Aprender acima da capacidade.** Poder tentar não é conseguir: acima do rank, o teste pode ser impossível sem ajuda. Auxílio, pergaminho ou mestre reduzem a dificuldade em 2 cada, no máximo 4, e a dificuldade nunca passa do teto do Grau do Manual.
 
@@ -147,3 +147,46 @@ Estas regras valem para todas as fichas do livro, mesmo quando a ficha não repe
 - Ataque dividido entre alvos: os dados se dividem como a ficha diz e o bônus fixo da disciplina é **dividido entre os alvos**: cada alvo recebe o bônus dividido pelo número de alvos (arredonde para baixo), e o total nunca passa do bônus original. Vale para o ataque dividido de todas as fichas com "em cada"; técnica de área com orçamento próprio não é ataque dividido.
 - Formação coletiva e clones independentes são modalidades separadas: nos independentes o chakra que sobra se divide; na formação coletiva vale só o custo da técnica, sem reservas, turnos ou reações próprias, e o número de participantes abstratos é o dobro do bônus de Ninjutsu (só para calcular o bônus de +1d6 a cada 3).
 
+## 13. Quando dois sistemas se encontram
+
+- **Exceção específica.** Uma exceção vale sobre a regra geral só nos parâmetros que ela muda; os outros limites continuam.
+- **Poder mantido não é modo.** Dōjutsu e outros Poderes de linhagem mantidos (até dois) convivem com um modo sustentado (Sábio, Bijū, Portões, Byakugō), pagando todas as manutenções. Transformação **corporal** de linhagem é modo e ocupa o único espaço, como a Marca.
+- **Chakra que se divide.** Clones, inclusive os Clones Sábios, contam só o chakra que pode ser dividido: o pessoal (com o bônus permanente do Jinchūriki). Pílulas, RAB, EN e a reserva do Byakugō não contam.
+- **Ímpeto nos Oito Portões.** Técnicas exclusivas dos portões podem gerar Ímpeto, mas não podem gastá-lo. Técnicas convencionais seguem normais.
+- **Acerto em cheio com dados diferentes:** some o maior dado do dano do ataque.
+- **Marca involuntária:** o gatilho olha só o chakra pessoal. Se ela ativar, o modo incompatível que estiver ligado se encerra, pagando o preço de encerramento.
+
+| Reserva | Divide com clones | Pode ser absorvida ou transferida |
+|---|---|---|
+| Chakra pessoal | Sim | Sim |
+| Chakra temporário (acima do teto) | Não | Sim, enquanto durar |
+| EN | Não | Só por efeito que cite Energia Natural |
+| RAB e chakra involuntário | Não | Só por efeito que cite chakra de Bijū |
+| Byakugō | Não | Só com o selo liberado |
+| Chakra de invocação | Não | Sim, da própria criatura |
+| Chakra de clone | Não | Sim, do próprio clone |
+
+### Corpos divididos e cópias
+
+| Recurso ou poder | Fissão (Bunretsu) | Cópia (Kyōmen Shūja) |
+|---|---|---|
+| Vida e chakra | Divididos | Copia os valores atuais |
+| EN | Dividida | Não copia |
+| RAB, Bijū selada e transformações dela | Uma reserva só; a forma fica num corpo | Não copia |
+| Byakugō e Oito Portões | Ficam num corpo só | Não copia |
+| Ímpeto e usos por cena ou confronto | Contador único | Sem usos especiais |
+| Equipamento, relíquias e contratos | Não duplicam | Não copia relíquias nem contratos |
+| Ferimentos Graves | Valem para os dois | Copia os atuais |
+
+### Linhagens
+
+- A Kekkei Genkai recebida de uma Bijū dá só a **natureza combinada** (e as peculiaridades dela). Não abre um segundo orçamento de evolução: Poderes extras seguem o sistema normal de linhagem.
+- Os PL de Grau são **um orçamento por personagem**, dividido entre as linhagens, sem retroativo para linhagem adquirida depois.
+- Um personagem de jogador tem no máximo a linhagem de nascença e **uma** implantada.
+
+### Equipamento
+
+- Atributo amplificado serve para **usar** um equipamento que pede Força, não para adquirir, aprender ou fabricar. Ao perder a forma, voltam as penalidades.
+- Braços extras seguram itens e fazem selos; não dão ataque, ação, Reação nem bônus de duas armas.
+- O mesmo acontecimento deteriora um equipamento **uma vez**, salvo técnica que diga ter dois efeitos separados.
+- Reduções de armadura, forma de transformação e peculiaridade se somam; o teto das linhagens vale só para Poderes de linhagem.

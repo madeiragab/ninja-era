@@ -135,3 +135,14 @@ Pontos de Chefe (PdC) pagam só capacidades especiais, como no Livro IV. Os paco
 | Entidade auxiliar só por comando | + metade do PA dela |
 
 Os valores deste capítulo são parâmetros de projeto, como o resto do Livro IV: foram conferidos nas contas, mas ainda não testados na mesa.
+
+## 9. Poderes mais novos
+
+| Pacote | PT | Mínimo | O que dá |
+|---|---|---|---|
+| Byakugō | 3 | Elite | 4 cargas. No início do turno gasta 1 carga e recupera 5 PV; 2 cargas como Reação evitam uma queda, uma vez por confronto |
+| Linhagem evoluída | 1 por estágio acima do 1 | Veterano | Um Poder ou técnica por estágio, com a Limitação do estágio |
+| Dōjutsu transplantado | 1 | Veterano | Um Poder do doador; 1 de chakra por rodada se descoberto |
+| Oito Portões | 2 (até o 3º), 4 (4º ao 7º) | Elite | Uma fase por confronto, com os passos, a duração e a perda de PV da tabela do portão; uma técnica exclusiva por turno |
+
+As formas de Bijū seguem o pacote da seção própria, com habilidades anunciadas. Cada pacote de forma soma +0,5 PA, como os outros. Valores sem teste de mesa.

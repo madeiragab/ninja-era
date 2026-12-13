@@ -187,3 +187,7 @@ Cura convencional restaura a vida dos segmentos **presentes**, sem trazer de vol
 ### Facções com objetivos diferentes
 
 Calcule o PA de **cada facção** separadamente e multiplique pela **participação prevista** dela no encontro, isto é, a fração das rodadas em que age contra o grupo: **1** se luta contra o grupo o tempo todo, **0,5** se divide a atenção com outra facção, **0,25** se só intervém no fim. A participação é decidida **antes** do confronto e vale para qualquer facção, não só a maior. O PA do encontro é a soma dos PA ponderados. Se uma facção é aliada do grupo, conte-a pela seção 1-c.
+
+### Personagens excepcionais
+
+Antes de montar o encontro, anote o que cada personagem tem **disponível agora**: transformação dominada, Sábio, Portão 6 ou mais, Byakugō carregado, linhagem no estágio 4 ou mais. Conte o personagem como **um nível acima** se tiver um deles, **dois** se tiver dois ou mais. Invocações esperadas entram como aliados, mas não presuma que estarão em toda luta. É um ponto de partida sem teste de mesa.

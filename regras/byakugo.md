@@ -49,6 +49,8 @@ Ação Bônus, sem teste, com pelo menos 8 na reserva. Dura até o usuário fech
 
 Reação, quando o usuário for cair a zero PV ou receber um Ferimento Grave. Custa 12 da reserva. Ele ignora só o Ferimento Grave causado naquela resolução (os anteriores ficam), fica com pelo menos 1 PV e refaz membro ou órgão perdido naquele golpe. É exceção à regra de que cura não remove Ferimento Grave. Uma vez por confronto, e não evita mortes declaradas definitivas, como a do oitavo portão (Livro Extra).
 
+A Regeneração de Criação responde a **dano de ataque** e ao Ferimento Grave que ele causa. Não cancela custo de Forçar Chakra, desgaste, Desgaste celular, Refluxo nem outro preço obrigatório, e não evita morte definitiva. A vida perdida nesses preços pode ser curada depois, nos limites normais.
+
 ## 5. Preço e limites
 
 - Ao fechar o selo, o usuário fica com 1 dia de Exaustão. A reserva que sobrou permanece.
