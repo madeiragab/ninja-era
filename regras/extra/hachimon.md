@@ -313,7 +313,7 @@ Não possui desgaste por turno.
 
 ### 8.2. Segundo — Portão da Cura
 
-Ao abrir diretamente o segundo portão, recupera imediatamente 10% dos PV máximos naturais, arredondados para cima.
+Na primeira vez em cada manifestação que o segundo portão é de fato aberto, seja direto ou avançando do primeiro, o usuário recupera imediatamente 10% dos PV máximos naturais, arredondados para cima.
 
 | Limitação                    | Valor                  |
 | ---------------------------- | ---------------------- |
@@ -398,7 +398,7 @@ Não exigem aprendizado separado ou investimento de PP.
 - Não recebem o dano adicional genérico dos portões.
 - Não recebem potencialização por EN ou RAB.
 - Não podem ser utilizadas como complementos para ampliar o dano de outra técnica.
-- Cada personagem pode executar no máximo uma técnica exclusiva de portão por turno, incluindo técnicas personalizadas.
+- Cada personagem pode usar no máximo uma técnica exclusiva de portão entre o início de um turno próprio e o início do seguinte, seja como Ação ou como Reação, incluindo as personalizadas.
 
 Técnicas convencionais continuam utilizando o contador de esforço físico do Livro II.
 
@@ -406,7 +406,7 @@ Técnicas convencionais continuam utilizando o contador de esforço físico do L
 
 Os custos são calculados sobre os PV máximos naturais, arredondados para cima.
 
-Do primeiro ao sétimo portão, uma técnica exclusiva somente pode ser iniciada se o usuário possuir PV suficientes para pagar seu custo e permanecer com pelo menos 1 PV.
+Uma técnica exclusiva, publicada ou personalizada, só pode ser iniciada se o usuário tiver PV para pagar o custo e ficar com pelo menos 1 PV. Vale para todos os portões, inclusive o oitavo. A única exceção é o Yagai, que custa a vida.
 
 Essa restrição não impede que o desgaste posterior reduza o personagem a zero PV.
 
@@ -750,7 +750,7 @@ Escolha um único núcleo principal.
 | Defesa física   | 1           | Permite adquirir dados de redução contra um ataque |
 | Movimento       | 2           | Desloca o usuário uma faixa                        |
 | Controle físico | 2           | Aplica Caído em caso de acerto                     |
-| Contra-ataque   | 3           | Permite realizar um ataque como Reação             |
+| Contra-ataque   | 3           | Esquiva e contra-ataque numa só Reação |
 
 ### 18.1. Ataque físico
 
@@ -800,15 +800,11 @@ Não possui dano automaticamente.
 
 ### 18.6. Contra-ataque
 
-Utiliza uma Reação após uma Esquiva convencional bem-sucedida contra ataque corpo a corpo.
+É uma única Reação especial que reúne a Esquiva e o contra-ataque, declarada contra um ataque corpo a corpo.
 
-O usuário precisa possuir uma Reação adicional disponível para executar o contra-ataque.
+O usuário faz a Esquiva convencional. Se ela tiver sucesso, ataca em seguida com Taijutsu + Força ou Agilidade contra Reflexos do agressor, sem gastar outra Reação. Se falhar, não há contra-ataque, a Reação está gasta e o custo em PV é pago mesmo assim.
 
-Utiliza Taijutsu + Força ou Agilidade contra Reflexos do agressor.
-
-O agressor pode utilizar suas próprias defesas disponíveis.
-
-Não cancela o ataque original, que já foi resolvido pela Esquiva.
+O agressor pode usar suas próprias defesas disponíveis. O contra-ataque não cancela o ataque original, já resolvido pela Esquiva.
 
 Exige o terceiro portão ou superior.
 
