@@ -706,6 +706,18 @@ Não pode ser realizado durante manifestações.
 
 Não ultrapassa Excepcional.
 
+### 8.1.1. Integridade do selo
+
+| Qualidade | Integridade |
+|---|---|
+| Excepcional | 17 a 20 |
+| Reforçado | 13 a 16 |
+| Estável | 9 a 12 |
+| Fraco | 5 a 8 |
+| Instável | 0 a 4 |
+
+Um selo começa no máximo da faixa da sua qualidade, e a qualidade acompanha a integridade atual. O Reforço leva ao máximo da faixa seguinte. Perder integridade com o selo já **Instável** (0 a 4) conta como enfraquecimento e provoca o vazamento de 8.2.
+
 ### 8.2. Enfraquecimento
 
 Técnicas que especificamente afetem o selo podem reduzir sua qualidade.
@@ -851,7 +863,43 @@ Antes da dominação, esse é o único benefício passivo permanente.
 
 ### 11.2. Benefícios bloqueados
 
-O Jinchūriki não dominado não possui acesso voluntário à reserva da Bijū, transformações controladas, elementos, Kekkei Genkai, peculiaridades ou técnicas exclusivas.
+O Jinchūriki não dominado não possui acesso voluntário à reserva da Bijū, transformações controladas, elementos, Kekkei Genkai, peculiaridades ou técnicas exclusivas. A única exceção é o acesso treinado da seção 11.3.
+
+### 11.3. Acesso ao chakra da Bijū
+
+Retirar chakra da Bijū selada é uma **habilidade treinada**, não um benefício automático. Permite usar o chakra dela muito antes da dominação, sem entender o perigo.
+
+| Requisito | Valor |
+|---|---|
+| Bijū selada | Obrigatório |
+| Controle de Chakra e Espírito | d6 ou mais |
+| Relacionamento, Grau, Autodomínio, PP e PL | Não exigidos |
+
+O treino pode vir de um mentor, do próprio Jinchūriki ou da própria Bijū. Progresso 4, DT 11, uma tentativa por interlúdio (gasta uma tentativa de treino). Cada sucesso vale 1 Progresso.
+
+| Ação | Teste |
+|---|---|
+| Estabelecer contato interno | Influência + Espírito |
+| Identificar o chakra da Bijū | Controle de Chakra + Espírito |
+| Conduzir o chakra ao corpo | Controle de Chakra + Vigor |
+
+Cada falha reduz em 1, **em segredo**, a integridade do selo. Três falhas encerram o ciclo; o Progresso é preservado.
+
+| Domínio | Chakra máximo por uso | DT de treino | Sucessos |
+|---|---|---|---|
+| Inicial | 8 | 11 | 4 |
+| Intermediário | 16 | 14 | mais 4 |
+| Avançado | 24 | 17 | mais 6 |
+
+**Uso:** Ação Bônus, no máximo uma vez por turno. O chakra entra como **temporário**: paga jutsus conhecidos ou completa o chakra pessoal, pode passar do teto, não se recupera, não se transfere (nem para clones), não financia Clones Sábios e some no fim do confronto. Cada **4 pontos** retirados (arredonde para cima) tiram **1 de integridade** do selo.
+
+O treino não melhora o relacionamento nem revela como o selo funciona: a Bijū pode ensinar o acesso justamente para enfraquecer a prisão. O mestre anota o desgaste em segredo. Quem subjugou a Bijū ou coopera com ela usa a RAB, sem desgastar o selo.
+
+| Treinamento | Dá |
+|---|---|
+| Acesso ao chakra | Reserva temporária |
+| Autodomínio | Requisito para controlar a Bijū |
+| Dominação ou cooperação | RAB, transformações, elementos e peculiaridades |
 
 ## 12. Vazamento involuntário
 
@@ -945,7 +993,7 @@ Cada Bijū possui uma sequência fixa de nove passos.
 | Gyūki | FOR | VIG | ESP | FOR | VIG | ESP | AGI | INT | AGI |
 | Kurama | FOR | ESP | AGI | VIG | FOR | AGI | ESP | VIG | INT |
 
-Utilize os primeiros passos da sequência até alcançar o total concedido pela transformação.
+Utilize os primeiros passos da sequência até alcançar o total concedido pela transformação. O passo extra da cooperação é o próximo da mesma sequência; no Nível 3, o 10º vai para o atributo que recebeu um só.
 
 ### 14.2. Limites
 
@@ -1368,6 +1416,31 @@ A ficha interna somente existe durante a disputa mental.
 
 Não substitui a ficha da Bijū livre.
 
+### 23.4. Acordos com a Bijū
+
+Um acordo é uma troca de interesses, sem exigir amizade. Os termos são definidos antes da negociação, e o mestre decide o que a Bijū aceita. Progresso 3, limite de 2 falhas, no máximo 4 tentativas; uma negociação por interlúdio, que gasta uma tentativa de treino. Testes: Influência + Espírito, Controle de Chakra + Espírito ou Investigação + Intelecto.
+
+| Relacionamento | DT |
+|---|---|
+| −10 a −7 | 17 |
+| −6 a −4 | 14 |
+| −3 a −1 | 12 |
+| 0 a +3 | 10 |
+| +4 a +9 | 8 |
+
+| Acordo | Benefício |
+|---|---|
+| Trégua energética | Sem consumo de chakra pessoal durante o período |
+| Consumo reduzido | 1 chakra pessoal a cada 8 RAB |
+| Limite de consumo | No máximo 1 chakra pessoal por rodada |
+| Reserva protegida | A drenagem para quando o hospedeiro chega a 3 de chakra |
+| Empréstimo de chakra | A Bijū permite uma retirada antes da dominação, com o desgaste do selo |
+| Não interferência | +2 nos testes de contenção durante a vigência |
+
+Todo acordo registra: **benefício**, **contrapartida**, **duração** (cenas, dias ou interlúdios), **condição de encerramento** e **consequência da violação**. O sucesso não aumenta o relacionamento nem dá os benefícios da cooperação completa.
+
+**Violação:** o acordo acaba, o relacionamento cai 3, a drenagem volta e não há nova negociação no mesmo interlúdio. Nenhum acordo impede a morte se o próprio Jinchūriki esgotar o chakra durante a troca.
+
 ## 24. Disputa de chakra
 
 A disputa possui duas fases sequenciais.
@@ -1449,6 +1522,25 @@ O personagem é perdido definitivamente.
 
 Não existe teste de contenção, intervenção externa ou procedimento médico de sobrevivência.
 
+### 24.5. Troca de chakra
+
+Quem subjuga **toma** o poder, e a Bijū cobra. No fim de cada turno em que o Jinchūriki usou RAB (manutenção, técnicas ou potencialização), ela consome **1 de chakra pessoal para cada 4 de RAB**, arredondando para cima.
+
+| RAB usada no turno | Chakra pessoal consumido |
+|---|---|
+| 1 a 4 | 1 |
+| 5 a 8 | 2 |
+| 9 a 12 | 3 |
+| 13 a 16 | 4 |
+| 17 a 20 | 5 |
+| 21 a 24 | 6 |
+
+- Encerrar a transformação antes do fim do turno não evita o consumo.
+- Não se paga com EN, RAB ou Byakugō, e Domínio ou equipamento não reduzem.
+- O Jinchūriki não sabe disso automaticamente.
+
+**Esgotamento fatal.** A troca está ativa enquanto há transformação da Bijū sustentada e em qualquer turno com RAB usada, até o consumo do fim do turno. Se o chakra pessoal chegar a 0 nesse período, por causa da Bijū ou dos jutsus do próprio hospedeiro, o Jinchūriki **morre na hora**, sem teste nem socorro médico, e a Bijū fica Dissipada, renascendo pelas regras normais.
+
 ## 25. Cooperação completa
 
 ### 25.1. Requisitos
@@ -1472,9 +1564,7 @@ Desbloqueia imediatamente:
 
 ### 25.3. Transformação completa sem treinamento
 
-O Nível 3 possui manutenção de 10 RAB por turno até que o hospedeiro conclua o treinamento avançado.
-
-Após o treinamento, a manutenção passa a 8 RAB por turno.
+Na cooperação, o Nível 3 custa 8 RAB por turno até o treinamento avançado e 6 RAB depois dele.
 
 A capacidade total da RAB não é reduzida.
 
@@ -1494,9 +1584,40 @@ Caso o relacionamento caia abaixo de +7, suspenda os benefícios exclusivos da c
 
 A cooperação somente é restaurada ao retornar a +10.
 
-Caso o Jinchūriki também tenha subjugado a Bijū, preserva as capacidades conquistadas por subjugação.
+Caso o Jinchūriki também tenha subjugado a Bijū, preserva as capacidades conquistadas por subjugação, com as regras da dominação (inclusive a troca de chakra).
 
 Caso nunca tenha realizado a subjugação, perde temporariamente acesso voluntário à RAB e às transformações controladas.
+
+### 25.6. Cooperação contra dominação
+
+A cooperação é superior em todos os níveis.
+
+| Benefício | Dominação | Cooperação |
+|---|---|---|
+| Drenagem de chakra pessoal | Sim | Não |
+| Interrupção de Genjutsu e Nível 3 imediato | Não | Sim |
+| Passos no Nível 1 | 4 | 5 |
+| Passos no Nível 2 Básico | 6 | 7 |
+| Passos no Nível 2 Avançado | 8 | 9 |
+| Passos no Nível 3 | 9 | 10 |
+
+O décimo passo vai para o único atributo que recebeu só um na sequência da Bijū. Os limites por atributo continuam.
+
+| Manutenção | Dominação | Cooperação |
+|---|---|---|
+| Nível 1 | 2 RAB | 1 RAB |
+| Nível 2 Básico | 4 RAB | 3 RAB |
+| Nível 2 Avançado | 6 RAB | 5 RAB |
+| Nível 3 sem treinamento | Indisponível | 8 RAB |
+| Nível 3 treinado | 8 RAB | 6 RAB |
+
+| Caminho | Chakra emprestado | Dominação | Dominação com acordo | Cooperação |
+|---|---|---|---|---|
+| Desgasta o selo | Sim | Não | Não | Não |
+| Transformações controladas e Kekkei Genkai | Não | Sim | Sim | Sim |
+| Drenagem hostil | Não | Sim | Depende do acordo | Não |
+| Risco de morte na troca | Não | Sim | Sim | Não |
+| Mais passos e manutenção menor | Não | Não | Não | Sim |
 
 ## 26. Reserva Aprisionada da Bijū — RAB
 
@@ -1664,15 +1785,17 @@ Não utilizam PV, chakra, disciplinas, ações ou Pontos de Chefe da ficha da Bi
 |---|---|---|---|---|
 | Forma | Manto de chakra | Transformação corporal | Estruturas ósseas | Forma completa |
 | Ativação | Ação Bônus | Ação | Ação | Ação |
-| Manutenção | 2 RAB | 4 RAB | 6 RAB | 8 RAB |
-| Passos de atributos | 4 | 6 | 8 | 9 |
+| Manutenção na dominação | 2 RAB | 4 RAB | 6 RAB | 8 RAB |
+| Manutenção na cooperação | 1 RAB | 3 RAB | 5 RAB | 6 RAB (8 sem treino) |
+| Passos na dominação | 4 | 6 | 8 | 9 |
+| Passos na cooperação | 5 | 7 | 9 | 10 |
 | Redução de dano | 0 | 1 | 1 | 2 |
 | Movimentos adicionais | 1 | 1 | 1 | 2 |
 | Alcance físico ampliado | Não | Perto | Perto | Perto |
 | Bijūdama incompleta | Não | Não | Sim | Sim |
 | Bijūdama completa | Não | Não | Não | Sim |
 
-Nível 3 cooperativo sem treinamento utiliza manutenção de 10 RAB.
+As regras de cooperação estão em 25.6.
 
 ### 29.2. Amplificações
 
@@ -1740,8 +1863,8 @@ Nos Níveis 1 e 2, o tamanho permanece o original e as armaduras compatíveis co
 
 | Propriedade | Valor |
 |---|---|
-| Manutenção | 2 RAB |
-| Passos | 4 |
+| Manutenção (dom./coop.) | 2 / 1 RAB |
+| Passos (dom./coop.) | 4 / 5 |
 | Redução de dano | 0 |
 | Movimento adicional | 1 |
 | Tamanho | Original |
@@ -1755,8 +1878,8 @@ Permite utilizar as peculiaridades individuais que não exijam níveis superiore
 
 | Propriedade | Valor |
 |---|---|
-| Manutenção | 4 RAB |
-| Passos | 6 |
+| Manutenção (dom./coop.) | 4 / 3 RAB |
+| Passos (dom./coop.) | 6 / 7 |
 | Redução de dano | 1 |
 | Movimento adicional | 1 |
 | Alcance físico | Perto |
@@ -1771,8 +1894,8 @@ Não permite utilizar Bijūdama.
 
 | Propriedade | Valor |
 |---|---|
-| Manutenção | 6 RAB |
-| Passos | 8 |
+| Manutenção (dom./coop.) | 6 / 5 RAB |
+| Passos (dom./coop.) | 8 / 9 |
 | Redução de dano | 1 |
 | Movimento adicional | 1 |
 | Alcance físico | Perto |
@@ -1816,8 +1939,8 @@ Esta é a versão reduzida: causa 4d8, o mesmo da Bijūdama incompleta involunt�
 | Propriedade | Valor |
 |---|---|
 | Manutenção | 8 RAB |
-| Manutenção cooperativa sem treinamento | 10 RAB |
-| Passos | 9 |
+| Manutenção na cooperação | 6 RAB treinado, 8 RAB sem treino |
+| Passos (dom./coop.) | 9 / 10 |
 | Redução de dano | 2 |
 | Movimentos adicionais | 2 |
 | Alcance físico | Perto |
@@ -2041,7 +2164,7 @@ Não perde transformações previamente adquiridas.
 
 **Subjugação:** desbloqueia o Nível 3.
 
-**Cooperação:** reduz a manutenção do Nível 3 de 10 para 8 RAB.
+**Cooperação:** reduz a manutenção do Nível 3 de 8 para 6 RAB.
 
 O treinamento é permanente.
 
@@ -2310,37 +2433,54 @@ Caso esteja em zero, aplique imediatamente as regras de ativação involuntária
 | Derrota definitiva | Possível | Não pelo procedimento de aproximação |
 | Níveis 1 e 2 | Imediatos | Imediatos |
 | Nível 3 | Exige treinamento | Imediato |
-| Manutenção inicial do Nível 3 | 8 | 10 |
-| Manutenção após treinamento | 8 | 8 |
+| Manutenção inicial do Nível 3 | Indisponível | 8 |
+| Manutenção após treinamento | 8 | 6 |
+| Drenagem de chakra pessoal | Sim | Não |
 | Interrupção de Genjutsu | Não | Sim |
 | Elementos e Kekkei Genkai | Desbloqueados | Desbloqueados |
 | RAB | Desbloqueada | Desbloqueada |
 
 ### 39.2. Transformações
 
-| Forma | Passos | Redução | Manutenção | Acesso RAB | Rank máximo de manifestação |
+| Forma | Passos (dom./coop.) | Redução | Manutenção (dom./coop.) | Acesso RAB | Rank máximo |
 |---|---|---|---|---|---|
 | Humana | 0 | 0 | 0 | 10 pontos | — |
-| Nível 1 | 4 | 2 | 2 | 40% | C |
-| II Básico | 6 | 4 | 4 | 60% | B |
-| II Avançado | 8 | 5 | 6 | 80% | A |
-| Nível 3 | 9 | 6 | 8 ou 10 | 100% | S |
+| Nível 1 | 4 / 5 | 0 | 2 / 1 | 40% | C |
+| II Básico | 6 / 7 | 1 | 4 / 3 | 60% | B |
+| II Avançado | 8 / 9 | 1 | 6 / 5 | 80% | A |
+| Nível 3 | 9 / 10 | 2 | 8 / 6 (8 sem treino) | 100% | S |
 
 ### 39.3. Duração máxima das formas
 
-Considerando RAB inicialmente completa, sem potencializações, técnicas ou outros consumos.
+Considerando RAB cheia, sem potencializações, técnicas ou outros consumos. Na dominação, o chakra pessoal pode acabar antes (24.5).
+
+**Dominação**
+
+| Bijū | Nível 1 | II Básico | II Avançado | Nível 3 treinado |
+|---|---|---|---|---|
+| Shukaku | 8 | 6 | 5 | 5 |
+| Matatabi | 9 | 6 | 6 | 5 |
+| Isobu | 9 | 7 | 6 | 5 |
+| Son Gokū | 10 | 7 | 6 | 6 |
+| Kokuō | 10 | 7 | 6 | 6 |
+| Saiken | 10 | 8 | 7 | 6 |
+| Chōmei | 11 | 8 | 7 | 6 |
+| Gyūki | 11 | 8 | 7 | 7 |
+| Kurama | 12 | 8 | 7 | 7 |
+
+**Cooperação completa**
 
 | Bijū | Nível 1 | II Básico | II Avançado | Nível 3 treinado | Nível 3 sem treino |
 |---|---|---|---|---|---|
-| Shukaku | 8 | 6 | 5 | 5 | 4 |
-| Matatabi | 9 | 6 | 6 | 5 | 4 |
-| Isobu | 9 | 7 | 6 | 5 | 4 |
-| Son Gokū | 10 | 7 | 6 | 6 | 4 |
-| Kokuō | 10 | 7 | 6 | 6 | 5 |
-| Saiken | 10 | 8 | 7 | 6 | 5 |
-| Chōmei | 11 | 8 | 7 | 6 | 5 |
-| Gyūki | 11 | 8 | 7 | 7 | 5 |
-| Kurama | 12 | 8 | 7 | 7 | 5 |
+| Shukaku | 17 | 8 | 6 | 7 | 5 |
+| Matatabi | 18 | 9 | 7 | 7 | 5 |
+| Isobu | 19 | 9 | 7 | 7 | 5 |
+| Son Gokū | 20 | 9 | 7 | 8 | 6 |
+| Kokuō | 20 | 10 | 8 | 8 | 6 |
+| Saiken | 21 | 10 | 8 | 8 | 6 |
+| Chōmei | 22 | 11 | 8 | 9 | 6 |
+| Gyūki | 23 | 11 | 9 | 9 | 7 |
+| Kurama | 24 | 11 | 9 | 9 | 7 |
 
 Os valores representam turnos com manutenção integralmente paga.
 
@@ -2407,6 +2547,10 @@ Potencializações, técnicas e peculiaridades reduzem a duração disponível.
 **Manutenção:**
 
 **Passos de atributos:**
+
+**Integridade do selo** (anotada pelo mestre):
+
+**Acordo ativo e prazo:**
 
 **Redução de dano:**
 

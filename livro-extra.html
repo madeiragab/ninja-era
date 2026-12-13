@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="Livro Extra v1.13, publicado junto com os Livros I a V do mesmo commit (base b0f0298)">
+<meta name="build" content="Livro Extra v1.14, publicado junto com os Livros I a V do mesmo commit (base 103665b)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Livro Extra · Ninja Era</title>
 <meta name="description" content="Ninja Era, Livro Extra: Energia Natural, Senjutsu, Marca da Maldição, Bijū e Jinchūriki.">
@@ -787,6 +787,9 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Requisito</td><td>Fūinjutsu Rank S de selamento de Bijū</td></tr><tr><td>Duração</td><td>Uma hora</td></tr><tr><td>Custo</td><td>12 chakra</td></tr><tr><td>Teste</td><td>Controle de Chakra + ESP</td></tr><tr><td>DT</td><td>17</td></tr><tr><td>Sucesso</td><td>Melhora a qualidade em um patamar</td></tr><tr><td>Falha</td><td>Nenhuma alteração</td></tr><tr><td>Limite</td><td>Uma tentativa por hospedeiro a cada interlúdio</td></tr></table></div>
   <p>Não pode ser realizado durante manifestações.</p>
   <p>Não ultrapassa Excepcional.</p>
+  <p><b>8.1.1. Integridade do selo</b></p>
+  <div class="tabela"><table><tr><th>Qualidade</th><th>Integridade</th></tr><tr><td>Excepcional</td><td>17 a 20</td></tr><tr><td>Reforçado</td><td>13 a 16</td></tr><tr><td>Estável</td><td>9 a 12</td></tr><tr><td>Fraco</td><td>5 a 8</td></tr><tr><td>Instável</td><td>0 a 4</td></tr></table></div>
+  <p>Um selo começa no máximo da faixa da sua qualidade, e a qualidade acompanha a integridade atual. O Reforço leva ao máximo da faixa seguinte. Perder integridade com o selo já <b>Instável</b> (0 a 4) conta como enfraquecimento e provoca o vazamento de 8.2.</p>
   <p><b>8.2. Enfraquecimento</b></p>
   <p>Técnicas que especificamente afetem o selo podem reduzir sua qualidade.</p>
   <p>Dano convencional não reduz a qualidade automaticamente.</p>
@@ -839,7 +842,17 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <ul class="lista"><li>Dado de Chakra.</li><li>Bônus natural de Chakra.</li><li>Recuperação passiva por Grau.</li><li>Capacidade de Energia Natural.</li><li>Atributos.</li><li>Defesas.</li></ul>
   <p>Antes da dominação, esse é o único benefício passivo permanente.</p>
   <p><b>11.2. Benefícios bloqueados</b></p>
-  <p>O Jinchūriki não dominado não possui acesso voluntário à reserva da Bijū, transformações controladas, elementos, Kekkei Genkai, peculiaridades ou técnicas exclusivas.</p>
+  <p>O Jinchūriki não dominado não possui acesso voluntário à reserva da Bijū, transformações controladas, elementos, Kekkei Genkai, peculiaridades ou técnicas exclusivas. A única exceção é o acesso treinado da seção 11.3.</p>
+  <p><b>11.3. Acesso ao chakra da Bijū</b></p>
+  <p>Retirar chakra da Bijū selada é uma <b>habilidade treinada</b>, não um benefício automático. Permite usar o chakra dela muito antes da dominação, sem entender o perigo.</p>
+  <div class="tabela"><table><tr><th>Requisito</th><th>Valor</th></tr><tr><td>Bijū selada</td><td>Obrigatório</td></tr><tr><td>Controle de Chakra e Espírito</td><td>d6 ou mais</td></tr><tr><td>Relacionamento, Grau, Autodomínio, PP e PL</td><td>Não exigidos</td></tr></table></div>
+  <p>O treino pode vir de um mentor, do próprio Jinchūriki ou da própria Bijū. Progresso 4, DT 11, uma tentativa por interlúdio (gasta uma tentativa de treino). Cada sucesso vale 1 Progresso.</p>
+  <div class="tabela"><table><tr><th>Ação</th><th>Teste</th></tr><tr><td>Estabelecer contato interno</td><td>Influência + Espírito</td></tr><tr><td>Identificar o chakra da Bijū</td><td>Controle de Chakra + Espírito</td></tr><tr><td>Conduzir o chakra ao corpo</td><td>Controle de Chakra + Vigor</td></tr></table></div>
+  <p>Cada falha reduz em 1, <b>em segredo</b>, a integridade do selo. Três falhas encerram o ciclo; o Progresso é preservado.</p>
+  <div class="tabela"><table><tr><th>Domínio</th><th>Chakra máximo por uso</th><th>DT de treino</th><th>Sucessos</th></tr><tr><td>Inicial</td><td>8</td><td>11</td><td>4</td></tr><tr><td>Intermediário</td><td>16</td><td>14</td><td>mais 4</td></tr><tr><td>Avançado</td><td>24</td><td>17</td><td>mais 6</td></tr></table></div>
+  <p><b>Uso:</b> Ação Bônus, no máximo uma vez por turno. O chakra entra como <b>temporário</b>: paga jutsus conhecidos ou completa o chakra pessoal, pode passar do teto, não se recupera, não se transfere (nem para clones), não financia Clones Sábios e some no fim do confronto. Cada <b>4 pontos</b> retirados (arredonde para cima) tiram <b>1 de integridade</b> do selo.</p>
+  <p>O treino não melhora o relacionamento nem revela como o selo funciona: a Bijū pode ensinar o acesso justamente para enfraquecer a prisão. O mestre anota o desgaste em segredo. Quem subjugou a Bijū ou coopera com ela usa a RAB, sem desgastar o selo.</p>
+  <div class="tabela"><table><tr><th>Treinamento</th><th>Dá</th></tr><tr><td>Acesso ao chakra</td><td>Reserva temporária</td></tr><tr><td>Autodomínio</td><td>Requisito para controlar a Bijū</td></tr><tr><td>Dominação ou cooperação</td><td>RAB, transformações, elementos e peculiaridades</td></tr></table></div>
   <h3>12. Vazamento involuntário</h3>
     <figure class="diag"><svg viewBox="0 0 600 312" role="img" aria-label="Dificuldade da contenção para cada gatilho de vazamento"><g font-family="Georgia,serif"><text x="150" y="40" text-anchor="end" font-size="13.5" fill="#1b1714">Abalo moderado</text><rect x="162" y="24" width="116" height="22" rx="3" fill="#a8231c" opacity="0.60"/><text x="286" y="40" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 8</text><text x="150" y="74" text-anchor="end" font-size="13.5" fill="#1b1714">Humilhação</text><rect x="162" y="58" width="160" height="22" rx="3" fill="#a8231c" opacity="0.66"/><text x="330" y="74" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 11</text><text x="150" y="108" text-anchor="end" font-size="13.5" fill="#1b1714">Aliado ferido grave</text><rect x="162" y="92" width="204" height="22" rx="3" fill="#a8231c" opacity="0.72"/><text x="374" y="108" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 14</text><text x="150" y="142" text-anchor="end" font-size="13.5" fill="#1b1714">PV a 25% ou menos</text><rect x="162" y="126" width="204" height="22" rx="3" fill="#a8231c" opacity="0.72"/><text x="374" y="142" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 14</text><text x="150" y="176" text-anchor="end" font-size="13.5" fill="#1b1714">Risco de morte</text><rect x="162" y="160" width="248" height="22" rx="3" fill="#a8231c" opacity="0.78"/><text x="418" y="176" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 17</text><text x="150" y="210" text-anchor="end" font-size="13.5" fill="#1b1714">Morte de aliado</text><rect x="162" y="194" width="248" height="22" rx="3" fill="#a8231c" opacity="0.78"/><text x="418" y="210" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 17</text><text x="150" y="244" text-anchor="end" font-size="13.5" fill="#1b1714">Morte de amigo</text><rect x="162" y="228" width="292" height="22" rx="3" fill="#a8231c" opacity="0.83"/><text x="462" y="244" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 20</text><text x="150" y="278" text-anchor="end" font-size="13.5" fill="#1b1714">Morte: pessoa-chave</text><rect x="162" y="262" width="336" height="22" rx="3" fill="#a8231c" opacity="0.89"/><text x="506" y="278" text-anchor="start" font-size="13" fill="#1b1714" font-weight="700">DT 23</text><path d="M162 14V304" stroke="#1b1714" stroke-width="1.5"/></g></svg><figcaption>Quanto mais grave o gatilho, mais alta a DT.</figcaption></figure>
   <p>O Jinchūriki não pode iniciar voluntariamente um vazamento.</p>
@@ -873,7 +886,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>14.1. Distribuição dos atributos</b></p>
   <p>Cada Bijū possui uma sequência fixa de nove passos.</p>
   <div class="tabela"><table><tr><th>Bijū</th><th>1º</th><th>2º</th><th>3º</th><th>4º</th><th>5º</th><th>6º</th><th>7º</th><th>8º</th><th>9º</th></tr><tr><td>Shukaku</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>ESP</td><td>INT</td><td>FOR</td><td>INT</td><td>AGI</td></tr><tr><td>Matatabi</td><td>AGI</td><td>FOR</td><td>ESP</td><td>AGI</td><td>FOR</td><td>VIG</td><td>ESP</td><td>VIG</td><td>INT</td></tr><tr><td>Isobu</td><td>VIG</td><td>FOR</td><td>ESP</td><td>VIG</td><td>FOR</td><td>ESP</td><td>INT</td><td>AGI</td><td>INT</td></tr><tr><td>Son Gokū</td><td>FOR</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>AGI</td><td>ESP</td><td>AGI</td><td>INT</td></tr><tr><td>Kokuō</td><td>FOR</td><td>AGI</td><td>VIG</td><td>FOR</td><td>AGI</td><td>ESP</td><td>VIG</td><td>ESP</td><td>INT</td></tr><tr><td>Saiken</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>ESP</td><td>INT</td><td>FOR</td><td>AGI</td><td>INT</td></tr><tr><td>Chōmei</td><td>AGI</td><td>ESP</td><td>FOR</td><td>AGI</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>INT</td></tr><tr><td>Gyūki</td><td>FOR</td><td>VIG</td><td>ESP</td><td>FOR</td><td>VIG</td><td>ESP</td><td>AGI</td><td>INT</td><td>AGI</td></tr><tr><td>Kurama</td><td>FOR</td><td>ESP</td><td>AGI</td><td>VIG</td><td>FOR</td><td>AGI</td><td>ESP</td><td>VIG</td><td>INT</td></tr></table></div>
-  <p>Utilize os primeiros passos da sequência até alcançar o total concedido pela transformação.</p>
+  <p>Utilize os primeiros passos da sequência até alcançar o total concedido pela transformação. O passo extra da cooperação é o próximo da mesma sequência; no Nível 3, o 10º vai para o atributo que recebeu um só.</p>
   <p><b>14.2. Limites</b></p>
   <p>Máximo de dois passos adicionais por atributo.</p>
   <p>O dado permanece limitado a d12.</p>
@@ -1035,6 +1048,12 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Arredonde recursos para cima.</p>
   <p>A ficha interna somente existe durante a disputa mental.</p>
   <p>Não substitui a ficha da Bijū livre.</p>
+  <p><b>23.4. Acordos com a Bijū</b></p>
+  <p>Um acordo é uma troca de interesses, sem exigir amizade. Os termos são definidos antes da negociação, e o mestre decide o que a Bijū aceita. Progresso 3, limite de 2 falhas, no máximo 4 tentativas; uma negociação por interlúdio, que gasta uma tentativa de treino. Testes: Influência + Espírito, Controle de Chakra + Espírito ou Investigação + Intelecto.</p>
+  <div class="tabela"><table><tr><th>Relacionamento</th><th>DT</th></tr><tr><td>−10 a −7</td><td>17</td></tr><tr><td>−6 a −4</td><td>14</td></tr><tr><td>−3 a −1</td><td>12</td></tr><tr><td>0 a +3</td><td>10</td></tr><tr><td>+4 a +9</td><td>8</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Acordo</th><th>Benefício</th></tr><tr><td>Trégua energética</td><td>Sem consumo de chakra pessoal durante o período</td></tr><tr><td>Consumo reduzido</td><td>1 chakra pessoal a cada 8 RAB</td></tr><tr><td>Limite de consumo</td><td>No máximo 1 chakra pessoal por rodada</td></tr><tr><td>Reserva protegida</td><td>A drenagem para quando o hospedeiro chega a 3 de chakra</td></tr><tr><td>Empréstimo de chakra</td><td>A Bijū permite uma retirada antes da dominação, com o desgaste do selo</td></tr><tr><td>Não interferência</td><td>+2 nos testes de contenção durante a vigência</td></tr></table></div>
+  <p>Todo acordo registra: <b>benefício</b>, <b>contrapartida</b>, <b>duração</b> (cenas, dias ou interlúdios), <b>condição de encerramento</b> e <b>consequência da violação</b>. O sucesso não aumenta o relacionamento nem dá os benefícios da cooperação completa.</p>
+  <p><b>Violação:</b> o acordo acaba, o relacionamento cai 3, a drenagem volta e não há nova negociação no mesmo interlúdio. Nenhum acordo impede a morte se o próprio Jinchūriki esgotar o chakra durante a troca.</p>
   <h3>24. Disputa de chakra</h3>
   <p>A disputa possui duas fases sequenciais.</p>
   <p><b>24.1. Fase I — Quebrar resistência</b></p>
@@ -1062,6 +1081,11 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>A Bijū assume completamente o hospedeiro e é libertada.</p>
   <p>O personagem é perdido definitivamente.</p>
   <p>Não existe teste de contenção, intervenção externa ou procedimento médico de sobrevivência.</p>
+  <p><b>24.5. Troca de chakra</b></p>
+  <p>Quem subjuga <b>toma</b> o poder, e a Bijū cobra. No fim de cada turno em que o Jinchūriki usou RAB (manutenção, técnicas ou potencialização), ela consome <b>1 de chakra pessoal para cada 4 de RAB</b>, arredondando para cima.</p>
+  <div class="tabela"><table><tr><th>RAB usada no turno</th><th>Chakra pessoal consumido</th></tr><tr><td>1 a 4</td><td>1</td></tr><tr><td>5 a 8</td><td>2</td></tr><tr><td>9 a 12</td><td>3</td></tr><tr><td>13 a 16</td><td>4</td></tr><tr><td>17 a 20</td><td>5</td></tr><tr><td>21 a 24</td><td>6</td></tr></table></div>
+  <ul class="lista"><li>Encerrar a transformação antes do fim do turno não evita o consumo.</li><li>Não se paga com EN, RAB ou Byakugō, e Domínio ou equipamento não reduzem.</li><li>O Jinchūriki não sabe disso automaticamente.</li></ul>
+  <p><b>Esgotamento fatal.</b> A troca está ativa enquanto há transformação da Bijū sustentada e em qualquer turno com RAB usada, até o consumo do fim do turno. Se o chakra pessoal chegar a 0 nesse período, por causa da Bijū ou dos jutsus do próprio hospedeiro, o Jinchūriki <b>morre na hora</b>, sem teste nem socorro médico, e a Bijū fica Dissipada, renascendo pelas regras normais.</p>
   <h3>25. Cooperação completa</h3>
   <p><b>25.1. Requisitos</b></p>
   <ul class="lista"><li>Autodomínio concluído.</li><li>Relacionamento +10.</li></ul>
@@ -1070,8 +1094,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Desbloqueia imediatamente:</p>
   <ul class="lista"><li>RAB.</li><li>Potencialização por chakra da Bijū.</li><li>Elementos e Kekkei Genkai.</li><li>Nível 1.</li><li>Nível 2 Básico.</li><li>Nível 2 Avançado.</li><li>Nível 3.</li></ul>
   <p><b>25.3. Transformação completa sem treinamento</b></p>
-  <p>O Nível 3 possui manutenção de 10 RAB por turno até que o hospedeiro conclua o treinamento avançado.</p>
-  <p>Após o treinamento, a manutenção passa a 8 RAB por turno.</p>
+  <p>Na cooperação, o Nível 3 custa 8 RAB por turno até o treinamento avançado e 6 RAB depois dele.</p>
   <p>A capacidade total da RAB não é reduzida.</p>
   <p><b>25.4. Interrupção de Genjutsu</b></p>
   <p>Uma vez por confronto, o Jinchūriki em cooperação completa pode gastar 3 RAB para fazer uma tentativa imediata de Kai.</p>
@@ -1081,8 +1104,14 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>25.5. Suspensão</b></p>
   <p>Caso o relacionamento caia abaixo de +7, suspenda os benefícios exclusivos da cooperação.</p>
   <p>A cooperação somente é restaurada ao retornar a +10.</p>
-  <p>Caso o Jinchūriki também tenha subjugado a Bijū, preserva as capacidades conquistadas por subjugação.</p>
+  <p>Caso o Jinchūriki também tenha subjugado a Bijū, preserva as capacidades conquistadas por subjugação, com as regras da dominação (inclusive a troca de chakra).</p>
   <p>Caso nunca tenha realizado a subjugação, perde temporariamente acesso voluntário à RAB e às transformações controladas.</p>
+  <p><b>25.6. Cooperação contra dominação</b></p>
+  <p>A cooperação é superior em todos os níveis.</p>
+  <div class="tabela"><table><tr><th>Benefício</th><th>Dominação</th><th>Cooperação</th></tr><tr><td>Drenagem de chakra pessoal</td><td>Sim</td><td>Não</td></tr><tr><td>Interrupção de Genjutsu e Nível 3 imediato</td><td>Não</td><td>Sim</td></tr><tr><td>Passos no Nível 1</td><td>4</td><td>5</td></tr><tr><td>Passos no Nível 2 Básico</td><td>6</td><td>7</td></tr><tr><td>Passos no Nível 2 Avançado</td><td>8</td><td>9</td></tr><tr><td>Passos no Nível 3</td><td>9</td><td>10</td></tr></table></div>
+  <p>O décimo passo vai para o único atributo que recebeu só um na sequência da Bijū. Os limites por atributo continuam.</p>
+  <div class="tabela"><table><tr><th>Manutenção</th><th>Dominação</th><th>Cooperação</th></tr><tr><td>Nível 1</td><td>2 RAB</td><td>1 RAB</td></tr><tr><td>Nível 2 Básico</td><td>4 RAB</td><td>3 RAB</td></tr><tr><td>Nível 2 Avançado</td><td>6 RAB</td><td>5 RAB</td></tr><tr><td>Nível 3 sem treinamento</td><td>Indisponível</td><td>8 RAB</td></tr><tr><td>Nível 3 treinado</td><td>8 RAB</td><td>6 RAB</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Caminho</th><th>Chakra emprestado</th><th>Dominação</th><th>Dominação com acordo</th><th>Cooperação</th></tr><tr><td>Desgasta o selo</td><td>Sim</td><td>Não</td><td>Não</td><td>Não</td></tr><tr><td>Transformações controladas e Kekkei Genkai</td><td>Não</td><td>Sim</td><td>Sim</td><td>Sim</td></tr><tr><td>Drenagem hostil</td><td>Não</td><td>Sim</td><td>Depende do acordo</td><td>Não</td></tr><tr><td>Risco de morte na troca</td><td>Não</td><td>Sim</td><td>Sim</td><td>Não</td></tr><tr><td>Mais passos e manutenção menor</td><td>Não</td><td>Não</td><td>Não</td><td>Sim</td></tr></table></div>
 </section>
 <section class="pagina" id="rab">
   <div class="cab"><span class="hanko" lang="ja">変</span><div><h2>RAB e transformações</h2><p>Reserva, limites de acesso, potencialização e Níveis</p></div></div>
@@ -1140,8 +1169,8 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>As transformações controladas utilizam a ficha do próprio personagem.</p>
   <p>Não utilizam PV, chakra, disciplinas, ações ou Pontos de Chefe da ficha da Bijū livre.</p>
   <p><b>29.1. Tabela geral</b></p>
-  <div class="tabela"><table><tr><th>Característica</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3</th></tr><tr><td>Forma</td><td>Manto de chakra</td><td>Transformação corporal</td><td>Estruturas ósseas</td><td>Forma completa</td></tr><tr><td>Ativação</td><td>Ação Bônus</td><td>Ação</td><td>Ação</td><td>Ação</td></tr><tr><td>Manutenção</td><td>2 RAB</td><td>4 RAB</td><td>6 RAB</td><td>8 RAB</td></tr><tr><td>Passos de atributos</td><td>4</td><td>6</td><td>8</td><td>9</td></tr><tr><td>Redução de dano</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Movimentos adicionais</td><td>1</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Alcance físico ampliado</td><td>Não</td><td>Perto</td><td>Perto</td><td>Perto</td></tr><tr><td>Bijūdama incompleta</td><td>Não</td><td>Não</td><td>Sim</td><td>Sim</td></tr><tr><td>Bijūdama completa</td><td>Não</td><td>Não</td><td>Não</td><td>Sim</td></tr></table></div>
-  <p>Nível 3 cooperativo sem treinamento utiliza manutenção de 10 RAB.</p>
+  <div class="tabela"><table><tr><th>Característica</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3</th></tr><tr><td>Forma</td><td>Manto de chakra</td><td>Transformação corporal</td><td>Estruturas ósseas</td><td>Forma completa</td></tr><tr><td>Ativação</td><td>Ação Bônus</td><td>Ação</td><td>Ação</td><td>Ação</td></tr><tr><td>Manutenção na dominação</td><td>2 RAB</td><td>4 RAB</td><td>6 RAB</td><td>8 RAB</td></tr><tr><td>Manutenção na cooperação</td><td>1 RAB</td><td>3 RAB</td><td>5 RAB</td><td>6 RAB (8 sem treino)</td></tr><tr><td>Passos na dominação</td><td>4</td><td>6</td><td>8</td><td>9</td></tr><tr><td>Passos na cooperação</td><td>5</td><td>7</td><td>9</td><td>10</td></tr><tr><td>Redução de dano</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Movimentos adicionais</td><td>1</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Alcance físico ampliado</td><td>Não</td><td>Perto</td><td>Perto</td><td>Perto</td></tr><tr><td>Bijūdama incompleta</td><td>Não</td><td>Não</td><td>Sim</td><td>Sim</td></tr><tr><td>Bijūdama completa</td><td>Não</td><td>Não</td><td>Não</td><td>Sim</td></tr></table></div>
+  <p>As regras de cooperação estão em 25.6.</p>
   <p><b>29.2. Amplificações</b></p>
   <p>Utilize a sequência de atributos da Bijū definida na seção 14.</p>
   <p>Os limites de dois passos por atributo, dado d12 e bônus máximo +8 continuam aplicáveis.</p>
@@ -1172,15 +1201,15 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Isso não concede acesso a jutsus convencionais acima das capacidades do personagem: eles continuam exigindo o Grau normal.</p>
   <p>Nos Níveis 1 e 2, o tamanho permanece o original e as armaduras compatíveis com o corpo continuam utilizáveis, somando-se às reduções da forma. No Nível 3, aplicam-se as regras de equipamento da seção 33.1.</p>
   <h3>30. Nível 1 — Manto de chakra</h3>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>2 RAB</td></tr><tr><td>Passos</td><td>4</td></tr><tr><td>Redução de dano</td><td>0</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank C</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção (dom./coop.)</td><td>2 / 1 RAB</td></tr><tr><td>Passos (dom./coop.)</td><td>4 / 5</td></tr><tr><td>Redução de dano</td><td>0</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank C</td></tr></table></div>
   <p>Disponível imediatamente após subjugação ou cooperação completa.</p>
   <p>Permite utilizar as peculiaridades individuais que não exijam níveis superiores.</p>
   <h3>31. Nível 2 — Básico</h3>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>4 RAB</td></tr><tr><td>Passos</td><td>6</td></tr><tr><td>Redução de dano</td><td>1</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank B</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção (dom./coop.)</td><td>4 / 3 RAB</td></tr><tr><td>Passos (dom./coop.)</td><td>6 / 7</td></tr><tr><td>Redução de dano</td><td>1</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank B</td></tr></table></div>
   <p>A transformação corporal não altera os PV máximos ou a reserva pessoal de chakra.</p>
   <p>Não permite utilizar Bijūdama.</p>
   <h3>32. Nível 2 — Avançado</h3>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>6 RAB</td></tr><tr><td>Passos</td><td>8</td></tr><tr><td>Redução de dano</td><td>1</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank A</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção (dom./coop.)</td><td>6 / 5 RAB</td></tr><tr><td>Passos (dom./coop.)</td><td>8 / 9</td></tr><tr><td>Redução de dano</td><td>1</td></tr><tr><td>Movimento adicional</td><td>1</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Original</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank A</td></tr></table></div>
   <p>As estruturas ósseas concedem acesso ao ataque natural avançado.</p>
   <p><b>32.1. Ataque natural</b></p>
   <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Uso</td><td>Ação</td></tr><tr><td>Custo</td><td>Nenhum adicional</td></tr><tr><td>Execução</td><td>Taijutsu + FOR</td></tr><tr><td>Defesa</td><td>Reflexos</td></tr><tr><td>Alcance</td><td>Perto</td></tr><tr><td>Dano</td><td>3d10 + FOR</td></tr></table></div>
@@ -1190,7 +1219,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Esta é a versão reduzida: causa 4d8, o mesmo da Bijūdama incompleta involuntária. O dano de 4d10 da Bijū livre só é alcançado no Nível 3.</p>
   <h3>33. Nível 3 — Transformação completa</h3>
   <p><b>33.1. Características</b></p>
-  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>8 RAB</td></tr><tr><td>Manutenção cooperativa sem treinamento</td><td>10 RAB</td></tr><tr><td>Passos</td><td>9</td></tr><tr><td>Redução de dano</td><td>2</td></tr><tr><td>Movimentos adicionais</td><td>2</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Colossal</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank S</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Propriedade</th><th>Valor</th></tr><tr><td>Manutenção</td><td>8 RAB</td></tr><tr><td>Manutenção na cooperação</td><td>6 RAB treinado, 8 RAB sem treino</td></tr><tr><td>Passos (dom./coop.)</td><td>9 / 10</td></tr><tr><td>Redução de dano</td><td>2</td></tr><tr><td>Movimentos adicionais</td><td>2</td></tr><tr><td>Alcance físico</td><td>Perto</td></tr><tr><td>Tamanho</td><td>Colossal</td></tr><tr><td>Técnicas de manifestação</td><td>Até Rank S</td></tr></table></div>
   <p>O personagem mantém seus próprios PV, chakra pessoal, atributos amplificados, disciplinas, defesas, perícias e economia de ações.</p>
   <p>Não recebe Pontos de Chefe.</p>
   <p>Não recebe recursos da ficha da Bijū livre.</p>
@@ -1251,7 +1280,7 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Não perde transformações previamente adquiridas.</p>
   <p><b>35.3. Resultado</b></p>
   <p><b>Subjugação:</b> desbloqueia o Nível 3.</p>
-  <p><b>Cooperação:</b> reduz a manutenção do Nível 3 de 10 para 8 RAB.</p>
+  <p><b>Cooperação:</b> reduz a manutenção do Nível 3 de 8 para 6 RAB.</p>
   <p>O treinamento é permanente.</p>
   <p>Não precisa ser repetido após cada transformação.</p>
   <h3>36. Peculiaridades dos Jinchūriki</h3>
@@ -1338,12 +1367,15 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p>Caso esteja em zero, aplique imediatamente as regras de ativação involuntária da Marca.</p>
   <h3>39. Consulta rápida</h3>
   <p><b>39.1. Subjugação e cooperação</b></p>
-  <div class="tabela"><table><tr><th>Característica</th><th>Subjugação</th><th>Cooperação</th></tr><tr><td>Relacionamento mínimo</td><td>Nenhum</td><td>+10</td></tr><tr><td>Autodomínio</td><td>Obrigatório</td><td>Obrigatório</td></tr><tr><td>Confronto interno</td><td>Obrigatório</td><td>Não</td></tr><tr><td>Derrota definitiva</td><td>Possível</td><td>Não pelo procedimento de aproximação</td></tr><tr><td>Níveis 1 e 2</td><td>Imediatos</td><td>Imediatos</td></tr><tr><td>Nível 3</td><td>Exige treinamento</td><td>Imediato</td></tr><tr><td>Manutenção inicial do Nível 3</td><td>8</td><td>10</td></tr><tr><td>Manutenção após treinamento</td><td>8</td><td>8</td></tr><tr><td>Interrupção de Genjutsu</td><td>Não</td><td>Sim</td></tr><tr><td>Elementos e Kekkei Genkai</td><td>Desbloqueados</td><td>Desbloqueados</td></tr><tr><td>RAB</td><td>Desbloqueada</td><td>Desbloqueada</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Característica</th><th>Subjugação</th><th>Cooperação</th></tr><tr><td>Relacionamento mínimo</td><td>Nenhum</td><td>+10</td></tr><tr><td>Autodomínio</td><td>Obrigatório</td><td>Obrigatório</td></tr><tr><td>Confronto interno</td><td>Obrigatório</td><td>Não</td></tr><tr><td>Derrota definitiva</td><td>Possível</td><td>Não pelo procedimento de aproximação</td></tr><tr><td>Níveis 1 e 2</td><td>Imediatos</td><td>Imediatos</td></tr><tr><td>Nível 3</td><td>Exige treinamento</td><td>Imediato</td></tr><tr><td>Manutenção inicial do Nível 3</td><td>Indisponível</td><td>8</td></tr><tr><td>Manutenção após treinamento</td><td>8</td><td>6</td></tr><tr><td>Drenagem de chakra pessoal</td><td>Sim</td><td>Não</td></tr><tr><td>Interrupção de Genjutsu</td><td>Não</td><td>Sim</td></tr><tr><td>Elementos e Kekkei Genkai</td><td>Desbloqueados</td><td>Desbloqueados</td></tr><tr><td>RAB</td><td>Desbloqueada</td><td>Desbloqueada</td></tr></table></div>
   <p><b>39.2. Transformações</b></p>
-  <div class="tabela"><table><tr><th>Forma</th><th>Passos</th><th>Redução</th><th>Manutenção</th><th>Acesso RAB</th><th>Rank máximo de manifestação</th></tr><tr><td>Humana</td><td>0</td><td>0</td><td>0</td><td>10 pontos</td><td>—</td></tr><tr><td>Nível 1</td><td>4</td><td>2</td><td>2</td><td>40%</td><td>C</td></tr><tr><td>II Básico</td><td>6</td><td>4</td><td>4</td><td>60%</td><td>B</td></tr><tr><td>II Avançado</td><td>8</td><td>5</td><td>6</td><td>80%</td><td>A</td></tr><tr><td>Nível 3</td><td>9</td><td>6</td><td>8 ou 10</td><td>100%</td><td>S</td></tr></table></div>
+  <div class="tabela"><table><tr><th>Forma</th><th>Passos (dom./coop.)</th><th>Redução</th><th>Manutenção (dom./coop.)</th><th>Acesso RAB</th><th>Rank máximo</th></tr><tr><td>Humana</td><td>0</td><td>0</td><td>0</td><td>10 pontos</td><td>—</td></tr><tr><td>Nível 1</td><td>4 / 5</td><td>0</td><td>2 / 1</td><td>40%</td><td>C</td></tr><tr><td>II Básico</td><td>6 / 7</td><td>1</td><td>4 / 3</td><td>60%</td><td>B</td></tr><tr><td>II Avançado</td><td>8 / 9</td><td>1</td><td>6 / 5</td><td>80%</td><td>A</td></tr><tr><td>Nível 3</td><td>9 / 10</td><td>2</td><td>8 / 6 (8 sem treino)</td><td>100%</td><td>S</td></tr></table></div>
   <p><b>39.3. Duração máxima das formas</b></p>
-  <p>Considerando RAB inicialmente completa, sem potencializações, técnicas ou outros consumos.</p>
-  <div class="tabela"><table><tr><th>Bijū</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3 treinado</th><th>Nível 3 sem treino</th></tr><tr><td>Shukaku</td><td>8</td><td>6</td><td>5</td><td>5</td><td>4</td></tr><tr><td>Matatabi</td><td>9</td><td>6</td><td>6</td><td>5</td><td>4</td></tr><tr><td>Isobu</td><td>9</td><td>7</td><td>6</td><td>5</td><td>4</td></tr><tr><td>Son Gokū</td><td>10</td><td>7</td><td>6</td><td>6</td><td>4</td></tr><tr><td>Kokuō</td><td>10</td><td>7</td><td>6</td><td>6</td><td>5</td></tr><tr><td>Saiken</td><td>10</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td>Chōmei</td><td>11</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td>Gyūki</td><td>11</td><td>8</td><td>7</td><td>7</td><td>5</td></tr><tr><td>Kurama</td><td>12</td><td>8</td><td>7</td><td>7</td><td>5</td></tr></table></div>
+  <p>Considerando RAB cheia, sem potencializações, técnicas ou outros consumos. Na dominação, o chakra pessoal pode acabar antes (24.5).</p>
+  <p><b>Dominação</b></p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3 treinado</th></tr><tr><td>Shukaku</td><td>8</td><td>6</td><td>5</td><td>5</td></tr><tr><td>Matatabi</td><td>9</td><td>6</td><td>6</td><td>5</td></tr><tr><td>Isobu</td><td>9</td><td>7</td><td>6</td><td>5</td></tr><tr><td>Son Gokū</td><td>10</td><td>7</td><td>6</td><td>6</td></tr><tr><td>Kokuō</td><td>10</td><td>7</td><td>6</td><td>6</td></tr><tr><td>Saiken</td><td>10</td><td>8</td><td>7</td><td>6</td></tr><tr><td>Chōmei</td><td>11</td><td>8</td><td>7</td><td>6</td></tr><tr><td>Gyūki</td><td>11</td><td>8</td><td>7</td><td>7</td></tr><tr><td>Kurama</td><td>12</td><td>8</td><td>7</td><td>7</td></tr></table></div>
+  <p><b>Cooperação completa</b></p>
+  <div class="tabela"><table><tr><th>Bijū</th><th>Nível 1</th><th>II Básico</th><th>II Avançado</th><th>Nível 3 treinado</th><th>Nível 3 sem treino</th></tr><tr><td>Shukaku</td><td>17</td><td>8</td><td>6</td><td>7</td><td>5</td></tr><tr><td>Matatabi</td><td>18</td><td>9</td><td>7</td><td>7</td><td>5</td></tr><tr><td>Isobu</td><td>19</td><td>9</td><td>7</td><td>7</td><td>5</td></tr><tr><td>Son Gokū</td><td>20</td><td>9</td><td>7</td><td>8</td><td>6</td></tr><tr><td>Kokuō</td><td>20</td><td>10</td><td>8</td><td>8</td><td>6</td></tr><tr><td>Saiken</td><td>21</td><td>10</td><td>8</td><td>8</td><td>6</td></tr><tr><td>Chōmei</td><td>22</td><td>11</td><td>8</td><td>9</td><td>6</td></tr><tr><td>Gyūki</td><td>23</td><td>11</td><td>9</td><td>9</td><td>7</td></tr><tr><td>Kurama</td><td>24</td><td>11</td><td>9</td><td>9</td><td>7</td></tr></table></div>
   <p>Os valores representam turnos com manutenção integralmente paga.</p>
   <p>Potencializações, técnicas e peculiaridades reduzem a duração disponível.</p>
   <h3>40. Registro do Jinchūriki</h3>
@@ -1377,6 +1409,8 @@ h3::before{content:"◆";color:var(--selo);font-size:.7em;margin-right:.45em;ver
   <p><b>Forma ativa:</b></p>
   <p><b>Manutenção:</b></p>
   <p><b>Passos de atributos:</b></p>
+  <p><b>Integridade do selo</b> (anotada pelo mestre):</p>
+  <p><b>Acordo ativo e prazo:</b></p>
   <p><b>Redução de dano:</b></p>
   <p><b>Recursos</b></p>
   <p><b>RAB atual/máxima:</b></p>
