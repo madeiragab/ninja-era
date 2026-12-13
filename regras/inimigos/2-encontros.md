@@ -9,18 +9,18 @@ Para adversários do mesmo Grau do grupo, a dificuldade dá **PA por combatente 
 | Muito fácil | 0,5 |
 | Fácil | 0,75 |
 | Normal | 1 |
-| Difícil | 1,5 |
-| Extrema | 2 |
-| Potencialmente mortal | acima de 2 |
+| Difícil | 1,25 |
+| Extrema | 1,5 |
+| Potencialmente mortal | acima de 1,5 |
 
 | Combatentes do grupo | Fácil | Normal | Difícil | Extrema |
 |---|---|---|---|---|
-| 1 | 0,75 | 1 | 1,5 | 2 |
-| 2 | 1,5 | 2 | 3 | 4 |
-| 3 | 2,25 | 3 | 4,5 | 6 |
-| 4 | 3 | 4 | 6 | 8 |
-| 5 | 3,75 | 5 | 7,5 | 10 |
-| 6 | 4,5 | 6 | 9 | 12 |
+| 1 | 0,75 | 1 | 1,25 | 1,5 |
+| 2 | 1,5 | 2 | 2,5 | 3 |
+| 3 | 2,25 | 3 | 3,75 | 4,5 |
+| 4 | 3 | 4 | 5 | 6 |
+| 5 | 3,75 | 5 | 6,25 | 7,5 |
+| 6 | 4,5 | 6 | 7,5 | 9 |
 
 **Aliados** entram na conta pelo que de fato fazem (seção 1-c), não pelo formato da ficha.
 
@@ -190,4 +190,11 @@ Calcule o PA de **cada facção** separadamente e multiplique pela **participaç
 
 ### Personagens excepcionais
 
-Antes de montar o encontro, anote o que cada personagem tem **disponível agora**: transformação dominada, Sábio, Portão 6 ou mais, Byakugō carregado, linhagem no estágio 4 ou mais. Conte o personagem como **um nível acima** se tiver um deles, **dois** se tiver dois ou mais. Invocações esperadas entram como aliados, mas não presuma que estarão em toda luta. É um ponto de partida sem teste de mesa.
+Antes de montar o encontro, anote o que cada personagem tem **disponível agora**. Some nos combatentes do grupo:
+
+| Recurso disponível | Combatentes a mais |
+|---|---|
+| Bijū controlada (transformação) | +1 |
+| Sábio, Marca II, Portão 4 ou mais, Byakugō carregado ou linhagem no estágio 4 ou mais | +0,5 cada, no máximo +1 |
+
+Invocações esperadas entram como aliados, mas não presuma que estarão em toda luta. Referência: nas simulações, um Jinchūriki transformado vale quase dois ninjas iguais (`regras/simulacao-resultados.md`).

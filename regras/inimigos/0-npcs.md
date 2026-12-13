@@ -82,6 +82,23 @@ O tipo **não** concede imunidade nem bônus sozinho: cada característica apare
 
 Os multiplicadores de vida valem para fichas simplificadas e excepcionais. **NPC permanente montado como personagem usa a vida normal.**
 
+### Ataque por categoria
+
+A categoria também diz **como o NPC ataca** num encontro. A vida segue a tabela acima; o ataque segue esta. "Passos a menos" vale no dado da disciplina usado para atacar e para o dano (mínimo d4).
+
+| Categoria | Passos a menos | Ações por turno | Técnicas de rank |
+|---|---|---|---|
+| Figurante | 3 | 1 | Nenhuma: só ataque básico |
+| Soldado | 3 | 1 | Nenhuma: só ataque básico |
+| Comum | 2 | 1 | Nenhuma: só ataque básico |
+| Veterano | 1 | 1 | Nenhuma: só ataque básico |
+| Elite | 1 | 2 | Uma técnica por confronto |
+| Minichefe | 1 | 2 | Sim |
+| Chefe | 0 | 3 | Sim |
+| Chefe de arco | 0 | 3 | Sim |
+
+Um NPC **montado como personagem completo** (sem essa redução, uma ação) conta **2 PA**. Figurantes sempre lutam como unidade ou horda (capítulo de encontros).
+
 ## 4. Funções
 
 Cada NPC tem uma função principal e uma secundária. A função orienta atributos e técnicas e **não dá benefício gratuito**.

@@ -67,7 +67,7 @@ for l in e2.split('\n'):
     c=[x.strip() for x in l.strip().strip('|').split('|')]
     if l.startswith('| ') and len(c)==5 and c[0].isdigit():
         n=int(c[0]);f=[float(x.replace(',','.')) for x in c[1:]]
-        assert all(abs(f[i]-n*(.75,1,1.5,2)[i])<1e-9 for i in range(4)),c
+        assert all(abs(f[i]-n*(.75,1,1.25,1.5)[i])<1e-9 for i in range(4)),c
 assert 23+31+36==90
 CSSL='''<style>
 .capa .titulo,.capa .etiqueta,.capa .rodape-capa{z-index:2}

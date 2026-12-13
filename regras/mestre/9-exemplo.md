@@ -208,7 +208,7 @@ Exemplo: libertar os pescadores e falhar de vez no selo, com Daigo preso, é **B
 
 ### Versão solo
 
-Para um protagonista acompanhado de **Mirei e Tamo**, os combatentes são 1 + 0,25 + 0,5 = **1,75**. Orçamentos: **Fácil 1,3125; Normal 1,75; Difícil 2,625; Extrema 3,5**. O combate original (3,15) passaria do Difícil, então use esta configuração:
+Para um protagonista acompanhado de **Mirei e Tamo**, os combatentes são 1 + 0,25 + 0,5 = **1,75**. Orçamentos: **Fácil 1,3125; Normal 1,75; Difícil 2,1875; Extrema 2,625**. O combate original (3,15) passaria do Difícil, então use esta configuração:
 
 - **Onda 1:** o esquadrão reduzido a **dois** Bandidos. Pela regra do Livro IV, uma unidade coletiva **nunca vale menos que o dobro do PA de um integrante**: 2 × 0,5 = **1,0** (a conta 2 × 0,5 × 0,6 = 0,6 não vale).
 - **Onda 2:** **Ryo**, imediato do Capitão (a ficha do **Genin rival** do Livro IV, nível 3, Comum), com **×1,2** pelo nível: **1,2**, mais o desgaste 0,25 × 1,0 = 0,25, total **1,45**.

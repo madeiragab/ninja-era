@@ -195,7 +195,7 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
     <li>Dados de 4, 6, 8, 10 e 12 lados (d4, d6, d8, d10, d12). Dois de cada ajudam.</li>
     <li>Uma ficha por jogador, lápis e borracha.</li>
   </ul>
-  <div class="nota"><b>Versão 0.1.</b> As regras estão fechadas, mas a vida por nível foi calibrada com simulação de duelos (regras/simulacao.py). As defesas e as dificuldades ainda serão calibradas com teste de mesa.</div>
+  <div class="nota"><b>Versão 0.2.</b> O combate foi calibrado em simulação (regras/simulador.py). As dificuldades e os subsistemas fora da luta ainda pedem teste de mesa.</div>
   <p class="aviso">Projeto de fã, sem fins lucrativos. <i>Naruto</i> e os elementos próprios dessa franquia pertencem a Masashi Kishimoto e aos seus titulares e licenciados, incluindo Shueisha e Studio Pierrot. Este projeto não é afiliado, aprovado ou patrocinado por eles.</p>
 </section>
 
@@ -457,9 +457,10 @@ figcaption{margin-top:6px;text-align:center;font-size:14px;font-style:italic;col
   </ul>
   <h3>Reações</h3>
   <ul>
-    <li><b>Esquivar:</b> role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra.</li>
+    <li><b>Esquivar:</b> role Atletismo + bônus de Agilidade contra o resultado do ataque. Igualou ou passou, o ataque erra. Contra um jutsu de <b>Ninjutsu</b>, o dado de Atletismo rola com <b>desvantagem</b>: é difícil fugir de um elemento.</li>
     <li><b>Aparar</b> (corpo a corpo e arremesso): o golpe entra, mas o dano cai pelo bônus de Taijutsu ou de Kenjutsu. Se o dano zerar, não pega a condição que depende de dano causado; as que dependem de contato ou de simples acerto pegam do mesmo jeito.</li>
   </ul>
+  <p>Nas fichas, "bônus de Taijutsu", "de Kenjutsu", "de Bukijutsu" ou "de Ninjutsu" é o bônus do <b>atributo</b> que a disciplina usa (em Ninjutsu, o do dado de Chakra).</p>
   <h3>Acerto em cheio</h3>
   <p>Quem passa a defesa por <b>5 ou mais</b> soma <b>+1 dado de dano</b>.</p>
   <h3>Vantagem no combate</h3>
