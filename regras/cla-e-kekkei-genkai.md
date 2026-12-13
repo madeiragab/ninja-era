@@ -169,7 +169,7 @@ Cada Limitação é presa a **um Poder** e só desconta dele; uma Limitação qu
 
 ### Forma superior
 
-O KKG evolui uma vez, só por um evento da campanha (perda, trauma, treino extremo). Dá +3 PL e exige uma Limitação a mais, que fica fora do limite de 2. Exige o Grau 3 ou mais e treino de uma cena de interlúdio inteira (ou um evento forte da campanha, à escolha do jogador). Os Poderes anteriores continuam valendo.
+O KKG evolui uma vez, só por um evento da campanha (perda, trauma, treino extremo). Dá +3 PL e exige uma Limitação a mais, que fica fora do limite de 2. Exige o Grau 3 ou mais e treino de uma cena de interlúdio inteira (ou um evento forte da campanha, à escolha do jogador). Os Poderes anteriores continuam valendo. A cadeia completa de evolução, do despertar à forma final (Rinnegan, Tenseigan e outras), está no Livro Extra, onde a Forma superior é o estágio 4.
 
 ## 4. Por último: o kekkei tōta (custo: +3 passos)
 

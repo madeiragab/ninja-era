@@ -94,6 +94,7 @@ RES={
 'tecportoes':('mascara',['Técnicas dos portões gastam <b>PV</b>, não chakra, e valem <b>uma por turno</b>.','Lótus, Pavão da Manhã e Tigre Diurno abrem com o portão.','No oitavo: 4 Movimentos, sem cura, 3 turnos e Yagai.']),
 'criaportoes':('dado',['Cada portão mínimo dá um <b>orçamento de PP</b>, um teto de dados e um custo mínimo em PV.','No máximo <b>duas condições</b> por técnica.','Aprender usa minigame de interlúdio.']),
 'conportoes':('pergaminho',['Cinco exemplos, compatibilidade com outros sistemas e ficha de registro.']),
+'evolucao':('ampulheta',['Toda linhagem evolui pelos mesmos <b>seis estágios</b>, em ordem.','Toda forma final soma <b>17 PL</b> de estágios e uma Técnica suprema.','Rinnegan e Tenseigan saem do mesmo orçamento.']),
 'consulta2':('pergaminho',['Treinamento do Nível 3, peculiaridades de cada Bijū, criação de técnicas e tabelas de consulta.']),
 }
 def icone(n): return f'<svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true">{ICONES[n]}</svg>'
