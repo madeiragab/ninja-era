@@ -41,7 +41,7 @@ O simulador roda milhares de lutas entre estilos, transformações e grupos cont
 python regras/simulador.py 3000 > regras/simulacao-resultados.md
 ```
 
-Ele ignora posição, área e controle, então serve para comparar construções, não para prever uma sessão. O que ele mostra hoje:
+Ele ignora posição, área e controle. O [simulador tático](regras/simulador_tatico.py) inclui os três ([resultados](regras/simulacao-tatica-resultados.md)): com trabalho em equipe, o grupo vence bem mais. Os dois servem para comparar construções, não para prever uma sessão. O que ele mostra hoje:
 
 - Os quatro estilos (taijutsu, kenjutsu, bukijutsu e ninjutsu) vencem uns aos outros entre 32% e 68% das vezes.
 - Uma transformação ganha do rival igual na maioria das vezes e perde para dois.
