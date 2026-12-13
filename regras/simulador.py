@@ -306,13 +306,13 @@ ENCONTROS = {
     'Normal (4 PA): 4 Comuns': ['Comum'] * 4,
     'Normal (4 PA): 2 Elites': ['Elite'] * 2,
     'Normal (4 PA): 1 Chefe': ['Chefe'],
-    'Difícil (5 PA): 5 Comuns': ['Comum'] * 5,
-    'Difícil (5 PA): 2 Elites + 1 Comum': ['Elite', 'Elite', 'Comum'],
-    'Difícil (5 PA): Chefe + 1 Comum': ['Chefe', 'Comum'],
-    'Extrema (6 PA): 6 Comuns': ['Comum'] * 6,
-    'Extrema (6 PA): 4 Veteranos': ['Veterano'] * 4,
-    'Extrema (6 PA): 3 Elites': ['Elite'] * 3,
-    'Extrema (6 PA): Chefe + 2 Comuns': ['Chefe', 'Comum', 'Comum'],
+    'Difícil (6 PA): 6 Comuns': ['Comum'] * 6,
+    'Difícil (6 PA): 4 Veteranos': ['Veterano'] * 4,
+    'Difícil (6 PA): 2 Elites + 2 Comuns': ['Elite', 'Elite', 'Comum', 'Comum'],
+    'Difícil (6 PA): Chefe + 2 Comuns': ['Chefe', 'Comum', 'Comum'],
+    'Extrema (7 PA): 7 Comuns': ['Comum'] * 7,
+    'Extrema (7 PA): 3 Elites + 1 Comum': ['Elite'] * 3 + ['Comum'],
+    'Extrema (7 PA): Chefe + 3 Comuns': ['Chefe'] + ['Comum'] * 3,
 }
 
 

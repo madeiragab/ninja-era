@@ -9,18 +9,18 @@ Para adversários do mesmo Grau do grupo, a dificuldade dá **PA por combatente 
 | Muito fácil | 0,5 |
 | Fácil | 0,75 |
 | Normal | 1 |
-| Difícil | 1,25 |
-| Extrema | 1,5 |
-| Potencialmente mortal | acima de 1,5 |
+| Difícil | 1,5 |
+| Extrema | 1,75 |
+| Potencialmente mortal | acima de 1,75 |
 
 | Combatentes do grupo | Fácil | Normal | Difícil | Extrema |
 |---|---|---|---|---|
-| 1 | 0,75 | 1 | 1,25 | 1,5 |
-| 2 | 1,5 | 2 | 2,5 | 3 |
-| 3 | 2,25 | 3 | 3,75 | 4,5 |
-| 4 | 3 | 4 | 5 | 6 |
-| 5 | 3,75 | 5 | 6,25 | 7,5 |
-| 6 | 4,5 | 6 | 7,5 | 9 |
+| 1 | 0,75 | 1 | 1,5 | 1,75 |
+| 2 | 1,5 | 2 | 3 | 3,5 |
+| 3 | 2,25 | 3 | 4,5 | 5,25 |
+| 4 | 3 | 4 | 6 | 7 |
+| 5 | 3,75 | 5 | 7,5 | 8,75 |
+| 6 | 4,5 | 6 | 9 | 10,5 |
 
 **Aliados** entram na conta pelo que de fato fazem (seção 1-c), não pelo formato da ficha.
 

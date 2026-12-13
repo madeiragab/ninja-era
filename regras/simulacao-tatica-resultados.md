@@ -90,13 +90,13 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 | Normal (4 PA): 4 Comuns | 100% / 0.3 | 100% / 0.3 | 100% / 0.3 | 100% / 0.1 | 100% / 0.0 | 100% / 0.1 |
 | Normal (4 PA): 2 Elites | 96% / 1.0 | 100% / 0.4 | 100% / 0.5 | 100% / 0.2 | 100% / 0.1 | 100% / 0.1 |
 | Normal (4 PA): 1 Chefe | 100% / 0.4 | 100% / 0.3 | 100% / 0.4 | 100% / 0.3 | 100% / 0.2 | 100% / 0.2 |
-| Difícil (5 PA): 5 Comuns | 95% / 1.2 | 95% / 1.2 | 93% / 1.2 | 100% / 0.5 | 100% / 0.3 | 100% / 0.4 |
-| Difícil (5 PA): 2 Elites + 1 Comum | 72% / 2.5 | 92% / 1.4 | 92% / 1.4 | 98% / 0.7 | 100% / 0.4 | 100% / 0.5 |
-| Difícil (5 PA): Chefe + 1 Comum | 96% / 1.0 | 99% / 0.9 | 99% / 0.9 | 98% / 0.8 | 100% / 0.7 | 100% / 0.7 |
-| Extrema (6 PA): 6 Comuns | 77% / 2.3 | 69% / 2.6 | 60% / 2.9 | 91% / 1.5 | 97% / 0.9 | 91% / 1.3 |
-| Extrema (6 PA): 4 Veteranos | 83% / 2.1 | 97% / 1.0 | 92% / 1.3 | 99% / 0.6 | 100% / 0.4 | 100% / 0.4 |
-| Extrema (6 PA): 3 Elites | 42% / 3.7 | 75% / 2.4 | 65% / 2.8 | 90% / 1.5 | 98% / 0.9 | 94% / 1.2 |
-| Extrema (6 PA): Chefe + 2 Comuns | 96% / 1.0 | 97% / 1.1 | 97% / 1.1 | 98% / 0.8 | 99% / 0.8 | 99% / 0.8 |
+| Difícil (6 PA): 6 Comuns | 78% / 2.2 | 67% / 2.7 | 61% / 2.8 | 91% / 1.6 | 98% / 0.9 | 91% / 1.4 |
+| Difícil (6 PA): 4 Veteranos | 84% / 2.0 | 97% / 1.0 | 91% / 1.4 | 100% / 0.6 | 100% / 0.3 | 100% / 0.4 |
+| Difícil (6 PA): 2 Elites + 2 Comuns | 33% / 4.0 | 67% / 2.8 | 57% / 3.1 | 83% / 2.0 | 96% / 1.2 | 90% / 1.5 |
+| Difícil (6 PA): Chefe + 2 Comuns | 97% / 1.0 | 98% / 1.1 | 96% / 1.1 | 98% / 0.8 | 100% / 0.8 | 99% / 0.8 |
+| Extrema (7 PA): 7 Comuns | 47% / 3.6 | 32% / 4.0 | 22% / 4.3 | 52% / 3.4 | 76% / 2.3 | 58% / 3.0 |
+| Extrema (7 PA): 3 Elites + 1 Comum | 10% / 4.7 | 33% / 4.0 | 21% / 4.3 | 48% / 3.5 | 75% / 2.4 | 59% / 3.0 |
+| Extrema (7 PA): Chefe + 3 Comuns | 79% / 2.3 | 81% / 2.2 | 76% / 2.4 | 83% / 2.1 | 91% / 1.7 | 85% / 1.9 |
 
 ## 5. Modos contra uma dupla (taijutsu + ninjutsu)
 
@@ -104,21 +104,21 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 
 | | Vitória |
 |---|---|
-| Marca I | 9% |
-| Marca II | 20% |
-| Sábio imperfeito | 30% |
+| Marca I | 10% |
+| Marca II | 21% |
+| Sábio imperfeito | 28% |
 | Sábio perfeito | 16% |
 | Bijū Nível 1 | 46% |
-| Bijū II Básico | 23% |
-| Bijū II Avançado | 27% |
-| Bijū Nível 3 | 27% |
-| Byakugō | 16% |
-| Portão 1 | 8% |
-| Portão 2 | 8% |
+| Bijū II Básico | 22% |
+| Bijū II Avançado | 26% |
+| Bijū Nível 3 | 28% |
+| Byakugō | 18% |
+| Portão 1 | 9% |
+| Portão 2 | 10% |
 | Portão 3 | 12% |
-| Portão 4 | 33% |
+| Portão 4 | 34% |
 | Portão 5 | 18% |
-| Portão 6 | 18% |
-| Portão 7 | 16% |
-| Portão 8 | 32% |
+| Portão 6 | 15% |
+| Portão 7 | 17% |
+| Portão 8 | 33% |
 
