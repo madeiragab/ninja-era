@@ -1,3 +1,5 @@
+# Byakugō: Selo da Força de Cem
+
 ## 1. O Selo da Força de Cem
 
 O Byakugō é um selo na testa onde o ninja guarda chakra aos poucos. Liberado, ele sustenta força, técnica e uma regeneração muito acima do normal. Não é Kekkei Genkai nem jutsu de catálogo: não se compra com PP.
@@ -43,13 +45,13 @@ Ação Bônus, sem teste, com pelo menos 8 na reserva. Dura até o usuário fech
 
 ### 4.1. Regeneração de Criação (Sōzō Saisei)
 
-Reação, quando o usuário for cair a zero PV ou receber um Ferimento Grave. Custa 12 da reserva. Ele ignora aquele Ferimento Grave, fica com pelo menos 1 PV e refaz membro ou órgão perdido naquele golpe. É exceção à regra de que cura não remove Ferimento Grave. Uma vez por confronto, e não evita mortes declaradas definitivas, como a do oitavo portão.
+Reação, quando o usuário for cair a zero PV ou receber um Ferimento Grave. Custa 12 da reserva. Ele ignora aquele Ferimento Grave, fica com pelo menos 1 PV e refaz membro ou órgão perdido naquele golpe. É exceção à regra de que cura não remove Ferimento Grave. Uma vez por confronto, e não evita mortes declaradas definitivas, como a do oitavo portão (Livro Extra).
 
 ## 5. Preço e limites
 
 - Ao fechar o selo, o usuário fica com 1 dia de Exaustão. A reserva que sobrou permanece.
 - Cada Regeneração de Criação deixa 1 **Desgaste celular**: −3 PV máximos. Cada interlúdio de repouso, sem treinar nem acumular, remove 1.
-- O selo ocupa o espaço de transformação sustentada: não combina com Modo Sábio, Marca da Maldição ativa, transformação de Bijū nem Oito Portões.
+- O selo ocupa o espaço de transformação sustentada: não combina com Modo Sábio, Marca da Maldição ativa, transformação de Bijū nem Oito Portões (Livro Extra).
 - Clones não têm o selo nem usam a reserva.
 
 | Ficha do selo | |

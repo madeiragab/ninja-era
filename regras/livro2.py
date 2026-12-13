@@ -127,6 +127,9 @@ capa=f'''
     <li><a href="#globais"><span>則</span>Regras para todos os jutsus</a></li>
     <li><a href="#manobras"><span>技</span>Manobras: combinar o que você já sabe</a></li>
     <li><a href="#cla"><span>血</span>Clãs e Kekkei Genkai</a></li>
+    <li><a href="#evolucao"><span>眼</span>Evolução de linhagens</a></li>
+    <li><a href="#transplante"><span>移</span>Transplante de Dōjutsu</a></li>
+    <li><a href="#byakugo"><span>百</span>Byakugō</a></li>
     <li><a href="#criar"><span>創</span>Criar o seu próprio jutsu</a></li>
     {chr(10).join("    "+x for x in sumario).strip()}
   </ol>
@@ -178,5 +181,5 @@ def lemd(n): return open(os.path.join(HERE,n),encoding='utf-8').read()
 cri=lemd('criacao-de-jutsus.md').split('## 11.')[0]
 cri=re.sub(r'Escopo:.*?(?=Princípio)','Escopo: habilidades dos cinco elementos e de Yin/Yang (seções 1 a 9) e técnicas marciais de Taijutsu, Kenjutsu e Bukijutsu (seção 10). Invocação, kekkei genkai, dōjutsu e Modo Sábio ficam de fora.'+chr(10)+chr(10),cri,flags=re.S)
 cri=cri.replace('# Criação de jutsus elementais (aprovado)','# Criar o seu próprio jutsu')
-MAN=md2html(lemd('manobras.md'),'manobras','技','Combinar o que você já sabe')+chr(10)+chr(10)+md2html(lemd('regras-globais.md'),'globais','則','Valem para todas as fichas')+chr(10)+chr(10)+md2html(lemd('cla-e-kekkei-genkai.md'),'cla','血','Clãs e kekkei genkai')+chr(10)+chr(10)+md2html(cri,'criar','創','Elementos, etapas e usos incomuns')
+MAN=md2html(lemd('manobras.md'),'manobras','技','Combinar o que você já sabe')+chr(10)+chr(10)+md2html(lemd('regras-globais.md'),'globais','則','Valem para todas as fichas')+chr(10)+chr(10)+md2html(lemd('cla-e-kekkei-genkai.md'),'cla','血','Clãs e kekkei genkai')+chr(10)+chr(10)+''.join(md2html(lemd(n+'.md'),n,k,s)+chr(10)+chr(10) for n,k,s in (('evolucao','眼','Do despertar à forma final'),('transplante','移','Cirurgia, rejeição e Mangekyō Eterno'),('byakugo','百','Treino, reserva e regeneração')))+md2html(cri,'criar','創','Elementos, etapas e usos incomuns')
 open(dest,'w',encoding='utf-8').write(head+capa+'\n'+MAN+'\n'+'\n\n'.join(secs)+'\n'+contra+script)

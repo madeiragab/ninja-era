@@ -1,3 +1,5 @@
+# Transplante de Dōjutsu
+
 ## 1. O que o transplante faz
 
 Passa um olho com dōjutsu de um corpo para outro. Serve para dar a linhagem ocular a quem não a tem e para levar um Sharingan ao estágio 5 (Mangekyō Eterno). Outros órgãos e células não entram nesta regra.
@@ -45,4 +47,4 @@ Quem já está no estágio 4 e recebe os dois olhos de um **parente** também no
 
 Retirar o olho de alguém vivo e sem consentimento é crime em qualquer vila; as consequências são do mestre.
 
-Os valores destes dois capítulos ainda não foram testados em mesa.
+Os valores deste capítulo e do Byakugō ainda não foram testados em mesa.

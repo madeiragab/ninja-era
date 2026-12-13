@@ -1,8 +1,10 @@
+# Evolução de linhagens
+
 ## 1. Para qualquer linhagem
 
 Todo Kekkei Genkai, ocular ou não, pode evoluir por **seis estágios**. Cada linhagem dá nomes e Poderes próprios aos estágios, mas o gatilho, o Grau, o ganho de PL e os limites são **os mesmos para todas**. Assim nenhuma forma final nasce mais forte que outra: a diferença está no que cada uma compra.
 
-Os Poderes continuam sendo montados pelas tabelas de Clãs e Kekkei Genkai do Livro II. A Forma superior do Livro II é o estágio 4 desta cadeia.
+Os Poderes continuam sendo montados pelas tabelas de Clãs e Kekkei Genkai. A Forma superior de Clãs e Kekkei Genkai é o estágio 4 desta cadeia.
 
 ## 2. Os seis estágios
 
@@ -34,17 +36,17 @@ Toda forma final soma **17 PL de estágios**, mais o PL normal de Grau (até +4)
 | PL de estágios | 17 para todas |
 | Ações | Nenhum estágio dá ação principal extra |
 | Poderes mantidos | Continua o limite de 2 ao mesmo tempo |
-| Bônus, Defesas e Resistências | Valem os tetos do Livro II |
+| Bônus, Defesas e Resistências | Valem os tetos de Clãs e Kekkei Genkai |
 | Preço bruto de um Poder | Respeita o teto do Grau |
 | Técnica suprema | Uma só, rank S de 7 PP, 12 de chakra, uma vez por cena |
 
-A Técnica suprema é construída pelas regras de criação de jutsus do Livro II e não custa PL. Ela não pode matar sem teste, ressuscitar sem custar uma vida, dar imunidade geral nem ações extras.
+A Técnica suprema é construída pelas regras de criação de jutsus deste livro e não custa PL. Ela não pode matar sem teste, ressuscitar sem custar uma vida, dar imunidade geral nem ações extras.
 
 A lista de poderes da história não vem de graça: a forma final **compra** o que couber no PL. O que não couber fica para o PL de Grau ou não é daquele portador.
 
 ## 5. Exemplo: Sharingan até o Rinnegan
 
-KKG Maior. Os preços seguem as tabelas do Livro II.
+KKG Maior. Os preços seguem as tabelas de Clãs e Kekkei Genkai.
 
 | Estágio | Nome | PL | Poderes comprados |
 |---|---|---|---|
@@ -91,7 +93,7 @@ KKG Menor: começa com 3 e termina com os mesmos 17.
 
 1. Escreva o nome dos seis estágios.
 2. Para cada um, registre o gatilho (estágios 4 a 6) e a Limitação (4 e 6).
-3. Compre os Poderes com o PL do estágio, pelas tabelas do Livro II.
+3. Compre os Poderes com o PL do estágio, pelas tabelas de Clãs e Kekkei Genkai.
 4. Monte a Técnica suprema com 7 PP.
 5. Peça o aval do mestre.
 
