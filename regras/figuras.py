@@ -17,7 +17,7 @@ L3={('1-inventario','## 1. Onde o equipamento fica'):fig('livro3','inventario','
 ('4-melhorias','## 1. Qualidade'):D.barras_h([('Improvisada',0.3,'0 PM · × 0,5'),('Comum',1,'1 PM · × 1'),('Superior',2,'2 PM · × 3'),('Especializada',3,'3 PM · × 6'),('Obra-prima',4,'4 PM · × 12')],'Qualidade: pontos de melhoria e multiplicador de preço','Melhorias (PM) e multiplicador de preço por qualidade.',esc=7),
 ('5-chakra-selos-marionetes','## 3. Marionetes'):fig('livro3','marionetes','Um ninja de costas controla uma marionete de madeira com fios brilhantes de chakra','Fios de chakra.',ic=['marionete', 'pergaminho'])}
 L4={('0-npcs','## 1. As seis classificações'):fig('livro4','npcs','Uma multidão de soldados encapuzados em formação diante de um único ninja, num campo aberto','Muitos contra um.'),
-('0-npcs','## 3. Categorias e Pontos de Ameaça'):D.barras_h([('Figurante',0.25,'0,25'),('Soldado',0.5,'0,5'),('Comum',1,'1'),('Veterano',1.5,'1,5'),('Elite',2,'2'),('Minichefe',3,'3'),('Chefe',4,'4'),('Chefe de arco',6,'6'),('Lendário',8,'8 ou mais')],'Pontos de Ameaça iniciais por categoria','PA iniciais de cada categoria.',esc=10),
+('0-npcs','## 3. Categorias e Pontos de Ameaça'):D.barras_h([('Figurante',0.25,'0,25'),('Soldado',0.5,'0,5'),('Comum',1,'1'),('Veterano',1.5,'1,5'),('Elite',2.5,'2,5'),('Minichefe',3,'3'),('Chefe',4,'4'),('Chefe de arco',6,'6'),('Lendário',8,'8 ou mais')],'Pontos de Ameaça iniciais por categoria','PA iniciais de cada categoria.',esc=10),
 ('2-encontros','## 1. Orçamento de ameaça'):D.vinheta(['balanca','mascara','dado'],'O orçamento é a balança do encontro.'),
 ('2-encontros','## 2. Diferença de Grau'):D.grau_escada('Multiplicador de PA por diferença de Grau','Cada Grau de diferença dobra ou divide o PA.'),
 ('2-encontros','## 4. Composições'):D.vinheta(['mascara','kunai','torre'],'Monte o encontro peça a peça.'),
@@ -36,7 +36,12 @@ CALC='''  <div class="nota calc"><b>Dimensionador de minigames.</b>
   <p>Participantes <input id="cm-n" type="number" min="1" max="12" value="3" style="width:3.5em"> · Dado da perícia <select id="cm-d"><option>4</option><option>6</option><option selected>8</option><option>10</option><option>12</option></select> · Bônus de atributo <input id="cm-b" type="number" min="0" max="8" value="4" style="width:3.5em"> · DT <input id="cm-dt" type="number" min="1" max="30" value="11" style="width:3.5em"> · Rodadas <input id="cm-r" type="number" min="1" max="20" value="4" style="width:3.5em"> · Progresso necessário <input id="cm-p" type="number" min="1" max="30" value="6" style="width:3.5em"></p>
   <p>Chance por teste: <b id="cm-o1">25,0%</b> · Oportunidades: <b id="cm-o2">12</b> · Progresso esperado: <b id="cm-o3">3,00</b> · Chance de concluir: <b id="cm-o4">5,4%</b> · Esperado ÷ necessário: <b id="cm-o5">0,50</b></p>
   <p><b>Dificuldade estimada:</b> <b id="cm-o6">Muito difícil</b></p></div>'''
-L5={('0-mestrar','## 2. Os princípios da narração'):D.ciclo('O ciclo de jogo em quatro passos','Situação, declaração, resolução, consequência.'),
+L5={('1-mundo','## 7.'):fig('manual','vila','Uma vila ninja num vale de montanha com névoa, torres e pontes','Uma vila escondida é só o começo do mundo.'),
+('3-campanhas','## 1'):fig('manual','genin','Um jovem ninja agachado num telhado, olhando a vila','Toda campanha começa numa missão pequena.'),
+('4-solo','## '):fig('livro4','aliados','Quatro ninjas em volta de uma fogueira, estudando um mapa','No solo, o grupo é o protagonista e quem anda junto.'),
+('6-perigos','## '):fig('livro4','perigos','Um ninja salta sobre uma ponte de cordas desabando','O terreno também ataca.'),
+('7-minigames','## '):fig('livro4','minigames','Dois ninjas diante de uma mesa com peças e uma ampulheta','Um desafio montado peça por peça.'),
+('0-mestrar','## 2. Os princípios da narração'):D.ciclo('O ciclo de jogo em quatro passos','Situação, declaração, resolução, consequência.'),
 ('0-mestrar','## 4. Estabelecendo dificuldades'):D.barras_h([('5, muito fácil',5,'DT 5'),('8, fácil',8,'DT 8'),('11, moderada',11,'DT 11'),('14, difícil',14,'DT 14'),('17, extrema',17,'DT 17')],'Escala de dificuldades do Manual','A escala não muda com o poder do personagem.',esc=19),
 ('1-mundo','## 8. Construção do mapa mundial'):D.vinheta(['torre','ponte','pergaminho'],'Do mundo à vila, só até onde a campanha precisa.'),
 ('1-mundo','## 10. Criação de vilas ninjas'):D.vinheta(['torre','mascara','kunai','colete'],'Uma vila é onde os personagens voltam.'),

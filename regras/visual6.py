@@ -87,7 +87,7 @@ RES={
 'jinchuriki':('mascara',['O Jinchūriki ganha chakra pessoal adicional igual ao <b>número de caudas</b>.','Gatilhos emocionais provocam o <b>vazamento</b>, com DT de 8 a 23.','Os patamares vão de I (o jogador age) a II (o mestre age) e à libertação.']),
 'contencao':('balanca',['No Estágio II, o <b>mestre</b> controla o corpo e rola 1d6 por turno.','Recuperar o controle deixa o personagem com <b>no máximo 5 PV</b>, um Ferimento Grave e 3 dias de Exaustão.','Passar do último patamar é a <b>libertação</b>: o hospedeiro morre.']),
 'dominio':('ampulheta',['Todo Jinchūriki começa com relacionamento <b>−10</b>.','O <b>autodomínio</b> é obrigatório para os dois caminhos.','<b>Cooperação</b> exige +10; <b>subjugação</b> exige vencer a disputa interna.']),
-'rab':('dado',['A <b>RAB</b> é a reserva da Bijū, de 42 a 58 pontos (40 + 2 por cauda).','O acesso depende da forma: 10 na humana e 100% no Nível 3.','As formas custam 2, 4, 6 e 8 RAB de manutenção; o Nível 3 sem treino custa 10.']),
+'rab':('dado',['A <b>RAB</b> é a reserva da Bijū, de 42 a 58 pontos (40 + 2 por cauda).','O acesso depende da forma: 10 na humana e 100% no Nível 3.','Manutenção: <b>2, 4, 6 e 8 RAB</b> na dominação; <b>1, 3, 5 e 6</b> na cooperação (8 sem treino).','Na dominação, a Bijū cobra <b>chakra pessoal</b>: 1 a cada 4 RAB.']),
 'regen':('balanca',['A regeneração por turno vai de <b>1 PV</b> (vazamento inicial) a <b>4 PV</b> (Estágio I Avançado e Nível 1).','No <b>Estágio II</b> e nos Níveis 2 e 3 não há regeneração, mas só o Estágio II involuntário fere o corpo.','Nunca remove Ferimento Grave nem refaz membro.']),
 'novabiju':('dado',['O mestre cria Bijū com <b>caudas</b> (1 a 9), atributos, <b>PT</b> de peculiaridades e um repertório de técnicas.','O hospedeiro recebe só <b>6 PT</b> de benefícios, mais elementos e Kekkei Genkai.','O Jūbi não é jogável.']),
 'portoes':('balanca',['Cada portão exige <b>treinamento próprio</b>, em ordem, com requisitos de dados naturais.','Abrir é Ação Bônus e sem chakra; o custo é <b>PV por turno</b> e consequências no fim.','O <b>oitavo portão</b> é irreversível e mata o usuário.']),
@@ -99,6 +99,19 @@ RES={
 'byakugo':('dado',['A reserva guarda até <b>32 de chakra</b>, 8 por interlúdio.','Liberado: força, chakra extra e <b>5 PV por turno</b>.','Fechar custa 1 dia de Exaustão.']),
 'consulta2':('pergaminho',['Treinamento do Nível 3, peculiaridades de cada Bijū, criação de técnicas e tabelas de consulta.']),
 }
+def arte(c,alt,cap):
+    return f'  <figure class="fig"><img src="imagens/{c}.webp" width="900" height="600" alt="{alt}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
+for _sid,_n,_c,_alt,_cap in (
+    ('energia',1,'manual/chakra','Mãos fazendo um selo com energia girando em volta','Antes da Natureza, o próprio chakra.'),
+    ('sabio',4,'manual/genin','Um jovem ninja agachado num telhado, olhando a vila na névoa','Ouvir o mundo antes de tomar dele.'),
+    ('marca',7,'manual/limite','Um ninja exausto de joelho no chão rachado, com um fio de energia na mão','A marca cobra quando o corpo já não tem.'),
+    ('biju',1,'livro4/chefes','Uma fera gigante de chakra diante de um grupo pequeno de ninjas','Lendária, colossal.'),
+    ('selamento',7,'livro2/fuinjutsu','Um pergaminho se desenrola com selos e correntes em volta de um jarro','Selar é um trabalho de equipe.'),
+    ('contratos',1,'livro2/invocacao','Um ninja com a mão no chão e uma serpente surgindo da fumaça','O contrato vem antes da técnica.'),
+    ('portoes',1,'livro2/taijutsu','Um ninja num chute giratório com um anel de impacto','O corpo como última arma.')):
+    FIG.setdefault(_sid,{}).setdefault(_n,[]).append(arte(_c,_alt,_cap))
+FIG['dominio'][24]=[D.barras_h([('1 a 4 RAB',1,'1 chakra'),('5 a 8',2,'2 chakra'),('9 a 12',3,'3 chakra'),('13 a 16',4,'4 chakra'),('17 a 20',5,'5 chakra'),('21 a 24',6,'6 chakra')],'Chakra pessoal que a Bijū consome por turno na dominação, conforme a RAB usada','Na dominação, cada turno com RAB cobra chakra pessoal.',cor=VM,esc=7)]
+FIG['dominio'][25]=[D.barras_duplas([('Nível 1',2,1),('Nível 2 Básico',4,3),('Nível 2 Avançado',6,5),('Nível 3 treinado',8,6)],'Manutenção em RAB por forma, na dominação e na cooperação',('Dominação','Cooperação'),'A cooperação custa menos RAB em todas as formas.',esc=9)]
 def icone(n): return f'<svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true">{ICONES[n]}</svg>'
 def resumo(sid):
     ic,l=RES[sid]
