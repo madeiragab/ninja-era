@@ -32,13 +32,17 @@ Parente ou mesmo clã do doador: vantagem na aceitação. Linhagem ocular difere
 | Um sucesso | Integra com **rejeição** |
 | Nenhum | O olho se perde e o paciente recebe 1 Ferimento Grave |
 
-**Rejeição:** desvantagem em Percepção e +1 de chakra em todo Poder do olho. A cada interlúdio o paciente repete a Aceitação; sucesso encerra. Três falhas seguidas e o olho se perde.
+**Rejeição:** desvantagem em Percepção e +1 de chakra em cada ativação e em cada rodada de manutenção de Poder do olho, inclusive a do olho descoberto. A cada interlúdio o paciente repete a Aceitação; sucesso encerra. Três falhas seguidas e o olho se perde.
 
 ## 4. Quem não é da linhagem
 
 - Recebe os Poderes do estágio do doador: com **um olho**, até 3 PL desses Poderes; com os **dois**, todos.
 - Paga o custo da linhagem (+1 passo Menor, +2 Maior) com os próximos passos que ganhar; até pagar, não evolui o olho.
-- **O olho não desliga.** Descoberto, custa 1 de chakra por rodada de combate, mesmo sem usar Poder. Coberto, não custa e não dá nada.
+- **O olho não desliga.** Descoberto, custa 1 de chakra por rodada de combate, mesmo sem usar Poder. Coberto, não custa e não dá nada. Cobrir ou descobrir usa uma Ação Bônus.
+- Sem chakra para manter o olho descoberto, os Poderes dele ficam suspensos até o usuário recuperar chakra.
+- Enquanto deve o custo da linhagem, usa os Poderes recebidos, mas não os melhora, não ganha PL de Grau neles e não evolui.
+- **Requisito de Grau continua valendo:** um Poder cujo preço bruto ou estágio pede Grau maior que o do paciente fica adormecido até ele chegar lá.
+- **Dois olhos de linhagens diferentes:** cada olho dá até 3 PL, tem manutenção própria e custo de linhagem próprio. O limite de dois Poderes mantidos continua.
 - Pode chegar no máximo ao estágio 4 da evolução, cumprindo o gatilho. Estágios 5 e 6 são só de quem é da linhagem.
 
 ## 5. Estágio 5 para quem é da linhagem

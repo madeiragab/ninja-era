@@ -57,7 +57,19 @@ KKG Maior. Os preços seguem as tabelas de Clãs e Kekkei Genkai.
 | 5 | Mangekyō Eterno | +2 | Tsukuyomi: técnica embutida de 3 PP em Ação (2) |
 | 6 | Rinnegan | +5 | Absorver chakra (2), Shinra Tensei: técnica embutida de 4 PP (3) |
 
-**Limitação do estágio 4:** cada uso de uma técnica da Mangekyō tira 1 de Percepção (máximo −4) até um descanso longo. O estágio 5 remove isso. **Limitação do estágio 6:** o olho não se desliga e denuncia quem o usa. **Suprema:** Chibaku Tensei.
+**Limitação do estágio 4:** cada uso de uma técnica da Mangekyō soma 1 de **desgaste ocular**, que descanso não remove e que acompanha o olho se ele for transplantado.
+
+| Desgaste ocular | Consequência |
+|---|---|
+| 0 a 4 | Nenhuma |
+| 5 a 9 | −1 Percepção |
+| 10 a 14 | −2 Percepção |
+| 15 a 19 | −4 Percepção |
+| 20 | Cegueira permanente |
+
+O estágio 5 zera o contador e remove as penalidades.
+
+ **Limitação do estágio 6:** o olho não se desliga e denuncia quem o usa. **Suprema:** Chibaku Tensei.
 
 A cirurgia do estágio 5 está no capítulo Transplante de Dōjutsu. **Gatilhos:** perda de um vínculo (4), transplante dos olhos de um parente com Mangekyō (5), chakra de Indra e de Ashura reunidos (6).
 

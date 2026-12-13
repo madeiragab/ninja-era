@@ -40,17 +40,19 @@ Ação Bônus, sem teste, com pelo menos 8 na reserva. Dura até o usuário fech
 |---|---|
 | Jutsus | O chakra de jutsus pode sair da reserva |
 | Força | +1d8 de dano em um ataque de Taijutsu por turno |
-| Regeneração | No início do turno, 2 da reserva recuperam 5 PV. Não funciona com zero PV nem remove Ferimento Grave |
+| Regeneração | No início do turno o selo **sempre** gasta 2 da reserva (é a manutenção, mesmo com PV cheios) e recupera 5 PV. Não funciona com zero PV nem remove Ferimento Grave |
+| Limite de cura | Não conta no limite de 3 rodadas de cura por confronto |
+| Chakra pessoal | Sem recuperação passiva enquanto liberado; carregar chakra pela ação continua possível |
 | Absorção | Efeitos que absorvem chakra podem tirar da reserva |
 
 ### 4.1. Regeneração de Criação (Sōzō Saisei)
 
-Reação, quando o usuário for cair a zero PV ou receber um Ferimento Grave. Custa 12 da reserva. Ele ignora aquele Ferimento Grave, fica com pelo menos 1 PV e refaz membro ou órgão perdido naquele golpe. É exceção à regra de que cura não remove Ferimento Grave. Uma vez por confronto, e não evita mortes declaradas definitivas, como a do oitavo portão (Livro Extra).
+Reação, quando o usuário for cair a zero PV ou receber um Ferimento Grave. Custa 12 da reserva. Ele ignora só o Ferimento Grave causado naquela resolução (os anteriores ficam), fica com pelo menos 1 PV e refaz membro ou órgão perdido naquele golpe. É exceção à regra de que cura não remove Ferimento Grave. Uma vez por confronto, e não evita mortes declaradas definitivas, como a do oitavo portão (Livro Extra).
 
 ## 5. Preço e limites
 
 - Ao fechar o selo, o usuário fica com 1 dia de Exaustão. A reserva que sobrou permanece.
-- Cada Regeneração de Criação deixa 1 **Desgaste celular**: −3 PV máximos. Cada interlúdio de repouso, sem treinar nem acumular, remove 1.
+- Cada Regeneração de Criação deixa 1 **Desgaste celular**: −3 PV máximos, até 5 Desgastes (−15). Os PV atuais só baixam se passarem do novo máximo, e remover o Desgaste devolve o máximo, não PV atuais. Com 5, a Regeneração de Criação não pode ser usada. Cada interlúdio de repouso, sem treinar nem acumular, remove 1.
 - O selo ocupa o espaço de transformação sustentada: não combina com Modo Sábio, Marca da Maldição ativa, transformação de Bijū nem Oito Portões (Livro Extra).
 - Clones não têm o selo nem usam a reserva.
 
