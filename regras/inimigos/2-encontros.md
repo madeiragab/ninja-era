@@ -26,7 +26,7 @@ Para adversários do mesmo Grau do grupo, a dificuldade dá **PA por combatente 
 
 ### Campanha solo e grupos pequenos
 
-As mesmas contas valem para qualquer tamanho de grupo: o protagonista mais os companheiros. No solo, **1 ou 2 NPCs de party** é o ponto mais seguro para o protagonista: nas simulações, num encontro Normal o grupo vence cerca de 9 em 10 vezes, e o protagonista cai em 1 de cada 8 lutas com 1 NPC, 1 de cada 5 com 2 e 1 de cada 3 com 3 (quanto mais gente, mais inimigos). Erros nos dados são frequentes: cerca de 4 em cada 10 turnos não causam dano.
+As mesmas contas valem para qualquer tamanho de grupo: o protagonista mais os companheiros. No solo, **1 ou 2 NPCs de party** é o ponto mais seguro para o protagonista: nas simulações, num encontro Normal o grupo vence cerca de 9 em 10 vezes, e o protagonista cai em 1 de cada 8 lutas com 1 NPC, 1 de cada 5 com 2 e 1 de cada 3 com 3 (quanto mais gente, mais inimigos). Protagonista de **Genjutsu** controla mais do que fere: leve **2 NPCs ou mais** (sozinho ele vence menos da metade das lutas Normais; com 1 NPC, cerca de 7 em 10). Erros nos dados são frequentes: cerca de 4 em cada 10 turnos não causam dano.
 
 - **Companheiro de party é NPC completo** e conta **1 combatente**. A tabela "Ataque por categoria" (capítulo de NPCs) vale **só para adversários**.
 - **Protagonista caído não é derrota:** enquanto um companheiro estiver de pé, o grupo ainda pode vencer e estabilizá-lo.

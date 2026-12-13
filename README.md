@@ -46,6 +46,7 @@ Ele ignora posição, área e controle. O [simulador tático](regras/simulador_t
 - Os quatro estilos (taijutsu, kenjutsu, bukijutsu e ninjutsu) vencem uns aos outros entre 32% e 68% das vezes.
 - Uma transformação ganha do rival igual na maioria das vezes e perde para dois.
 - Em campanha solo, com 1 a 3 NPCs de party, o grupo vence cerca de 9 em 10 encontros Normais.
+- Versão congelada para jogar: [v1.0](https://github.com/madeiragab/ninja-era/releases/tag/v1.0).
 - Cerca de 4 em cada 10 turnos não causam dano: errar, ser esquivado ou gastar o turno chegando perto faz parte.
 - Encontros "Normais" costumam ser vencidos; os "Extremos" derrubam o grupo com frequência.
 

@@ -80,6 +80,9 @@ class Lutador:
     def comeca(s, modo=None):
         s.hp, s.ch, s.react, s.impeto, s.gratis = s.hpmax, s.pool, True, 0, 1
         s.modo, s.turnos, s.selo, s.ferido = modo, 0, 32, False
+        s.teto = s.pool
+        if modo and 'dreno' in modo:  # Jinchūriki: +1 de chakra por cauda (usa a Kokuō, 5)
+            s.teto = s.ch = s.pool + 5
 
 
 def dano_recebido(alvo, d, cheio_extra):
@@ -111,7 +114,7 @@ def ataca(a, b):
     else:
         for g in range(a.g, 0, -1):
             c, n = RANK[g]
-            if a.ch >= c:
+            if a.ch >= c + 4 * (a.modo or {}).get('dreno', 0):  # guarda chakra para a troca
                 a.ch -= c
                 tecnica, dados = True, n
                 break
@@ -175,7 +178,7 @@ def ganha_impeto(x):
 
 def turno(a, inimigos):
     a.react = True
-    a.ch = min(a.pool, a.ch + a.g)
+    a.ch = recupera(a)
     m = a.modo
     if m:
         a.turnos += 1
@@ -191,6 +194,7 @@ def turno(a, inimigos):
                 a.modo = m = None
         elif m.get('regen'):
             a.hp = min(a.hpmax, a.hp + m['regen'])
+    m = drena(a)
     if a.hp <= 0:
         return
     for _ in range(a.acoes):
@@ -269,6 +273,13 @@ MODOS = {
 }
 for p, niv in zip(range(1, 9), [5, 5, 9, 9, 13, 17, 20, 20]):
     MODOS[f'Portão {p}'] = (niv, portao(p))
+# Bijū: dominação paga 1/1/2/2 de chakra pessoal por turno; cooperação não paga e ganha um passo
+for nome, dreno in (('Bijū Nível 1', 1), ('Bijū II Básico', 1), ('Bijū II Avançado', 2), ('Bijū Nível 3', 2)):
+    niv, m = MODOS[nome]
+    att = dict(m['att'])
+    att[min(att, key=att.get)] += 1
+    MODOS[nome + ' (cooperação)'] = (niv, dict(m, att=att, dreno=0))
+    MODOS[nome] = (niv, dict(m, dreno=dreno))
 
 
 # ---------------- encontros (Livro IV)
@@ -318,6 +329,22 @@ ENCONTROS = {
 
 def pct(x):
     return f'{x * 100:.0f}%'
+
+
+def recupera(x):
+    """Recuperação passiva; bloqueada nas transformações de Bijū (29.7)."""
+    return min(x.teto, x.ch + (0 if x.modo and 'dreno' in x.modo else x.g))
+
+
+def drena(x):
+    """Troca de chakra da dominação (24.5). O jogador prudente desliga a forma antes de morrer."""
+    d = (x.modo or {}).get('dreno', 0)
+    if d:
+        if x.ch <= d:
+            x.modo = None
+        else:
+            x.ch -= d
+    return x.modo
 
 
 def autoteste():

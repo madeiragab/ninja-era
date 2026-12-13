@@ -59,10 +59,10 @@ O pacote custa **4 PT** e vale para Elite ou acima. O NPC tem o controle do chak
 
 | Forma | Passos trocados | Redução | Duração | Rank máximo |
 |---|---:|---:|---:|---|
-| Nível 1 | até 4 | 2 | 8 rodadas | C |
-| Nível 2 Básico | até 6 | 4 | 6 rodadas | B |
-| Nível 2 Avançado | até 8 | 5 | 5 rodadas | A |
-| Nível 3 (só Chefe) | até 9 | 6 | 5 rodadas | S |
+| Nível 1 | até 5 | 0 | 8 rodadas | C |
+| Nível 2 Básico | até 7 | 1 | 6 rodadas | B |
+| Nível 2 Avançado | até 9 | 1 | 5 rodadas | A |
+| Nível 3 (só Chefe) | até 10 | 2 | 5 rodadas | S |
 
 - A **forma básica** é o Nível 1. Cada forma seguinte soma +0,5 PA.
 - A **redução** é fixa contra dano físico, não soma com armadura nem com Proteção corporal natural (vale a maior), e vale também contra o elemento da Bijū se a peculiaridade dela disser.

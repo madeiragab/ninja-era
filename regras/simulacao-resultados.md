@@ -70,7 +70,7 @@ Obs.: contra grupo de Grau 1, o Soldado conta 0,75 PA; no nível 1 a linha dos S
 | Sábio perfeito | 13 | 72% | 4.7 |
 | Bijū Nível 1 | 9 | 93% | 3.0 |
 | Bijū II Básico | 13 | 92% | 3.7 |
-| Bijū II Avançado | 13 | 95% | 3.4 |
+| Bijū II Avançado | 13 | 94% | 3.4 |
 | Bijū Nível 3 | 17 | 95% | 3.2 |
 | Byakugō | 9 | 79% | 3.2 |
 | Portão 1 | 5 | 81% | 3.4 |
@@ -81,28 +81,36 @@ Obs.: contra grupo de Grau 1, o Soldado conta 0,75 PA; no nível 1 a linha dos S
 | Portão 6 | 17 | 93% | 2.5 |
 | Portão 7 | 20 | 90% | 2.6 |
 | Portão 8 | 20 | 97% | 2.1 |
+| Bijū Nível 1 (cooperação) | 9 | 93% | 2.9 |
+| Bijū II Básico (cooperação) | 13 | 93% | 3.7 |
+| Bijū II Avançado (cooperação) | 13 | 95% | 3.4 |
+| Bijū Nível 3 (cooperação) | 17 | 95% | 3.2 |
 
 ## 3. Um usuário de modo contra uma dupla do mesmo nível
 
 | Modo | Nível | Vitória |
 |---|---|---|
-| Marca I | 5 | 17% |
-| Marca II | 9 | 19% |
-| Sábio imperfeito | 9 | 27% |
+| Marca I | 5 | 16% |
+| Marca II | 9 | 18% |
+| Sábio imperfeito | 9 | 28% |
 | Sábio perfeito | 13 | 24% |
-| Bijū Nível 1 | 9 | 40% |
-| Bijū II Básico | 13 | 31% |
-| Bijū II Avançado | 13 | 37% |
-| Bijū Nível 3 | 17 | 32% |
-| Byakugō | 9 | 14% |
-| Portão 1 | 5 | 15% |
-| Portão 2 | 5 | 16% |
+| Bijū Nível 1 | 9 | 41% |
+| Bijū II Básico | 13 | 29% |
+| Bijū II Avançado | 13 | 29% |
+| Bijū Nível 3 | 17 | 26% |
+| Byakugō | 9 | 13% |
+| Portão 1 | 5 | 16% |
+| Portão 2 | 5 | 15% |
 | Portão 3 | 9 | 10% |
-| Portão 4 | 9 | 30% |
-| Portão 5 | 13 | 24% |
-| Portão 6 | 17 | 23% |
-| Portão 7 | 20 | 15% |
-| Portão 8 | 20 | 31% |
+| Portão 4 | 9 | 32% |
+| Portão 5 | 13 | 25% |
+| Portão 6 | 17 | 21% |
+| Portão 7 | 20 | 16% |
+| Portão 8 | 20 | 30% |
+| Bijū Nível 1 (cooperação) | 9 | 40% |
+| Bijū II Básico (cooperação) | 13 | 31% |
+| Bijū II Avançado (cooperação) | 13 | 36% |
+| Bijū Nível 3 (cooperação) | 17 | 30% |
 
 ## 4. Grupo de 4 contra os encontros do Livro IV
 
@@ -110,24 +118,24 @@ Vitória do grupo / média de personagens caídos.
 
 | Encontro | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| Normal (4 PA): 8 Soldados | 99% / 0.5 | 98% / 0.9 | 97% / 0.7 | 100% / 0.4 | 100% / 0.1 | 100% / 0.2 |
-| Normal (4 PA): 4 Comuns | 98% / 0.6 | 97% / 0.9 | 92% / 1.2 | 99% / 0.7 | 100% / 0.4 | 100% / 0.5 |
-| Normal (4 PA): 1 Elite + 1 Comum + 1 Soldado | 89% / 1.4 | 93% / 1.2 | 84% / 1.6 | 96% / 1.0 | 99% / 0.7 | 98% / 0.7 |
-| Normal (4 PA): 1 Chefe | 92% / 1.3 | 96% / 1.1 | 90% / 1.3 | 95% / 1.1 | 97% / 0.9 | 93% / 1.2 |
-| Difícil (5 PA): 5 Comuns | 86% / 1.5 | 73% / 2.2 | 53% / 2.7 | 78% / 2.0 | 94% / 1.3 | 84% / 1.7 |
-| Difícil (5 PA): 2 Elites | 73% / 2.1 | 88% / 1.4 | 80% / 1.7 | 94% / 1.1 | 98% / 0.8 | 97% / 0.8 |
-| Difícil (5 PA): Chefe + 1 Comum | 70% / 2.3 | 71% / 2.3 | 56% / 2.7 | 67% / 2.4 | 66% / 2.4 | 58% / 2.6 |
-| Extrema (6 PA): 6 Comuns | 61% / 2.5 | 33% / 3.3 | 14% / 3.7 | 31% / 3.4 | 60% / 2.7 | 36% / 3.2 |
-| Extrema (6 PA): 4 Veteranos | 50% / 2.8 | 65% / 2.5 | 48% / 2.9 | 72% / 2.3 | 89% / 1.6 | 79% / 2.0 |
-| Extrema (6 PA): 2 Elites + 1 Comum | 32% / 3.3 | 47% / 2.9 | 32% / 3.3 | 49% / 2.9 | 76% / 2.1 | 60% / 2.6 |
-| Extrema (6 PA): Chefe + 2 Comuns | 74% / 2.2 | 63% / 2.6 | 46% / 3.0 | 60% / 2.7 | 59% / 2.7 | 49% / 2.9 |
+| Normal (4 PA): 8 Soldados | 98% / 0.5 | 98% / 0.9 | 96% / 0.7 | 100% / 0.4 | 100% / 0.2 | 100% / 0.2 |
+| Normal (4 PA): 4 Comuns | 98% / 0.6 | 97% / 0.9 | 92% / 1.2 | 99% / 0.7 | 100% / 0.4 | 99% / 0.5 |
+| Normal (4 PA): 1 Elite + 1 Comum + 1 Soldado | 88% / 1.4 | 93% / 1.2 | 84% / 1.6 | 97% / 1.0 | 99% / 0.7 | 99% / 0.7 |
+| Normal (4 PA): 1 Chefe | 92% / 1.3 | 95% / 1.1 | 90% / 1.3 | 95% / 1.1 | 97% / 0.9 | 94% / 1.2 |
+| Difícil (5 PA): 5 Comuns | 87% / 1.5 | 73% / 2.2 | 54% / 2.7 | 78% / 2.0 | 93% / 1.3 | 85% / 1.7 |
+| Difícil (5 PA): 2 Elites | 72% / 2.1 | 89% / 1.5 | 81% / 1.7 | 94% / 1.1 | 99% / 0.7 | 97% / 0.9 |
+| Difícil (5 PA): Chefe + 1 Comum | 71% / 2.3 | 70% / 2.3 | 56% / 2.7 | 68% / 2.4 | 66% / 2.4 | 58% / 2.6 |
+| Extrema (6 PA): 6 Comuns | 60% / 2.5 | 34% / 3.3 | 15% / 3.7 | 28% / 3.4 | 61% / 2.7 | 38% / 3.2 |
+| Extrema (6 PA): 4 Veteranos | 49% / 2.9 | 67% / 2.4 | 46% / 2.9 | 73% / 2.3 | 89% / 1.6 | 78% / 2.0 |
+| Extrema (6 PA): 2 Elites + 1 Comum | 32% / 3.3 | 48% / 2.9 | 31% / 3.3 | 50% / 2.9 | 75% / 2.2 | 60% / 2.6 |
+| Extrema (6 PA): Chefe + 2 Comuns | 74% / 2.2 | 63% / 2.5 | 47% / 3.0 | 59% / 2.7 | 59% / 2.7 | 49% / 2.9 |
 
 ## 5. Peso do Vigor (taijutsu contra o padrão do nível)
 
 | Vigor | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| d4 | 30% | 29% | 27% | 17% | 16% | 13% |
-| d6 | 40% | 39% | 38% | 27% | 25% | 22% |
-| d8 | 49% | 50% | 51% | 39% | 37% | 36% |
-| d10 | 60% | 60% | 63% | 49% | 51% | 50% |
-| d12 | 68% | 68% | 73% | 60% | 61% | 62% |
+| d4 | 31% | 28% | 27% | 18% | 14% | 13% |
+| d6 | 40% | 40% | 38% | 27% | 23% | 24% |
+| d8 | 49% | 50% | 50% | 37% | 38% | 36% |
+| d10 | 61% | 60% | 62% | 51% | 50% | 50% |
+| d12 | 69% | 70% | 72% | 61% | 60% | 60% |

@@ -275,7 +275,7 @@ def fecha(a, pecas):
 def turno(p, time, inimigos):
     x = p.x
     x.react = True
-    x.ch = min(x.pool, x.ch + x.g)
+    x.ch = S.recupera(x)
     m = x.modo
     if m:
         x.turnos += 1
@@ -291,6 +291,7 @@ def turno(p, time, inimigos):
                 x.modo = m = None
         elif m.get('regen'):
             x.hp = min(x.hpmax, x.hp + m['regen'])
+    m = S.drena(x)
     if x.hp <= 0:
         return
     vivos = [e for e in inimigos if e.vivo()]

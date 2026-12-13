@@ -108,19 +108,23 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 | Marca II | 9% |
 | Sábio imperfeito | 19% |
 | Sábio perfeito | 12% |
-| Bijū Nível 1 | 37% |
-| Bijū II Básico | 16% |
-| Bijū II Avançado | 21% |
-| Bijū Nível 3 | 20% |
-| Byakugō | 13% |
-| Portão 1 | 8% |
+| Bijū Nível 1 | 33% |
+| Bijū II Básico | 12% |
+| Bijū II Avançado | 6% |
+| Bijū Nível 3 | 5% |
+| Byakugō | 11% |
+| Portão 1 | 7% |
 | Portão 2 | 8% |
 | Portão 3 | 8% |
 | Portão 4 | 21% |
-| Portão 5 | 11% |
-| Portão 6 | 4% |
-| Portão 7 | 7% |
+| Portão 5 | 10% |
+| Portão 6 | 5% |
+| Portão 7 | 6% |
 | Portão 8 | 9% |
+| Bijū Nível 1 (cooperação) | 39% |
+| Bijū II Básico (cooperação) | 16% |
+| Bijū II Avançado (cooperação) | 20% |
+| Bijū Nível 3 (cooperação) | 19% |
 
 ## 6. Campanha solo: protagonista (taijutsu) com NPCs de party completos
 
@@ -130,10 +134,10 @@ Vitória do grupo / protagonista caído, média dos seis níveis. Inimigos: Comu
 
 | | Normal | Difícil | Extrema |
 |---|---|---|---|
-| sozinho | 87% / 13% | 86% / 14% | 42% / 58% |
-| 1 NPC | 92% / 13% | 59% / 47% | 35% / 71% |
-| 2 NPC | 93% / 21% | 73% / 45% | 19% / 87% |
-| 3 NPC | 93% / 33% | 58% / 68% | 22% / 89% |
+| sozinho | 87% / 13% | 86% / 14% | 43% / 57% |
+| 1 NPC | 93% / 12% | 59% / 47% | 35% / 71% |
+| 2 NPC | 94% / 20% | 72% / 46% | 19% / 87% |
+| 3 NPC | 93% / 34% | 59% / 67% | 21% / 89% |
 
 ## 7. Erros e turnos sem dano
 
