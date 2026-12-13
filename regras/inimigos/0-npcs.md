@@ -74,7 +74,7 @@ O tipo **não** concede imunidade nem bônus sozinho: cada característica apare
 | Soldado | 0,5 | baixa | 50% | 1 |
 | Comum | 1 | normal | 100% | 2 |
 | Veterano | 1,5 | normal | 125% | 3 |
-| Elite | 2 | elevada | 150% | 4 |
+| Elite | 2,5 | elevada | 150% | 4 |
 | Minichefe | 3 | elevada | 175% | 5 |
 | Chefe | 4 | especial | 200% | 6 |
 | Chefe de arco | 6 | especial | multifásica (capítulo 3) | 6 a 10 |
@@ -99,7 +99,7 @@ A categoria também diz **como o NPC ataca** num encontro. A vida segue a tabela
 
 Contra um grupo de Grau 1, cada Soldado que age sozinho (fora de unidade ou horda) conta **0,75 PA**.
 
-Um NPC **montado como personagem completo** (sem essa redução, uma ação) conta **2 PA**. Figurantes sempre lutam como unidade ou horda (capítulo de encontros).
+Um NPC **montado como personagem completo** (sem essa redução, uma ação) conta **1,5 PA**. Figurantes sempre lutam como unidade ou horda (capítulo de encontros).
 
 ## 4. Funções
 

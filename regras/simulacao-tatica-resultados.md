@@ -8,21 +8,21 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 
 | | taijutsu | kenjutsu | bukijutsu | ninjutsu | genjutsu |
 |---|---|---|---|---|---|
-| taijutsu | 51% | 64% | 57% | 54% | 88% |
-| kenjutsu | 36% | 52% | 45% | 44% | 81% |
-| bukijutsu | 44% | 53% | 48% | 49% | 89% |
-| ninjutsu | 46% | 58% | 51% | 49% | 91% |
-| genjutsu | 13% | 19% | 10% | 10% | 47% |
+| taijutsu | 50% | 61% | 57% | 57% | 82% |
+| kenjutsu | 38% | 49% | 42% | 47% | 73% |
+| bukijutsu | 43% | 58% | 51% | 51% | 85% |
+| ninjutsu | 42% | 53% | 47% | 51% | 92% |
+| genjutsu | 18% | 26% | 15% | 9% | 50% |
 
 ### Começando longe
 
 | | taijutsu | kenjutsu | bukijutsu | ninjutsu | genjutsu |
 |---|---|---|---|---|---|
-| taijutsu | 51% | 61% | 56% | 53% | 89% |
-| kenjutsu | 37% | 50% | 47% | 44% | 83% |
-| bukijutsu | 42% | 56% | 52% | 50% | 88% |
-| ninjutsu | 46% | 59% | 51% | 50% | 91% |
-| genjutsu | 12% | 17% | 10% | 9% | 50% |
+| taijutsu | 49% | 63% | 56% | 59% | 81% |
+| kenjutsu | 35% | 51% | 45% | 48% | 74% |
+| bukijutsu | 45% | 58% | 49% | 52% | 85% |
+| ninjutsu | 42% | 53% | 49% | 49% | 90% |
+| genjutsu | 19% | 26% | 13% | 9% | 48% |
 
 ## 2. O que cada regra muda (grupo padrão de 4)
 
@@ -30,28 +30,28 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| nada | 73% / 2.8 | 99% / 1.0 | 99% / 0.9 | 100% / 0.6 | 100% / 0.2 | 100% / 0.3 |
-| só posição | 68% / 2.8 | 99% / 0.8 | 97% / 0.9 | 100% / 0.3 | 100% / 0.1 | 100% / 0.3 |
-| + área | 68% / 2.8 | 100% / 0.6 | 99% / 0.6 | 100% / 0.2 | 100% / 0.1 | 100% / 0.2 |
-| + controle | 64% / 2.9 | 99% / 0.6 | 99% / 0.6 | 100% / 0.2 | 100% / 0.1 | 100% / 0.1 |
+| nada | 3% / 3.9 | 50% / 2.8 | 32% / 3.3 | 55% / 2.7 | 95% / 1.2 | 68% / 2.3 |
+| só posição | 7% / 3.9 | 61% / 2.3 | 46% / 2.9 | 68% / 2.2 | 96% / 0.8 | 78% / 1.8 |
+| + área | 8% / 3.8 | 75% / 1.8 | 70% / 2.0 | 88% / 1.3 | 99% / 0.5 | 91% / 1.1 |
+| + controle | 8% / 3.8 | 77% / 1.7 | 72% / 1.9 | 88% / 1.3 | 99% / 0.5 | 91% / 1.1 |
 
 ### Contra 6 Comuns: vitória / caídos
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| nada | 79% / 2.4 | 63% / 3.3 | 45% / 3.9 | 84% / 2.6 | 99% / 1.5 | 92% / 2.0 |
-| só posição | 76% / 2.4 | 64% / 3.1 | 46% / 3.6 | 81% / 2.4 | 96% / 1.3 | 85% / 2.0 |
-| + área | 76% / 2.5 | 66% / 2.9 | 54% / 3.3 | 84% / 2.1 | 97% / 1.2 | 87% / 1.8 |
-| + controle | 77% / 2.3 | 69% / 2.6 | 59% / 2.9 | 92% / 1.5 | 98% / 0.9 | 91% / 1.3 |
+| nada | 9% / 3.8 | 2% / 4.0 | 1% / 4.0 | 2% / 4.0 | 9% / 3.8 | 2% / 4.0 |
+| só posição | 14% / 3.7 | 6% / 3.9 | 2% / 4.0 | 6% / 3.9 | 22% / 3.5 | 9% / 3.8 |
+| + área | 16% / 3.6 | 12% / 3.7 | 10% / 3.8 | 18% / 3.6 | 37% / 3.0 | 21% / 3.5 |
+| + controle | 16% / 3.6 | 12% / 3.7 | 9% / 3.8 | 20% / 3.5 | 43% / 2.9 | 29% / 3.3 |
 
 ### Contra 1 Chefe: vitória / caídos
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| nada | 100% / 0.7 | 100% / 0.4 | 100% / 0.6 | 100% / 0.5 | 100% / 0.3 | 100% / 0.4 |
-| só posição | 99% / 0.8 | 100% / 0.6 | 99% / 0.9 | 100% / 0.5 | 100% / 0.5 | 100% / 0.6 |
-| + área | 99% / 0.8 | 100% / 0.7 | 98% / 0.9 | 100% / 0.5 | 100% / 0.5 | 100% / 0.6 |
-| + controle | 100% / 0.4 | 100% / 0.4 | 100% / 0.4 | 100% / 0.3 | 100% / 0.2 | 100% / 0.3 |
+| nada | 100% / 0.6 | 100% / 0.4 | 100% / 0.4 | 100% / 0.3 | 100% / 0.2 | 100% / 0.3 |
+| só posição | 96% / 0.9 | 99% / 0.6 | 96% / 0.8 | 99% / 0.5 | 100% / 0.4 | 99% / 0.5 |
+| + área | 96% / 0.9 | 98% / 0.6 | 96% / 0.7 | 99% / 0.5 | 100% / 0.4 | 99% / 0.5 |
+| + controle | 96% / 0.9 | 99% / 0.6 | 97% / 0.7 | 99% / 0.5 | 100% / 0.4 | 99% / 0.6 |
 
 ## 3. Quantos controladores no grupo
 
@@ -59,25 +59,25 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| nenhum | 95% | 97% | 92% | 96% | 98% | 94% |
-| 1 | 96% | 98% | 97% | 98% | 100% | 99% |
-| 2 | 93% | 96% | 93% | 100% | 100% | 99% |
-| 4 | 87% | 95% | 87% | 98% | 99% | 96% |
+| nenhum | 96% | 98% | 98% | 99% | 100% | 98% |
+| 1 | 98% | 99% | 99% | 100% | 100% | 100% |
+| 2 | 98% | 100% | 99% | 100% | 100% | 100% |
+| 4 | 96% | 99% | 98% | 100% | 100% | 99% |
 
 ### Contra 3 Elites
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| nenhum | 7% | 26% | 18% | 33% | 60% | 43% |
-| 1 | 8% | 26% | 15% | 48% | 65% | 44% |
-| 2 | 6% | 13% | 12% | 45% | 62% | 51% |
-| 4 | 2% | 5% | 1% | 20% | 57% | 14% |
+| nenhum | 3% | 17% | 14% | 23% | 44% | 33% |
+| 1 | 5% | 21% | 14% | 31% | 58% | 37% |
+| 2 | 5% | 14% | 10% | 42% | 56% | 47% |
+| 4 | 1% | 5% | 2% | 23% | 48% | 16% |
 
 ### 1 Chefe, com 2 controladores, sem a proteção contra controle forte
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| com proteção | 95% | 97% | 93% | 100% | 100% | 98% |
+| com proteção | 97% | 100% | 99% | 100% | 100% | 100% |
 | sem proteção | 100% | 100% | 100% | 100% | 100% | 100% |
 
 ## 4. Encontros do Livro IV (grupo padrão)
@@ -86,17 +86,17 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 
 | | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| Normal (4 PA): 8 Soldados | 100% / 0.4 | 98% / 0.6 | 99% / 0.5 | 100% / 0.2 | 100% / 0.1 | 100% / 0.1 |
-| Normal (4 PA): 4 Comuns | 100% / 0.3 | 100% / 0.3 | 100% / 0.3 | 100% / 0.1 | 100% / 0.0 | 100% / 0.1 |
-| Normal (4 PA): 2 Elites | 96% / 1.0 | 100% / 0.4 | 100% / 0.5 | 100% / 0.2 | 100% / 0.1 | 100% / 0.1 |
-| Normal (4 PA): 1 Chefe | 100% / 0.4 | 100% / 0.3 | 100% / 0.4 | 100% / 0.3 | 100% / 0.2 | 100% / 0.2 |
-| Difícil (6 PA): 6 Comuns | 78% / 2.2 | 67% / 2.7 | 61% / 2.8 | 91% / 1.6 | 98% / 0.9 | 91% / 1.4 |
-| Difícil (6 PA): 4 Veteranos | 84% / 2.0 | 97% / 1.0 | 91% / 1.4 | 100% / 0.6 | 100% / 0.3 | 100% / 0.4 |
-| Difícil (6 PA): 2 Elites + 2 Comuns | 33% / 4.0 | 67% / 2.8 | 57% / 3.1 | 83% / 2.0 | 96% / 1.2 | 90% / 1.5 |
-| Difícil (6 PA): Chefe + 2 Comuns | 97% / 1.0 | 98% / 1.1 | 96% / 1.1 | 98% / 0.8 | 100% / 0.8 | 99% / 0.8 |
-| Extrema (7 PA): 7 Comuns | 47% / 3.6 | 32% / 4.0 | 22% / 4.3 | 52% / 3.4 | 76% / 2.3 | 58% / 3.0 |
-| Extrema (7 PA): 3 Elites + 1 Comum | 10% / 4.7 | 33% / 4.0 | 21% / 4.3 | 48% / 3.5 | 75% / 2.4 | 59% / 3.0 |
-| Extrema (7 PA): Chefe + 3 Comuns | 79% / 2.3 | 81% / 2.2 | 76% / 2.4 | 83% / 2.1 | 91% / 1.7 | 85% / 1.9 |
+| Normal (4 PA): 8 Soldados | 88% / 1.3 | 76% / 1.8 | 70% / 2.0 | 89% / 1.3 | 99% / 0.5 | 92% / 1.1 |
+| Normal (4 PA): 4 Comuns | 89% / 1.3 | 89% / 1.3 | 87% / 1.4 | 97% / 0.9 | 99% / 0.5 | 98% / 0.6 |
+| Normal (4 PA): 1 Elite + 1 Comum + 1 Soldado | 76% / 1.9 | 91% / 1.2 | 87% / 1.4 | 96% / 1.0 | 99% / 0.5 | 98% / 0.7 |
+| Normal (4 PA): 1 Chefe | 96% / 0.9 | 99% / 0.6 | 97% / 0.7 | 100% / 0.5 | 100% / 0.4 | 98% / 0.6 |
+| Difícil (5 PA): 5 Comuns | 48% / 2.8 | 44% / 2.9 | 40% / 3.0 | 62% / 2.4 | 83% / 1.6 | 70% / 2.0 |
+| Difícil (5 PA): 2 Elites | 63% / 2.3 | 87% / 1.4 | 84% / 1.5 | 96% / 0.9 | 98% / 0.6 | 98% / 0.8 |
+| Difícil (5 PA): Chefe + 1 Comum | 64% / 2.4 | 72% / 2.1 | 65% / 2.3 | 75% / 2.0 | 74% / 2.0 | 69% / 2.2 |
+| Extrema (6 PA): 6 Comuns | 13% / 3.7 | 15% / 3.6 | 10% / 3.8 | 21% / 3.5 | 46% / 2.8 | 26% / 3.4 |
+| Extrema (6 PA): 4 Veteranos | 24% / 3.4 | 56% / 2.5 | 46% / 2.8 | 66% / 2.2 | 84% / 1.6 | 73% / 2.0 |
+| Extrema (6 PA): 2 Elites + 1 Comum | 15% / 3.7 | 34% / 3.2 | 29% / 3.3 | 45% / 2.9 | 67% / 2.3 | 55% / 2.6 |
+| Extrema (6 PA): Chefe + 2 Comuns | 54% / 2.7 | 60% / 2.5 | 53% / 2.6 | 63% / 2.5 | 66% / 2.3 | 57% / 2.6 |
 
 ## 5. Modos contra uma dupla (taijutsu + ninjutsu)
 
@@ -104,21 +104,46 @@ Gerado por `python regras/simulador_tatico.py 1200`. Posição, área e controle
 
 | | Vitória |
 |---|---|
-| Marca I | 10% |
-| Marca II | 21% |
-| Sábio imperfeito | 28% |
-| Sábio perfeito | 16% |
-| Bijū Nível 1 | 46% |
-| Bijū II Básico | 22% |
-| Bijū II Avançado | 26% |
-| Bijū Nível 3 | 28% |
-| Byakugō | 18% |
-| Portão 1 | 9% |
-| Portão 2 | 10% |
-| Portão 3 | 12% |
-| Portão 4 | 34% |
-| Portão 5 | 18% |
-| Portão 6 | 15% |
-| Portão 7 | 17% |
-| Portão 8 | 33% |
+| Marca I | 9% |
+| Marca II | 9% |
+| Sábio imperfeito | 19% |
+| Sábio perfeito | 12% |
+| Bijū Nível 1 | 37% |
+| Bijū II Básico | 16% |
+| Bijū II Avançado | 21% |
+| Bijū Nível 3 | 20% |
+| Byakugō | 13% |
+| Portão 1 | 8% |
+| Portão 2 | 8% |
+| Portão 3 | 8% |
+| Portão 4 | 21% |
+| Portão 5 | 11% |
+| Portão 6 | 4% |
+| Portão 7 | 7% |
+| Portão 8 | 9% |
+
+## 6. Campanha solo: protagonista (taijutsu) com NPCs de party completos
+
+Vitória do grupo / protagonista caído, média dos seis níveis. Inimigos: Comuns (e um Soldado nas metades).
+
+### Vitória / protagonista caído
+
+| | Normal | Difícil | Extrema |
+|---|---|---|---|
+| sozinho | 87% / 13% | 86% / 14% | 42% / 58% |
+| 1 NPC | 92% / 13% | 59% / 47% | 35% / 71% |
+| 2 NPC | 93% / 21% | 73% / 45% | 19% / 87% |
+| 3 NPC | 93% / 33% | 58% / 68% | 22% / 89% |
+
+## 7. Erros e turnos sem dano
+
+Turno sem dano: errou, o alvo esquivou, aparou tudo ou se substituiu, estava atordoado, fora de alcance ou usou controle.
+
+| Estilo | Turnos sem dano | Lutas com 3 ou mais turnos secos seguidos |
+|---|---|---|
+| taijutsu | 63% | 33% |
+| kenjutsu | 65% | 38% |
+| bukijutsu | 50% | 26% |
+| ninjutsu | 43% | 20% |
+| genjutsu | 74% | 88% |
 

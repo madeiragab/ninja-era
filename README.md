@@ -45,6 +45,8 @@ Ele ignora posição, área e controle. O [simulador tático](regras/simulador_t
 
 - Os quatro estilos (taijutsu, kenjutsu, bukijutsu e ninjutsu) vencem uns aos outros entre 32% e 68% das vezes.
 - Uma transformação ganha do rival igual na maioria das vezes e perde para dois.
+- Em campanha solo, com 1 a 3 NPCs de party, o grupo vence cerca de 9 em 10 encontros Normais.
+- Cerca de metade dos turnos não causa dano: errar, ser esquivado ou gastar o turno chegando perto faz parte.
 - Encontros "Normais" costumam ser vencidos; os "Extremos" derrubam o grupo com frequência.
 
 As decisões de design ficam em [`regras/decisoes.md`](regras/decisoes.md).

@@ -119,7 +119,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Ataque:** Kenjutsu d10 + 5; Espada reta d8 + 5 de dano. **Reação:** esquivar ou aparar.
 - **Técnicas:** Básica: espada. Característica: Doton: Chikei Henka no Jutsu (B). Aprendidas: Yoroigui (B, custo 6, marca Água), Chakra no Yoroi (B, custo 6, marca Água), Tanso Sōsa (B, custo 6, marca Água), Chibari no Jutsu (C, custo 4, marca Árvore). Chikei Henka também pede Água e o elemento **Terra** dominado. **Requisitos cumpridos:** treino da árvore e da água e Terra dominada. Sem técnica acima do rank.
 - **Equipamento:** espada reta, colete tático (redução física 1), 2 pergaminhos de armazenamento. **Traços:** Resistência elemental: **Fogo** (redução 2 contra dano de fogo, vantagem contra Em chamas) (2), Sentido natural especializado: percepção de vibrações do chão (1), Adaptação ambiental: terrenos rochosos (1): 4 PT.
-- **Comportamento:** estratégico: manda os subordinados e fecha o terreno antes de atacar. **PA:** 2.
+- **Comportamento:** estratégico: manda os subordinados e fecha o terreno antes de atacar. **PA:** 2,5.
 
 ### Lobo
 
@@ -141,7 +141,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Ataque:** Taijutsu d10 + 5; Garras d8 + 5 de dano. **Reação:** aparar (Taijutsu).
 - **Técnicas:** Básica: garras. Característica: **Abraço**: ataque de Taijutsu d10 + Força contra Reflexos; acertando, o alvo fica **Preso** (condição do Livro II) e sofre o dano das garras; para escapar ele gasta o Movimento e faz Atletismo + Força contra o Atletismo (d8) + Força do urso; o urso solta o alvo para atacar outro.
 - **Equipamento:** nenhum. **Traços:** Proteção corporal natural 1 (2), Sentido natural: faro (1), Escalada natural (1): 4 PT.
-- **Comportamento:** defende a toca; ataca quem se aproxima. **PA:** 2.
+- **Comportamento:** defende a toca; ataca quem se aproxima. **PA:** 2,5.
 
 ### Cobra gigante
 
@@ -152,7 +152,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Ataque:** Taijutsu d10 + 5; Mordida d6 + 5 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: mordida. Característica: **veneno**: se a mordida acerta, o alvo faz **resistência ativa de Fortitude** (dado de Vigor + bônus de Vigor) contra **11**; falhando, fica **Envenenado forte** (2 de dano no começo do turno dele) até antídoto ou o fim da cena.
 - **Equipamento:** nenhum. **Traços:** Escalada natural (1), Adaptação ambiental: **pântano e calor** (sem penalidade) (1), Imunidade ambiental: **veneno** (imune a Envenenado) (2): 4 PT.
-- **Comportamento:** embosca de esconderijo; recua para esperar a presa. **PA:** 2.
+- **Comportamento:** embosca de esconderijo; recua para esperar a presa. **PA:** 2,5.
 
 ### Marionete de combate (controlada)
 

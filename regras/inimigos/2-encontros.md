@@ -9,20 +9,29 @@ Para adversários do mesmo Grau do grupo, a dificuldade dá **PA por combatente 
 | Muito fácil | 0,5 |
 | Fácil | 0,75 |
 | Normal | 1 |
-| Difícil | 1,5 |
-| Extrema | 1,75 |
-| Potencialmente mortal | acima de 1,75 |
+| Difícil | 1,25 |
+| Extrema | 1,5 |
+| Potencialmente mortal | acima de 1,5 |
 
 | Combatentes do grupo | Fácil | Normal | Difícil | Extrema |
 |---|---|---|---|---|
-| 1 | 0,75 | 1 | 1,5 | 1,75 |
-| 2 | 1,5 | 2 | 3 | 3,5 |
-| 3 | 2,25 | 3 | 4,5 | 5,25 |
-| 4 | 3 | 4 | 6 | 7 |
-| 5 | 3,75 | 5 | 7,5 | 8,75 |
-| 6 | 4,5 | 6 | 9 | 10,5 |
+| 1 | 0,75 | 1 | 1,25 | 1,5 |
+| 2 | 1,5 | 2 | 2,5 | 3 |
+| 3 | 2,25 | 3 | 3,75 | 4,5 |
+| 4 | 3 | 4 | 5 | 6 |
+| 5 | 3,75 | 5 | 6,25 | 7,5 |
+| 6 | 4,5 | 6 | 7,5 | 9 |
 
 **Aliados** entram na conta pelo que de fato fazem (seção 1-c), não pelo formato da ficha.
+
+### Campanha solo e grupos pequenos
+
+As mesmas contas valem para qualquer tamanho de grupo: o protagonista mais os companheiros. No solo, **1 ou 2 NPCs de party** é o ponto mais seguro para o protagonista: nas simulações, num encontro Normal o grupo vence cerca de 9 em 10 vezes, e o protagonista cai em 1 de cada 8 lutas com 1 NPC, 1 de cada 5 com 2 e 1 de cada 3 com 3 (quanto mais gente, mais inimigos). Erros nos dados são frequentes: cerca de metade dos turnos não causa dano.
+
+- **Companheiro de party é NPC completo** e conta **1 combatente**. A tabela "Ataque por categoria" (capítulo de NPCs) vale **só para adversários**.
+- **Protagonista caído não é derrota:** enquanto um companheiro estiver de pé, o grupo ainda pode vencer e estabilizá-lo.
+- **Sozinho de verdade** (sem party), não passe de **Normal**.
+- **Chefe** (4 PA) só cabe em grupo de 3 como Extrema ou de 4 como Normal.
 
 ## 1-b. Capacidade efetiva do grupo
 
@@ -89,7 +98,7 @@ O Grau reúne quatro níveis. **Este ajuste vale só quando o inimigo e o grupo 
 
 Regeneração, reação adicional e transformação são traços de PT: **não** têm linha própria de PA, só o +0,25 por PT acima do inicial. **Única exceção:** a regeneração **permanente** (capítulo de traços), que soma **+1 PA** *além* do +0,25 por PT excedente que ela custar.
 
-Exemplo: um Elite de Grau 2 tem 4 PT iniciais (incluídos na categoria); compra mais 2 PT (Reação adicional ocupa 3 PT dos 6) e um jutsu um rank acima. PA = 2 (categoria) + 0,5 (2 PT acima) + 0,25 (jutsu) = **2,75**. Os 4 PT iniciais e o que eles compraram não somam nada.
+Exemplo: um Elite de Grau 2 tem 4 PT iniciais (incluídos na categoria); compra mais 2 PT (Reação adicional ocupa 3 PT dos 6) e um jutsu um rank acima. PA = 2,5 (categoria) + 0,5 (2 PT acima) + 0,25 (jutsu) = **2,75**. Os 4 PT iniciais e o que eles compraram não somam nada.
 
 ## 3. Superioridade numérica
 

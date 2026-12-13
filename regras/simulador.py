@@ -275,7 +275,7 @@ for p, niv in zip(range(1, 9), [5, 5, 9, 9, 13, 17, 20, 20]):
 # (PA, vida, ações, passos a menos, usa técnica de rank) — Livro IV
 CATEGORIAS = {'Figurante': (.25, .25, 1, 3, False), 'Soldado': (.5, .5, 1, 3, False),
               'Comum': (1, 1, 1, 2, False), 'Veterano': (1.5, 1.25, 1, 1, False),
-              'Elite': (2, 1.5, 2, 1, False), 'Chefe': (4, 2, 3, 0, True)}
+              'Elite': (2.5, 1.5, 2, 1, False), 'Chefe': (4, 2, 3, 0, True)}
 
 
 def npc(nivel, categoria, i):
@@ -304,15 +304,15 @@ def bando(nivel, cats):
 ENCONTROS = {
     'Normal (4 PA): 8 Soldados': ['Soldado'] * 8,
     'Normal (4 PA): 4 Comuns': ['Comum'] * 4,
-    'Normal (4 PA): 2 Elites': ['Elite'] * 2,
+    'Normal (4 PA): 1 Elite + 1 Comum + 1 Soldado': ['Elite', 'Comum', 'Soldado'],
     'Normal (4 PA): 1 Chefe': ['Chefe'],
-    'Difícil (6 PA): 6 Comuns': ['Comum'] * 6,
-    'Difícil (6 PA): 4 Veteranos': ['Veterano'] * 4,
-    'Difícil (6 PA): 2 Elites + 2 Comuns': ['Elite', 'Elite', 'Comum', 'Comum'],
-    'Difícil (6 PA): Chefe + 2 Comuns': ['Chefe', 'Comum', 'Comum'],
-    'Extrema (7 PA): 7 Comuns': ['Comum'] * 7,
-    'Extrema (7 PA): 3 Elites + 1 Comum': ['Elite'] * 3 + ['Comum'],
-    'Extrema (7 PA): Chefe + 3 Comuns': ['Chefe'] + ['Comum'] * 3,
+    'Difícil (5 PA): 5 Comuns': ['Comum'] * 5,
+    'Difícil (5 PA): 2 Elites': ['Elite'] * 2,
+    'Difícil (5 PA): Chefe + 1 Comum': ['Chefe', 'Comum'],
+    'Extrema (6 PA): 6 Comuns': ['Comum'] * 6,
+    'Extrema (6 PA): 4 Veteranos': ['Veterano'] * 4,
+    'Extrema (6 PA): 2 Elites + 1 Comum': ['Elite', 'Elite', 'Comum'],
+    'Extrema (6 PA): Chefe + 2 Comuns': ['Chefe', 'Comum', 'Comum'],
 }
 
 

@@ -5,7 +5,7 @@ Uso: python regras/simulador_tatico.py [lutas] > regras/simulacao-tatica-resulta
 Modelo: campo em linha com 5 posições; a distância entre dois é a diferença, até 2
 (corpo a corpo, perto, longe). Um Movimento muda uma posição; o Impulso (1 de chakra)
 dá mais uma. Área: -1 dado, uma rolagem contra cada alvo da posição, e só é usada
-sem aliado no meio. Controle: condições do Livro II, com a proteção contra controle forte.
+sem aliado no meio. Kawarimi como Reação. Controle: condições do Livro II, com a proteção contra controle forte.
 Fora do modelo: selamento, invocações, clones, cura, terreno e elementos.
 """
 import random, sys
@@ -35,6 +35,8 @@ class Peca:
         s.x, s.acoes, s.lado, s.pos, s.cfg = base, acoes, lado, pos, cfg
         s.cond = {}  # nome -> turnos restantes (preso: até escapar)
         s.protegido = 0
+        s.kaw = 0
+        s.turnos_ag = s.sem_dano = s.seguidos = s.pior = 0
 
     def __getattr__(s, k):
         return getattr(s.x, k)
@@ -69,7 +71,7 @@ def mover(p, alvo, afastar):
 def posiciona(p, inimigos):
     """Gasta o Movimento (e o Impulso) para chegar ao alcance ou fugir de quem encosta."""
     cfg = p.cfg
-    alvo = min(inimigos, key=lambda e: (abs(e.pos - p.pos), e.x.hp))
+    alvo = min(inimigos, key=lambda e: (abs(e.pos - p.pos), e.x.hp, random.random()))
     if not cfg['posicao']:
         p.pos = alvo.pos
         return
@@ -106,6 +108,13 @@ def defende(alvo, jogada, atacante_estilo, area):
     if not x.react or 'paralisado' in alvo.cond:
         return False, 0
     x.react = False
+    # Kawarimi (jutsu de Academia): 2 de chakra; o 1º uso da luta não pede teste
+    if x.ch >= 2 and alvo.kaw < 2 and jogada >= x.reflexos() + 3:
+        x.ch -= 2
+        alvo.kaw += 1
+        if alvo.kaw == 1 or d(6) + bonus(x.passo('E')) >= 8 + 3 * (alvo.kaw - 1):
+            return True, 0
+        return False, 0
     lados = DADOS[min(x.atl, 4)]
     media = (lados + 1) / 2 + bonus(x.passo('A'))
     jutsu = atacante_estilo == 'ninjutsu'
@@ -193,10 +202,10 @@ def ataque(p, time, inimigos):
             perto = [e for e in vivos if dist(p, e) <= alcance + 1]
             if perto:
                 x.impeto -= 1
-                p.pos = min(perto, key=lambda e: e.x.hp).pos
+                p.pos = min(perto, key=lambda e: (e.x.hp, random.random())).pos
         if not perto:
             return
-    alvo = min(perto, key=lambda e: e.x.hp)
+    alvo = min(perto, key=lambda e: (e.x.hp, random.random()))
     vant, extra = False, False
     marcial = x.estilo in MARCIAIS
     if marcial:
@@ -242,6 +251,27 @@ def ataque(p, time, inimigos):
     golpe(p, [alvo], time, inimigos, tecnica, dados, vant_impeto=vant, extra=extra)
 
 
+STATS = {}  # estilo -> [turnos, sem dano, lutas-personagem, com 3+ turnos secos seguidos]
+PROTAGONISTA = [0]  # quedas do primeiro personagem do time 1
+
+
+def registra(p, causou):
+    p.turnos_ag += 1
+    p.sem_dano += not causou
+    p.seguidos = 0 if causou else p.seguidos + 1
+    p.pior = max(p.pior, p.seguidos)
+
+
+def fecha(a, pecas):
+    PROTAGONISTA[0] += not a[0].vivo()
+    for p in pecas:
+        s = STATS.setdefault(p.estilo, [0, 0, 0, 0])
+        s[0] += p.turnos_ag
+        s[1] += p.sem_dano
+        s[2] += 1
+        s[3] += p.pior >= 3
+
+
 def turno(p, time, inimigos):
     x = p.x
     x.react = True
@@ -267,8 +297,14 @@ def turno(p, time, inimigos):
     if 'paralisado' not in p.cond and vivos:
         posiciona(p, vivos)
         if 'atordoado' not in p.cond:
+            antes = sum(e.x.hp for e in inimigos)
             for _ in range(p.acoes):
                 ataque(p, time, inimigos)
+            registra(p, sum(e.x.hp for e in inimigos) < antes)
+        else:
+            registra(p, False)
+    elif vivos:
+        registra(p, False)
     for c in ('atordoado', 'paralisado', 'cego', 'lento'):
         if c in p.cond:
             p.cond[c] -= 1
@@ -299,7 +335,9 @@ def luta(t1, t2, cfg, limite=40):
                 turno(p, a if p.lado == 1 else b, b if p.lado == 1 else a)
             v1, v2 = any(y.vivo() for y in a), any(y.vivo() for y in b)
             if not (v1 and v2):
+                fecha(a, a + b)
                 return (1 if v1 else 2 if v2 else 0), r, sum(not y.vivo() for y in a)
+    fecha(a, a + b)
     return 0, limite, sum(not y.vivo() for y in a)
 
 
@@ -372,7 +410,7 @@ def main(n):
         tabela(f'Contra {nome}: vitória / caídos',
                [('nada', dict(posicao=False, area=False, controle=False)), ('só posição', dict(area=False, controle=False)),
                 ('+ área', dict(controle=False)), ('+ controle', {})], cols,
-               lambda kw, i: (lambda r: f'{pct(r[0])} / {r[2]:.1f}')(taxa(S.grupo(NIVEIS[i]), S.bando(NIVEIS[i], cats), n, **kw)))
+               lambda kw, i: (lambda r: f'{pct(r[0])} / {r[2]:.1f}')(taxa(time_(PADRAO, NIVEIS[i]), S.bando(NIVEIS[i], cats), n, **kw)))
 
     print('## 3. Quantos controladores no grupo\n')
     comp = [('nenhum', PADRAO), ('1', ['taijutsu', 'kenjutsu', 'ninjutsu', 'genjutsu']),
@@ -387,13 +425,49 @@ def main(n):
     print('## 4. Encontros do Livro IV (grupo padrão)\n')
     tabela('Vitória / caídos', list(S.ENCONTROS.items()), cols,
            lambda c, i: (lambda r: f'{pct(r[0])} / {r[2]:.1f}')(taxa(
-               S.grupo(NIVEIS[i]), S.bando(NIVEIS[i], c[:5] if i == 0 and c == ['Soldado'] * 8 else c), n)))
+               time_(PADRAO, NIVEIS[i]), S.bando(NIVEIS[i], c[:5] if i == 0 and c == ['Soldado'] * 8 else c), n)))
 
     print('## 5. Modos contra uma dupla (taijutsu + ninjutsu)\n')
     tabela('Vitória do usuário', [(k, v) for k, v in S.MODOS.items()], ['Vitória'],
            lambda v, i: pct(taxa(S.um('taijutsu', v[0], v[1]), time_(['taijutsu', 'ninjutsu'], v[0]), n)[0]))
 
 
+def solo(n):
+    print('## 6. Campanha solo: protagonista (taijutsu) com NPCs de party completos\n')
+    print('Vitória do grupo / protagonista caído, média dos seis níveis. Inimigos: Comuns (e um Soldado nas metades).\n')
+
+    def comp(pa):
+        return ['Comum'] * int(pa) + (['Soldado'] if pa % 1 >= .5 else [])
+
+    def cel(k, i):
+        v = quedas = 0
+        for niv in NIVEIS:
+            PROTAGONISTA[0] = 0
+            v += taxa(time_(PADRAO[:k], niv), S.bando(niv, comp(k * (1, 1.25, 1.5)[i])), n)[0]
+            quedas += PROTAGONISTA[0] / n
+        return f'{pct(v / 6)} / {pct(quedas / 6)}'
+    tabela('Vitória / protagonista caído', [(f'{k - 1} NPC' if k > 1 else 'sozinho', k) for k in (1, 2, 3, 4)],
+           ['Normal', 'Difícil', 'Extrema'], cel)
+
+
+def erros(n):
+    STATS.clear()
+    random.seed(5)
+    for niv in NIVEIS:
+        taxa(time_(PADRAO, niv), S.bando(niv, ['Comum'] * 4), n)
+        taxa(time_(['genjutsu'] * 2, niv), S.bando(niv, ['Comum'] * 2), n)
+    print('## 7. Erros e turnos sem dano\n')
+    print('Turno sem dano: errou, o alvo esquivou, aparou tudo ou se substituiu, estava atordoado, fora de alcance ou usou controle.\n')
+    print('| Estilo | Turnos sem dano | Lutas com 3 ou mais turnos secos seguidos |\n|---|---|---|')
+    for e in ESTILOS:
+        t, s, l, q = STATS[e]
+        print(f'| {e} | {pct(s / t)} | {pct(q / l)} |')
+    print()
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 2000)
+    N = int(sys.argv[1]) if len(sys.argv) > 1 else 2000
+    main(N)
+    solo(N)
+    erros(N)
