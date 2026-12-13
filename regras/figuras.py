@@ -36,8 +36,9 @@ CALC='''  <div class="nota calc"><b>Dimensionador de minigames.</b>
   <p>Participantes <input id="cm-n" type="number" min="1" max="12" value="3" style="width:3.5em"> · Dado da perícia <select id="cm-d"><option>4</option><option>6</option><option selected>8</option><option>10</option><option>12</option></select> · Bônus de atributo <input id="cm-b" type="number" min="0" max="8" value="4" style="width:3.5em"> · DT <input id="cm-dt" type="number" min="1" max="30" value="11" style="width:3.5em"> · Rodadas <input id="cm-r" type="number" min="1" max="20" value="4" style="width:3.5em"> · Progresso necessário <input id="cm-p" type="number" min="1" max="30" value="6" style="width:3.5em"></p>
   <p>Chance por teste: <b id="cm-o1">25,0%</b> · Oportunidades: <b id="cm-o2">12</b> · Progresso esperado: <b id="cm-o3">3,00</b> · Chance de concluir: <b id="cm-o4">5,4%</b> · Esperado ÷ necessário: <b id="cm-o5">0,50</b></p>
   <p><b>Dificuldade estimada:</b> <b id="cm-o6">Muito difícil</b></p></div>'''
-L5={('1-mundo','## 7.'):fig('manual','vila','Uma vila ninja num vale de montanha com névoa, torres e pontes','Uma vila escondida é só o começo do mundo.'),
-('3-campanhas','## 1'):fig('manual','genin','Um jovem ninja agachado num telhado, olhando a vila','Toda campanha começa numa missão pequena.'),
+L5={('2-mundo-vivo','## '):fig('livro5','mundo','Uma mão coloca marcadores de madeira num mapa pintado de montanhas e vilas','O mundo se move, com ou sem os jogadores.'),
+('1-mundo','## 7.'):fig('manual','vila','Uma vila ninja num vale de montanha com névoa, torres e pontes','Uma vila escondida é só o começo do mundo.'),
+('3-campanhas','## 1'):fig('livro5','missao','Três jovens ninjas recebem um pergaminho de missão de um ancião','Toda campanha começa numa missão pequena.'),
 ('4-solo','## '):fig('livro4','aliados','Quatro ninjas em volta de uma fogueira, estudando um mapa','No solo, o grupo é o protagonista e quem anda junto.'),
 ('6-perigos','## '):fig('livro4','perigos','Um ninja salta sobre uma ponte de cordas desabando','O terreno também ataca.'),
 ('7-minigames','## '):fig('livro4','minigames','Dois ninjas diante de uma mesa com peças e uma ampulheta','Um desafio montado peça por peça.'),

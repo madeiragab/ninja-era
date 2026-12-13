@@ -103,12 +103,13 @@ def arte(c,alt,cap):
     return f'  <figure class="fig"><img src="imagens/{c}.webp" width="900" height="600" alt="{alt}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
 for _sid,_n,_c,_alt,_cap in (
     ('energia',1,'manual/chakra','Mãos fazendo um selo com energia girando em volta','Antes da Natureza, o próprio chakra.'),
-    ('sabio',4,'manual/genin','Um jovem ninja agachado num telhado, olhando a vila na névoa','Ouvir o mundo antes de tomar dele.'),
-    ('marca',7,'manual/limite','Um ninja exausto de joelho no chão rachado, com um fio de energia na mão','A marca cobra quando o corpo já não tem.'),
-    ('biju',1,'livro4/chefes','Uma fera gigante de chakra diante de um grupo pequeno de ninjas','Lendária, colossal.'),
+    ('sabio',4,'extra/sabio','Um velho ninja eremita medita numa pedra enquanto a energia da natureza corre para o corpo','Ouvir o mundo antes de tomar dele.'),
+    ('marca',7,'extra/marca','Um ninja ajoelhado segura o ombro enquanto marcas negras se espalham pela pele','A marca cobra quando o corpo já não tem.'),
+    ('biju',1,'extra/biju','Uma fera colossal de galhada e sete caudas diante de ninjas num penhasco','Lendária, colossal.'),
     ('selamento',7,'livro2/fuinjutsu','Um pergaminho se desenrola com selos e correntes em volta de um jarro','Selar é um trabalho de equipe.'),
-    ('contratos',1,'livro2/invocacao','Um ninja com a mão no chão e uma serpente surgindo da fumaça','O contrato vem antes da técnica.'),
-    ('portoes',1,'livro2/taijutsu','Um ninja num chute giratório com um anel de impacto','O corpo como última arma.')):
+    ('jinchuriki',11,'extra/jinchuriki','Um jovem ninja envolto num manto de chakra em forma de garras e chifres','O poder que vaza não pede licença.'),
+    ('contratos',1,'extra/invocacao','Um ninja em pé sobre uma garça gigante que surge da fumaça','O contrato vem antes da técnica.'),
+    ('portoes',1,'extra/portoes','Um lutador firma os punhos enquanto oito anéis de luz explodem em volta','O corpo como última arma.')):
     FIG.setdefault(_sid,{}).setdefault(_n,[]).append(arte(_c,_alt,_cap))
 FIG['dominio'][24]=[D.barras_h([('1 a 4 RAB',1,'1 chakra'),('5 a 8',2,'2 chakra'),('9 a 12',3,'3 chakra'),('13 a 16',4,'4 chakra'),('17 a 20',5,'5 chakra'),('21 a 24',6,'6 chakra')],'Chakra pessoal que a Bijū consome por turno na dominação, conforme a RAB usada','Na dominação, cada turno com RAB cobra chakra pessoal.',cor=VM,esc=7)]
 FIG['dominio'][25]=[D.barras_duplas([('Nível 1',2,1),('Nível 2 Básico',4,3),('Nível 2 Avançado',6,5),('Nível 3 treinado',8,6)],'Manutenção em RAB por forma, na dominação e na cooperação',('Dominação','Cooperação'),'A cooperação custa menos RAB em todas as formas.',esc=9)]
