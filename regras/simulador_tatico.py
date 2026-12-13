@@ -335,9 +335,9 @@ def luta(t1, t2, cfg, limite=40):
                 turno(p, a if p.lado == 1 else b, b if p.lado == 1 else a)
             v1, v2 = any(y.vivo() for y in a), any(y.vivo() for y in b)
             if not (v1 and v2):
-                fecha(a, a + b)
+                fecha(a, a)
                 return (1 if v1 else 2 if v2 else 0), r, sum(not y.vivo() for y in a)
-    fecha(a, a + b)
+    fecha(a, a)
     return 0, limite, sum(not y.vivo() for y in a)
 
 

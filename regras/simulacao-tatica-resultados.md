@@ -141,9 +141,9 @@ Turno sem dano: errou, o alvo esquivou, aparou tudo ou se substituiu, estava ato
 
 | Estilo | Turnos sem dano | Lutas com 3 ou mais turnos secos seguidos |
 |---|---|---|
-| taijutsu | 63% | 33% |
-| kenjutsu | 65% | 38% |
-| bukijutsu | 50% | 26% |
+| taijutsu | 38% | 10% |
+| kenjutsu | 37% | 9% |
+| bukijutsu | 44% | 21% |
 | ninjutsu | 43% | 20% |
 | genjutsu | 74% | 88% |
 
