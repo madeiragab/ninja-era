@@ -44,7 +44,7 @@ python regras/simulador.py 3000 > regras/simulacao-resultados.md
 Ele ignora posição, área e controle, então serve para comparar construções, não para prever uma sessão. O que ele mostra hoje:
 
 - Os quatro estilos (taijutsu, kenjutsu, bukijutsu e ninjutsu) vencem uns aos outros entre 32% e 68% das vezes.
-- Uma transformação ganha do rival igual na maioria das vezes e perde para dois. A exceção é a Bijū no Nível 1, que empata com dois.
+- Uma transformação ganha do rival igual na maioria das vezes e perde para dois.
 - Encontros "Normais" costumam ser vencidos; os "Extremos" derrubam o grupo com frequência.
 
 As decisões de design ficam em [`regras/decisoes.md`](regras/decisoes.md).

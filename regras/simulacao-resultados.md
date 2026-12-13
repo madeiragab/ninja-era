@@ -2,6 +2,8 @@
 
 Gerado por `python regras/simulador.py 3000`. 3000 lutas por célula. Modelo simplificado (sem posição nem controle): vale para comparar, não para prever.
 
+Obs.: contra grupo de Grau 1, o Soldado conta 0,75 PA; no nível 1 a linha dos Soldados usa 5 em vez de 8.
+
 ## 1. Duelos entre estilos (vitória da linha)
 
 ### Nível 1
@@ -35,50 +37,50 @@ Gerado por `python regras/simulador.py 3000`. 3000 lutas por célula. Modelo sim
 
 | | taijutsu | kenjutsu | bukijutsu | ninjutsu | rodadas |
 |---|---|---|---|---|---|
-| taijutsu | 51% | 68% | 62% | 49% | 4.7 |
-| kenjutsu | 32% | 52% | 45% | 33% | 4.6 |
-| bukijutsu | 39% | 56% | 50% | 39% | 4.9 |
-| ninjutsu | 51% | 67% | 61% | 48% | 4.8 |
+| taijutsu | 50% | 67% | 62% | 46% | 4.2 |
+| kenjutsu | 34% | 50% | 45% | 33% | 4.1 |
+| bukijutsu | 37% | 56% | 50% | 41% | 4.4 |
+| ninjutsu | 51% | 67% | 60% | 50% | 4.3 |
 
 ### Nível 17
 
 | | taijutsu | kenjutsu | bukijutsu | ninjutsu | rodadas |
 |---|---|---|---|---|---|
-| taijutsu | 50% | 57% | 60% | 40% | 4.8 |
-| kenjutsu | 44% | 50% | 53% | 35% | 4.9 |
-| bukijutsu | 41% | 45% | 49% | 32% | 5.0 |
-| ninjutsu | 61% | 65% | 68% | 50% | 5.8 |
+| taijutsu | 51% | 56% | 62% | 40% | 4.2 |
+| kenjutsu | 44% | 50% | 51% | 36% | 4.4 |
+| bukijutsu | 42% | 45% | 49% | 35% | 4.4 |
+| ninjutsu | 61% | 64% | 65% | 48% | 5.0 |
 
 ### Nível 20
 
 | | taijutsu | kenjutsu | bukijutsu | ninjutsu | rodadas |
 |---|---|---|---|---|---|
-| taijutsu | 49% | 67% | 61% | 68% | 5.1 |
-| kenjutsu | 33% | 51% | 44% | 52% | 5.0 |
-| bukijutsu | 40% | 58% | 50% | 60% | 5.4 |
-| ninjutsu | 32% | 49% | 40% | 49% | 6.1 |
+| taijutsu | 50% | 68% | 59% | 68% | 4.6 |
+| kenjutsu | 34% | 51% | 43% | 51% | 4.5 |
+| bukijutsu | 39% | 57% | 50% | 60% | 4.8 |
+| ninjutsu | 34% | 49% | 41% | 50% | 5.5 |
 
 ## 2. Modos: um usuário contra um rival igual sem modo
 
 | Modo | Nível | Vitória | Rodadas |
 |---|---|---|---|
-| Marca I | 5 | 83% | 3.4 |
-| Marca II | 9 | 87% | 2.9 |
-| Sábio imperfeito | 9 | 68% | 4.2 |
-| Sábio perfeito | 13 | 74% | 5.3 |
-| Bijū Nível 1 | 9 | 97% | 2.9 |
-| Bijū II Básico | 13 | 95% | 4.1 |
-| Bijū II Avançado | 13 | 98% | 3.7 |
-| Bijū Nível 3 | 17 | 98% | 3.6 |
+| Marca I | 5 | 82% | 3.4 |
+| Marca II | 9 | 88% | 2.9 |
+| Sábio imperfeito | 9 | 68% | 4.3 |
+| Sábio perfeito | 13 | 72% | 4.7 |
+| Bijū Nível 1 | 9 | 93% | 3.0 |
+| Bijū II Básico | 13 | 92% | 3.7 |
+| Bijū II Avançado | 13 | 95% | 3.4 |
+| Bijū Nível 3 | 17 | 95% | 3.2 |
 | Byakugō | 9 | 79% | 3.2 |
-| Portão 1 | 5 | 82% | 3.4 |
-| Portão 2 | 5 | 81% | 3.5 |
+| Portão 1 | 5 | 81% | 3.4 |
+| Portão 2 | 5 | 82% | 3.4 |
 | Portão 3 | 9 | 73% | 2.9 |
-| Portão 4 | 9 | 91% | 2.6 |
-| Portão 5 | 13 | 93% | 3.3 |
-| Portão 6 | 17 | 92% | 2.9 |
-| Portão 7 | 20 | 89% | 3.1 |
-| Portão 8 | 20 | 97% | 2.2 |
+| Portão 4 | 9 | 90% | 2.6 |
+| Portão 5 | 13 | 92% | 2.9 |
+| Portão 6 | 17 | 93% | 2.5 |
+| Portão 7 | 20 | 90% | 2.6 |
+| Portão 8 | 20 | 97% | 2.1 |
 
 ## 3. Um usuário de modo contra uma dupla do mesmo nível
 
@@ -86,21 +88,21 @@ Gerado por `python regras/simulador.py 3000`. 3000 lutas por célula. Modelo sim
 |---|---|---|
 | Marca I | 5 | 17% |
 | Marca II | 9 | 19% |
-| Sábio imperfeito | 9 | 29% |
+| Sábio imperfeito | 9 | 27% |
 | Sábio perfeito | 13 | 24% |
-| Bijū Nível 1 | 9 | 56% |
-| Bijū II Básico | 13 | 33% |
-| Bijū II Avançado | 13 | 44% |
-| Bijū Nível 3 | 17 | 34% |
-| Byakugō | 9 | 13% |
-| Portão 1 | 5 | 16% |
+| Bijū Nível 1 | 9 | 40% |
+| Bijū II Básico | 13 | 31% |
+| Bijū II Avançado | 13 | 37% |
+| Bijū Nível 3 | 17 | 32% |
+| Byakugō | 9 | 14% |
+| Portão 1 | 5 | 15% |
 | Portão 2 | 5 | 16% |
 | Portão 3 | 9 | 10% |
-| Portão 4 | 9 | 31% |
+| Portão 4 | 9 | 30% |
 | Portão 5 | 13 | 24% |
-| Portão 6 | 17 | 14% |
-| Portão 7 | 20 | 8% |
-| Portão 8 | 20 | 27% |
+| Portão 6 | 17 | 23% |
+| Portão 7 | 20 | 15% |
+| Portão 8 | 20 | 31% |
 
 ## 4. Grupo de 4 contra os encontros do Livro IV
 
@@ -108,24 +110,24 @@ Vitória do grupo / média de personagens caídos.
 
 | Encontro | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| Normal (4 PA): 8 Soldados | 58% / 2.5 | 97% / 0.9 | 38% / 3.1 | 70% / 2.3 | 92% / 1.5 | 79% / 1.9 |
-| Normal (4 PA): 4 Comuns | 99% / 0.6 | 97% / 0.9 | 93% / 1.2 | 99% / 0.7 | 100% / 0.4 | 100% / 0.5 |
-| Normal (4 PA): 2 Elites | 73% / 2.0 | 87% / 1.5 | 81% / 1.7 | 94% / 1.2 | 99% / 0.7 | 97% / 0.9 |
-| Normal (4 PA): 1 Chefe | 92% / 1.3 | 94% / 1.1 | 90% / 1.3 | 95% / 1.1 | 97% / 0.9 | 93% / 1.2 |
-| Difícil (5 PA): 5 Comuns | 87% / 1.5 | 73% / 2.2 | 53% / 2.7 | 77% / 2.1 | 94% / 1.3 | 85% / 1.7 |
-| Difícil (5 PA): 2 Elites + 1 Comum | 32% / 3.3 | 48% / 2.9 | 29% / 3.3 | 48% / 2.9 | 76% / 2.2 | 60% / 2.6 |
-| Difícil (5 PA): Chefe + 1 Comum | 71% / 2.3 | 70% / 2.3 | 55% / 2.7 | 68% / 2.4 | 67% / 2.4 | 56% / 2.7 |
-| Extrema (6 PA): 6 Comuns | 60% / 2.5 | 34% / 3.3 | 14% / 3.7 | 29% / 3.5 | 61% / 2.7 | 34% / 3.3 |
-| Extrema (6 PA): 4 Veteranos | 48% / 2.9 | 66% / 2.4 | 48% / 2.9 | 70% / 2.4 | 89% / 1.7 | 80% / 2.0 |
-| Extrema (6 PA): 3 Elites | 15% / 3.7 | 28% / 3.4 | 15% / 3.7 | 26% / 3.5 | 51% / 2.9 | 35% / 3.3 |
-| Extrema (6 PA): Chefe + 2 Comuns | 29% / 3.4 | 29% / 3.4 | 15% / 3.7 | 16% / 3.7 | 18% / 3.7 | 10% / 3.8 |
+| Normal (4 PA): 8 Soldados | 99% / 0.5 | 98% / 0.9 | 97% / 0.7 | 100% / 0.4 | 100% / 0.1 | 100% / 0.2 |
+| Normal (4 PA): 4 Comuns | 98% / 0.6 | 97% / 0.9 | 92% / 1.2 | 99% / 0.7 | 100% / 0.4 | 100% / 0.5 |
+| Normal (4 PA): 2 Elites | 74% / 2.0 | 87% / 1.5 | 81% / 1.7 | 94% / 1.1 | 98% / 0.8 | 97% / 0.8 |
+| Normal (4 PA): 1 Chefe | 93% / 1.3 | 96% / 1.0 | 89% / 1.3 | 95% / 1.1 | 97% / 0.9 | 94% / 1.1 |
+| Difícil (5 PA): 5 Comuns | 87% / 1.5 | 73% / 2.2 | 53% / 2.7 | 78% / 2.0 | 94% / 1.3 | 84% / 1.7 |
+| Difícil (5 PA): 2 Elites + 1 Comum | 31% / 3.3 | 47% / 2.9 | 30% / 3.3 | 49% / 2.9 | 74% / 2.2 | 60% / 2.6 |
+| Difícil (5 PA): Chefe + 1 Comum | 72% / 2.2 | 71% / 2.2 | 57% / 2.6 | 66% / 2.4 | 67% / 2.4 | 58% / 2.6 |
+| Extrema (6 PA): 6 Comuns | 61% / 2.5 | 33% / 3.3 | 15% / 3.7 | 30% / 3.4 | 61% / 2.7 | 37% / 3.2 |
+| Extrema (6 PA): 4 Veteranos | 50% / 2.8 | 67% / 2.4 | 48% / 2.9 | 71% / 2.3 | 89% / 1.6 | 79% / 2.0 |
+| Extrema (6 PA): 3 Elites | 15% / 3.7 | 26% / 3.5 | 15% / 3.7 | 28% / 3.4 | 52% / 2.8 | 36% / 3.2 |
+| Extrema (6 PA): Chefe + 2 Comuns | 74% / 2.2 | 63% / 2.6 | 47% / 2.9 | 60% / 2.7 | 59% / 2.7 | 49% / 2.9 |
 
 ## 5. Peso do Vigor (taijutsu contra o padrão do nível)
 
 | Vigor | Nv 1 | Nv 5 | Nv 9 | Nv 13 | Nv 17 | Nv 20 |
 |---|---|---|---|---|---|---|
-| d4 | 30% | 30% | 28% | 12% | 11% | 9% |
-| d6 | 40% | 44% | 47% | 28% | 28% | 26% |
-| d8 | 50% | 50% | 50% | 30% | 27% | 28% |
-| d10 | 61% | 65% | 70% | 49% | 50% | 48% |
-| d12 | 68% | 70% | 73% | 52% | 52% | 52% |
+| d4 | 31% | 28% | 26% | 18% | 16% | 13% |
+| d6 | 40% | 39% | 37% | 26% | 24% | 23% |
+| d8 | 49% | 51% | 50% | 36% | 35% | 37% |
+| d10 | 58% | 60% | 61% | 50% | 49% | 51% |
+| d12 | 67% | 67% | 72% | 62% | 60% | 61% |

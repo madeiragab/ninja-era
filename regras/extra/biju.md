@@ -961,10 +961,10 @@ As amplificações não recalculam PV máximos, chakra natural, capacidade de EN
 
 | Patamar | Benefício |
 |---|---|
-| I — Parcial | Redução fixa de dano 1 |
+| I — Parcial | Sem redução de dano |
 | I — Intermediário | Um Movimento adicional |
 | I — Avançado | Ataques físicos corpo a corpo alcançam Perto |
-| II — Parcial | Redução fixa aumenta para 2 |
+| II — Parcial | Redução fixa de dano 1 |
 | II — Intermediário | Bijūdama incompleta |
 | II — Avançado | Mantém os benefícios anteriores |
 
@@ -1666,7 +1666,7 @@ Não utilizam PV, chakra, disciplinas, ações ou Pontos de Chefe da ficha da Bi
 | Ativação | Ação Bônus | Ação | Ação | Ação |
 | Manutenção | 2 RAB | 4 RAB | 6 RAB | 8 RAB |
 | Passos de atributos | 4 | 6 | 8 | 9 |
-| Redução de dano | 1 | 2 | 3 | 4 |
+| Redução de dano | 0 | 1 | 1 | 2 |
 | Movimentos adicionais | 1 | 1 | 1 | 2 |
 | Alcance físico ampliado | Não | Perto | Perto | Perto |
 | Bijūdama incompleta | Não | Não | Sim | Sim |
@@ -1742,7 +1742,7 @@ Nos Níveis 1 e 2, o tamanho permanece o original e as armaduras compatíveis co
 |---|---|
 | Manutenção | 2 RAB |
 | Passos | 4 |
-| Redução de dano | 1 |
+| Redução de dano | 0 |
 | Movimento adicional | 1 |
 | Tamanho | Original |
 | Técnicas de manifestação | Até Rank C |
@@ -1757,7 +1757,7 @@ Permite utilizar as peculiaridades individuais que não exijam níveis superiore
 |---|---|
 | Manutenção | 4 RAB |
 | Passos | 6 |
-| Redução de dano | 2 |
+| Redução de dano | 1 |
 | Movimento adicional | 1 |
 | Alcance físico | Perto |
 | Tamanho | Original |
@@ -1773,7 +1773,7 @@ Não permite utilizar Bijūdama.
 |---|---|
 | Manutenção | 6 RAB |
 | Passos | 8 |
-| Redução de dano | 3 |
+| Redução de dano | 1 |
 | Movimento adicional | 1 |
 | Alcance físico | Perto |
 | Tamanho | Original |
@@ -1818,7 +1818,7 @@ Esta é a versão reduzida: causa 4d8, o mesmo da Bijūdama incompleta involunt�
 | Manutenção | 8 RAB |
 | Manutenção cooperativa sem treinamento | 10 RAB |
 | Passos | 9 |
-| Redução de dano | 4 |
+| Redução de dano | 2 |
 | Movimentos adicionais | 2 |
 | Alcance físico | Perto |
 | Tamanho | Colossal |
@@ -2465,8 +2465,8 @@ Durante manifestações involuntárias, o chakra da Bijū acelera a recuperaçã
 | Forma humana | Nenhuma |
 | Vazamento inicial | 1 PV, recebido na hora em que o vazamento começa, antes do teste de contenção |
 | Estágio I — Parcial | 2 PV |
-| Estágio I — Intermediário | 3 PV |
-| Estágio I — Avançado | 4 PV |
+| Estágio I — Intermediário | 2 PV |
+| Estágio I — Avançado | 2 PV |
 | Estágio II — Parcial, Intermediário e Avançado | Nenhuma |
 
 ### 41.2. Transformações controladas
@@ -2474,7 +2474,7 @@ Durante manifestações involuntárias, o chakra da Bijū acelera a recuperaçã
 | Transformação | Regeneração por turno |
 |---|---|
 | Forma humana | Nenhuma |
-| Nível 1 | 4 PV |
+| Nível 1 | 2 PV |
 | Nível 2 Básico, Nível 2 Avançado e Nível 3 | Nenhuma |
 
 ### 41.3. Funcionamento

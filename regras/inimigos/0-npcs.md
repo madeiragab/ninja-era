@@ -84,18 +84,20 @@ Os multiplicadores de vida valem para fichas simplificadas e excepcionais. **NPC
 
 ### Ataque por categoria
 
-A categoria também diz **como o NPC ataca** num encontro. A vida segue a tabela acima; o ataque segue esta. "Passos a menos" vale no dado da disciplina usado para atacar e para o dano (mínimo d4).
+A categoria também diz **como o NPC ataca** num encontro. A vida segue a tabela acima; o ataque segue esta. "Passos a menos" vale no dado da disciplina usado para atacar e para o dano (mínimo d4). Figurantes e Soldados atacam sempre com d4.
 
 | Categoria | Passos a menos | Ações por turno | Técnicas de rank |
 |---|---|---|---|
-| Figurante | 3 | 1 | Nenhuma: só ataque básico |
-| Soldado | 3 | 1 | Nenhuma: só ataque básico |
+| Figurante | sempre d4 | 1 | Nenhuma: só ataque básico |
+| Soldado | sempre d4 | 1 | Nenhuma: só ataque básico |
 | Comum | 2 | 1 | Nenhuma: só ataque básico |
 | Veterano | 1 | 1 | Nenhuma: só ataque básico |
 | Elite | 1 | 2 | Uma técnica por confronto |
 | Minichefe | 1 | 2 | Sim |
-| Chefe | 0 | 3 | Sim |
-| Chefe de arco | 0 | 3 | Sim |
+| Chefe | 0 | 3; 2 se tiver dois aliados ou mais | Sim |
+| Chefe de arco | 0 | 3; 2 se tiver dois aliados ou mais | Sim |
+
+Contra um grupo de Grau 1, cada Soldado que age sozinho (fora de unidade ou horda) conta **0,75 PA**.
 
 Um NPC **montado como personagem completo** (sem essa redução, uma ação) conta **2 PA**. Figurantes sempre lutam como unidade ou horda (capítulo de encontros).
 
@@ -318,7 +320,7 @@ Controle leve é o que dura até o fim do próximo turno (por exemplo Cego ou Su
 
 ## 12. Vida, chakra, defesas e iniciativa
 
-**Vida** usa a fórmula do Livro I, sem segunda progressão: 10 + máximo do Vigor + (nível − 1) × metade do bônus de Vigor, arredondada para cima. Traço significa que o dado passa do teto do Grau naquele nível.
+**Vida** usa a fórmula do Livro I, sem segunda progressão: 10 + máximo do Vigor + metade de [(nível − 1) × bônus de Vigor], arredondada para cima. Traço significa que o dado passa do teto do Grau naquele nível.
 
 | Nível | Vigor d4 | Vigor d6 | Vigor d8 | Vigor d10 | Vigor d12 |
 |---|---|---|---|---|---|

@@ -51,7 +51,7 @@ class Lutador:
         s.disc = min(teto, 2 + (nivel - 1) // 3)
         s.atl = min(teto, 1 + (nivel - 1) // 4)
         v = DADOS[s.att['V']]
-        s.hpmax = 10 + v + (nivel - 1) * math.ceil(v / 4)
+        s.hpmax = 10 + v + math.ceil((nivel - 1) * (v // 2) / 2)
         s.pool = DADOS[(s.att['V'] + s.att['E']) // 2]
         s.modo = None
         s.tec, s.menos = True, 0  # inimigos simplificados
@@ -261,10 +261,10 @@ MODOS = {
     'Marca II': (9, {'att': todos(2, 2, 0), 'max': 4, 'refluxo': .25}),
     'Sábio imperfeito': (9, {'att': todos(2, 2, 1), 'max': 4}),
     'Sábio perfeito': (13, {'att': todos(2, 2, 2), 'max': 6}),
-    'Bijū Nível 1': (9, {'att': todos(2, 2, 0), 'rd': 1, 'regen': 4, 'max': 12}),
-    'Bijū II Básico': (13, {'att': todos(2, 2, 2), 'rd': 2, 'max': 8}),
-    'Bijū II Avançado': (13, {'att': todos(2, 2, 2), 'disc': 1, 'rd': 3, 'max': 7}),
-    'Bijū Nível 3': (17, {'att': todos(2, 2, 2), 'disc': 1, 'rd': 4, 'max': 7}),
+    'Bijū Nível 1': (9, {'att': todos(2, 2, 0), 'rd': 0, 'regen': 2, 'max': 12}),
+    'Bijū II Básico': (13, {'att': todos(2, 2, 2), 'rd': 1, 'max': 8}),
+    'Bijū II Avançado': (13, {'att': todos(2, 2, 2), 'disc': 1, 'rd': 1, 'max': 7}),
+    'Bijū Nível 3': (17, {'att': todos(2, 2, 2), 'disc': 1, 'rd': 2, 'max': 7}),
     'Byakugō': (9, {'byakugo': True, 'dano': (1, 8)}),
 }
 for p, niv in zip(range(1, 9), [5, 5, 9, 9, 13, 17, 20, 20]):
@@ -283,6 +283,8 @@ def npc(nivel, categoria, i):
     x = Lutador(list(ESTILOS)[i % 3], nivel)
     x.hpmax = max(1, int(x.hpmax * hp))
     x.menos, x.tec = menos, tec
+    if categoria in ('Figurante', 'Soldado'):
+        x.disc, x.menos = 0, 0  # atacam sempre com d4
     return x, None, acoes
 
 
@@ -291,7 +293,12 @@ def grupo(nivel):
 
 
 def bando(nivel, cats):
-    return lambda: [npc(nivel, c, i) for i, c in enumerate(cats)]
+    def monta():
+        time = [npc(nivel, c, i) for i, c in enumerate(cats)]
+        if len(cats) > 2:  # chefe com dois aliados ou mais age 2 vezes
+            time = [(x, m, 2 if c == 'Chefe' else a) for (x, m, a), c in zip(time, cats)]
+        return time
+    return monta
 
 
 ENCONTROS = {
@@ -327,6 +334,7 @@ def main(n):
     print(f'Gerado por `python regras/simulador.py {n}`. {n} lutas por célula. '
           'Modelo simplificado (sem posição nem controle): vale para comparar, não para prever.\n')
 
+    print('Obs.: contra grupo de Grau 1, o Soldado conta 0,75 PA; no nível 1 a linha dos Soldados usa 5 em vez de 8.\n')
     print('## 1. Duelos entre estilos (vitória da linha)\n')
     for niv in NIVEIS:
         print(f'### Nível {niv}\n')
@@ -353,7 +361,7 @@ def main(n):
     print('Vitória do grupo / média de personagens caídos.\n')
     print('| Encontro | ' + ' | '.join(f'Nv {x}' for x in NIVEIS) + ' |\n|---' + '|---' * 6 + '|')
     for nome, cats in ENCONTROS.items():
-        r = [taxa(grupo(niv), bando(niv, cats), n) for niv in NIVEIS]
+        r = [taxa(grupo(niv), bando(niv, cats[:5] if niv == 1 and cats == ['Soldado'] * 8 else cats), n) for niv in NIVEIS]
         print(f'| {nome} | ' + ' | '.join(f'{pct(x[0])} / {x[2]:.1f}' for x in r) + ' |')
 
     print('\n## 5. Peso do Vigor (taijutsu contra o padrão do nível)\n')

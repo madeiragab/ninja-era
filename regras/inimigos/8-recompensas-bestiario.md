@@ -71,7 +71,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Classificação:** Shinobi, nível 3 (Grau 1), Comum; função Duelista / Suporte.
 - **Atributos** (Fo, Ag, Vi, Es, In): d6, d8, d6, d6, d4. Passos de atributo: 5 de 5.
 - **Treino:** Bukijutsu d8, Ninjutsu d6, Controle de Chakra d6, Atletismo d6 (5 de 10 passos); o resto em d4.
-- **Iniciativa:** d8. **Vida:** 20. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 7, 6.
+- **Iniciativa:** d8. **Vida:** 19. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 7, 6.
 - **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: kunai. Característica: Doton: Shinjū Zanshu no Jutsu (D, custo 2). Aprendidas: Nekoesa Bunshin (D, custo 2) e Oboro Bunshin no Jutsu (D, custo 2). **Requisitos cumpridos:** aptidão e domínio do elemento **Terra** (exigido pelo Doton); nenhum dos três pede treino de Controle (marca "—" no Livro II).
 - **Equipamento:** 3 kunai, pergaminho de armazenamento, bandana. **Traços:** Sentido natural especializado: **audição aguçada** (vantagem em Percepção para ouvir) (1), Adaptação ambiental: **mata densa** (sem penalidade por vegetação ou penumbra) (1): 2 PT.
@@ -93,7 +93,7 @@ São **exemplos de construção**, não a lista completa: as tabelas dos capítu
 - **Classificação:** Shinobi, nível 7 (Grau 2), Veterano; função Controlador / Duelista.
 - **Atributos** (Fo, Ag, Vi, Es, In): d6, d8, d6, d8, d4. Passos de atributo: 6 de 6.
 - **Treino:** Ninjutsu d10, Controle de Chakra d8, Bukijutsu d8, Atletismo d6 (8 de 14 passos); o resto em d4.
-- **Iniciativa:** d8. **Vida:** 35. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 8, 6.
+- **Iniciativa:** d8. **Vida:** 32. **Chakra:** reserva 6. **Defesas** (Reflexos, Fortitude, Vontade, Percepção): 8, 7, 8, 6.
 - **Ataque:** Bukijutsu d8 + 4; Kunai d4 + 4 de dano. **Reação:** esquivar.
 - **Técnicas:** Básica: kunai. Característica: Chikei Tansaku no Jutsu (C, custo 3, marca Árvore). Aprendidas: Zōwan no Jutsu (C, custo 4, marca Água), Chibari no Jutsu (C, custo 4, marca Árvore), Kōmori Seichū (C, custo 4, marca Água). **Requisitos cumpridos:** treino da árvore **e** da água; nenhum pede elemento dominado.
 - **Equipamento:** 4 kunai, pergaminho de armazenamento, colete tático (redução física 1). **Traços:** Sentido natural especializado: **vibrações do chão** (vantagem em Percepção contra aproximação por terra) (1), Capacidade natural alternativa: **nadar** (move-se na água sem os efeitos de Nadando) (1), Comunicação incomum: **sinais de mão do esquadrão** (1): 3 PT.
