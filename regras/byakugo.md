@@ -40,7 +40,7 @@ Ação Bônus, sem teste, com pelo menos 8 na reserva. Dura até o usuário fech
 |---|---|
 | Jutsus | O chakra de jutsus pode sair da reserva |
 | Força | +1d8 de dano em um ataque de Taijutsu por turno |
-| Regeneração | No início do turno o selo **sempre** gasta 2 da reserva (é a manutenção, mesmo com PV cheios) e recupera 5 PV. Não funciona com zero PV nem remove Ferimento Grave |
+| Regeneração | No início do turno o selo **sempre** gasta 2 da reserva (é a manutenção, mesmo com PV cheios) e recupera 5 PV. Não funciona com zero PV nem remove Ferimento Grave. Se a reserva tiver menos de 2, o selo se fecha sozinho no início do turno, sem curar, com o preço normal de fechamento |
 | Limite de cura | Não conta no limite de 3 rodadas de cura por confronto |
 | Chakra pessoal | Sem recuperação passiva enquanto liberado; carregar chakra pela ação continua possível |
 | Absorção | Efeitos que absorvem chakra podem tirar da reserva |

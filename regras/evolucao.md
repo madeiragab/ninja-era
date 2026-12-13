@@ -57,7 +57,7 @@ KKG Maior. Os preços seguem as tabelas de Clãs e Kekkei Genkai.
 | 5 | Mangekyō Eterno | +2 | Tsukuyomi: técnica embutida de 3 PP em Ação (2) |
 | 6 | Rinnegan | +5 | Absorver chakra (2), Shinra Tensei: técnica embutida de 4 PP (3) |
 
-**Limitação do estágio 4:** cada uso de uma técnica da Mangekyō soma 1 de **desgaste ocular**, que descanso não remove e que acompanha o olho se ele for transplantado.
+**Limitação do estágio 4:** o **desgaste ocular** é contado **por olho**. Cada uso de uma técnica da Mangekyō soma 1 no olho que a usou (técnica dos dois olhos soma 1 em cada). Descanso não remove, e o contador acompanha o olho se ele for transplantado. A penalidade de Percepção é a do olho mais gasto e não soma as duas. Um olho em 20 fica cego e perde suas técnicas; com os dois em 20, a cegueira é total.
 
 | Desgaste ocular | Consequência |
 |---|---|
@@ -65,9 +65,9 @@ KKG Maior. Os preços seguem as tabelas de Clãs e Kekkei Genkai.
 | 5 a 9 | −1 Percepção |
 | 10 a 14 | −2 Percepção |
 | 15 a 19 | −4 Percepção |
-| 20 | Cegueira permanente |
+| 20 | O olho fica cego para sempre |
 
-O estágio 5 zera o contador e remove as penalidades.
+O estágio 5 zera os dois contadores e remove as penalidades.
 
  **Limitação do estágio 6:** o olho não se desliga e denuncia quem o usa. **Suprema:** Chibaku Tensei.
 
